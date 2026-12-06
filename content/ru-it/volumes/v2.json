@@ -1,0 +1,635 @@
+{
+ "series": "isola",
+ "volume": 2,
+ "title_it": "La festa a sorpresa",
+ "pair": "it-ru",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Приве́т!",
+    "tr": "Priviét!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то мая́к.",
+     "tr": "Éta maiák.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, мая́к! Приве́т, мо́ре!",
+     "tr": "Priviét, maiák! Priviét, mórie!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там ули́тка. Э́то Луп.",
+     "tr": "Tam ulítka. Éta Lup.",
+     "it": "Una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, Луп!",
+     "tr": "Priviét, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Что там? Там пода́рок.",
+    "tr": "Shto tam? Tam padárak.",
+    "it": "Cosa c'è lì? Lì c'è un regalo."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Пода́рок! Что там?",
+     "tr": "Padárak! Shto tam?",
+     "it": "Un regalo! Cosa c'è dentro?"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Хм. Посмо́трим.",
+     "tr": "Khm. Pasmótrim.",
+     "it": "Hmm. Vediamo."
+    },
+    {
+     "n": 3,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там торт и све́чки.",
+     "tr": "Tam tort i sviéc'ki.",
+     "it": "Sul biglietto ci sono una torta e le candeline."
+    },
+    {
+     "n": 4,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Пода́рок для Кали́ны! День рожде́ния!",
+     "tr": "Padárak dlia Kalíny! Dien razhdiénia!",
+     "it": "Il regalo è per Kalyna! È il suo compleanno!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "ru": "А что, е́сли… сюрпри́з?",
+    "tr": "A shto, iésli… siurprís?",
+    "it": "E se le facessimo una sorpresa?"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Тсс… слу́шай. Э́то сюрпри́з.",
+     "tr": "Tss… slúshai. Éta siurprís.",
+     "it": "Ssh… ascolta. È una sorpresa."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Торт, ша́рики, пода́рок! Вперёд!",
+     "tr": "Tort, sháriki, padárak! Fpiriót!",
+     "it": "Torta, palloncini, regalo! Via, si parte!"
+    },
+    {
+     "n": 3,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Ура́!",
+     "tr": "Urá!",
+     "it": "Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "ru": "Что там? Там дом.",
+    "tr": "Shto tam? Tam dom.",
+    "it": "Cosa c'è lì? Lì c'è una casa."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то дом. Там дверь и окно́.",
+     "tr": "Éta dom. Tam dvier i aknó.",
+     "it": "Questa è una casa. Ha una porta e una finestra."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Кто там?",
+     "tr": "Kto tam?",
+     "it": "Chi c'è?"
+    },
+    {
+     "n": 3,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Тук-тук! Дверь…",
+     "tr": "Tuk-tuk! Dvier…",
+     "it": "Toc toc! La porta…"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "ru": "Кто э́то? Э́то ма́ма.",
+    "tr": "Kto éta? Éta máma.",
+    "it": "Chi è? È la mamma."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там окно́. Там Кали́на.",
+     "tr": "Tam aknó. Tam Kalína.",
+     "it": "Lì c'è una finestra. Lì c'è Kalyna."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Мне гру́стно.",
+     "tr": "Mnie grúsna.",
+     "it": "Sono triste."
+    },
+    {
+     "n": 3,
+     "speaker": "mamma",
+     "speaker_label": "Mamma",
+     "ru": "Приве́т! Тсс… Пожа́луйста, сюрпри́з для Кали́ны!",
+     "tr": "Priviét! Tss… Pazhálusta, siurprís dlia Kalíny!",
+     "it": "Ciao! Ssh… Per favore, facciamo una sorpresa a Kalyna!"
+    },
+    {
+     "n": 4,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Да, да…",
+     "tr": "Da, da…",
+     "it": "Sì, sì…"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "ru": "Кто э́то? Э́то ба́бушка.",
+    "tr": "Kto éta? Éta bábushka.",
+    "it": "Chi è? È la nonna."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то ку́хня. Там стол. Там торт.",
+     "tr": "Éta kúkhnia. Tam stol. Tam tort.",
+     "it": "Questa è la cucina. Lì c'è un tavolo. Lì c'è una torta."
+    },
+    {
+     "n": 2,
+     "speaker": "nonna",
+     "speaker_label": "Nonna",
+     "ru": "Приве́т! Э́то моя́ ку́хня. Э́то торт и све́чки!",
+     "tr": "Priviét! Éta maiá kúkhnia. Éta tort i sviéc'ki!",
+     "it": "Ciao! Questa è la mia cucina. Ecco la torta con le candeline!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Спаси́бо, ба́бушка!",
+     "tr": "Spasíba, bábushka!",
+     "it": "Grazie, nonna!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Торт! Ура́!",
+     "tr": "Tort! Urá!",
+     "it": "La torta! Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "ru": "Кто э́то? Э́то де́душка.",
+    "tr": "Kto éta? Éta diédushka.",
+    "it": "Chi è? È il nonno."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "nonno",
+     "speaker_label": "Nonno",
+     "ru": "Ша́рик? Пожа́луйста!",
+     "tr": "Shárik? Pazhálusta!",
+     "it": "Gradite un palloncino? Prego!"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то ко́мната. Там стул. Там де́душка и ша́рики.",
+     "tr": "Éta kómnata. Tam stul. Tam diédushka i sháriki.",
+     "it": "Questa è una stanza. Lì c'è una sedia. Lì c'è il nonno con i palloncini."
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Спаси́бо, де́душка!",
+     "tr": "Spasíba, diédushka!",
+     "it": "Grazie, nonno!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ша́рик! Ура́!",
+     "tr": "Shárik! Urá!",
+     "it": "Un palloncino! Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Кто э́то? Э́то брат и сестра́.",
+    "tr": "Kto éta? Éta brat i sistrá.",
+    "it": "Chi sono? Sono il fratello e la sorella."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Брат — ма́льчик. Сестра́ — де́вочка.",
+     "tr": "Brat — málcik. Sistrá — diévac'ka.",
+     "it": "Il fratello è un bambino. La sorella è una bambina."
+    },
+    {
+     "n": 2,
+     "speaker": "sorella",
+     "speaker_label": "Sorella",
+     "ru": "Там игру́шка. Э́то пода́рок!",
+     "tr": "Tam igrúshka. Éta padárak!",
+     "it": "Lì c'è un giocattolo. È un regalo!"
+    },
+    {
+     "n": 3,
+     "speaker": "fratello",
+     "speaker_label": "Fratello",
+     "ru": "Игру́шка — сюрпри́з!",
+     "tr": "Igrúshka — siurprís!",
+     "it": "Il giocattolo è una sorpresa!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Тсс… слу́шай. Кали́на!",
+     "tr": "Tss… slúshai. Kalína!",
+     "it": "Ssh… ascolta. Kalyna!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Кто э́то? Э́то кот и ко́шка.",
+    "tr": "Kto éta? Éta kot i kóshka.",
+    "it": "Chi sono? Sono il gatto e la gatta."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то соба́ка. Там ма́льчик и де́вочка.",
+     "tr": "Éta sabáka. Tam málcik i diévac'ka.",
+     "it": "Questo è il cane. Lì ci sono il bambino e la bambina."
+    },
+    {
+     "n": 2,
+     "speaker": "cane",
+     "speaker_label": "Cane",
+     "ru": "Гав-гав!",
+     "tr": "Gaf-gaf!",
+     "it": "Bau bau!"
+    },
+    {
+     "n": 3,
+     "speaker": "gatta",
+     "speaker_label": "Gatta",
+     "ru": "Мя́у!",
+     "tr": "Miáu!",
+     "it": "Miao!"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Кот и ша́рик… Бум! Ша́рик ло́пнул!",
+     "tr": "Kot i shárik… Bum! Shárik lópnul!",
+     "it": "Il gatto e il palloncino… Bum! Un palloncino è scoppiato!"
+    },
+    {
+     "n": 5,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ой! Мой ша́рик!",
+     "tr": "Oi! Moi shárik!",
+     "it": "Oh! Il mio palloncino!"
+    },
+    {
+     "n": 6,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип, нашла́! Соба́ка, кот, ко́шка… и ша́рик!",
+     "tr": "Bip-bip, nashlá! Sabáka, kot, kóshka… i shárik!",
+     "it": "Bip-bip, trovato! Il cane, il gatto, la gatta… e un palloncino!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "ru": "Кто э́то? Э́то па́па.",
+    "tr": "Kto éta? Éta pápa.",
+    "it": "Chi è? È il papà."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "papa",
+     "speaker_label": "Papà",
+     "ru": "Приве́т! Э́то моя́ семья́. Мой ма́льчик, моя́ де́вочка!",
+     "tr": "Priviét! Éta maiá simiá. Moi málcik, maiá diévac'ka!",
+     "it": "Ciao! Questa è la mia famiglia. Il mio bambino, la mia bambina!"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там стол и стул, торт, ша́рики и пода́рок.",
+     "tr": "Tam stol i stul, tort, sháriki i padárak.",
+     "it": "Lì ci sono il tavolo e la sedia, la torta, i palloncini e il regalo."
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Тсс! Э́то сюрпри́з!",
+     "tr": "Tss! Éta siurprís!",
+     "it": "Ssh! È una sorpresa!"
+    },
+    {
+     "n": 4,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Тсс!",
+     "tr": "Tss!",
+     "it": "Ssh!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Мне гру́стно.",
+    "tr": "Mnie grúsna.",
+    "it": "Sono triste."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то ко́мната. Там Кали́на.",
+     "tr": "Éta kómnata. Tam Kalína.",
+     "it": "Questa è una stanza. Lì c'è Kalyna."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Мне гру́стно… Мой день рожде́ния, а пода́рок? Нет.",
+     "tr": "Mnie grúsna… Moi dien razhdiénia, a padárak? Niet.",
+     "it": "Sono triste… È il mio compleanno, ma il regalo? Niente."
+    },
+    {
+     "n": 3,
+     "speaker": "mamma",
+     "speaker_label": "Mamma",
+     "ru": "Кали́на, пожа́луйста! Там дверь.",
+     "tr": "Kalína, pazhálusta! Tam dvier.",
+     "it": "Kalyna, per favore! Vieni alla porta."
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Сюрпри́з!",
+    "tr": "Siurprís!",
+    "it": "Sorpresa!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "С днём рожде́ния, Кали́на!",
+     "tr": "Z dniom razhdiénia, Kalína!",
+     "it": "Buon compleanno, Kalyna!"
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Ой! Ура́! Я ра́да!",
+     "tr": "Oi! Urá! Ia ráda!",
+     "it": "Oh! Evviva! Sono contenta!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Я рад!",
+     "tr": "Ia rat!",
+     "it": "Sono contento!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "И я рад!",
+     "tr": "I ia rat!",
+     "it": "Anch'io sono contento!"
+    },
+    {
+     "n": 5,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там семья́ и друзья́. Там торт и све́чки!",
+     "tr": "Tam simiá i druziá. Tam tort i sviéc'ki!",
+     "it": "Ci sono la famiglia e gli amici. C'è la torta con le candeline!"
+    },
+    {
+     "n": 6,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Спаси́бо, ма́ма! Спаси́бо, па́па! Спаси́бо, друзья́! Э́то моя́ семья́!",
+     "tr": "Spasíba, máma! Spasíba, pápa! Spasíba, druziá! Éta maiá simiá!",
+     "it": "Grazie, mamma! Grazie, papà! Grazie, amici! Questa è la mia famiglia!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Споко́йной но́чи!",
+    "tr": "Spakóinai nóci!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Споко́йной но́чи, ма́ма, па́па, ба́бушка, де́душка, брат, сестра́! Споко́йной но́чи, кот, ко́шка, соба́ка! Споко́йной но́чи, дом, ку́хня, ко́мната, окно́, стол и стул!",
+     "tr": "Spakóinai nóci, máma, pápa, bábushka, diédushka, brat, sistrá! Spakóinai nóci, kot, kóshka, sabáka! Spakóinai nóci, dom, kúkhnia, kómnata, aknó, stol i stul!",
+     "it": "Buonanotte, mamma, papà, nonna, nonno, fratello, sorella! Buonanotte, gatto, gatta, cane! Buonanotte, casa, cucina, stanza, finestra, tavolo e sedia!"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Там игру́шка… и ка́рта!",
+     "tr": "Tam igrúshka… i kárta!",
+     "it": "Un giocattolo… e una mappa!"
+    },
+    {
+     "n": 4,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Пока́!",
+     "tr": "Paká!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}

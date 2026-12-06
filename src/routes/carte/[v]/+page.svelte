@@ -1,0 +1,98 @@
+<script lang="ts">
+	import { volumes } from '#lib/content';
+	let { data } = $props();
+	let flipped = $state<Record<string, boolean>>({});
+</script>
+
+<svelte:head><title>X7 · Carte parola · volume {data.volume}</title></svelte:head>
+
+<h1>Carte parola</h1>
+<nav class="vols">
+	{#each volumes as v (v.volume)}
+		<a href={`/carte/${v.volume}`} class:active={v.volume === data.volume}>{v.volume}</a>
+	{/each}
+</nav>
+<p class="hint">Volume {data.volume} · {data.title} · {data.words.length} parole. Tocca una carta per girarla.</p>
+
+<div class="grid">
+	{#each data.words as w (w.concept)}
+		<button
+			type="button"
+			class="card"
+			class:flipped={flipped[w.concept]}
+			onclick={() => (flipped[w.concept] = !flipped[w.concept])}
+		>
+			{#if flipped[w.concept]}
+				<span class="it">{w.it}</span>
+			{:else}
+				<span class="ru" lang="ru">{w.ru}</span>
+				{#if w.tr}<span class="tr">{w.tr}</span>{/if}
+			{/if}
+		</button>
+	{/each}
+</div>
+
+<style>
+	h1 {
+		font-size: 1.5rem;
+		margin: 0.5rem 0;
+	}
+	.vols {
+		display: flex;
+		gap: 0.4rem;
+		flex-wrap: wrap;
+	}
+	.vols a {
+		width: 2.3rem;
+		height: 2.3rem;
+		border-radius: 50%;
+		display: grid;
+		place-items: center;
+		background: white;
+		text-decoration: none;
+		font-weight: 700;
+		box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+	}
+	.vols a.active {
+		background: #1f6f8b;
+		color: white;
+	}
+	.hint {
+		color: #6b7280;
+		font-size: 0.9rem;
+	}
+	.grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+		gap: 0.7rem;
+	}
+	.card {
+		min-height: 120px;
+		border: none;
+		border-radius: 18px;
+		background: white;
+		box-shadow: 0 2px 6px rgb(0 0 0 / 0.08);
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 0.3rem;
+		padding: 0.8rem;
+		font: inherit;
+		cursor: pointer;
+	}
+	.card.flipped {
+		background: #e0f2f7;
+	}
+	.ru {
+		font-size: 1.35rem;
+		font-weight: 700;
+	}
+	.tr {
+		color: #92400e;
+		font-style: italic;
+	}
+	.it {
+		font-size: 1.15rem;
+	}
+</style>

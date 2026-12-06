@@ -1,0 +1,117 @@
+<script lang="ts">
+	import { character } from '#lib/content';
+	import { settings, saveSettings } from '#lib/settings.svelte';
+	let { data } = $props();
+	const s = $derived(data.spread);
+</script>
+
+<svelte:head><title>X7 · {data.vol.volume} · pp. {s.pages.join('–')}</title></svelte:head>
+
+<p class="where">Volume {data.vol.volume} · {data.vol.title} · pagine {s.pages.join('–')}</p>
+
+<section class="refrain">
+	<p class="ru" lang="ru">{s.refrain.ru}</p>
+	{#if settings.showTr && s.refrain.tr}<p class="tr">{s.refrain.tr}</p>{/if}
+	{#if settings.showIt && s.refrain.it}<p class="it">{s.refrain.it}</p>{/if}
+</section>
+
+<div class="toggles">
+	<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
+	<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> Italiano</label>
+	<button type="button" class="play" disabled title="L'audio arriva con le voci dei personaggi">▶ Ascolta la pagina</button>
+</div>
+
+<ol class="lines">
+	{#each s.lines as l (l.n)}
+		{@const c = character(l.speaker)}
+		<li style={`--c:${c.color}`}>
+			<span class="who">{c.name}</span>
+			<p class="ru" lang="ru">{l.ru}</p>
+			{#if settings.showTr && l.tr}<p class="tr">{l.tr}</p>{/if}
+			{#if settings.showIt}<p class="it">{l.it}</p>{/if}
+		</li>
+	{/each}
+</ol>
+
+<nav class="pager">
+	{#if data.prev}<a href={`/r/${data.vol.volume}/${data.prev}`}>← Indietro</a>{:else}<span></span>{/if}
+	<a href={`/carte/${data.vol.volume}`}>Carte parola</a>
+	{#if data.next}<a href={`/r/${data.vol.volume}/${data.next}`}>Avanti →</a>{:else}<span></span>{/if}
+</nav>
+
+<style>
+	.where {
+		color: #6b7280;
+		font-size: 0.85rem;
+		margin: 0 0 0.5rem;
+	}
+	.refrain {
+		background: #fff3c4;
+		border-radius: 18px;
+		padding: 1rem 1.1rem;
+		text-align: center;
+	}
+	.refrain .ru {
+		font-size: 2rem;
+		font-weight: 700;
+		margin: 0;
+	}
+	.tr {
+		color: #92400e;
+		font-style: italic;
+		margin: 0.2rem 0 0;
+	}
+	.it {
+		color: #4b5563;
+		margin: 0.2rem 0 0;
+	}
+	.toggles {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.8rem 1.2rem;
+		align-items: center;
+		margin: 0.9rem 0;
+		font-size: 0.95rem;
+	}
+	.play {
+		margin-left: auto;
+		border: none;
+		border-radius: 999px;
+		padding: 0.55rem 1rem;
+		background: #1f6f8b;
+		color: white;
+		font-size: 1rem;
+	}
+	.play:disabled {
+		opacity: 0.45;
+	}
+	.lines {
+		list-style: none;
+		padding: 0;
+		display: grid;
+		gap: 0.7rem;
+	}
+	.lines li {
+		background: white;
+		border-left: 6px solid var(--c);
+		border-radius: 14px;
+		padding: 0.7rem 0.9rem;
+		box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+	}
+	.who {
+		font-size: 0.8rem;
+		font-weight: 700;
+		color: var(--c);
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+	}
+	.lines .ru {
+		font-size: 1.35rem;
+		margin: 0.15rem 0 0;
+	}
+	.pager {
+		display: flex;
+		justify-content: space-between;
+		margin: 1.4rem 0 2rem;
+	}
+</style>

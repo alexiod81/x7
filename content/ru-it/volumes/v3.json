@@ -1,0 +1,643 @@
+{
+ "series": "isola",
+ "volume": 3,
+ "title_it": "Il grande viaggio di Milo",
+ "pair": "it-ru",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Приве́т!",
+    "tr": "Priviét!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то мая́к.",
+     "tr": "Éta maiák.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, мая́к! Приве́т, мо́ре!",
+     "tr": "Priviét, maiák! Priviét, mórie!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там ули́тка. Э́то Луп.",
+     "tr": "Tam ulítka. Éta Lup.",
+     "it": "Una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, Луп!",
+     "tr": "Priviét, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "ru": "Где ка́рта? Вот она́!",
+    "tr": "Gdie kárta? Vot aná!",
+    "it": "Dov'è la mappa? Eccola!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то ка́рта. Там го́род, дере́вня и гора́.",
+     "tr": "Éta kárta. Tam górat, diriévnia i gará.",
+     "it": "Questa è la mappa. Ci sono una città, un villaggio e una montagna."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Гора́! Там снег!",
+     "tr": "Gará! Tam sniek!",
+     "it": "Una montagna! Lì c'è la neve!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Гора́ далеко́?",
+     "tr": "Gará dalikó?",
+     "it": "La montagna è lontana?"
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип, нашла́! Вот доро́га.",
+     "tr": "Bip-bip, nashlá! Vot daróga.",
+     "it": "Bip-bip, trovato! Ecco la strada."
+    },
+    {
+     "n": 5,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Вот рюкза́к. Вперёд!",
+     "tr": "Vot riugzák. Fpiriót!",
+     "it": "Ecco lo zaino. Si parte!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Где по́езд? Вот он!",
+    "tr": "Gdie póist? Vot on!",
+    "it": "Dov'è il treno? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то по́езд. Здесь биле́т.",
+     "tr": "Éta póist. Zdies biliét.",
+     "it": "Questo è il treno. Ecco il biglietto."
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Где биле́т? Вот он!",
+     "tr": "Gdie biliét? Vot on!",
+     "it": "Dov'è il biglietto? Eccolo!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Где рюкза́к? Вот он!",
+     "tr": "Gdie riugzák? Vot on!",
+     "it": "Dov'è lo zaino? Eccolo!"
+    },
+    {
+     "n": 4,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Пока́, друзья́! Пока́, по́езд!",
+     "tr": "Paká, druziá! Paká, póist!",
+     "it": "Ciao, amici! Ciao, treno!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Пока́, Да́рио!",
+     "tr": "Paká, Dário!",
+     "it": "Ciao, Dario!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "ru": "Где го́род? Вот он!",
+    "tr": "Gdie górat? Vot on!",
+    "it": "Dov'è la città? Eccola!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то го́род. Там у́лица, магази́н и шко́ла.",
+     "tr": "Éta górat. Tam úlitsa, magazín i shkóla.",
+     "it": "Questa è la città. Ci sono una via, un negozio e una scuola."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Маши́на! Авто́бус! Ура́!",
+     "tr": "Mashína! Aftóbus! Urá!",
+     "it": "Una macchina! Un autobus! Evviva!"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Где шко́ла? Вот она́!",
+     "tr": "Gdie shkóla? Vot aná!",
+     "it": "Dov'è la scuola? Eccola!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "А где парк? Он бли́зко?",
+     "tr": "A gdie park? On blíska?",
+     "it": "E dov'è il parco? È vicino?"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Где парк? Вот он!",
+    "tr": "Gdie park? Vot on!",
+    "it": "Dov'è il parco? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то парк. Там де́рево и пти́ца.",
+     "tr": "Éta park. Tam diériva i ptítsa.",
+     "it": "Questo è il parco. Ci sono un albero e un uccello."
+    },
+    {
+     "n": 2,
+     "speaker": "uccello",
+     "speaker_label": "Uccello",
+     "ru": "Чик-чири́к!",
+     "tr": "Cik-cirík!",
+     "it": "Cip cip!"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Где пти́ца? Вот она́!",
+     "tr": "Gdie ptítsa? Vot aná!",
+     "it": "Dov'è l'uccello? Eccolo!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Э́то откры́тка: парк, де́рево и пти́ца!",
+     "tr": "Éta atkrýtka: park, diériva i ptítsa!",
+     "it": "Questa è una cartolina con il parco, l'albero e l'uccello!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "ru": "Где доро́га? Вот она́!",
+    "tr": "Gdie daróga? Vot aná!",
+    "it": "Dov'è la strada? Eccola!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то доро́га. Там авто́бус и маши́на.",
+     "tr": "Éta daróga. Tam aftóbus i mashína.",
+     "it": "Questa è la strada. Ci sono un autobus e una macchina."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Дере́вня далеко́?",
+     "tr": "Diriévnia dalikó?",
+     "it": "Il villaggio è lontano?"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип! Нет, бли́зко!",
+     "tr": "Bip-bip! Niet, blíska!",
+     "it": "Bip-bip! No, è vicino!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Ура́! Вперёд!",
+     "tr": "Urá! Fpiriót!",
+     "it": "Evviva! Avanti!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Где дере́вня? Вот она́!",
+    "tr": "Gdie diriévnia? Vot aná!",
+    "it": "Dov'è il villaggio? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то дере́вня. Здесь коро́ва и ло́шадь.",
+     "tr": "Éta diriévnia. Zdies karóva i lóshat.",
+     "it": "Questo è il villaggio. Qui ci sono una mucca e un cavallo."
+    },
+    {
+     "n": 2,
+     "speaker": "mucca",
+     "speaker_label": "Mucca",
+     "ru": "Му-у!",
+     "tr": "Mu-u!",
+     "it": "Muu!"
+    },
+    {
+     "n": 3,
+     "speaker": "cavallo",
+     "speaker_label": "Cavallo",
+     "ru": "И-го-го́!",
+     "tr": "I-go-gó!",
+     "it": "Hiii!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Приве́т, коро́ва! Приве́т, ло́шадь!",
+     "tr": "Priviét, karóva! Priviét, lóshat!",
+     "it": "Ciao, mucca! Ciao, cavallo!"
+    },
+    {
+     "n": 5,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Где пти́ца? Вот она́!",
+     "tr": "Gdie ptítsa? Vot aná!",
+     "it": "Dov'è l'uccello? Eccolo!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Где по́ле? Вот оно́!",
+    "tr": "Gdie pólie? Vot anó!",
+    "it": "Dov'è il campo? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то по́ле. Там де́рево.",
+     "tr": "Éta pólie. Tam diériva.",
+     "it": "Questo è il campo. Lì c'è un albero."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Я уста́л.",
+     "tr": "Ia ustál.",
+     "it": "Sono stanco."
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Я уста́ла.",
+     "tr": "Ia ustála.",
+     "it": "Sono stanca."
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Где де́рево? Вот оно́! Здесь, пожа́луйста!",
+     "tr": "Gdie diériva? Vot anó! Zdies, pazhálusta!",
+     "it": "Dov'è un albero? Eccolo! Venite a riposare qui, per favore!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "ru": "Где мост? Вот он!",
+    "tr": "Gdie most? Vot on!",
+    "it": "Dov'è il ponte? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то река́. Там мост.",
+     "tr": "Éta riká. Tam most.",
+     "it": "Questo è il fiume. Lì c'è un ponte."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Там Да́рио! Ура́!",
+     "tr": "Tam Dário! Urá!",
+     "it": "Lì c'è Dario! Evviva!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Приве́т! Я здесь! Река́ — моя́ доро́га!",
+     "tr": "Priviét! Ia zdies! Riká — maiá daróga!",
+     "it": "Ciao! Sono qui! Il fiume è la mia strada!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Где о́зеро? Вот оно́!",
+    "tr": "Gdie ózira? Vot anó!",
+    "it": "Dov'è il lago? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то о́зеро. Там лес.",
+     "tr": "Éta ózira. Tam lies.",
+     "it": "Questo è il lago. Lì c'è il bosco."
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Где лес? Вот он! Э́то откры́тка: лес и о́зеро.",
+     "tr": "Gdie lies? Vot on! Éta atkrýtka: lies i ózira.",
+     "it": "Dov'è il bosco? Eccolo! Questa è una cartolina con il bosco e il lago."
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "О́зеро бли́зко. Гора́ далеко́!",
+     "tr": "Ózira blíska. Gará dalikó!",
+     "it": "Il lago è vicino. La montagna è lontana!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "ru": "Где гора́? Вот она́!",
+    "tr": "Gdie gará? Vot aná!",
+    "it": "Dov'è la montagna? Eccola!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то гора́. Здесь снег!",
+     "tr": "Éta gará. Zdies sniek!",
+     "it": "Questa è la montagna. Qui c'è la neve!"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Где снег? Вот он!",
+     "tr": "Gdie sniek? Vot on!",
+     "it": "Dov'è la neve? Eccola!"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Ми́ло, уста́л?",
+     "tr": "Mílo, ustál?",
+     "it": "Milo, sei stanco?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Нет! Здесь снег. Я рад!",
+     "tr": "Niet! Zdies sniek. Ia rat!",
+     "it": "No! Qui c'è la neve. Sono contento!"
+    },
+    {
+     "n": 5,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип, нашла́! Вот самолёт.",
+     "tr": "Bip-bip, nashlá! Vot samaliót.",
+     "it": "Bip-bip, trovato! Ecco l'aereo."
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "ru": "Где ры́нок? Вот он!",
+    "tr": "Gdie rýnak? Vot on!",
+    "it": "Dov'è il mercato? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Вот самолёт. А вот го́род, у́лица и ры́нок.",
+     "tr": "Vot samaliót. A vot górat, úlitsa i rýnak.",
+     "it": "Ecco l'aereo. Ed ecco la città, la via e il mercato."
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Где магази́н? Вот он! Вот магази́н откры́ток!",
+     "tr": "Gdie magazín? Vot on! Vot magazín atkrýtak!",
+     "it": "Dov'è il negozio? Eccolo! Ecco il negozio di cartoline!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Спаси́бо, друзья́! Тепе́рь мы зна́ем: по́езд, авто́бус, самолёт, го́род, дере́вня и гора́!",
+     "tr": "Spasíba, druziá! Tipiér my znáim: póist, aftóbus, samaliót, górat, diriévnia i gará!",
+     "it": "Grazie, amici! Ora conosciamo il treno, l'autobus, l'aereo, la città, il villaggio e la montagna!"
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип, нашла́! Сюрпри́з для Флёр!",
+     "tr": "Bip-bip, nashlá! Siurprís dlia Fliór!",
+     "it": "Bip-bip, trovato! Una sorpresa per Fleur!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "ru": "Споко́йной но́чи!",
+    "tr": "Spakóinai nóci!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Споко́йной но́чи, ка́рта, рюкза́к, биле́т и откры́тки! Споко́йной но́чи, по́езд, авто́бус, маши́на, самолёт! Споко́йной но́чи, го́род, у́лица, магази́н, ры́нок, шко́ла, парк, дере́вня, по́ле, лес, река́, мост, о́зеро и гора́! Споко́йной но́чи, коро́ва, ло́шадь, пти́ца!",
+     "tr": "Spakóinai nóci, kárta, riugzák, biliét i atkrýtki! Spakóinai nóci, póist, aftóbus, mashína, samaliót! Spakóinai nóci, górat, úlitsa, magazín, rýnak, shkóla, park, diriévnia, pólie, lies, riká, most, ózira i gará! Spakóinai nóci, karóva, lóshat, ptítsa!",
+     "it": "Buonanotte, mappa, zaino, biglietto e cartoline! Buonanotte, treno, autobus, macchina, aereo! Buonanotte, città, via, negozio, mercato, scuola, parco, villaggio, campo, bosco, fiume, ponte, lago e montagna! Buonanotte, mucca, cavallo, uccello!"
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Хм. Посмо́трим!",
+     "tr": "Khm. Pasmótrim!",
+     "it": "Hmm. Vediamo!"
+    },
+    {
+     "n": 4,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Посмо́трим в сле́дующий раз! Пока́!",
+     "tr": "Pasmótrim f sliéduiushii ras! Paká!",
+     "it": "Lo vedremo la prossima volta! Ciao!"
+    }
+   ]
+  }
+ ]
+}

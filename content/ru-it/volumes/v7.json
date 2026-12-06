@@ -1,0 +1,699 @@
+{
+ "series": "isola",
+ "volume": 7,
+ "title_it": "Il concerto dei sette amici",
+ "pair": "it-ru",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Приве́т!",
+    "tr": "Priviét!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то мая́к.",
+     "tr": "Éta maiák.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, мая́к! Приве́т, мо́ре!",
+     "tr": "Priviét, maiák! Priviét, mórie!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там ули́тка. Э́то Луп.",
+     "tr": "Tam ulítka. Éta Lup.",
+     "it": "Una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, Луп!",
+     "tr": "Priviét, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Я хочу́ петь!",
+    "tr": "Ia khaciú piet!",
+    "it": "Voglio cantare!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то у́тро. Там откры́тка и му́зыка.",
+     "tr": "Éta útra. Tam atkrýtka i múzyka.",
+     "it": "È mattina. C'è un biglietto e c'è la musica."
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Тсс… слу́шай! Э́то пе́сня!",
+     "tr": "Tss… slúshai! Éta piésnia!",
+     "it": "Ssh… ascolta! È una canzone!"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип! Что там? Конце́рт!",
+     "tr": "Bip-bip! Shto tam? Kantsért!",
+     "it": "Bip-bip! Cosa c'è lì? Un concerto!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Хм. Конце́рт? А где сце́на?",
+     "tr": "Khm. Kantsért? A gdie stséna?",
+     "it": "Hmm. Un concerto? E dov'è il palco?"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Вот теа́тр! Вот сце́на!",
+    "tr": "Vot tiátr! Vot stséna!",
+    "it": "Ecco il teatro! Ecco il palco!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то теа́тр. Там сце́на и му́зыка.",
+     "tr": "Éta tiátr. Tam stséna i múzyka.",
+     "it": "Questo è il teatro. Ci sono un palco e la musica."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Вот теа́тр! Конце́рт сего́дня!",
+     "tr": "Vot tiátr! Kantsért sivódnia!",
+     "it": "Ecco il teatro! Il concerto è oggi!"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Я хочу́ петь! А ты?",
+     "tr": "Ia khaciú piet! A ty?",
+     "it": "Io voglio cantare! E tu?"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Я то́же хочу́! Я хочу́ танцева́ть!",
+     "tr": "Ia tózhe khaciú! Ia khaciú tantsyvát!",
+     "it": "Anch'io voglio! Voglio ballare!"
+    },
+    {
+     "n": 5,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "А я хочу́ слу́шать!",
+     "tr": "A ia khaciú slúshat!",
+     "it": "E io voglio ascoltare!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "ru": "Я хочу́ игра́ть!",
+    "tr": "Ia khaciú igrát!",
+    "it": "Voglio suonare!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там гита́ра, бараба́н, пиани́но и скри́пка.",
+     "tr": "Tam gitára, barabán, pianína i skrípka.",
+     "it": "Ci sono una chitarra, un tamburo, un pianoforte e un violino."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Вот бараба́н! Бум-бум!",
+     "tr": "Vot barabán! Bum-bum!",
+     "it": "Ecco il tamburo! Bum bum!"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "А я люблю́ пиани́но!",
+     "tr": "A ia liubliú pianína!",
+     "it": "E a me piace il pianoforte!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Гита́ра! Я то́же хочу́ игра́ть.",
+     "tr": "Gitára! Ia tózhe khaciú igrát.",
+     "it": "La chitarra! Anch'io voglio suonare."
+    },
+    {
+     "n": 5,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "А вот скри́пка! Она́ ро́зовая.",
+     "tr": "A vot skrípka! Aná rózavaia.",
+     "it": "Ed ecco il violino! È rosa."
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "ru": "Я люблю́ рисова́ть!",
+    "tr": "Ia liubliú risavát!",
+    "it": "Mi piace disegnare!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Вот каранда́ш. Э́то карти́на: там за́мок.",
+     "tr": "Vot karandásh. Éta kartína: tam zámak.",
+     "it": "Ecco una matita. Questo è un quadro: c'è un castello."
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Я люблю́ рисова́ть! Вот каранда́ш и карти́на.",
+     "tr": "Ia liubliú risavát! Vot karandásh i kartína.",
+     "it": "Mi piace disegnare! Ecco la matita e il quadro."
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "За́мок? Не замо́к?",
+     "tr": "Zámak? Ni zamók?",
+     "it": "Un castello? Non un lucchetto?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Нет, Ро́ми. За́мок! Для ска́зки.",
+     "tr": "Niet, Rómi. Zámak! Dlia skáski.",
+     "it": "No, Romy. Un castello! Per la fiaba."
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Я люблю́ чита́ть!",
+    "tr": "Ia liubliú citát!",
+    "it": "Mi piace leggere!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Вот кни́га. Э́то ска́зка.",
+     "tr": "Vot kníga. Éta skáska.",
+     "it": "Ecco un libro. È una fiaba."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Я люблю́ чита́ть! Вот кни́га: там коро́ль, короле́ва и драко́н.",
+     "tr": "Ia liubliú citát! Vot kníga: tam karól, karaliéva i drakón.",
+     "it": "Mi piace leggere! Ecco il libro: ci sono un re, una regina e un drago."
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Драко́н? Я хочу́! Р-р-р!",
+     "tr": "Drakón? Ia khaciú! R-r-r!",
+     "it": "Il drago? Lo voglio fare io! Grrr!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "А я короле́ва!",
+     "tr": "A ia karaliéva!",
+     "it": "E io sono la regina!"
+    },
+    {
+     "n": 5,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Хм… я коро́ль.",
+     "tr": "Khm… ia karól.",
+     "it": "Hmm… io sono il re."
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Кто там? Ёжик!",
+    "tr": "Kto tam? Iózhik!",
+    "it": "Chi c'è lì? Un riccio!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Ска́зка: там за́мок, драко́н и сокро́вище.",
+     "tr": "Skáska: tam zámak, drakón i sakróviscie.",
+     "it": "La fiaba: c'è un castello, un drago e un tesoro."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Р-р-р! Я драко́н! Вот сокро́вище!",
+     "tr": "R-r-r! Ia drakón! Vot sakróviscie!",
+     "it": "Grrr! Sono il drago! Ecco il tesoro!"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Тсс… Кто там? Ёжик!",
+     "tr": "Tss… Kto tam? Iózhik!",
+     "it": "Ssh… Chi c'è lì? Un riccio!"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Ёжик, ты хо́чешь слу́шать ска́зку? Я чита́ю!",
+     "tr": "Iózhik, ty khóciish slúshat skásku? Ia citáiu!",
+     "it": "Riccio, vuoi ascoltare la fiaba? Io leggo!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Я не хочу́ петь…",
+    "tr": "Ia ni khaciú piet…",
+    "it": "Non voglio cantare…"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Сейча́с ве́чер. Конце́рт! Там мно́го друзе́й.",
+     "tr": "Siciás viécir. Kantsért! Tam mnóga druziéi.",
+     "it": "Adesso è sera. Il concerto! Ci sono tanti amici."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Ма́ма, па́па, ба́бушка, де́душка! Приве́т!",
+     "tr": "Máma, pápa, bábushka, diédushka! Priviét!",
+     "it": "Mamma, papà, nonna, nonno! Ciao!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Тюле́нь, ча́йка и ёжик! Ура́!",
+     "tr": "Tiulién, ciáika i iózhik! Urá!",
+     "it": "La foca, il gabbiano e il riccio! Evviva!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Ой… Я не хочу́ петь.",
+     "tr": "Oi… Ia ni khaciú piet.",
+     "it": "Oh… Non voglio cantare."
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Мы вме́сте! Я то́же!",
+    "tr": "My vmiésti! Ia tózhe!",
+    "it": "Siamo insieme! Anch'io!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Эсме́, мы вме́сте! Мы кома́нда!",
+     "tr": "Esmé, my vmiésti! My kamánda!",
+     "it": "Esmee, siamo insieme! Siamo una squadra!"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип! Я то́же здесь!",
+     "tr": "Bip-bip! Ia tózhe zdies!",
+     "it": "Bip-bip! Ci sono anch'io!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Бараба́н, гита́ра, скри́пка… Мы игра́ем вме́сте!",
+     "tr": "Barabán, gitára, skrípka… My igráim vmiésti!",
+     "it": "Tamburo, chitarra, violino… Suoniamo insieme!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "А я пою́! Да, я хочу́ петь!",
+     "tr": "A ia paiú! Da, ia khaciú piet!",
+     "it": "E io canto! Sì, voglio cantare!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Э́то на́ша пе́сня!",
+    "tr": "Éta násha piésnia!",
+    "it": "È la nostra canzone!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Мо́ре и мая́к!",
+     "tr": "Mórie i maiák!",
+     "it": "Il mare e il faro!"
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Торт и ша́рик!",
+     "tr": "Tort i shárik!",
+     "it": "La torta e il palloncino!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Ка́рта и снег!",
+     "tr": "Kárta i sniek!",
+     "it": "La mappa e la neve!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Цвето́к и ба́бочка!",
+     "tr": "Tsvitók i bábac'ka!",
+     "it": "Il fiore e la farfalla!"
+    },
+    {
+     "n": 5,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Мяч и ку́бок!",
+     "tr": "Miac' i kúbak!",
+     "it": "La palla e la coppa!"
+    },
+    {
+     "n": 6,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Раке́та и Луна́!",
+     "tr": "Rakiéta i Luná!",
+     "it": "Il razzo e la Luna!"
+    },
+    {
+     "n": 7,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "И пе́сня! Э́то дру́жба!",
+     "tr": "I piésnia! Éta drúzhba!",
+     "it": "E la canzone! Questa è l'amicizia!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "ru": "Ты хо́чешь танцева́ть? Да!",
+    "tr": "Ty khóciish tantsyvát? Da!",
+    "it": "Vuoi ballare? Sì!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Му́зыка! Друзья́ танцу́ют.",
+     "tr": "Múzyka! Druziá tantsúiut.",
+     "it": "Musica! Gli amici ballano."
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Я люблю́ танцева́ть! И рисова́ть!",
+     "tr": "Ia liubliú tantsyvát! I risavát!",
+     "it": "Mi piace ballare! E disegnare!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Я то́же… ме́дленно.",
+     "tr": "Ia tózhe… miédlinna.",
+     "it": "Anch'io… piano piano."
+    },
+    {
+     "n": 4,
+     "speaker": "mamma",
+     "speaker_label": "Mamma",
+     "ru": "Бра́во! Бра́во! Бра́во, друзья́!",
+     "tr": "Bráva! Bráva! Bráva, druziá!",
+     "it": "Bravi! Bravi! Bravi, amici!"
+    },
+    {
+     "n": 5,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Спаси́бо! Я люблю́ петь! Э́то дру́жба!",
+     "tr": "Spasíba! Ia liubliú piet! Éta drúzhba!",
+     "it": "Grazie! Mi piace cantare! Questa è l'amicizia!"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Где сокро́вище? Вот оно́!",
+    "tr": "Gdie sakróviscie? Vot anó!",
+    "it": "Dov'è il tesoro? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Сейча́с ночь. Конце́рт — всё.",
+     "tr": "Siciás noc'. Kantsért — fsio.",
+     "it": "Adesso è notte. Il concerto è finito."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "А где сокро́вище?",
+     "tr": "A gdie sakróviscie?",
+     "it": "E dov'è il tesoro?"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Сокро́вище — э́то дру́жба!",
+     "tr": "Sakróviscie — éta drúzhba!",
+     "it": "Il tesoro è l'amicizia!"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Тсс… Сейча́с — спать. Вот крова́ть и вот крова́ть!",
+     "tr": "Tss… Siciás — spat. Vot kravát i vot kravát!",
+     "it": "Ssh… Adesso si dorme. Ecco un letto, ed ecco un altro letto!"
+    },
+    {
+     "n": 5,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Смотри́те! Буты́лка! А что, е́сли там ка́рта?",
+     "tr": "Smatríti! Butýlka! A shto, iésli tam kárta?",
+     "it": "Guardate! Una bottiglia! E se ci fosse una mappa?"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Споко́йной но́чи!",
+    "tr": "Spakóinai nóci!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Споко́йной но́чи, гита́ра, бараба́н, пиани́но и скри́пка! Споко́йной но́чи, сце́на и теа́тр! Споко́йной но́чи, карти́на, каранда́ш и кни́га! Споко́йной но́чи, коро́ль, короле́ва, драко́н и ёжик! Сон, сон… споко́йной но́чи, друзья́!",
+     "tr": "Spakóinai nóci, gitára, barabán, pianína i skrípka! Spakóinai nóci, stséna i tiátr! Spakóinai nóci, kartína, karandásh i kníga! Spakóinai nóci, karól, karaliéva, drakón i iózhik! Son, son… spakóinai nóci, druziá!",
+     "it": "Buonanotte, chitarra, tamburo, pianoforte e violino! Buonanotte, palco e teatro! Buonanotte, quadro, matita e libro! Buonanotte, re, regina, drago e riccio! Sogni, sogni… buonanotte, amici!"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "А я не хочу́ спать!",
+     "tr": "A ia ni khaciú spat!",
+     "it": "Ma io non voglio dormire!"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Спать, То́мас! Вот крова́ть. Сла́дкий сон!",
+     "tr": "Spat, Tómas! Vot kravát. Slátkii son!",
+     "it": "A dormire, Tomás! Ecco il letto. Sogni d'oro!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Хм. Ка́рта? Посмо́трим!",
+     "tr": "Khm. Kárta? Pasmótrim!",
+     "it": "Hmm. Una mappa? Vediamo!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Посмо́трим в сле́дующий раз! Пока́!",
+     "tr": "Pasmótrim f sliéduiushii ras! Paká!",
+     "it": "Lo vedremo la prossima volta! Ciao!"
+    }
+   ]
+  }
+ ]
+}

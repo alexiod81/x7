@@ -1,0 +1,555 @@
+{
+ "series": "isola",
+ "volume": 1,
+ "title_it": null,
+ "pair": "it-ru",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Приве́т!",
+    "tr": "Priviét!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то мая́к.",
+     "tr": "Éta maiák.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, мая́к! Приве́т, мо́ре!",
+     "tr": "Priviét, maiák! Priviét, mórie!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там ули́тка. Э́то Луп.",
+     "tr": "Tam ulítka. Éta Lup.",
+     "it": "Una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, Луп!",
+     "tr": "Priviét, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "ru": "Что там? Там мо́ре.",
+    "tr": "Shto tam? Tam mórie.",
+    "it": "Cosa c'è lì? Lì c'è il mare."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то мо́ре. Там вода́, там волна́, там ры́ба. Что там? Там дельфи́н! Э́то Да́рио.",
+     "tr": "Éta mórie. Tam vadá, tam valná, tam rýba. Shto tam? Tam dilfín! Éta Dário.",
+     "it": "Questo è il mare. Lì c'è l'acqua, un'onda, un pesce. Cosa c'è lì? Un delfino! È Dario."
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "ru": "Что там? Там буты́лка.",
+    "tr": "Shto tam? Tam butýlka.",
+    "it": "Cosa c'è lì? Lì c'è una bottiglia."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Волна́, волна́…",
+     "tr": "Valná, valná…",
+     "it": "Un'onda, un'altra onda…"
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что там? Морска́я звезда́? Нет. Там буты́лка! А что, е́сли…?",
+     "tr": "Shto tam? Marskáia zviezdá? Niet. Tam butýlka! A shto, iésli…?",
+     "it": "Cosa c'è lì? Una stella marina? No. Una bottiglia! E se…?"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "ru": "Что там? Там ка́рта!",
+    "tr": "Shto tam? Tam kárta!",
+    "it": "Cosa c'è lì? Lì c'è una mappa!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там песо́к, там буты́лка.",
+     "tr": "Tam pisók, tam butýlka.",
+     "it": "Lì c'è la sabbia, lì c'è la bottiglia."
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что э́то? Э́то ка́рта? Да… Нет! Э́то кусо́к ка́рты!",
+     "tr": "Shto éta? Éta kárta? Da… Niet! Éta kusók kárty!",
+     "it": "Cos'è? È una mappa? Sì… No! È un pezzo di mappa!"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "amici",
+    "ru": "Приве́т, друг!",
+    "tr": "Priviét, druk!",
+    "it": "Ciao, amico!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там песо́к. Там друзья́: коа́ла, ма́монт, флами́нго, тигр, ро́бот и эльф.",
+     "tr": "Tam pisók. Tam druziá: kaála, mámant, flamínga, tigr, róbat i elf.",
+     "it": "Lì c'è la sabbia. Lì ci sono gli amici: una koala, un mammut, una fenicottera, un tigrotto, una robottina e un'elfa."
+    },
+    {
+     "n": 2,
+     "speaker": "amici",
+     "speaker_label": "Gli amici",
+     "ru": "Приве́т, Да́рио!",
+     "tr": "Priviét, Dário!",
+     "it": "Ciao, Dario!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Приве́т! Э́то кусо́к ка́рты!",
+     "tr": "Priviét! Éta kusók kárty!",
+     "it": "Ciao! È un pezzo di mappa!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "ru": "Что там? Там ло́дка.",
+    "tr": "Shto tam? Tam lótka.",
+    "it": "Cosa c'è lì? Lì c'è la barca."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Кусо́к ка́рты? Хм. Посмо́трим.",
+     "tr": "Kusók kárty? Khm. Pasmótrim.",
+     "it": "Un pezzo di mappa? Hmm. Vediamo."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Что там? Там мо́ре.",
+     "tr": "Shto tam? Tam mórie.",
+     "it": "Cosa c'è lì? Il mare."
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Э́то ло́дка! Да! Вперёд!",
+     "tr": "Éta lótka! Da! Fpiriót!",
+     "it": "Questa è la barca! Sì! Via, si parte!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "ru": "Что там? Там ры́ба.",
+    "tr": "Shto tam? Tam rýba.",
+    "it": "Cosa c'è lì? Lì c'è un pesce."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что там? Там вода́, там песо́к. Там ры́ба, меду́за, морска́я звезда́.",
+     "tr": "Shto tam? Tam vadá, tam pisók. Tam rýba, midúza, marskáia zviezdá.",
+     "it": "Cosa c'è lì? L'acqua, la sabbia. Un pesce, una medusa, una stella marina."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "А ка́рта?",
+     "tr": "A kárta?",
+     "it": "E la mappa?"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Нет.",
+     "tr": "Niet.",
+     "it": "No."
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "ru": "Что там? Там тюле́нь.",
+    "tr": "Shto tam? Tam tiulién.",
+    "it": "Cosa c'è lì? Lì c'è una foca."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Там ча́йка. Там тюле́нь.",
+     "tr": "Tam ciáika. Tam tiulién.",
+     "it": "Lì c'è un gabbiano. Lì c'è una foca."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, тюле́нь!",
+     "tr": "Priviét, tiulién!",
+     "it": "Ciao, foca!"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "А ка́рта?",
+     "tr": "A kárta?",
+     "it": "E la mappa?"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Нет, нет.",
+     "tr": "Niet, niet.",
+     "it": "No, no."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Пока́, тюле́нь! Пока́, ча́йка!",
+     "tr": "Paká, tiulién! Paká, ciáika!",
+     "it": "Ciao, foca! Ciao, gabbiano!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Что там? Там ве́тер!",
+    "tr": "Shto tam? Tam viétir!",
+    "it": "Cosa c'è lì? Lì c'è il vento!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Тсс… слу́шай.",
+     "tr": "Tss… slúshai.",
+     "it": "Ssh… ascolta."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è?"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Э́то ве́тер.",
+     "tr": "Éta viétir.",
+     "it": "È il vento."
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Не́бо… Со́лнце? Нет. Дождь!",
+     "tr": "Niéba… Sóntse? Niet. Dosht!",
+     "it": "Il cielo… Il sole? No. Pioggia!"
+    },
+    {
+     "n": 5,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ло́дка, ло́дка!",
+     "tr": "Lótka, lótka!",
+     "it": "La barca, la barca!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Шторм!",
+    "tr": "Shtorm!",
+    "it": "Tempesta!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то шторм! Ве́тер, дождь, вода́, волна́!",
+     "tr": "Éta shtorm! Viétir, dosht, vadá, valná!",
+     "it": "È una tempesta! Vento, pioggia, acqua, onde!"
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что там? Там пеще́ра! Вперёд!",
+     "tr": "Shto tam? Tam pisciéra! Fpiriót!",
+     "it": "Cosa c'è lì? Una grotta! Avanti!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Что там? Там пеще́ра.",
+    "tr": "Shto tam? Tam pisciéra.",
+    "it": "Cosa c'è lì? Lì c'è una grotta."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Э́то пеще́ра. Что там?",
+     "tr": "Éta pisciéra. Shto tam?",
+     "it": "Questa è la grotta. Cosa c'è lì?"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Меду́за?",
+     "tr": "Midúza?",
+     "it": "Una medusa?"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Нет. Бип-бип… Нашла́! Да! Э́то кусо́к ка́рты, а там мая́к!",
+     "tr": "Niet. Bip-bip… Nashlá! Da! Éta kusók kárty, a tam maiák!",
+     "it": "No. Bip-bip… Trovato! Sì! Questo è il pezzo di mappa, e lì c'è il faro!"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Там со́лнце!",
+    "tr": "Tam sóntse!",
+    "it": "Lì c'è il sole!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Шторм?",
+     "tr": "Shtorm?",
+     "it": "La tempesta?"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Нет.",
+     "tr": "Niet.",
+     "it": "Non c'è più."
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Дождь?",
+     "tr": "Dosht?",
+     "it": "La pioggia?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Нет.",
+     "tr": "Niet.",
+     "it": "Neanche."
+    },
+    {
+     "n": 5,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там со́лнце, там не́бо, там мая́к.",
+     "tr": "Tam sóntse, tam niéba, tam maiák.",
+     "it": "Lì c'è il sole, il cielo, il faro."
+    },
+    {
+     "n": 6,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Вот и всё!",
+     "tr": "Vot i fsio!",
+     "it": "Ecco, è tutto finito!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Споко́йной но́чи!",
+    "tr": "Spakóinai nóci!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Там пода́рок!",
+     "tr": "Tam padárak!",
+     "it": "Un regalo!"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Споко́йной но́чи, мо́ре, не́бо, ры́ба, меду́за, морска́я звезда́, тюле́нь, ча́йка! Споко́йной но́чи, друг!",
+     "tr": "Spakóinai nóci, mórie, niéba, rýba, midúza, marskáia zviezdá, tiulién, ciáika! Spakóinai nóci, druk!",
+     "it": "Buonanotte, mare, cielo, pesce, medusa, stella marina, foca, gabbiano! Buonanotte, amico!"
+    },
+    {
+     "n": 4,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Пока́!",
+     "tr": "Paká!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1696 @@
+[
+ {
+  "concept": "C-101",
+  "volume": 1,
+  "ru": "приве́т",
+  "tr": "priviét",
+  "it": "ciao (arrivo)"
+ },
+ {
+  "concept": "C-102",
+  "volume": 1,
+  "ru": "пока́",
+  "tr": "paká",
+  "it": "ciao (saluto finale)"
+ },
+ {
+  "concept": "C-103",
+  "volume": 1,
+  "ru": "что",
+  "tr": "shto",
+  "it": "cosa?"
+ },
+ {
+  "concept": "C-104",
+  "volume": 1,
+  "ru": "там",
+  "tr": "tam",
+  "it": "lì"
+ },
+ {
+  "concept": "C-105",
+  "volume": 1,
+  "ru": "э́то",
+  "tr": "éta",
+  "it": "questo, è"
+ },
+ {
+  "concept": "C-106",
+  "volume": 1,
+  "ru": "да",
+  "tr": "da",
+  "it": "sì"
+ },
+ {
+  "concept": "C-107",
+  "volume": 1,
+  "ru": "нет",
+  "tr": "niet",
+  "it": "no"
+ },
+ {
+  "concept": "C-108",
+  "volume": 1,
+  "ru": "дельфи́н",
+  "tr": "dilfín",
+  "it": "delfino"
+ },
+ {
+  "concept": "C-109",
+  "volume": 1,
+  "ru": "коа́ла",
+  "tr": "kaála",
+  "it": "koala"
+ },
+ {
+  "concept": "C-110",
+  "volume": 1,
+  "ru": "ма́монт",
+  "tr": "mámant",
+  "it": "mammut"
+ },
+ {
+  "concept": "C-111",
+  "volume": 1,
+  "ru": "флами́нго",
+  "tr": "flamínga",
+  "it": "fenicottero"
+ },
+ {
+  "concept": "C-112",
+  "volume": 1,
+  "ru": "тигр",
+  "tr": "tigr",
+  "it": "tigre"
+ },
+ {
+  "concept": "C-113",
+  "volume": 1,
+  "ru": "ро́бот",
+  "tr": "róbat",
+  "it": "robot"
+ },
+ {
+  "concept": "C-114",
+  "volume": 1,
+  "ru": "эльф",
+  "tr": "elf",
+  "it": "elfo"
+ },
+ {
+  "concept": "C-115",
+  "volume": 1,
+  "ru": "ули́тка",
+  "tr": "ulítka",
+  "it": "lumaca"
+ },
+ {
+  "concept": "C-116",
+  "volume": 1,
+  "ru": "друг",
+  "tr": "druk",
+  "it": "amico"
+ },
+ {
+  "concept": "C-117",
+  "volume": 1,
+  "ru": "мо́ре",
+  "tr": "mórie",
+  "it": "mare"
+ },
+ {
+  "concept": "C-118",
+  "volume": 1,
+  "ru": "вода́",
+  "tr": "vadá",
+  "it": "acqua"
+ },
+ {
+  "concept": "C-119",
+  "volume": 1,
+  "ru": "волна́",
+  "tr": "valná",
+  "it": "onda"
+ },
+ {
+  "concept": "C-120",
+  "volume": 1,
+  "ru": "песо́к",
+  "tr": "pisók",
+  "it": "sabbia"
+ },
+ {
+  "concept": "C-121",
+  "volume": 1,
+  "ru": "пеще́ра",
+  "tr": "pisciéra",
+  "it": "grotta"
+ },
+ {
+  "concept": "C-122",
+  "volume": 1,
+  "ru": "мая́к",
+  "tr": "maiák",
+  "it": "faro"
+ },
+ {
+  "concept": "C-123",
+  "volume": 1,
+  "ru": "ло́дка",
+  "tr": "lótka",
+  "it": "barca"
+ },
+ {
+  "concept": "C-124",
+  "volume": 1,
+  "ru": "ка́рта",
+  "tr": "kárta",
+  "it": "mappa"
+ },
+ {
+  "concept": "C-125",
+  "volume": 1,
+  "ru": "кусо́к",
+  "tr": "kusók",
+  "it": "pezzo"
+ },
+ {
+  "concept": "C-126",
+  "volume": 1,
+  "ru": "буты́лка",
+  "tr": "butýlka",
+  "it": "bottiglia"
+ },
+ {
+  "concept": "C-127",
+  "volume": 1,
+  "ru": "ры́ба",
+  "tr": "rýba",
+  "it": "pesce"
+ },
+ {
+  "concept": "C-128",
+  "volume": 1,
+  "ru": "ча́йка",
+  "tr": "ciáika",
+  "it": "gabbiano"
+ },
+ {
+  "concept": "C-129",
+  "volume": 1,
+  "ru": "тюле́нь",
+  "tr": "tiulién",
+  "it": "foca"
+ },
+ {
+  "concept": "C-130",
+  "volume": 1,
+  "ru": "меду́за",
+  "tr": "midúza",
+  "it": "medusa"
+ },
+ {
+  "concept": "C-131",
+  "volume": 1,
+  "ru": "морска́я звезда́",
+  "tr": "marskáia zviezdá",
+  "it": "stella marina"
+ },
+ {
+  "concept": "C-132",
+  "volume": 1,
+  "ru": "не́бо",
+  "tr": "niéba",
+  "it": "cielo"
+ },
+ {
+  "concept": "C-133",
+  "volume": 1,
+  "ru": "со́лнце",
+  "tr": "sóntse",
+  "it": "sole"
+ },
+ {
+  "concept": "C-134",
+  "volume": 1,
+  "ru": "ве́тер",
+  "tr": "viétir",
+  "it": "vento"
+ },
+ {
+  "concept": "C-135",
+  "volume": 1,
+  "ru": "дождь",
+  "tr": "dosht",
+  "it": "pioggia"
+ },
+ {
+  "concept": "C-136",
+  "volume": 1,
+  "ru": "шторм",
+  "tr": "shtorm",
+  "it": "tempesta"
+ },
+ {
+  "concept": "C-201",
+  "volume": 2,
+  "ru": "кто",
+  "tr": "kto",
+  "it": "chi?"
+ },
+ {
+  "concept": "C-202",
+  "volume": 2,
+  "ru": "мой",
+  "tr": "moi",
+  "it": "mio"
+ },
+ {
+  "concept": "C-203",
+  "volume": 2,
+  "ru": "моя́",
+  "tr": "maiá",
+  "it": "mia"
+ },
+ {
+  "concept": "C-204",
+  "volume": 2,
+  "ru": "и",
+  "tr": "i",
+  "it": "e"
+ },
+ {
+  "concept": "C-205",
+  "volume": 2,
+  "ru": "спаси́бо",
+  "tr": "spasíba",
+  "it": "grazie"
+ },
+ {
+  "concept": "C-206",
+  "volume": 2,
+  "ru": "пожа́луйста",
+  "tr": "pazhálusta",
+  "it": "per favore, prego"
+ },
+ {
+  "concept": "C-207",
+  "volume": 2,
+  "ru": "ма́ма",
+  "tr": "máma",
+  "it": "mamma"
+ },
+ {
+  "concept": "C-208",
+  "volume": 2,
+  "ru": "па́па",
+  "tr": "pápa",
+  "it": "papà"
+ },
+ {
+  "concept": "C-209",
+  "volume": 2,
+  "ru": "ба́бушка",
+  "tr": "bábushka",
+  "it": "nonna"
+ },
+ {
+  "concept": "C-210",
+  "volume": 2,
+  "ru": "де́душка",
+  "tr": "diédushka",
+  "it": "nonno"
+ },
+ {
+  "concept": "C-211",
+  "volume": 2,
+  "ru": "брат",
+  "tr": "brat",
+  "it": "fratello"
+ },
+ {
+  "concept": "C-212",
+  "volume": 2,
+  "ru": "сестра́",
+  "tr": "sistrá",
+  "it": "sorella"
+ },
+ {
+  "concept": "C-213",
+  "volume": 2,
+  "ru": "семья́",
+  "tr": "simiá",
+  "it": "famiglia"
+ },
+ {
+  "concept": "C-214",
+  "volume": 2,
+  "ru": "ма́льчик",
+  "tr": "málcik",
+  "it": "bambino"
+ },
+ {
+  "concept": "C-215",
+  "volume": 2,
+  "ru": "де́вочка",
+  "tr": "diévac'ka",
+  "it": "bambina"
+ },
+ {
+  "concept": "C-216",
+  "volume": 2,
+  "ru": "дом",
+  "tr": "dom",
+  "it": "casa"
+ },
+ {
+  "concept": "C-217",
+  "volume": 2,
+  "ru": "ко́мната",
+  "tr": "kómnata",
+  "it": "stanza"
+ },
+ {
+  "concept": "C-218",
+  "volume": 2,
+  "ru": "ку́хня",
+  "tr": "kúkhnia",
+  "it": "cucina"
+ },
+ {
+  "concept": "C-219",
+  "volume": 2,
+  "ru": "дверь",
+  "tr": "dvier",
+  "it": "porta"
+ },
+ {
+  "concept": "C-220",
+  "volume": 2,
+  "ru": "окно́",
+  "tr": "aknó",
+  "it": "finestra"
+ },
+ {
+  "concept": "C-221",
+  "volume": 2,
+  "ru": "стол",
+  "tr": "stol",
+  "it": "tavolo"
+ },
+ {
+  "concept": "C-222",
+  "volume": 2,
+  "ru": "стул",
+  "tr": "stul",
+  "it": "sedia"
+ },
+ {
+  "concept": "C-223",
+  "volume": 2,
+  "ru": "кот",
+  "tr": "kot",
+  "it": "gatto"
+ },
+ {
+  "concept": "C-224",
+  "volume": 2,
+  "ru": "ко́шка",
+  "tr": "kóshka",
+  "it": "gatta"
+ },
+ {
+  "concept": "C-225",
+  "volume": 2,
+  "ru": "соба́ка",
+  "tr": "sabáka",
+  "it": "cane"
+ },
+ {
+  "concept": "C-226",
+  "volume": 2,
+  "ru": "день рожде́ния",
+  "tr": "dien razhdiénia",
+  "it": "compleanno"
+ },
+ {
+  "concept": "C-227",
+  "volume": 2,
+  "ru": "пода́рок",
+  "tr": "padárak",
+  "it": "regalo"
+ },
+ {
+  "concept": "C-228",
+  "volume": 2,
+  "ru": "торт",
+  "tr": "tort",
+  "it": "torta"
+ },
+ {
+  "concept": "C-229",
+  "volume": 2,
+  "ru": "све́чки",
+  "tr": "sviéc'ki",
+  "it": "candeline"
+ },
+ {
+  "concept": "C-230",
+  "volume": 2,
+  "ru": "ша́рик",
+  "tr": "shárik",
+  "it": "palloncino"
+ },
+ {
+  "concept": "C-231",
+  "volume": 2,
+  "ru": "сюрпри́з",
+  "tr": "siurprís",
+  "it": "sorpresa"
+ },
+ {
+  "concept": "C-232",
+  "volume": 2,
+  "ru": "игру́шка",
+  "tr": "igrúshka",
+  "it": "giocattolo"
+ },
+ {
+  "concept": "C-233",
+  "volume": 2,
+  "ru": "рад / ра́да",
+  "tr": "rat / ráda",
+  "it": "contento / contenta"
+ },
+ {
+  "concept": "C-234",
+  "volume": 2,
+  "ru": "мне гру́стно",
+  "tr": "mnie grúsna",
+  "it": "sono triste"
+ },
+ {
+  "concept": "C-235",
+  "volume": 2,
+  "ru": "ура́",
+  "tr": "urá",
+  "it": "evviva!"
+ },
+ {
+  "concept": "C-301",
+  "volume": 3,
+  "ru": "где",
+  "tr": "gdie",
+  "it": "dove?"
+ },
+ {
+  "concept": "C-302",
+  "volume": 3,
+  "ru": "вот",
+  "tr": "vot",
+  "it": "ecco"
+ },
+ {
+  "concept": "C-303",
+  "volume": 3,
+  "ru": "здесь",
+  "tr": "zdies",
+  "it": "qui"
+ },
+ {
+  "concept": "C-304",
+  "volume": 3,
+  "ru": "он",
+  "tr": "on",
+  "it": "lui, esso"
+ },
+ {
+  "concept": "C-305",
+  "volume": 3,
+  "ru": "она́",
+  "tr": "aná",
+  "it": "lei, essa"
+ },
+ {
+  "concept": "C-306",
+  "volume": 3,
+  "ru": "оно́",
+  "tr": "anó",
+  "it": "esso (neutro)"
+ },
+ {
+  "concept": "C-307",
+  "volume": 3,
+  "ru": "далеко́",
+  "tr": "dalikó",
+  "it": "lontano"
+ },
+ {
+  "concept": "C-308",
+  "volume": 3,
+  "ru": "бли́зко",
+  "tr": "blíska",
+  "it": "vicino"
+ },
+ {
+  "concept": "C-309",
+  "volume": 3,
+  "ru": "по́езд",
+  "tr": "póist",
+  "it": "treno"
+ },
+ {
+  "concept": "C-310",
+  "volume": 3,
+  "ru": "маши́на",
+  "tr": "mashína",
+  "it": "macchina"
+ },
+ {
+  "concept": "C-311",
+  "volume": 3,
+  "ru": "авто́бус",
+  "tr": "aftóbus",
+  "it": "autobus"
+ },
+ {
+  "concept": "C-312",
+  "volume": 3,
+  "ru": "самолёт",
+  "tr": "samaliót",
+  "it": "aereo"
+ },
+ {
+  "concept": "C-313",
+  "volume": 3,
+  "ru": "доро́га",
+  "tr": "daróga",
+  "it": "strada"
+ },
+ {
+  "concept": "C-314",
+  "volume": 3,
+  "ru": "мост",
+  "tr": "most",
+  "it": "ponte"
+ },
+ {
+  "concept": "C-315",
+  "volume": 3,
+  "ru": "рюкза́к",
+  "tr": "riugzák",
+  "it": "zaino"
+ },
+ {
+  "concept": "C-316",
+  "volume": 3,
+  "ru": "биле́т",
+  "tr": "biliét",
+  "it": "biglietto"
+ },
+ {
+  "concept": "C-317",
+  "volume": 3,
+  "ru": "откры́тка",
+  "tr": "atkrýtka",
+  "it": "cartolina"
+ },
+ {
+  "concept": "C-318",
+  "volume": 3,
+  "ru": "го́род",
+  "tr": "górat",
+  "it": "città"
+ },
+ {
+  "concept": "C-319",
+  "volume": 3,
+  "ru": "у́лица",
+  "tr": "úlitsa",
+  "it": "via"
+ },
+ {
+  "concept": "C-320",
+  "volume": 3,
+  "ru": "магази́н",
+  "tr": "magazín",
+  "it": "negozio"
+ },
+ {
+  "concept": "C-321",
+  "volume": 3,
+  "ru": "ры́нок",
+  "tr": "rýnak",
+  "it": "mercato"
+ },
+ {
+  "concept": "C-322",
+  "volume": 3,
+  "ru": "парк",
+  "tr": "park",
+  "it": "parco"
+ },
+ {
+  "concept": "C-323",
+  "volume": 3,
+  "ru": "шко́ла",
+  "tr": "shkóla",
+  "it": "scuola"
+ },
+ {
+  "concept": "C-324",
+  "volume": 3,
+  "ru": "дере́вня",
+  "tr": "diriévnia",
+  "it": "villaggio"
+ },
+ {
+  "concept": "C-325",
+  "volume": 3,
+  "ru": "гора́",
+  "tr": "gará",
+  "it": "montagna"
+ },
+ {
+  "concept": "C-326",
+  "volume": 3,
+  "ru": "лес",
+  "tr": "lies",
+  "it": "bosco"
+ },
+ {
+  "concept": "C-327",
+  "volume": 3,
+  "ru": "река́",
+  "tr": "riká",
+  "it": "fiume"
+ },
+ {
+  "concept": "C-328",
+  "volume": 3,
+  "ru": "о́зеро",
+  "tr": "ózira",
+  "it": "lago"
+ },
+ {
+  "concept": "C-329",
+  "volume": 3,
+  "ru": "по́ле",
+  "tr": "pólie",
+  "it": "campo"
+ },
+ {
+  "concept": "C-330",
+  "volume": 3,
+  "ru": "де́рево",
+  "tr": "diériva",
+  "it": "albero"
+ },
+ {
+  "concept": "C-331",
+  "volume": 3,
+  "ru": "снег",
+  "tr": "sniek",
+  "it": "neve"
+ },
+ {
+  "concept": "C-332",
+  "volume": 3,
+  "ru": "коро́ва",
+  "tr": "karóva",
+  "it": "mucca"
+ },
+ {
+  "concept": "C-333",
+  "volume": 3,
+  "ru": "ло́шадь",
+  "tr": "lóshat",
+  "it": "cavallo"
+ },
+ {
+  "concept": "C-334",
+  "volume": 3,
+  "ru": "пти́ца",
+  "tr": "ptítsa",
+  "it": "uccello"
+ },
+ {
+  "concept": "C-335",
+  "volume": 3,
+  "ru": "уста́л / уста́ла",
+  "tr": "ustál / ustála",
+  "it": "stanco / stanca"
+ },
+ {
+  "concept": "C-401",
+  "volume": 4,
+  "ru": "како́й / кака́я / како́е",
+  "tr": "kakói / kakáia / kakóie",
+  "it": "quale? com'è?"
+ },
+ {
+  "concept": "C-402",
+  "volume": 4,
+  "ru": "цвет",
+  "tr": "tsviet",
+  "it": "colore"
+ },
+ {
+  "concept": "C-403",
+  "volume": 4,
+  "ru": "о́чень",
+  "tr": "ócin",
+  "it": "molto"
+ },
+ {
+  "concept": "C-404",
+  "volume": 4,
+  "ru": "большо́й",
+  "tr": "balshói",
+  "it": "grande"
+ },
+ {
+  "concept": "C-405",
+  "volume": 4,
+  "ru": "ма́ленький",
+  "tr": "málinkii",
+  "it": "piccolo"
+ },
+ {
+  "concept": "C-406",
+  "volume": 4,
+  "ru": "краси́вый",
+  "tr": "krasívyi",
+  "it": "bello"
+ },
+ {
+  "concept": "C-407",
+  "volume": 4,
+  "ru": "вку́сный",
+  "tr": "fkúsnyi",
+  "it": "buono (da mangiare)"
+ },
+ {
+  "concept": "C-408",
+  "volume": 4,
+  "ru": "кра́сный",
+  "tr": "krásnyi",
+  "it": "rosso"
+ },
+ {
+  "concept": "C-409",
+  "volume": 4,
+  "ru": "ора́нжевый",
+  "tr": "aránzhivyi",
+  "it": "arancione"
+ },
+ {
+  "concept": "C-410",
+  "volume": 4,
+  "ru": "жёлтый",
+  "tr": "zhóltyi",
+  "it": "giallo"
+ },
+ {
+  "concept": "C-411",
+  "volume": 4,
+  "ru": "зелёный",
+  "tr": "ziliónyi",
+  "it": "verde"
+ },
+ {
+  "concept": "C-412",
+  "volume": 4,
+  "ru": "голубо́й",
+  "tr": "galubói",
+  "it": "azzurro"
+ },
+ {
+  "concept": "C-413",
+  "volume": 4,
+  "ru": "си́ний",
+  "tr": "sínii",
+  "it": "blu"
+ },
+ {
+  "concept": "C-414",
+  "volume": 4,
+  "ru": "фиоле́товый",
+  "tr": "fialiétavyi",
+  "it": "viola"
+ },
+ {
+  "concept": "C-415",
+  "volume": 4,
+  "ru": "ро́зовый",
+  "tr": "rózavyi",
+  "it": "rosa"
+ },
+ {
+  "concept": "C-416",
+  "volume": 4,
+  "ru": "кори́чневый",
+  "tr": "karíc'nivyi",
+  "it": "marrone"
+ },
+ {
+  "concept": "C-417",
+  "volume": 4,
+  "ru": "бе́лый",
+  "tr": "biélyi",
+  "it": "bianco"
+ },
+ {
+  "concept": "C-418",
+  "volume": 4,
+  "ru": "се́рый",
+  "tr": "siéryi",
+  "it": "grigio"
+ },
+ {
+  "concept": "C-419",
+  "volume": 4,
+  "ru": "чёрный",
+  "tr": "ciórnyi",
+  "it": "nero"
+ },
+ {
+  "concept": "C-420",
+  "volume": 4,
+  "ru": "я́блоко",
+  "tr": "iáblaka",
+  "it": "mela"
+ },
+ {
+  "concept": "C-421",
+  "volume": 4,
+  "ru": "бана́н",
+  "tr": "banán",
+  "it": "banana"
+ },
+ {
+  "concept": "C-422",
+  "volume": 4,
+  "ru": "клубни́ка",
+  "tr": "klubníka",
+  "it": "fragola"
+ },
+ {
+  "concept": "C-423",
+  "volume": 4,
+  "ru": "помидо́р",
+  "tr": "pamidór",
+  "it": "pomodoro"
+ },
+ {
+  "concept": "C-424",
+  "volume": 4,
+  "ru": "морко́вь",
+  "tr": "markóf",
+  "it": "carota"
+ },
+ {
+  "concept": "C-425",
+  "volume": 4,
+  "ru": "хлеб",
+  "tr": "khliep",
+  "it": "pane"
+ },
+ {
+  "concept": "C-426",
+  "volume": 4,
+  "ru": "сыр",
+  "tr": "syr",
+  "it": "formaggio"
+ },
+ {
+  "concept": "C-427",
+  "volume": 4,
+  "ru": "молоко́",
+  "tr": "malakó",
+  "it": "latte"
+ },
+ {
+  "concept": "C-428",
+  "volume": 4,
+  "ru": "суп",
+  "tr": "sup",
+  "it": "minestra"
+ },
+ {
+  "concept": "C-429",
+  "volume": 4,
+  "ru": "сок",
+  "tr": "sok",
+  "it": "succo"
+ },
+ {
+  "concept": "C-430",
+  "volume": 4,
+  "ru": "сад",
+  "tr": "sat",
+  "it": "giardino"
+ },
+ {
+  "concept": "C-431",
+  "volume": 4,
+  "ru": "цвето́к",
+  "tr": "tsvitók",
+  "it": "fiore"
+ },
+ {
+  "concept": "C-432",
+  "volume": 4,
+  "ru": "трава́",
+  "tr": "travá",
+  "it": "erba"
+ },
+ {
+  "concept": "C-433",
+  "volume": 4,
+  "ru": "ба́бочка",
+  "tr": "bábac'ka",
+  "it": "farfalla"
+ },
+ {
+  "concept": "C-434",
+  "volume": 4,
+  "ru": "кра́ска",
+  "tr": "kráska",
+  "it": "colore (per dipingere)"
+ },
+ {
+  "concept": "C-435",
+  "volume": 4,
+  "ru": "корзи́на",
+  "tr": "karzína",
+  "it": "cesto"
+ },
+ {
+  "concept": "C-501",
+  "volume": 5,
+  "ru": "я",
+  "tr": "ia",
+  "it": "io"
+ },
+ {
+  "concept": "C-502",
+  "volume": 5,
+  "ru": "ты",
+  "tr": "ty",
+  "it": "tu"
+ },
+ {
+  "concept": "C-503",
+  "volume": 5,
+  "ru": "мы",
+  "tr": "my",
+  "it": "noi"
+ },
+ {
+  "concept": "C-504",
+  "volume": 5,
+  "ru": "дава́й",
+  "tr": "davái",
+  "it": "dai, facciamo"
+ },
+ {
+  "concept": "C-505",
+  "volume": 5,
+  "ru": "вме́сте",
+  "tr": "vmiésti",
+  "it": "insieme"
+ },
+ {
+  "concept": "C-506",
+  "volume": 5,
+  "ru": "бы́стро",
+  "tr": "býstra",
+  "it": "veloce"
+ },
+ {
+  "concept": "C-507",
+  "volume": 5,
+  "ru": "ме́дленно",
+  "tr": "miédlinna",
+  "it": "piano, lento"
+ },
+ {
+  "concept": "C-508",
+  "volume": 5,
+  "ru": "игра́ть",
+  "tr": "igrát",
+  "it": "giocare"
+ },
+ {
+  "concept": "C-509",
+  "volume": 5,
+  "ru": "пры́гать",
+  "tr": "prýgat",
+  "it": "saltare"
+ },
+ {
+  "concept": "C-510",
+  "volume": 5,
+  "ru": "бе́гать",
+  "tr": "biégat",
+  "it": "correre"
+ },
+ {
+  "concept": "C-511",
+  "volume": 5,
+  "ru": "пла́вать",
+  "tr": "plávat",
+  "it": "nuotare"
+ },
+ {
+  "concept": "C-512",
+  "volume": 5,
+  "ru": "броса́ть",
+  "tr": "brasát",
+  "it": "tirare, lanciare"
+ },
+ {
+  "concept": "C-513",
+  "volume": 5,
+  "ru": "лови́ть",
+  "tr": "lavít",
+  "it": "prendere al volo"
+ },
+ {
+  "concept": "C-514",
+  "volume": 5,
+  "ru": "отдыха́ть",
+  "tr": "addykhát",
+  "it": "riposare"
+ },
+ {
+  "concept": "C-515",
+  "volume": 5,
+  "ru": "спорт",
+  "tr": "sport",
+  "it": "sport"
+ },
+ {
+  "concept": "C-516",
+  "volume": 5,
+  "ru": "мяч",
+  "tr": "miac'",
+  "it": "palla"
+ },
+ {
+  "concept": "C-517",
+  "volume": 5,
+  "ru": "игра́",
+  "tr": "igrá",
+  "it": "gioco"
+ },
+ {
+  "concept": "C-518",
+  "volume": 5,
+  "ru": "кома́нда",
+  "tr": "kamánda",
+  "it": "squadra"
+ },
+ {
+  "concept": "C-519",
+  "volume": 5,
+  "ru": "флаг",
+  "tr": "flak",
+  "it": "bandiera"
+ },
+ {
+  "concept": "C-520",
+  "volume": 5,
+  "ru": "ку́бок",
+  "tr": "kúbak",
+  "it": "coppa"
+ },
+ {
+  "concept": "C-521",
+  "volume": 5,
+  "ru": "свисто́к",
+  "tr": "svistók",
+  "it": "fischietto"
+ },
+ {
+  "concept": "C-522",
+  "volume": 5,
+  "ru": "голова́",
+  "tr": "galavá",
+  "it": "testa"
+ },
+ {
+  "concept": "C-523",
+  "volume": 5,
+  "ru": "рука́",
+  "tr": "ruká",
+  "it": "mano, braccio"
+ },
+ {
+  "concept": "C-524",
+  "volume": 5,
+  "ru": "нога́",
+  "tr": "nagá",
+  "it": "piede, gamba"
+ },
+ {
+  "concept": "C-525",
+  "volume": 5,
+  "ru": "глаз",
+  "tr": "glas",
+  "it": "occhio"
+ },
+ {
+  "concept": "C-526",
+  "volume": 5,
+  "ru": "нос",
+  "tr": "nos",
+  "it": "naso"
+ },
+ {
+  "concept": "C-527",
+  "volume": 5,
+  "ru": "рот",
+  "tr": "rot",
+  "it": "bocca"
+ },
+ {
+  "concept": "C-528",
+  "volume": 5,
+  "ru": "у́хо",
+  "tr": "úkha",
+  "it": "orecchio"
+ },
+ {
+  "concept": "C-529",
+  "volume": 5,
+  "ru": "живо́т",
+  "tr": "zhivót",
+  "it": "pancia"
+ },
+ {
+  "concept": "C-530",
+  "volume": 5,
+  "ru": "па́лец",
+  "tr": "pálits",
+  "it": "dito"
+ },
+ {
+  "concept": "C-531",
+  "volume": 5,
+  "ru": "молоде́ц",
+  "tr": "maladiéts",
+  "it": "bravo! brava!"
+ },
+ {
+  "concept": "C-532",
+  "volume": 5,
+  "ru": "ещё раз",
+  "tr": "isció ras",
+  "it": "ancora una volta"
+ },
+ {
+  "concept": "C-533",
+  "volume": 5,
+  "ru": "бо́льно",
+  "tr": "bólna",
+  "it": "fa male"
+ },
+ {
+  "concept": "C-601",
+  "volume": 6,
+  "ru": "оди́н / одна́",
+  "tr": "adín / adná",
+  "it": "uno / una"
+ },
+ {
+  "concept": "C-602",
+  "volume": 6,
+  "ru": "два",
+  "tr": "dva",
+  "it": "due"
+ },
+ {
+  "concept": "C-603",
+  "volume": 6,
+  "ru": "три",
+  "tr": "tri",
+  "it": "tre"
+ },
+ {
+  "concept": "C-604",
+  "volume": 6,
+  "ru": "четы́ре",
+  "tr": "citýrie",
+  "it": "quattro"
+ },
+ {
+  "concept": "C-605",
+  "volume": 6,
+  "ru": "пять",
+  "tr": "piat",
+  "it": "cinque"
+ },
+ {
+  "concept": "C-606",
+  "volume": 6,
+  "ru": "шесть",
+  "tr": "shest",
+  "it": "sei"
+ },
+ {
+  "concept": "C-607",
+  "volume": 6,
+  "ru": "семь",
+  "tr": "siem",
+  "it": "sette"
+ },
+ {
+  "concept": "C-608",
+  "volume": 6,
+  "ru": "во́семь",
+  "tr": "vósim",
+  "it": "otto"
+ },
+ {
+  "concept": "C-609",
+  "volume": 6,
+  "ru": "де́вять",
+  "tr": "diéviat",
+  "it": "nove"
+ },
+ {
+  "concept": "C-610",
+  "volume": 6,
+  "ru": "де́сять",
+  "tr": "diésiat",
+  "it": "dieci"
+ },
+ {
+  "concept": "C-611",
+  "volume": 6,
+  "ru": "ско́лько",
+  "tr": "skólka",
+  "it": "quanti?"
+ },
+ {
+  "concept": "C-612",
+  "volume": 6,
+  "ru": "мно́го",
+  "tr": "mnóga",
+  "it": "tanti, molto"
+ },
+ {
+  "concept": "C-613",
+  "volume": 6,
+  "ru": "ма́ло",
+  "tr": "mála",
+  "it": "pochi, poco"
+ },
+ {
+  "concept": "C-614",
+  "volume": 6,
+  "ru": "счита́ть",
+  "tr": "scitát",
+  "it": "contare"
+ },
+ {
+  "concept": "C-615",
+  "volume": 6,
+  "ru": "пе́рвый",
+  "tr": "piérvyi",
+  "it": "primo"
+ },
+ {
+  "concept": "C-616",
+  "volume": 6,
+  "ru": "после́дний",
+  "tr": "pasliédnii",
+  "it": "ultimo"
+ },
+ {
+  "concept": "C-617",
+  "volume": 6,
+  "ru": "ко́смос",
+  "tr": "kósmas",
+  "it": "spazio"
+ },
+ {
+  "concept": "C-618",
+  "volume": 6,
+  "ru": "раке́та",
+  "tr": "rakiéta",
+  "it": "razzo"
+ },
+ {
+  "concept": "C-619",
+  "volume": 6,
+  "ru": "луна́",
+  "tr": "luná",
+  "it": "luna"
+ },
+ {
+  "concept": "C-620",
+  "volume": 6,
+  "ru": "плане́та",
+  "tr": "planiéta",
+  "it": "pianeta"
+ },
+ {
+  "concept": "C-621",
+  "volume": 6,
+  "ru": "Земля́",
+  "tr": "Zimliá",
+  "it": "Terra"
+ },
+ {
+  "concept": "C-622",
+  "volume": 6,
+  "ru": "пуск",
+  "tr": "pusk",
+  "it": "lancio, via!"
+ },
+ {
+  "concept": "C-623",
+  "volume": 6,
+  "ru": "о́пыт",
+  "tr": "ópyt",
+  "it": "esperimento"
+ },
+ {
+  "concept": "C-624",
+  "volume": 6,
+  "ru": "замо́к",
+  "tr": "zamók",
+  "it": "lucchetto"
+ },
+ {
+  "concept": "C-625",
+  "volume": 6,
+  "ru": "код",
+  "tr": "kot",
+  "it": "codice"
+ },
+ {
+  "concept": "C-626",
+  "volume": 6,
+  "ru": "часы́",
+  "tr": "cisý",
+  "it": "orologio"
+ },
+ {
+  "concept": "C-627",
+  "volume": 6,
+  "ru": "кно́пка",
+  "tr": "knópka",
+  "it": "pulsante"
+ },
+ {
+  "concept": "C-628",
+  "volume": 6,
+  "ru": "сего́дня",
+  "tr": "sivódnia",
+  "it": "oggi"
+ },
+ {
+  "concept": "C-629",
+  "volume": 6,
+  "ru": "за́втра",
+  "tr": "záftra",
+  "it": "domani"
+ },
+ {
+  "concept": "C-630",
+  "volume": 6,
+  "ru": "сейча́с",
+  "tr": "siciás",
+  "it": "adesso"
+ },
+ {
+  "concept": "C-631",
+  "volume": 6,
+  "ru": "у́тро",
+  "tr": "útra",
+  "it": "mattina"
+ },
+ {
+  "concept": "C-632",
+  "volume": 6,
+  "ru": "день",
+  "tr": "dien",
+  "it": "giorno"
+ },
+ {
+  "concept": "C-633",
+  "volume": 6,
+  "ru": "ве́чер",
+  "tr": "viécir",
+  "it": "sera"
+ },
+ {
+  "concept": "C-634",
+  "volume": 6,
+  "ru": "ночь",
+  "tr": "noc'",
+  "it": "notte"
+ },
+ {
+  "concept": "C-701",
+  "volume": 7,
+  "ru": "хочу́",
+  "tr": "khaciú",
+  "it": "voglio"
+ },
+ {
+  "concept": "C-702",
+  "volume": 7,
+  "ru": "люблю́",
+  "tr": "liubliú",
+  "it": "amo, mi piace"
+ },
+ {
+  "concept": "C-703",
+  "volume": 7,
+  "ru": "не",
+  "tr": "ni",
+  "it": "non"
+ },
+ {
+  "concept": "C-704",
+  "volume": 7,
+  "ru": "то́же",
+  "tr": "tózhe",
+  "it": "anche"
+ },
+ {
+  "concept": "C-705",
+  "volume": 7,
+  "ru": "споко́йной но́чи",
+  "tr": "spakóinai nóci",
+  "it": "buonanotte"
+ },
+ {
+  "concept": "C-706",
+  "volume": 7,
+  "ru": "петь",
+  "tr": "piet",
+  "it": "cantare"
+ },
+ {
+  "concept": "C-707",
+  "volume": 7,
+  "ru": "рисова́ть",
+  "tr": "risavát",
+  "it": "disegnare"
+ },
+ {
+  "concept": "C-708",
+  "volume": 7,
+  "ru": "слу́шать",
+  "tr": "slúshat",
+  "it": "ascoltare"
+ },
+ {
+  "concept": "C-709",
+  "volume": 7,
+  "ru": "чита́ть",
+  "tr": "citát",
+  "it": "leggere"
+ },
+ {
+  "concept": "C-710",
+  "volume": 7,
+  "ru": "танцева́ть",
+  "tr": "tantsyvát",
+  "it": "ballare"
+ },
+ {
+  "concept": "C-711",
+  "volume": 7,
+  "ru": "спать",
+  "tr": "spat",
+  "it": "dormire"
+ },
+ {
+  "concept": "C-712",
+  "volume": 7,
+  "ru": "му́зыка",
+  "tr": "múzyka",
+  "it": "musica"
+ },
+ {
+  "concept": "C-713",
+  "volume": 7,
+  "ru": "пе́сня",
+  "tr": "piésnia",
+  "it": "canzone"
+ },
+ {
+  "concept": "C-714",
+  "volume": 7,
+  "ru": "конце́рт",
+  "tr": "kantsért",
+  "it": "concerto"
+ },
+ {
+  "concept": "C-715",
+  "volume": 7,
+  "ru": "теа́тр",
+  "tr": "tiátr",
+  "it": "teatro"
+ },
+ {
+  "concept": "C-716",
+  "volume": 7,
+  "ru": "сце́на",
+  "tr": "stséna",
+  "it": "palco"
+ },
+ {
+  "concept": "C-717",
+  "volume": 7,
+  "ru": "гита́ра",
+  "tr": "gitára",
+  "it": "chitarra"
+ },
+ {
+  "concept": "C-718",
+  "volume": 7,
+  "ru": "бараба́н",
+  "tr": "barabán",
+  "it": "tamburo"
+ },
+ {
+  "concept": "C-719",
+  "volume": 7,
+  "ru": "пиани́но",
+  "tr": "pianína",
+  "it": "pianoforte"
+ },
+ {
+  "concept": "C-720",
+  "volume": 7,
+  "ru": "скри́пка",
+  "tr": "skrípka",
+  "it": "violino"
+ },
+ {
+  "concept": "C-721",
+  "volume": 7,
+  "ru": "карти́на",
+  "tr": "kartína",
+  "it": "quadro"
+ },
+ {
+  "concept": "C-722",
+  "volume": 7,
+  "ru": "каранда́ш",
+  "tr": "karandásh",
+  "it": "matita"
+ },
+ {
+  "concept": "C-723",
+  "volume": 7,
+  "ru": "кни́га",
+  "tr": "kníga",
+  "it": "libro"
+ },
+ {
+  "concept": "C-724",
+  "volume": 7,
+  "ru": "ска́зка",
+  "tr": "skáska",
+  "it": "fiaba"
+ },
+ {
+  "concept": "C-725",
+  "volume": 7,
+  "ru": "коро́ль",
+  "tr": "karól",
+  "it": "re"
+ },
+ {
+  "concept": "C-726",
+  "volume": 7,
+  "ru": "короле́ва",
+  "tr": "karaliéva",
+  "it": "regina"
+ },
+ {
+  "concept": "C-727",
+  "volume": 7,
+  "ru": "драко́н",
+  "tr": "drakón",
+  "it": "drago"
+ },
+ {
+  "concept": "C-728",
+  "volume": 7,
+  "ru": "за́мок",
+  "tr": "zámak",
+  "it": "castello"
+ },
+ {
+  "concept": "C-729",
+  "volume": 7,
+  "ru": "сокро́вище",
+  "tr": "sakróviscie",
+  "it": "tesoro"
+ },
+ {
+  "concept": "C-730",
+  "volume": 7,
+  "ru": "ёжик",
+  "tr": "iózhik",
+  "it": "riccio"
+ },
+ {
+  "concept": "C-731",
+  "volume": 7,
+  "ru": "крова́ть",
+  "tr": "kravát",
+  "it": "letto"
+ },
+ {
+  "concept": "C-732",
+  "volume": 7,
+  "ru": "сон",
+  "tr": "son",
+  "it": "sonno, sogno"
+ },
+ {
+  "concept": "C-733",
+  "volume": 7,
+  "ru": "бра́во",
+  "tr": "bráva",
+  "it": "bravi!"
+ },
+ {
+  "concept": "C-734",
+  "volume": 7,
+  "ru": "дру́жба",
+  "tr": "drúzhba",
+  "it": "amicizia"
+ }
+]

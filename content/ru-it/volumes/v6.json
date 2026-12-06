@@ -1,0 +1,659 @@
+{
+ "series": "isola",
+ "volume": 6,
+ "title_it": "Il razzo di Romy",
+ "pair": "it-ru",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Приве́т!",
+    "tr": "Priviét!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то мая́к.",
+     "tr": "Éta maiák.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, мая́к! Приве́т, мо́ре!",
+     "tr": "Priviét, maiák! Priviét, mórie!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там ули́тка. Э́то Луп.",
+     "tr": "Tam ulítka. Éta Lup.",
+     "it": "Una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Приве́т, Луп!",
+     "tr": "Priviét, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Что э́то? Раке́та!",
+    "tr": "Shto éta? Rakiéta!",
+    "it": "Cos'è? Un razzo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то у́тро. Там откры́тка и раке́та.",
+     "tr": "Éta útra. Tam atkrýtka i rakiéta.",
+     "it": "È mattina. C'è una cartolina con un razzo."
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип! Раке́та! Сюрпри́з!",
+     "tr": "Bip-bip! Rakiéta! Siurprís!",
+     "it": "Bip-bip! Un razzo! Una sorpresa!"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "А что там? Код?",
+     "tr": "A shto tam? Kot?",
+     "it": "E cosa c'è lì? Un codice?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Хм. Пять, три, оди́н. Э́то код!",
+     "tr": "Khm. Piat, tri, adín. Éta kot!",
+     "it": "Hmm. Cinque, tre, uno. È un codice!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Како́й код? Пять, три, оди́н!",
+    "tr": "Kakói kot? Piat, tri, adín!",
+    "it": "Qual è il codice? Cinque, tre, uno!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там пода́рок. Там замо́к.",
+     "tr": "Tam padárak. Tam zamók.",
+     "it": "C'è un regalo. C'è un lucchetto."
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Замо́к! Где код?",
+     "tr": "Zamók! Gdie kot?",
+     "it": "Un lucchetto! Dov'è il codice?"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Пять, три, оди́н! Вот!",
+     "tr": "Piat, tri, adín! Vot!",
+     "it": "Cinque, tre, uno! Ecco!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Клик! Ура́! Там раке́та и кно́пка!",
+     "tr": "Klik! Urá! Tam rakiéta i knópka!",
+     "it": "Clic! Evviva! Dentro c'è un razzo con un pulsante!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Ско́лько? Мно́го!",
+    "tr": "Skólka? Mnóga!",
+    "it": "Quanti? Tanti!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Я счита́ю: оди́н, два, три, четы́ре!",
+     "tr": "Ia scitáiu: adín, dva, tri, citýrie!",
+     "it": "Conto: uno, due, tre, quattro!"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Пять, шесть, семь!",
+     "tr": "Piat, shest, siem!",
+     "it": "Cinque, sei, sette!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Во́семь, де́вять, де́сять! Де́сять — после́дний!",
+     "tr": "Vósim, diéviat, diésiat! Diésiat — pasliédnii!",
+     "it": "Otto, nove, dieci! Il dieci è l'ultimo!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "А кно́пка? Одна́. Ма́ло!",
+     "tr": "A knópka? Adná. Mála!",
+     "it": "E il pulsante? Uno solo. È poco!"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "ru": "Пе́рвый о́пыт? Пуск!",
+    "tr": "Piérvyi ópyt? Pusk!",
+    "it": "Primo esperimento? Via!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то день. Пе́рвый о́пыт.",
+     "tr": "Éta dien. Piérvyi ópyt.",
+     "it": "È giorno. Il primo esperimento."
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Кно́пка… Пуск!",
+     "tr": "Knópka… Pusk!",
+     "it": "Il pulsante… Via!"
+    },
+    {
+     "n": 3,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Пш-ш… Бум! Ма́ло!",
+     "tr": "Psh-sh… Bum! Mála!",
+     "it": "Pff… Bum! Troppo poco!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ой! Раке́та ма́ленькая.",
+     "tr": "Oi! Rakiéta málinkaia.",
+     "it": "Oh! Il razzo è piccolo."
+    },
+    {
+     "n": 5,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Попро́буем ещё раз за́втра!",
+     "tr": "Papróbuim isció ras záftra!",
+     "it": "Riproviamo domani un'altra volta!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Сейча́с? Нет, за́втра!",
+    "tr": "Siciás? Niet, záftra!",
+    "it": "Adesso? No, domani!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Вот часы́. Сейча́с ве́чер.",
+     "tr": "Vot cisý. Siciás viécir.",
+     "it": "Ecco l'orologio. Adesso è sera."
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Пуск сего́дня?",
+     "tr": "Pusk sivódnia?",
+     "it": "Il lancio è oggi?"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Нет. Сего́дня — о́пыт. За́втра — пуск!",
+     "tr": "Niet. Sivódnia — ópyt. Záftra — pusk!",
+     "it": "No. Oggi l'esperimento. Domani il lancio!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Тсс… Сейча́с ночь. Там луна́!",
+     "tr": "Tss… Siciás noc'. Tam luná!",
+     "it": "Ssh… È notte. C'è la luna!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "ru": "Ско́лько звёзд? Мно́го!",
+    "tr": "Skólka zviost? Mnóga!",
+    "it": "Quante stelle ci sono? Tantissime!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то ночь. Там луна́ и плане́та.",
+     "tr": "Éta noc'. Tam luná i planiéta.",
+     "it": "È notte. Ci sono la luna e un pianeta."
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Ско́лько звёзд? Ты счита́ешь, Ро́ми? Раз, два, три… Мно́го!",
+     "tr": "Skólka zviost? Ty scitáish, Rómi? Ras, dva, tri… Mnóga!",
+     "it": "Quante stelle ci sono? Le conti, Romy? Una, due, tre… Tantissime!"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Вот ко́смос! Там Луна́ и плане́ты.",
+     "tr": "Vot kósmas! Tam Luná i planiéty.",
+     "it": "Ecco lo spazio! Lì ci sono la Luna e i pianeti."
+    },
+    {
+     "n": 4,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "А где Земля́?",
+     "tr": "A gdie Zimliá?",
+     "it": "E dov'è la Terra?"
+    },
+    {
+     "n": 5,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Мы здесь! Э́то Земля́!",
+     "tr": "My zdies! Éta Zimliá!",
+     "it": "Siamo qui! Questa è la Terra!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "ru": "Сего́дня? Да, сего́дня!",
+    "tr": "Sivódnia? Da, sivódnia!",
+    "it": "Oggi? Sì, oggi!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то у́тро. Сего́дня большо́й день: день пу́ска!",
+     "tr": "Éta útra. Sivódnia balshói dien: dien púska!",
+     "it": "È mattina. Oggi è un gran giorno: il giorno del lancio!"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Вот раке́та! Она́ больша́я!",
+     "tr": "Vot rakiéta! Aná balsháia!",
+     "it": "Ecco il razzo! È grande!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ско́лько друзе́й? Я счита́ю: раз, два, три, четы́ре, пять, шесть, семь!",
+     "tr": "Skólka druziéi? Ia scitáiu: ras, dva, tri, citýrie, piat, shest, siem!",
+     "it": "Quanti amici? Conto: uno, due, tre, quattro, cinque, sei, sette!"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Семь друзе́й! Нас мно́го, не ма́ло!",
+     "tr": "Siem druziéi! Nas mnóga, ni mála!",
+     "it": "Sette amici! Siamo tanti, non pochi!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Где кно́пка? Вот она́!",
+    "tr": "Gdie knópka? Vot aná!",
+    "it": "Dov'è il pulsante? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Сейча́с ве́чер. Там часы́ и кно́пка.",
+     "tr": "Siciás viécir. Tam cisý i knópka.",
+     "it": "Adesso è sera. Ci sono l'orologio e il pulsante."
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Код: пять, три, оди́н!",
+     "tr": "Kot: piat, tri, adín!",
+     "it": "Codice: cinque, tre, uno!"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Где кно́пка? Вот она́! Кра́сная!",
+     "tr": "Gdie knópka? Vot aná! Krásnaia!",
+     "it": "Dov'è il pulsante? Eccolo! È rosso!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Я пе́рвая!",
+     "tr": "Ia piérvaia!",
+     "it": "Io sono la prima!"
+    },
+    {
+     "n": 5,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "А я после́дний.",
+     "tr": "A ia pasliédnii.",
+     "it": "E io sono l'ultimo."
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "ru": "Де́сять, де́вять, во́семь… Пуск!",
+    "tr": "Diésiat, diéviat, vósim… Pusk!",
+    "it": "Dieci, nove, otto… Via!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Де́сять, де́вять, во́семь, семь, шесть!",
+     "tr": "Diésiat, diéviat, vósim, siem, shest!",
+     "it": "Dieci, nove, otto, sette, sei!"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Пять, четы́ре, три!",
+     "tr": "Piat, citýrie, tri!",
+     "it": "Cinque, quattro, tre!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Два, оди́н…",
+     "tr": "Dva, adín…",
+     "it": "Due, uno…"
+    },
+    {
+     "n": 4,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Пуск!",
+     "tr": "Pusk!",
+     "it": "Via!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Что там? Ко́смос!",
+    "tr": "Shto tam? Kósmas!",
+    "it": "Cosa c'è lì? Lo spazio!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то ко́смос. Там Луна́ и плане́ты.",
+     "tr": "Éta kósmas. Tam Luná i planiéty.",
+     "it": "Questo è lo spazio. Ci sono la Luna e i pianeti."
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Та плане́та ро́зовая, как я!",
+     "tr": "Ta planiéta rózavaia, kak ia!",
+     "it": "Quel pianeta è rosa, come me!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "А там Луна́! Она́ бе́лая.",
+     "tr": "A tam Luná! Aná biélaia.",
+     "it": "E lì c'è la Luna! È bianca."
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Вот Земля́! Она́ голуба́я и о́чень краси́вая.",
+     "tr": "Vot Zimliá! Aná galubáia i ócin krasívaia.",
+     "it": "Ecco la Terra! È azzurra e bellissima."
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "ru": "Где Земля́? Вот она́!",
+    "tr": "Gdie Zimliá? Vot aná!",
+    "it": "Dov'è la Terra? Eccola!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Раке́та здесь. Э́то Земля́!",
+     "tr": "Rakiéta zdies. Éta Zimliá!",
+     "it": "Il razzo è qui. Questa è la Terra!"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Спаси́бо, друзья́! Пе́рвый пуск!",
+     "tr": "Spasíba, druziá! Piérvyi pusk!",
+     "it": "Grazie, amici! Il primo lancio!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Но не после́дний!",
+     "tr": "No ni pasliédnii!",
+     "it": "Ma non sarà l'ultimo!"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "У́тро, день, ве́чер, ночь… Сейча́с ночь. За́втра — у́тро!",
+     "tr": "Útra, dien, viécir, noc'… Siciás noc'. Záftra — útra!",
+     "it": "Mattina, giorno, sera, notte… Adesso è notte. Domani sarà mattina!"
+    },
+    {
+     "n": 5,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Тсс… слу́шай. Что там? Сюрпри́з для Эсме́!",
+     "tr": "Tss… slúshai. Shto tam? Siurprís dlia Esmé!",
+     "it": "Ssh… ascolta. Cos'è quello? Una sorpresa per Esmee!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "ru": "Споко́йной но́чи!",
+    "tr": "Spakóinai nóci!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Споко́йной но́чи, раке́та, кно́пка, замо́к и код! Споко́йной но́чи, часы́! Споко́йной но́чи, Луна́, плане́ты, ко́смос и Земля́! Оди́н, два, три… де́сять: споко́йной но́чи, друзья́!",
+     "tr": "Spakóinai nóci, rakiéta, knópka, zamók i kot! Spakóinai nóci, cisý! Spakóinai nóci, Luná, planiéty, kósmas i Zimliá! Adín, dva, tri… diésiat: spakóinai nóci, druziá!",
+     "it": "Buonanotte, razzo, pulsante, lucchetto e codice! Buonanotte, orologio! Buonanotte, Luna, pianeti, spazio e Terra! Uno, due, tre… dieci: buonanotte, amici!"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Что там?",
+     "tr": "Shto tam?",
+     "it": "Cosa c'è lì?"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Хм. Посмо́трим!",
+     "tr": "Khm. Pasmótrim!",
+     "it": "Hmm. Vediamo!"
+    },
+    {
+     "n": 4,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Посмо́трим в сле́дующий раз! Пока́!",
+     "tr": "Pasmótrim f sliéduiushii ras! Paká!",
+     "it": "Lo vedremo la prossima volta! Ciao!"
+    }
+   ]
+  }
+ ]
+}
