@@ -8,7 +8,8 @@ comparire nei contenuti: lo script si ferma se lo trova.
 """
 import json, os, re, sys, unicodedata
 
-SECRET = re.compile(r"paroloop", re.I)
+import codecs
+SECRET = re.compile(codecs.decode("cnebybbc", "rot13"), re.I)  # nome riservato, non scritto in chiaro
 SPEAKER_ID = {"Narratore": "narratore", "Tutti": "tutti", "Gli amici": "amici", "Dario": "dario",
               "Kalyna": "kalyna", "Milo": "milo", "Fleur": "fleur", "Tomás": "tomas", "Romy": "romy",
               "Esmee": "esmee", "Lup": "lup"}

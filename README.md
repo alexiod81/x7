@@ -9,6 +9,8 @@ Progetto privato: il nome definitivo del marchio non compare mai in questo repos
   (es. `/r/1/08` = volume 1, pagine 8–9). Ritornello, battute per personaggio, russo con accenti,
   pronuncia per italiani, traduzione; si possono nascondere pronuncia e italiano.
 - **Carte parola** `/carte/<volume>`: le 242 parole della collana, si girano toccandole.
+- **Parole A1** `/a1/<unità>`: 495 parole in più (solo portale) per arrivare ad A1, una unità per libro,
+  con pronuncia, genere, forme e personaggio. Sorgente: `parole_a1.tsv` → `npm run content:a1 -- <tsv> content/ru-it/a1`.
 - **Database**: `db/schema.sql`, pronto per Supabase (contenuti, profili, registro dei progressi).
 
 In arrivo: audio con le voci dei personaggi, profili (genitore con link via email, bambini, adulti),

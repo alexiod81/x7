@@ -6,6 +6,8 @@ import v5 from '../../content/ru-it/volumes/v5.json';
 import v6 from '../../content/ru-it/volumes/v6.json';
 import v7 from '../../content/ru-it/volumes/v7.json';
 import wordsJson from '../../content/ru-it/words.json';
+import a1WordsJson from '../../content/ru-it/a1/words.json';
+import a1UnitsJson from '../../content/ru-it/a1/units.json';
 
 export type Line = { n: number; speaker: string; speaker_label: string; ru: string; tr: string | null; it: string };
 export type Spread = {
@@ -19,6 +21,26 @@ export type Word = { concept: string; volume: number; ru: string; tr: string | n
 
 export const volumes: Volume[] = [v1, v2, v3, v4, v5, v6, v7] as Volume[];
 export const words: Word[] = wordsJson as Word[];
+
+export type A1Word = {
+	concept: string;
+	unit: number;
+	ru: string;
+	tr: string;
+	it: string;
+	en: string | null;
+	kind: 'object' | 'action' | 'quality' | 'function_word' | 'phrase';
+	gender: 'm' | 'f' | 'n' | 'pl' | null;
+	forms: string | null;
+	forms_tr: string | null;
+	rel: string | null;
+	presenter: string;
+};
+export type A1Unit = { unit: number; title_it: string; words: number };
+
+/** Parole A1 solo sul portale: un'unità per ogni libro della collana. */
+export const a1Words: A1Word[] = a1WordsJson as A1Word[];
+export const a1Units: A1Unit[] = a1UnitsJson as A1Unit[];
 
 export function getVolume(v: number): Volume | undefined {
 	return volumes.find((x) => x.volume === v);
