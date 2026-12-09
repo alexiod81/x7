@@ -29,6 +29,7 @@ export type A1Word = {
 	tr: string;
 	it: string;
 	en: string | null;
+	en_pron: string | null;
 	kind: 'object' | 'action' | 'quality' | 'function_word' | 'phrase';
 	gender: 'm' | 'f' | 'n' | 'pl' | null;
 	forms: string | null;

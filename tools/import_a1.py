@@ -20,7 +20,7 @@ def main(src, out):
     for r in rows:
         w = {
             "concept": r["code"], "unit": int(r["unit"]), "ru": r["ru"], "tr": tr(r["ru"]), "it": r["it"],
-            "en": r.get("en") or None, "kind": r["kind"], "gender": r["gender"] or None,
+            "en": r.get("en") or None, "en_pron": r.get("pron_en") or None, "kind": r["kind"], "gender": r["gender"] or None,
             "forms": r["forms"] or None, "forms_tr": tr(r["forms"]) if r["forms"] else None,
             "rel": r["rel"] or None, "presenter": r["presenter"],
         }
