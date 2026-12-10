@@ -7,4 +7,4 @@ Allow: /img/
 Allow: /_app/
 Disallow: /
 
-Sitemap: https://x7.3dtandarts.com/sitemap.xml
+Sitemap: https://app.paroloop.com/sitemap.xml
