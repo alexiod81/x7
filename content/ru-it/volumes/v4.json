@@ -1,7 +1,7 @@
 {
  "series": "isola",
  "volume": 4,
- "title_it": "Il giardino dei colori di Fleur",
+ "title_it": "Il giardino dei colori (Fleur) — testi approvati da alessio l'8/12/2026 (Claude Doc)",
  "pair": "it-ru",
  "spreads": [
   {
@@ -69,40 +69,40 @@
     "speaker": "fleur",
     "ru": "Како́й сад? Ма́ленький!",
     "tr": "Kakói sat? Málinkii!",
-    "it": "Com'è il giardino? Piccolo!"
+    "it": "Che giardino è? Piccolo!"
    },
    "lines": [
     {
      "n": 1,
      "speaker": "narratore",
      "speaker_label": "Narratore",
-     "ru": "Э́то сад. Там трава́ и корзи́на.",
-     "tr": "Éta sat. Tam travá i karzína.",
-     "it": "Questo è un giardino. Ci sono l'erba e un cesto."
+     "ru": "Э́то сад Флёр. Там трава́, де́рево и корзи́на.",
+     "tr": "Éta sat Fliór. Tam travá, diériva i karzína.",
+     "it": "Questo è il giardino di Fleur. Ci sono l'erba, un albero e un cesto."
     },
     {
      "n": 2,
      "speaker": "fleur",
      "speaker_label": "Fleur",
-     "ru": "Э́то мой сад. Он ма́ленький.",
-     "tr": "Éta moi sat. On málinkii.",
-     "it": "Questo è il mio giardino. È piccolo."
+     "ru": "Мой сад ма́ленький. Мне гру́стно.",
+     "tr": "Moi sat málinkii. Mnie grúsna.",
+     "it": "Il mio giardino è piccolo. Sono triste."
     },
     {
      "n": 3,
-     "speaker": "romy",
-     "speaker_label": "Romy",
-     "ru": "Бип-бип! Вот сюрпри́з для Флёр!",
-     "tr": "Bip-bip! Vot siurprís dlia Fliór!",
-     "it": "Bip-bip! Ecco una sorpresa per Fleur!"
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Кусо́к ка́рты! Там цвето́к. А где цвето́к?",
+     "tr": "Kusók kárty! Tam tsvitók. A gdie tsvitók?",
+     "it": "Il pezzo di mappa! C'è un fiore. Ma dov'è il fiore?"
     },
     {
      "n": 4,
-     "speaker": "kalyna",
-     "speaker_label": "Kalyna",
-     "ru": "Э́то цвето́к? Како́й он?",
-     "tr": "Éta tsvitók? Kakói on?",
-     "it": "È un fiore? Com'è?"
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Хм. Посмо́трим!",
+     "tr": "Khm. Pasmótrim!",
+     "it": "Hmm. Vedremo!"
     }
    ]
   },
@@ -113,51 +113,67 @@
     9
    ],
    "refrain": {
-    "speaker": "esmee",
-    "ru": "Како́й цвет? Зелёный!",
-    "tr": "Kakói tsviet? Ziliónyi!",
-    "it": "Di che colore? Verde!"
+    "speaker": "narratore",
+    "ru": "Вот люби́мые цвета́ на́ших друзе́й!",
+    "tr": "Vot liubímyie tsvitá náshykh druziéi!",
+    "it": "Questi sono i colori preferiti dei nostri amici!"
    },
    "lines": [
     {
      "n": 1,
-     "speaker": "narratore",
-     "speaker_label": "Narratore",
-     "ru": "Э́то кра́ски: кра́сная, жёлтая, си́няя.",
-     "tr": "Éta kráski: krásnaia, zhóltaia, síniaia.",
-     "it": "Questi sono i colori per dipingere: rosso, giallo, blu."
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Мой люби́мый цвет — ро́зовый!",
+     "tr": "Moi liubímyi tsviet — rózavyi!",
+     "it": "Il mio colore preferito è il rosa!"
     },
     {
      "n": 2,
      "speaker": "esmee",
      "speaker_label": "Esmee",
-     "ru": "Вот кра́ски! Мой цвет — зелёный!",
-     "tr": "Vot kráski! Moi tsviet — ziliónyi!",
-     "it": "Ecco i colori! Il mio colore è il verde!"
+     "ru": "А мой — зелёный!",
+     "tr": "A moi — ziliónyi!",
+     "it": "E il mio è il verde!"
     },
     {
      "n": 3,
-     "speaker": "fleur",
-     "speaker_label": "Fleur",
-     "ru": "Мой цвет — ро́зовый!",
-     "tr": "Moi tsviet — rózavyi!",
-     "it": "Il mio colore è il rosa!"
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "А мой — голубо́й, как мо́ре!",
+     "tr": "A moi — galubói, kak mórie!",
+     "it": "E il mio è l'azzurro, come il mare!"
     },
     {
      "n": 4,
-     "speaker": "dario",
-     "speaker_label": "Dario",
-     "ru": "Мой цвет — голубо́й!",
-     "tr": "Moi tsviet — galubói!",
-     "it": "Il mio colore è l'azzurro!"
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "А мой — фиоле́товый!",
+     "tr": "A moi — fialiétavyi!",
+     "it": "E il mio è il viola!"
     },
     {
      "n": 5,
-     "speaker": "romy",
-     "speaker_label": "Romy",
-     "ru": "А мой цвет — фиоле́товый!",
-     "tr": "A moi tsviet — fialiétavyi!",
-     "it": "E il mio colore è il viola!"
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "А мой — жёлтый!",
+     "tr": "A moi — zhóltyi!",
+     "it": "E il mio è il giallo!"
+    },
+    {
+     "n": 6,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "А мой — се́рый!",
+     "tr": "A moi — siéryi!",
+     "it": "E il mio è il grigio!"
+    },
+    {
+     "n": 7,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "А мой — кори́чневый!",
+     "tr": "A moi — karíc'nivyi!",
+     "it": "E il mio è il marrone!"
     }
    ]
   },
@@ -180,31 +196,31 @@
      "speaker_label": "Narratore",
      "ru": "Э́то корзи́на. Там клубни́ка и помидо́р.",
      "tr": "Éta karzína. Tam klubníka i pamidór.",
-     "it": "Questo è un cesto. Dentro ci sono le fragole e un pomodoro."
+     "it": "Questo è il cesto. Dentro ci sono le fragole e un pomodoro."
     },
     {
      "n": 2,
-     "speaker": "kalyna",
-     "speaker_label": "Kalyna",
-     "ru": "Мой цвет — кра́сный! Клубни́ка кра́сная.",
-     "tr": "Moi tsviet — krásnyi! Klubníka krásnaia.",
-     "it": "Il mio colore è il rosso! La fragola è rossa."
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Кали́на, у тебя́ есть клубни́ка?",
+     "tr": "Kalína, u tibiá iest klubníka?",
+     "it": "Kalyna, hai le fragole?"
     },
     {
      "n": 3,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "А помидо́р? Како́й он?",
-     "tr": "A pamidór? Kakói on?",
-     "it": "E il pomodoro? Com'è?"
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Да, у меня́ есть! Вот!",
+     "tr": "Da, u miniá iest! Vot!",
+     "it": "Sì, ce le ho! Ecco!"
     },
     {
      "n": 4,
      "speaker": "milo",
      "speaker_label": "Milo",
-     "ru": "Он кра́сный! И о́чень большо́й!",
-     "tr": "On krásnyi! I ócin balshói!",
-     "it": "È rosso! Ed è molto grande!"
+     "ru": "Помидо́р то́же кра́сный!",
+     "tr": "Pamidór tózhe krásnyi!",
+     "it": "Anche il pomodoro è rosso!"
     }
    ]
   },
@@ -225,41 +241,33 @@
      "n": 1,
      "speaker": "narratore",
      "speaker_label": "Narratore",
-     "ru": "Э́то морко́вь и хлеб.",
-     "tr": "Éta markóf i khliep.",
-     "it": "Questa è una carota, e questo è il pane."
+     "ru": "Э́то стол. Там морко́вь и хлеб. Там кот.",
+     "tr": "Éta stol. Tam markóf i khliep. Tam kot.",
+     "it": "Questo è il tavolo. Ci sono le carote e il pane. C'è il gatto."
     },
     {
      "n": 2,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "Мой цвет — ора́нжевый! Морко́вь ора́нжевая.",
-     "tr": "Moi tsviet — aránzhivyi! Markóf aránzhivaia.",
-     "it": "Il mio colore è l'arancione! La carota è arancione."
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Хлеб кори́чневый.",
+     "tr": "Khliep karíc'nivyi.",
+     "it": "Il pane è marrone."
     },
     {
      "n": 3,
-     "speaker": "milo",
-     "speaker_label": "Milo",
-     "ru": "Мой цвет — кори́чневый. Хлеб кори́чневый!",
-     "tr": "Moi tsviet — karíc'nivyi. Khliep karíc'nivyi!",
-     "it": "Il mio colore è il marrone. Il pane è marrone!"
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "А хлеб вку́сный?",
+     "tr": "A khliep fkúsnyi?",
+     "it": "E il pane è buono?"
     },
     {
      "n": 4,
-     "speaker": "fleur",
-     "speaker_label": "Fleur",
-     "ru": "Хлеб вку́сный?",
-     "tr": "Khliep fkúsnyi?",
-     "it": "Il pane è buono?"
-    },
-    {
-     "n": 5,
      "speaker": "milo",
      "speaker_label": "Milo",
      "ru": "Да! О́чень вку́сный!",
      "tr": "Da! Ócin fkúsnyi!",
-     "it": "Sì! È buonissimo!"
+     "it": "Sì! Buonissimo!"
     }
    ]
   },
@@ -282,18 +290,10 @@
      "speaker_label": "Narratore",
      "ru": "Э́то бана́н и сыр.",
      "tr": "Éta banán i syr.",
-     "it": "Questa è una banana, e questo è il formaggio."
+     "it": "Ecco una banana e il formaggio."
     },
     {
      "n": 2,
-     "speaker": "fleur",
-     "speaker_label": "Fleur",
-     "ru": "Бана́н жёлтый. А сыр?",
-     "tr": "Banán zhóltyi. A syr?",
-     "it": "La banana è gialla. E il formaggio?"
-    },
-    {
-     "n": 3,
      "speaker": "romy",
      "speaker_label": "Romy",
      "ru": "Бип-бип! Сыр жёлтый!",
@@ -301,12 +301,12 @@
      "it": "Bip-bip! Il formaggio è giallo!"
     },
     {
-     "n": 4,
+     "n": 3,
      "speaker": "tomas",
      "speaker_label": "Tomás",
-     "ru": "Сыр большо́й! Бана́н ма́ленький!",
-     "tr": "Syr balshói! Banán málinkii!",
-     "it": "Il formaggio è grande! La banana è piccola!"
+     "ru": "Ам! Бана́н сла́дкий! Ам! Сыр солёный!",
+     "tr": "Am! Banán slátkii! Am! Syr saliónyi!",
+     "it": "Gnam! La banana è dolce! Gnam! Il formaggio è salato!"
     }
    ]
   },
@@ -327,33 +327,33 @@
      "n": 1,
      "speaker": "narratore",
      "speaker_label": "Narratore",
-     "ru": "Э́то не́бо. Оно́ се́рое. Там дождь.",
-     "tr": "Éta niéba. Anó siéraie. Tam dosht.",
-     "it": "Questo è il cielo. È grigio. Arriva la pioggia."
+     "ru": "Не́бо се́рое. Там дождь и ве́тер.",
+     "tr": "Niéba siéraie. Tam dosht i viétir.",
+     "it": "Il cielo è grigio. Piove e tira vento."
     },
     {
      "n": 2,
      "speaker": "milo",
      "speaker_label": "Milo",
-     "ru": "Ой! Дождь! Где корзи́на?",
-     "tr": "Oi! Dosht! Gdie karzína?",
-     "it": "Oh! Piove! Dov'è il cesto?"
+     "ru": "Ой! Где корзи́на?",
+     "tr": "Oi! Gdie karzína?",
+     "it": "Oh! Dov'è il cesto?"
     },
     {
      "n": 3,
-     "speaker": "dario",
-     "speaker_label": "Dario",
-     "ru": "Дождь! Ура́! Я рад!",
-     "tr": "Dosht! Urá! Ia rat!",
-     "it": "La pioggia! Evviva! Sono contento!"
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там ули́тка. Луп рад: дождь!",
+     "tr": "Tam ulítka. Lup rat: dosht!",
+     "it": "C'è la lumaca. Lup è contento: piove!"
     },
     {
      "n": 4,
      "speaker": "fleur",
      "speaker_label": "Fleur",
-     "ru": "Спаси́бо, дождь! Спаси́бо, вода́!",
-     "tr": "Spasíba, dosht! Spasíba, vadá!",
-     "it": "Grazie, pioggia! Grazie, acqua!"
+     "ru": "Дождь — э́то вода́ для са́да! Ура́!",
+     "tr": "Dosht — éta vadá dlia sáda! Urá!",
+     "it": "La pioggia è acqua per il giardino! Evviva!"
     }
    ]
   },
@@ -372,35 +372,43 @@
    "lines": [
     {
      "n": 1,
-     "speaker": "narratore",
-     "speaker_label": "Narratore",
-     "ru": "Э́то трава́. А там ма́ленький цвето́к!",
-     "tr": "Éta travá. A tam málinkii tsvitók!",
-     "it": "Questa è l'erba. E lì c'è un piccolo fiore!"
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ой! Что там?",
+     "tr": "Oi! Shto tam?",
+     "it": "Oh! Cos'è quello?"
     },
     {
      "n": 2,
-     "speaker": "esmee",
-     "speaker_label": "Esmee",
-     "ru": "Како́й цвето́к? Он ро́зовый!",
-     "tr": "Kakói tsvitók? On rózavyi!",
-     "it": "Com'è il fiore? È rosa!"
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там ма́ленький цвето́к. Он ро́зовый!",
+     "tr": "Tam málinkii tsvitók. On rózavyi!",
+     "it": "Lì c'è un fiorellino. È rosa!"
     },
     {
      "n": 3,
-     "speaker": "fleur",
-     "speaker_label": "Fleur",
-     "ru": "Мой цвето́к! Он о́чень ма́ленький!",
-     "tr": "Moi tsvitók! On ócin málinkii!",
-     "it": "Il mio fiore! È molto piccolo!"
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Смотри́те! Цвето́к на ка́рте… и цвето́к в саду́!",
+     "tr": "Smatríti! Tsvitók na kártie… i tsvitók f sadú!",
+     "it": "Guardate! Il fiore sulla mappa… e il fiore nel giardino!"
     },
     {
      "n": 4,
-     "speaker": "kalyna",
-     "speaker_label": "Kalyna",
-     "ru": "Он краси́вый!",
-     "tr": "On krasívyi!",
-     "it": "È bello!"
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Э́то мой цвето́к!",
+     "tr": "Éta moi tsvitók!",
+     "it": "È il mio fiore!"
+    },
+    {
+     "n": 5,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Он ма́ленький. А за́втра? Посмо́трим!",
+     "tr": "On málinkii. A záftra? Pasmótrim!",
+     "it": "È piccolino. E domani? Vedremo!"
     }
    ]
   },
@@ -421,36 +429,44 @@
      "n": 1,
      "speaker": "narratore",
      "speaker_label": "Narratore",
-     "ru": "Э́то суп, сок, молоко́ и я́блоко.",
-     "tr": "Éta sup, sok, malakó i iáblaka.",
-     "it": "Ecco la minestra, il succo, il latte e una mela."
+     "ru": "Э́то стол: суп, яйцо́, сок, молоко́, чай и я́блоко.",
+     "tr": "Éta stol: sup, iaitsó, sok, malakó, ciai i iáblaka.",
+     "it": "Ecco la tavola: minestra, un uovo, succo, latte, tè e una mela."
     },
     {
      "n": 2,
-     "speaker": "milo",
-     "speaker_label": "Milo",
-     "ru": "Суп о́чень вку́сный! Спаси́бо!",
-     "tr": "Sup ócin fkúsnyi! Spasíba!",
-     "it": "La minestra è buonissima! Grazie!"
+     "speaker": "nonna",
+     "speaker_label": "Nonna",
+     "ru": "Прия́тного аппети́та!",
+     "tr": "Priiátnava appitíta!",
+     "it": "Buon appetito!"
     },
     {
      "n": 3,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "Како́й сок? Ора́нжевый!",
-     "tr": "Kakói sok? Aránzhivyi!",
-     "it": "Com'è il succo? Arancione!"
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "ru": "Спаси́бо!",
+     "tr": "Spasíba!",
+     "it": "Grazie!"
     },
     {
      "n": 4,
-     "speaker": "romy",
-     "speaker_label": "Romy",
-     "ru": "Бип-бип! Молоко́ бе́лое!",
-     "tr": "Bip-bip! Malakó biélaie!",
-     "it": "Bip-bip! Il latte è bianco!"
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Ммм… Вку́сно!",
+     "tr": "Mmm… Fkúsna!",
+     "it": "Mmm… Che buono!"
     },
     {
      "n": 5,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип! Молоко́ бе́лое, как снег!",
+     "tr": "Bip-bip! Malakó biélaie, kak sniek!",
+     "it": "Bip-bip! Il latte è bianco come la neve!"
+    },
+    {
+     "n": 6,
      "speaker": "esmee",
      "speaker_label": "Esmee",
      "ru": "А я́блоко? Оно́ зелёное!",
@@ -476,33 +492,17 @@
      "n": 1,
      "speaker": "narratore",
      "speaker_label": "Narratore",
-     "ru": "Э́то ба́бочка. Она́ си́няя и о́чень краси́вая.",
-     "tr": "Éta bábac'ka. Aná síniaia i ócin krasívaia.",
-     "it": "Questa è una farfalla. È blu e molto bella."
+     "ru": "Ба́бочка о́чень краси́вая. Там пти́ца.",
+     "tr": "Bábac'ka ócin krasívaia. Tam ptítsa.",
+     "it": "La farfalla è bellissima. C'è anche un uccellino."
     },
     {
      "n": 2,
-     "speaker": "fleur",
-     "speaker_label": "Fleur",
-     "ru": "Ба́бочка! Где она́? Вот она́!",
-     "tr": "Bábac'ka! Gdie aná? Vot aná!",
-     "it": "Una farfalla! Dov'è? Eccola!"
-    },
-    {
-     "n": 3,
      "speaker": "dario",
      "speaker_label": "Dario",
-     "ru": "Она́ си́няя? Нет, голуба́я!",
-     "tr": "Aná síniaia? Niet, galubáia!",
-     "it": "È blu? No, è azzurra!"
-    },
-    {
-     "n": 4,
-     "speaker": "kalyna",
-     "speaker_label": "Kalyna",
-     "ru": "Не́бо голубо́е, ба́бочка си́няя!",
-     "tr": "Niéba galubóie, bábac'ka síniaia!",
-     "it": "Il cielo è azzurro, la farfalla è blu!"
+     "ru": "Ба́бочка си́няя. А не́бо и мо́ре — голубы́е, как мой цвет!",
+     "tr": "Bábac'ka síniaia. A niéba i mórie — galubýie, kak moi tsviet!",
+     "it": "La farfalla è blu. Il cielo e il mare invece sono azzurri, come il mio colore!"
     }
    ]
   },
@@ -529,27 +529,19 @@
     },
     {
      "n": 2,
-     "speaker": "romy",
-     "speaker_label": "Romy",
-     "ru": "Где цвето́к? Вот он!",
-     "tr": "Gdie tsvitók? Vot on!",
-     "it": "Dov'è il fiore? Eccolo!"
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "Где цвето́к? Вот он! Он большо́й!",
+     "tr": "Gdie tsvitók? Vot on! On balshói!",
+     "it": "Dov'è il fiore? Eccolo! È grande!"
     },
     {
      "n": 3,
-     "speaker": "milo",
-     "speaker_label": "Milo",
-     "ru": "Цвето́к большо́й!",
-     "tr": "Tsvitók balshói!",
-     "it": "Il fiore è grande!"
-    },
-    {
-     "n": 4,
      "speaker": "fleur",
      "speaker_label": "Fleur",
      "ru": "Он фиоле́товый? Нет, ро́зовый!",
      "tr": "On fialiétavyi? Niet, rózavyi!",
-     "it": "È viola? No, è rosa!"
+     "it": "È viola? No, rosa!"
     }
    ]
   },
@@ -560,35 +552,43 @@
     27
    ],
    "refrain": {
-    "speaker": "tutti",
+    "speaker": "milo",
     "ru": "Како́й сад? О́чень краси́вый!",
     "tr": "Kakói sat? Ócin krasívyi!",
-    "it": "Com'è il giardino? Bellissimo!"
+    "it": "Che giardino è? Bellissimo!"
    },
    "lines": [
     {
      "n": 1,
      "speaker": "narratore",
      "speaker_label": "Narratore",
-     "ru": "Э́то сад Флёр. Он большо́й и о́чень краси́вый!",
-     "tr": "Éta sat Fliór. On balshói i ócin krasívyi!",
-     "it": "Questo è il giardino di Fleur. È grande e molto bello!"
+     "ru": "Там цветы́: кра́сные, жёлтые, си́ние и ро́зовые!",
+     "tr": "Tam tsvity: krásnyie, zhóltyie, síniie i rózavyie!",
+     "it": "Ci sono fiori rossi, gialli, blu e rosa!"
     },
     {
      "n": 2,
      "speaker": "fleur",
      "speaker_label": "Fleur",
-     "ru": "Спаси́бо, друзья́! Тепе́рь мой сад большо́й!",
-     "tr": "Spasíba, druziá! Tipiér moi sat balshói!",
-     "it": "Grazie, amici! Ora il mio giardino è grande!"
+     "ru": "Мой сад ма́ленький, но о́чень краси́вый! Спаси́бо, друзья́!",
+     "tr": "Moi sat málinkii, no ócin krasívyi! Spasíba, druziá!",
+     "it": "Il mio giardino è piccolo, ma bellissimo! Grazie, amici!"
     },
     {
      "n": 3,
      "speaker": "romy",
      "speaker_label": "Romy",
-     "ru": "Бип-бип, нашла́! Сюрпри́з для То́маса!",
-     "tr": "Bip-bip, nashlá! Siurprís dlia Tómasa!",
-     "it": "Bip-bip, trovato! Una sorpresa per Tomás!"
+     "ru": "Бип-бип… Нашла́! Под цветко́м — кусо́к ка́рты. И там ку́бок!",
+     "tr": "Bip-bip… Nashlá! Pod tsvitkóm — kusók kárty. I tam kúbak!",
+     "it": "Bip-bip… Trovato! Sotto il fiore c'è un pezzo di mappa. E c'è una coppa!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ку́бок? Ура́!",
+     "tr": "Kúbak? Urá!",
+     "it": "Una coppa? Evviva!"
     }
    ]
   },
@@ -607,35 +607,43 @@
    "lines": [
     {
      "n": 1,
-     "speaker": "fleur",
-     "speaker_label": "Fleur",
-     "ru": "Споко́йной но́чи, сад, трава́, цвето́к и ба́бочка! Споко́йной но́чи, кра́ски и корзи́на! Споко́йной но́чи, я́блоко, бана́н, клубни́ка, помидо́р и морко́вь! Споко́йной но́чи, хлеб, сыр, суп, сок и молоко́! Споко́йной но́чи, кра́сный, ора́нжевый, жёлтый, зелёный, голубо́й, си́ний, фиоле́товый! Споко́йной но́чи, ро́зовый, кори́чневый, бе́лый, се́рый и чёрный!",
-     "tr": "Spakóinai nóci, sat, travá, tsvitók i bábac'ka! Spakóinai nóci, kráski i karzína! Spakóinai nóci, iáblaka, banán, klubníka, pamidór i markóf! Spakóinai nóci, khliep, syr, sup, sok i malakó! Spakóinai nóci, krásnyi, aránzhivyi, zhóltyi, ziliónyi, galubói, sínii, fialiétavyi! Spakóinai nóci, rózavyi, karíc'nivyi, biélyi, siéryi i ciórnyi!",
-     "it": "Buonanotte, giardino, erba, fiore e farfalla! Buonanotte, colori e cesto! Buonanotte, mela, banana, fragola, pomodoro e carota! Buonanotte, pane, formaggio, minestra, succo e latte! Buonanotte, rosso, arancione, giallo, verde, azzurro, blu, viola! Buonanotte, rosa, marrone, bianco, grigio e nero!"
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Кусо́к ка́рты — там! Ура́!",
+     "tr": "Kusók kárty — tam! Urá!",
+     "it": "Il pezzo di mappa va lì! Evviva!"
     },
     {
      "n": 2,
      "speaker": "tomas",
      "speaker_label": "Tomás",
-     "ru": "Что там?",
-     "tr": "Shto tam?",
-     "it": "Cosa c'è lì?"
+     "ru": "Что там? Ку́бок?",
+     "tr": "Shto tam? Kúbak?",
+     "it": "Cosa c'è? Una coppa?"
     },
     {
      "n": 3,
-     "speaker": "romy",
-     "speaker_label": "Romy",
+     "speaker": "milo",
+     "speaker_label": "Milo",
      "ru": "Хм. Посмо́трим!",
      "tr": "Khm. Pasmótrim!",
-     "it": "Hmm. Vediamo!"
+     "it": "Hmm. Vedremo!"
     },
     {
      "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Споко́йной но́чи, сад, трава́, цвето́к и ба́бочка! Споко́йной но́чи, кра́ски и корзи́на! Споко́йной но́чи, я́блоко, бана́н, клубни́ка, помидо́р и морко́вь! Споко́йной но́чи, хлеб, сыр, яйцо́, суп, сок, чай и молоко́! Споко́йной но́чи, кра́сный, ора́нжевый, жёлтый, зелёный, голубо́й, си́ний, фиоле́товый! Споко́йной но́чи, ро́зовый, кори́чневый, бе́лый, се́рый и чёрный!",
+     "tr": "Spakóinai nóci, sat, travá, tsvitók i bábac'ka! Spakóinai nóci, kráski i karzína! Spakóinai nóci, iáblaka, banán, klubníka, pamidór i markóf! Spakóinai nóci, khliep, syr, iaitsó, sup, sok, ciai i malakó! Spakóinai nóci, krásnyi, aránzhivyi, zhóltyi, ziliónyi, galubói, sínii, fialiétavyi! Spakóinai nóci, rózavyi, karíc'nivyi, biélyi, siéryi i ciórnyi!",
+     "it": "Buonanotte, giardino, erba, fiore e farfalla! Buonanotte, colori e cesto! Buonanotte, mela, banana, fragola, pomodoro e carota! Buonanotte, pane, formaggio, uovo, minestra, succo, tè e latte! Buonanotte, rosso, arancione, giallo, verde, azzurro, blu, viola! Buonanotte, rosa, marrone, bianco, grigio e nero!"
+    },
+    {
+     "n": 5,
      "speaker": "tutti",
      "speaker_label": "Tutti",
-     "ru": "Посмо́трим в сле́дующий раз! Пока́!",
-     "tr": "Pasmótrim f sliéduiushii ras! Paká!",
-     "it": "Lo vedremo la prossima volta! Ciao!"
+     "ru": "Пока́!",
+     "tr": "Paká!",
+     "it": "Ciao!"
     }
    ]
   }

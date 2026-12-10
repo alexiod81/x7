@@ -252,6 +252,27 @@
   "it": "tempesta"
  },
  {
+  "concept": "C-137",
+  "volume": 1,
+  "ru": "доска́",
+  "tr": "daská",
+  "it": "bacheca, lavagna"
+ },
+ {
+  "concept": "C-138",
+  "volume": 1,
+  "ru": "пошли́!",
+  "tr": "pashlí!",
+  "it": "andiamo!"
+ },
+ {
+  "concept": "C-139",
+  "volume": 1,
+  "ru": "нашла́!",
+  "tr": "nashlá!",
+  "it": "ho trovato! (Romy)"
+ },
+ {
   "concept": "C-201",
   "volume": 2,
   "ru": "кто",
@@ -495,6 +516,48 @@
   "ru": "ура́",
   "tr": "urá",
   "it": "evviva!"
+ },
+ {
+  "concept": "C-236",
+  "volume": 2,
+  "ru": "здра́вствуйте",
+  "tr": "zdrástvuitie",
+  "it": "buongiorno (agli adulti)"
+ },
+ {
+  "concept": "C-237",
+  "volume": 2,
+  "ru": "извини́",
+  "tr": "izviní",
+  "it": "scusa"
+ },
+ {
+  "concept": "C-238",
+  "volume": 2,
+  "ru": "стуча́ть",
+  "tr": null,
+  "it": "bussare"
+ },
+ {
+  "concept": "C-239",
+  "volume": 2,
+  "ru": "тро́гать",
+  "tr": null,
+  "it": "toccare"
+ },
+ {
+  "concept": "C-240",
+  "volume": 2,
+  "ru": "ло́пнул",
+  "tr": "lópnul",
+  "it": "è scoppiato"
+ },
+ {
+  "concept": "C-241",
+  "volume": 2,
+  "ru": "ско́лько тебе́ лет?",
+  "tr": "skólka tibié liet?",
+  "it": "quanti anni hai?"
  },
  {
   "concept": "C-301",
@@ -742,6 +805,76 @@
   "it": "stanco / stanca"
  },
  {
+  "concept": "C-336",
+  "volume": 3,
+  "ru": "ша́пка",
+  "tr": "shápka",
+  "it": "berretto"
+ },
+ {
+  "concept": "C-337",
+  "volume": 3,
+  "ru": "ку́ртка",
+  "tr": "kúrtka",
+  "it": "giacca"
+ },
+ {
+  "concept": "C-338",
+  "volume": 3,
+  "ru": "шарф",
+  "tr": "sharf",
+  "it": "sciarpa"
+ },
+ {
+  "concept": "C-339",
+  "volume": 3,
+  "ru": "ва́режки",
+  "tr": "várishki",
+  "it": "muffole"
+ },
+ {
+  "concept": "C-340",
+  "volume": 3,
+  "ru": "сапоги́",
+  "tr": "sapaghí",
+  "it": "stivali"
+ },
+ {
+  "concept": "C-341",
+  "volume": 3,
+  "ru": "плыть",
+  "tr": null,
+  "it": "nuotare, andare a nuoto"
+ },
+ {
+  "concept": "C-342",
+  "volume": 3,
+  "ru": "до свида́ния",
+  "tr": "da svidánia",
+  "it": "arrivederci"
+ },
+ {
+  "concept": "C-343",
+  "volume": 3,
+  "ru": "как тебя́ зову́т?",
+  "tr": "kak tibiá zavút?",
+  "it": "come ti chiami?"
+ },
+ {
+  "concept": "C-344",
+  "volume": 3,
+  "ru": "секре́т",
+  "tr": "sikriét",
+  "it": "segreto"
+ },
+ {
+  "concept": "C-345",
+  "volume": 3,
+  "ru": "хо́лодно",
+  "tr": "khóladna",
+  "it": "fa freddo"
+ },
+ {
   "concept": "C-401",
   "volume": 4,
   "ru": "како́й / кака́я / како́е",
@@ -987,6 +1120,55 @@
   "it": "cesto"
  },
  {
+  "concept": "C-436",
+  "volume": 4,
+  "ru": "люби́мый",
+  "tr": "liubímyi",
+  "it": "preferito"
+ },
+ {
+  "concept": "C-437",
+  "volume": 4,
+  "ru": "сла́дкий",
+  "tr": "slátkii",
+  "it": "dolce"
+ },
+ {
+  "concept": "C-438",
+  "volume": 4,
+  "ru": "солёный",
+  "tr": "saliónyi",
+  "it": "salato"
+ },
+ {
+  "concept": "C-439",
+  "volume": 4,
+  "ru": "яйцо́",
+  "tr": "iaitsó",
+  "it": "uovo"
+ },
+ {
+  "concept": "C-440",
+  "volume": 4,
+  "ru": "чай",
+  "tr": "ciai",
+  "it": "tè"
+ },
+ {
+  "concept": "C-441",
+  "volume": 4,
+  "ru": "прия́тного аппети́та!",
+  "tr": "priiátnava appitíta!",
+  "it": "buon appetito!"
+ },
+ {
+  "concept": "C-442",
+  "volume": 4,
+  "ru": "под",
+  "tr": "pod",
+  "it": "sotto"
+ },
+ {
   "concept": "C-501",
   "volume": 5,
   "ru": "я",
@@ -1052,170 +1234,226 @@
  {
   "concept": "C-510",
   "volume": 5,
-  "ru": "бе́гать",
-  "tr": "biégat",
-  "it": "correre"
- },
- {
-  "concept": "C-511",
-  "volume": 5,
   "ru": "пла́вать",
   "tr": "plávat",
   "it": "nuotare"
  },
  {
-  "concept": "C-512",
+  "concept": "C-511",
   "volume": 5,
   "ru": "броса́ть",
   "tr": "brasát",
   "it": "tirare, lanciare"
  },
  {
-  "concept": "C-513",
+  "concept": "C-512",
   "volume": 5,
   "ru": "лови́ть",
   "tr": "lavít",
   "it": "prendere al volo"
  },
  {
-  "concept": "C-514",
+  "concept": "C-513",
   "volume": 5,
   "ru": "отдыха́ть",
   "tr": "addykhát",
   "it": "riposare"
  },
  {
-  "concept": "C-515",
+  "concept": "C-514",
   "volume": 5,
   "ru": "спорт",
   "tr": "sport",
   "it": "sport"
  },
  {
-  "concept": "C-516",
+  "concept": "C-515",
   "volume": 5,
   "ru": "мяч",
   "tr": "miac'",
   "it": "palla"
  },
  {
-  "concept": "C-517",
-  "volume": 5,
-  "ru": "игра́",
-  "tr": "igrá",
-  "it": "gioco"
- },
- {
-  "concept": "C-518",
+  "concept": "C-516",
   "volume": 5,
   "ru": "кома́нда",
   "tr": "kamánda",
   "it": "squadra"
  },
  {
-  "concept": "C-519",
+  "concept": "C-517",
   "volume": 5,
   "ru": "флаг",
   "tr": "flak",
   "it": "bandiera"
  },
  {
-  "concept": "C-520",
+  "concept": "C-518",
   "volume": 5,
   "ru": "ку́бок",
   "tr": "kúbak",
   "it": "coppa"
  },
  {
-  "concept": "C-521",
+  "concept": "C-519",
   "volume": 5,
   "ru": "свисто́к",
   "tr": "svistók",
   "it": "fischietto"
  },
  {
-  "concept": "C-522",
+  "concept": "C-520",
   "volume": 5,
   "ru": "голова́",
   "tr": "galavá",
   "it": "testa"
  },
  {
-  "concept": "C-523",
+  "concept": "C-521",
   "volume": 5,
   "ru": "рука́",
   "tr": "ruká",
   "it": "mano, braccio"
  },
  {
-  "concept": "C-524",
+  "concept": "C-522",
   "volume": 5,
   "ru": "нога́",
   "tr": "nagá",
   "it": "piede, gamba"
  },
  {
-  "concept": "C-525",
+  "concept": "C-523",
   "volume": 5,
   "ru": "глаз",
   "tr": "glas",
   "it": "occhio"
  },
  {
-  "concept": "C-526",
+  "concept": "C-524",
   "volume": 5,
   "ru": "нос",
   "tr": "nos",
   "it": "naso"
  },
  {
-  "concept": "C-527",
+  "concept": "C-525",
   "volume": 5,
   "ru": "рот",
   "tr": "rot",
   "it": "bocca"
  },
  {
-  "concept": "C-528",
+  "concept": "C-526",
   "volume": 5,
   "ru": "у́хо",
   "tr": "úkha",
   "it": "orecchio"
  },
  {
-  "concept": "C-529",
+  "concept": "C-527",
   "volume": 5,
   "ru": "живо́т",
   "tr": "zhivót",
   "it": "pancia"
  },
  {
-  "concept": "C-530",
+  "concept": "C-528",
   "volume": 5,
   "ru": "па́лец",
   "tr": "pálits",
   "it": "dito"
  },
  {
-  "concept": "C-531",
+  "concept": "C-529",
   "volume": 5,
   "ru": "молоде́ц",
   "tr": "maladiéts",
   "it": "bravo! brava!"
  },
  {
-  "concept": "C-532",
+  "concept": "C-530",
   "volume": 5,
   "ru": "ещё раз",
   "tr": "isció ras",
   "it": "ancora una volta"
  },
  {
-  "concept": "C-533",
+  "concept": "C-531",
   "volume": 5,
   "ru": "бо́льно",
   "tr": "bólna",
   "it": "fa male"
+ },
+ {
+  "concept": "C-532",
+  "volume": 5,
+  "ru": "бежа́ть",
+  "tr": null,
+  "it": "correre"
+ },
+ {
+  "concept": "C-533",
+  "volume": 5,
+  "ru": "идти́",
+  "tr": null,
+  "it": "andare (a piedi)"
+ },
+ {
+  "concept": "C-534",
+  "volume": 5,
+  "ru": "тяжёлый",
+  "tr": "tizhólyi",
+  "it": "pesante"
+ },
+ {
+  "concept": "C-535",
+  "volume": 5,
+  "ru": "лёгкий",
+  "tr": null,
+  "it": "leggero"
+ },
+ {
+  "concept": "C-536",
+  "volume": 5,
+  "ru": "высо́кий",
+  "tr": null,
+  "it": "alto"
+ },
+ {
+  "concept": "C-537",
+  "volume": 5,
+  "ru": "пить",
+  "tr": null,
+  "it": "bere"
+ },
+ {
+  "concept": "C-538",
+  "volume": 5,
+  "ru": "холо́дный",
+  "tr": null,
+  "it": "freddo"
+ },
+ {
+  "concept": "C-539",
+  "volume": 5,
+  "ru": "как дела́? — хорошо́!",
+  "tr": "kak dilá? — kharashó!",
+  "it": "come va? — bene!"
+ },
+ {
+  "concept": "C-540",
+  "volume": 5,
+  "ru": "гол",
+  "tr": "gol",
+  "it": "gol"
+ },
+ {
+  "concept": "C-541",
+  "volume": 5,
+  "ru": "мы победи́ли!",
+  "tr": "my pabidíli!",
+  "it": "abbiamo vinto!"
  },
  {
   "concept": "C-601",
@@ -1374,86 +1612,156 @@
  {
   "concept": "C-623",
   "volume": 6,
-  "ru": "о́пыт",
-  "tr": "ópyt",
-  "it": "esperimento"
- },
- {
-  "concept": "C-624",
-  "volume": 6,
   "ru": "замо́к",
   "tr": "zamók",
   "it": "lucchetto"
  },
  {
-  "concept": "C-625",
+  "concept": "C-624",
   "volume": 6,
   "ru": "код",
   "tr": "kot",
   "it": "codice"
  },
  {
-  "concept": "C-626",
+  "concept": "C-625",
   "volume": 6,
   "ru": "часы́",
   "tr": "cisý",
   "it": "orologio"
  },
  {
-  "concept": "C-627",
+  "concept": "C-626",
   "volume": 6,
   "ru": "кно́пка",
   "tr": "knópka",
   "it": "pulsante"
  },
  {
-  "concept": "C-628",
+  "concept": "C-627",
   "volume": 6,
   "ru": "сего́дня",
   "tr": "sivódnia",
   "it": "oggi"
  },
  {
-  "concept": "C-629",
+  "concept": "C-628",
   "volume": 6,
   "ru": "за́втра",
   "tr": "záftra",
   "it": "domani"
  },
  {
-  "concept": "C-630",
+  "concept": "C-629",
   "volume": 6,
   "ru": "сейча́с",
   "tr": "siciás",
   "it": "adesso"
  },
  {
-  "concept": "C-631",
+  "concept": "C-630",
   "volume": 6,
   "ru": "у́тро",
   "tr": "útra",
   "it": "mattina"
  },
  {
-  "concept": "C-632",
+  "concept": "C-631",
   "volume": 6,
   "ru": "день",
   "tr": "dien",
   "it": "giorno"
  },
  {
-  "concept": "C-633",
+  "concept": "C-632",
   "volume": 6,
   "ru": "ве́чер",
   "tr": "viécir",
   "it": "sera"
  },
  {
-  "concept": "C-634",
+  "concept": "C-633",
   "volume": 6,
   "ru": "ночь",
   "tr": "noc'",
   "it": "notte"
+ },
+ {
+  "concept": "C-634",
+  "volume": 6,
+  "ru": "до́брое у́тро!",
+  "tr": "dóbraie útra!",
+  "it": "buongiorno! (di mattina)"
+ },
+ {
+  "concept": "C-635",
+  "volume": 6,
+  "ru": "нажа́ть",
+  "tr": null,
+  "it": "premere"
+ },
+ {
+  "concept": "C-636",
+  "volume": 6,
+  "ru": "пробле́ма",
+  "tr": "prabliéma",
+  "it": "problema"
+ },
+ {
+  "concept": "C-637",
+  "volume": 6,
+  "ru": "чини́ть",
+  "tr": null,
+  "it": "riparare"
+ },
+ {
+  "concept": "C-638",
+  "volume": 6,
+  "ru": "когда́?",
+  "tr": "kagdá?",
+  "it": "quando?"
+ },
+ {
+  "concept": "C-639",
+  "volume": 6,
+  "ru": "не зна́ю",
+  "tr": "ni znáiu",
+  "it": "non lo so"
+ },
+ {
+  "concept": "C-640",
+  "volume": 6,
+  "ru": "мо́жет",
+  "tr": "mózhit",
+  "it": "forse"
+ },
+ {
+  "concept": "C-641",
+  "volume": 6,
+  "ru": "по о́череди",
+  "tr": "pa óciridi",
+  "it": "a turno"
+ },
+ {
+  "concept": "C-642",
+  "volume": 6,
+  "ru": "приземля́ться",
+  "tr": null,
+  "it": "atterrare"
+ },
+ {
+  "concept": "C-643",
+  "volume": 6,
+  "ru": "ле́стница",
+  "tr": null,
+  "it": "scala"
+ },
+ {
+  "concept": "C-644",
+  "volume": 6,
+  "ru": "наде́юсь",
+  "tr": "nadiéius",
+  "it": "spero"
  },
  {
   "concept": "C-701",
@@ -1542,155 +1850,190 @@
  {
   "concept": "C-713",
   "volume": 7,
-  "ru": "пе́сня",
-  "tr": "piésnia",
-  "it": "canzone"
- },
- {
-  "concept": "C-714",
-  "volume": 7,
   "ru": "конце́рт",
   "tr": "kantsért",
   "it": "concerto"
  },
  {
-  "concept": "C-715",
+  "concept": "C-714",
   "volume": 7,
   "ru": "теа́тр",
   "tr": "tiátr",
   "it": "teatro"
  },
  {
-  "concept": "C-716",
+  "concept": "C-715",
   "volume": 7,
   "ru": "сце́на",
   "tr": "stséna",
   "it": "palco"
  },
  {
-  "concept": "C-717",
+  "concept": "C-716",
   "volume": 7,
   "ru": "гита́ра",
   "tr": "gitára",
   "it": "chitarra"
  },
  {
-  "concept": "C-718",
+  "concept": "C-717",
   "volume": 7,
   "ru": "бараба́н",
   "tr": "barabán",
   "it": "tamburo"
  },
  {
-  "concept": "C-719",
+  "concept": "C-718",
   "volume": 7,
   "ru": "пиани́но",
   "tr": "pianína",
   "it": "pianoforte"
  },
  {
-  "concept": "C-720",
+  "concept": "C-719",
   "volume": 7,
   "ru": "скри́пка",
   "tr": "skrípka",
   "it": "violino"
  },
  {
-  "concept": "C-721",
+  "concept": "C-720",
   "volume": 7,
   "ru": "карти́на",
   "tr": "kartína",
   "it": "quadro"
  },
  {
-  "concept": "C-722",
+  "concept": "C-721",
   "volume": 7,
   "ru": "каранда́ш",
   "tr": "karandásh",
   "it": "matita"
  },
  {
-  "concept": "C-723",
+  "concept": "C-722",
   "volume": 7,
   "ru": "кни́га",
   "tr": "kníga",
   "it": "libro"
  },
  {
-  "concept": "C-724",
+  "concept": "C-723",
   "volume": 7,
   "ru": "ска́зка",
   "tr": "skáska",
   "it": "fiaba"
  },
  {
-  "concept": "C-725",
+  "concept": "C-724",
   "volume": 7,
   "ru": "коро́ль",
   "tr": "karól",
   "it": "re"
  },
  {
-  "concept": "C-726",
-  "volume": 7,
-  "ru": "короле́ва",
-  "tr": "karaliéva",
-  "it": "regina"
- },
- {
-  "concept": "C-727",
+  "concept": "C-725",
   "volume": 7,
   "ru": "драко́н",
   "tr": "drakón",
   "it": "drago"
  },
  {
-  "concept": "C-728",
+  "concept": "C-726",
   "volume": 7,
   "ru": "за́мок",
   "tr": "zámak",
   "it": "castello"
  },
  {
-  "concept": "C-729",
+  "concept": "C-727",
   "volume": 7,
   "ru": "сокро́вище",
   "tr": "sakróviscie",
   "it": "tesoro"
  },
  {
-  "concept": "C-730",
-  "volume": 7,
-  "ru": "ёжик",
-  "tr": "iózhik",
-  "it": "riccio"
- },
- {
-  "concept": "C-731",
+  "concept": "C-728",
   "volume": 7,
   "ru": "крова́ть",
   "tr": "kravát",
   "it": "letto"
  },
  {
-  "concept": "C-732",
+  "concept": "C-729",
   "volume": 7,
   "ru": "сон",
   "tr": "son",
   "it": "sonno, sogno"
  },
  {
-  "concept": "C-733",
+  "concept": "C-730",
   "volume": 7,
   "ru": "бра́во",
   "tr": "bráva",
   "it": "bravi!"
  },
  {
-  "concept": "C-734",
+  "concept": "C-731",
   "volume": 7,
   "ru": "дру́жба",
   "tr": "drúzhba",
   "it": "amicizia"
+ },
+ {
+  "concept": "C-732",
+  "volume": 7,
+  "ru": "нужна́",
+  "tr": "nuzhná",
+  "it": "serve, ci vuole"
+ },
+ {
+  "concept": "C-733",
+  "volume": 7,
+  "ru": "по́лный",
+  "tr": "pólnyi",
+  "it": "pieno"
+ },
+ {
+  "concept": "C-734",
+  "volume": 7,
+  "ru": "боя́ться",
+  "tr": null,
+  "it": "aver paura"
+ },
+ {
+  "concept": "C-735",
+  "volume": 7,
+  "ru": "сунду́к",
+  "tr": "sundúk",
+  "it": "forziere, baule"
+ },
+ {
+  "concept": "C-736",
+  "volume": 7,
+  "ru": "фо́то",
+  "tr": "fóta",
+  "it": "foto"
+ },
+ {
+  "concept": "C-737",
+  "volume": 7,
+  "ru": "открыва́ть",
+  "tr": null,
+  "it": "aprire"
+ },
+ {
+  "concept": "C-738",
+  "volume": 7,
+  "ru": "пока́зывать",
+  "tr": null,
+  "it": "indicare, mostrare"
+ },
+ {
+  "concept": "C-739",
+  "volume": 7,
+  "ru": "кусо́чек",
+  "tr": null,
+  "it": "pezzetto"
  }
 ]

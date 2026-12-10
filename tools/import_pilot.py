@@ -9,6 +9,7 @@ comparire nei contenuti: lo script si ferma se lo trova.
 import json, os, re, sys, unicodedata
 
 SECRET = re.compile(r"paroloop", re.I)
+TITLES = {1: "Il mistero dell'Isola"}  # titoli non presenti nei sorgenti
 SPEAKER_ID = {"Narratore": "narratore", "Tutti": "tutti", "Gli amici": "amici", "Dario": "dario",
               "Kalyna": "kalyna", "Milo": "milo", "Fleur": "fleur", "Tomás": "tomas", "Romy": "romy",
               "Esmee": "esmee", "Lup": "lup"}
@@ -51,7 +52,7 @@ def main(root, out):
         lpath = find(root, v, "lines.py")
         first = open(lpath, encoding="utf-8").readline()
         m = re.search(r"Volume \d+ · ([^.]+)\.", first)
-        title = m.group(1).strip() if m else None
+        title = m.group(1).strip() if m else TITLES.get(v)
         lns = run(lpath)
         L = lns["L"]
         refr, refit = lns.get("REFR"), lns.get("REFIT")

@@ -1,7 +1,7 @@
 {
  "series": "isola",
  "volume": 5,
- "title_it": "La grande gara di Tomás",
+ "title_it": "La coppa per la squadra (Tomás) — testi approvati da alessio l'8/12/2026 (Claude Doc)",
  "pair": "it-ru",
  "spreads": [
   {
@@ -66,51 +66,51 @@
     7
    ],
    "refrain": {
-    "speaker": "tomas",
-    "ru": "Ты игра́ешь? Да, я игра́ю!",
-    "tr": "Ty igráish? Da, ia igráiu!",
-    "it": "Giochi? Sì, gioco!"
+    "speaker": "kalyna",
+    "ru": "То́мас, ты игра́ешь?",
+    "tr": "Tómas, ty igráish?",
+    "it": "Tomás, giochi?"
    },
    "lines": [
     {
      "n": 1,
-     "speaker": "narratore",
-     "speaker_label": "Narratore",
-     "ru": "Э́то ку́бок. Он жёлтый и о́чень краси́вый.",
-     "tr": "Éta kúbak. On zhóltyi i ócin krasívyi.",
-     "it": "Questa è una coppa. È gialla e molto bella."
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Да, я игра́ю!",
+     "tr": "Da, ia igráiu!",
+     "it": "Sì, gioco!"
     },
     {
      "n": 2,
-     "speaker": "romy",
-     "speaker_label": "Romy",
-     "ru": "Бип-бип! Вот сюрпри́з для То́маса!",
-     "tr": "Bip-bip! Vot siurprís dlia Tómasa!",
-     "it": "Bip-bip! Ecco la sorpresa per Tomás!"
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Э́то по́ле и шко́ла. Там ку́бок. Он жёлтый и о́чень краси́вый.",
+     "tr": "Éta pólie i shkóla. Tam kúbak. On zhóltyi i ócin krasívyi.",
+     "it": "Questo è il campo vicino alla scuola. Lì c'è una coppa. È gialla e bellissima."
     },
     {
      "n": 3,
      "speaker": "tomas",
      "speaker_label": "Tomás",
-     "ru": "Ку́бок для меня́? Ура́!",
-     "tr": "Kúbak dlia miniá? Urá!",
-     "it": "La coppa è per me? Evviva!"
+     "ru": "Ку́бок для меня́! Ура́!",
+     "tr": "Kúbak dlia miniá! Urá!",
+     "it": "La coppa è per me! Evviva!"
     },
     {
      "n": 4,
      "speaker": "milo",
      "speaker_label": "Milo",
-     "ru": "Нет, То́мас. Э́то ку́бок для кома́нды. Э́то игра́!",
-     "tr": "Niet, Tómas. Éta kúbak dlia kamándy. Éta igrá!",
-     "it": "No, Tomás. È la coppa per la squadra. È un gioco!"
+     "ru": "Нет, То́мас. Ку́бок для кома́нды!",
+     "tr": "Niet, Tómas. Kúbak dlia kamándy!",
+     "it": "No, Tomás. La coppa è per la squadra!"
     },
     {
      "n": 5,
      "speaker": "kalyna",
      "speaker_label": "Kalyna",
-     "ru": "Спорт! Дава́й игра́ть вме́сте!",
-     "tr": "Sport! Davái igrát vmiésti!",
-     "it": "Uno sport! Dai, giochiamo insieme!"
+     "ru": "Займёмся спо́ртом! Дава́й игра́ть вме́сте!",
+     "tr": "Zaimiómsia spórtam! Davái igrát vmiésti!",
+     "it": "Facciamo sport! Dai, giochiamo insieme!"
     }
    ]
   },
@@ -121,7 +121,7 @@
     9
    ],
    "refrain": {
-    "speaker": "tutti",
+    "speaker": "dario",
     "ru": "Кто мы? Мы кома́нда!",
     "tr": "Kto my? My kamánda!",
     "it": "Chi siamo? Siamo una squadra!"
@@ -131,9 +131,9 @@
      "n": 1,
      "speaker": "narratore",
      "speaker_label": "Narratore",
-     "ru": "Спорт — э́то игра́! Там флаг и свисто́к.",
-     "tr": "Sport — éta igrá! Tam flak i svistók.",
-     "it": "Lo sport è un gioco! Ci sono una bandiera e un fischietto."
+     "ru": "Там флаг и свисто́к. Там ма́ма, па́па, брат и сестра́.",
+     "tr": "Tam flak i svistók. Tam máma, pápa, brat i sistrá.",
+     "it": "Ci sono la bandiera e il fischietto. Ci sono mamma, papà, fratello e sorella."
     },
     {
      "n": 2,
@@ -149,23 +149,7 @@
      "speaker_label": "Esmee",
      "ru": "А э́то мой свисто́к. Фью-фью!",
      "tr": "A éta moi svistók. Fiu-fiu!",
-     "it": "E questo è il mio fischietto. Fiu fiu!"
-    },
-    {
-     "n": 4,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "Ты игра́ешь, Да́рио?",
-     "tr": "Ty igráish, Dário?",
-     "it": "Giochi anche tu, Dario?"
-    },
-    {
-     "n": 5,
-     "speaker": "dario",
-     "speaker_label": "Dario",
-     "ru": "Да, я игра́ю! Мы кома́нда!",
-     "tr": "Da, ia igráiu! My kamánda!",
-     "it": "Sì, gioco! Siamo una squadra!"
+     "it": "E questo è il mio fischietto. Fiii!"
     }
    ]
   },
@@ -176,35 +160,35 @@
     11
    ],
    "refrain": {
-    "speaker": "esmee",
-    "ru": "Голова́, рука́, нога́! Дава́й вме́сте!",
-    "tr": "Galavá, ruká, nagá! Davái vmiésti!",
-    "it": "Testa, braccio, gamba! Dai, tutti insieme!"
+    "speaker": "narratore",
+    "ru": "Голова́, рука́, нога́!",
+    "tr": "Galavá, ruká, nagá!",
+    "it": "Testa, mano, piede!"
    },
    "lines": [
     {
      "n": 1,
      "speaker": "esmee",
      "speaker_label": "Esmee",
-     "ru": "Фью-фью! Голова́!",
-     "tr": "Fiu-fiu! Galavá!",
-     "it": "Fiu fiu! La testa!"
+     "ru": "Дава́й вме́сте!",
+     "tr": "Davái vmiésti!",
+     "it": "Dai, tutti insieme!"
     },
     {
      "n": 2,
      "speaker": "kalyna",
      "speaker_label": "Kalyna",
-     "ru": "Рука́! Вот моя́ рука́!",
-     "tr": "Ruká! Vot maiá ruká!",
-     "it": "Il braccio! Ecco il mio braccio!"
+     "ru": "Вот моя́ рука́!",
+     "tr": "Vot maiá ruká!",
+     "it": "Ecco la mia mano!"
     },
     {
      "n": 3,
      "speaker": "fleur",
      "speaker_label": "Fleur",
-     "ru": "Нога́! Вот моя́ нога́!",
-     "tr": "Nagá! Vot maiá nagá!",
-     "it": "La gamba! Ecco la mia gamba!"
+     "ru": "Вот моя́ нога́!",
+     "tr": "Vot maiá nagá!",
+     "it": "Ecco la mia zampa!"
     },
     {
      "n": 4,
@@ -224,42 +208,42 @@
    ],
    "refrain": {
     "speaker": "tomas",
-    "ru": "Где нос? Вот нос!",
-    "tr": "Gdie nos? Vot nos!",
-    "it": "Dov'è il naso? Ecco il naso!"
+    "ru": "Вот у́хо!",
+    "tr": "Vot úkha!",
+    "it": "Ecco l'orecchio!"
    },
    "lines": [
     {
      "n": 1,
      "speaker": "esmee",
      "speaker_label": "Esmee",
-     "ru": "Где глаз? Где у́хо? Где рот?",
-     "tr": "Gdie glas? Gdie úkha? Gdie rot?",
-     "it": "Dov'è l'occhio? Dov'è l'orecchio? Dov'è la bocca?"
+     "ru": "Вот рот!",
+     "tr": "Vot rot!",
+     "it": "Ecco la bocca!"
     },
     {
      "n": 2,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "Вот глаз! Вот у́хо! Вот рот!",
-     "tr": "Vot glas! Vot úkha! Vot rot!",
-     "it": "Ecco l'occhio! Ecco l'orecchio! Ecco la bocca!"
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Бип-бип! Вот па́лец!",
+     "tr": "Bip-bip! Vot pálits!",
+     "it": "Bip-bip! Ecco il dito!"
     },
     {
      "n": 3,
-     "speaker": "milo",
-     "speaker_label": "Milo",
-     "ru": "Где мой нос? Вот он! О́чень большо́й!",
-     "tr": "Gdie moi nos? Vot on! Ócin balshói!",
-     "it": "Dov'è il mio naso? Eccolo! È grandissimo!"
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Вот глаз!",
+     "tr": "Vot glas!",
+     "it": "Ecco l'occhio!"
     },
     {
      "n": 4,
-     "speaker": "romy",
-     "speaker_label": "Romy",
-     "ru": "Бип-бип! А вот па́лец!",
-     "tr": "Bip-bip! A vot pálits!",
-     "it": "Bip-bip! E questo è il dito!"
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "А мой нос? О́чень большо́й!",
+     "tr": "A moi nos? Ócin balshói!",
+     "it": "E il mio naso? Grandissimo!"
     }
    ]
   },
@@ -271,42 +255,34 @@
    ],
    "refrain": {
     "speaker": "tomas",
-    "ru": "Ты бе́гаешь? Да, я бе́гаю!",
-    "tr": "Ty biégaish? Da, ia biégaiu!",
-    "it": "Corri? Sì, corro!"
+    "ru": "Я бегу́ бы́стро!",
+    "tr": "Ia bigú býstra!",
+    "it": "Sto correndo veloce!"
    },
    "lines": [
     {
      "n": 1,
-     "speaker": "esmee",
-     "speaker_label": "Esmee",
-     "ru": "Фью-фью! Спорт! Дава́й бе́гать!",
-     "tr": "Fiu-fiu! Sport! Davái biégat!",
-     "it": "Fiu fiu! Sport! Dai, corriamo!"
+     "speaker": "lup",
+     "speaker_label": "Lup",
+     "ru": "А я иду́ ме́дленно…",
+     "tr": "A ia idú miédlinna…",
+     "it": "E io vado piano…"
     },
     {
      "n": 2,
      "speaker": "milo",
      "speaker_label": "Milo",
-     "ru": "Я бе́гаю ме́дленно…",
-     "tr": "Ia biégaiu miédlinna…",
-     "it": "Io corro piano…"
+     "ru": "Я тяжёлый!",
+     "tr": "Ia tizhólyi!",
+     "it": "Io sono pesante!"
     },
     {
      "n": 3,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "А я бе́гаю бы́стро!",
-     "tr": "A ia biégaiu býstra!",
-     "it": "E io corro veloce!"
-    },
-    {
-     "n": 4,
-     "speaker": "kalyna",
-     "speaker_label": "Kalyna",
-     "ru": "Бы́стро, ме́дленно… Э́то игра́!",
-     "tr": "Býstra, miédlinna… Éta igrá!",
-     "it": "Veloce, piano… È un gioco!"
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "А я лёгкая!",
+     "tr": "A ia liókhkaia!",
+     "it": "E io sono leggera!"
     }
    ]
   },
@@ -317,27 +293,27 @@
     17
    ],
    "refrain": {
-    "speaker": "kalyna",
-    "ru": "Ты пры́гаешь? Да, я пры́гаю!",
-    "tr": "Ty prýgaish? Da, ia prýgaiu!",
-    "it": "Salti? Sì, salto!"
+    "speaker": "narratore",
+    "ru": "Э́то песо́к. Кто пры́гает?",
+    "tr": "Éta pisók. Kto prýgait?",
+    "it": "Questa è la sabbia. Chi salta?"
    },
    "lines": [
     {
      "n": 1,
      "speaker": "kalyna",
      "speaker_label": "Kalyna",
-     "ru": "Я пры́гаю! Я пры́гаю бы́стро!",
-     "tr": "Ia prýgaiu! Ia prýgaiu býstra!",
-     "it": "Salto! Salto veloce!"
+     "ru": "Я пры́гаю!",
+     "tr": "Ia prýgaiu!",
+     "it": "Io salto!"
     },
     {
      "n": 2,
      "speaker": "fleur",
      "speaker_label": "Fleur",
-     "ru": "Я пры́гаю ме́дленно. Одна́ нога́!",
-     "tr": "Ia prýgaiu miédlinna. Adná nagá!",
-     "it": "Io salto piano. Su una gamba sola!"
+     "ru": "И я пры́гаю — высоко́!",
+     "tr": "I ia prýgaiu — vysakó!",
+     "it": "Anch'io salto, in alto!"
     },
     {
      "n": 3,
@@ -353,7 +329,7 @@
      "speaker_label": "Romy",
      "ru": "Бип-бип! Да́рио, молоде́ц!",
      "tr": "Bip-bip! Dário, maladiéts!",
-     "it": "Bip-bip! Bravo, Dario!"
+     "it": "Bip-bip! Dario, bravo!"
     }
    ]
   },
@@ -364,43 +340,35 @@
     19
    ],
    "refrain": {
-    "speaker": "dario",
-    "ru": "Ты пла́ваешь? Да, я пла́ваю!",
-    "tr": "Ty plávaish? Da, ia plávaiu!",
-    "it": "Nuoti? Sì, nuoto!"
+    "speaker": "narratore",
+    "ru": "Э́то мо́ре: вода́, волна́, ры́ба. Кто пла́вает?",
+    "tr": "Éta mórie: vadá, valná, rýba. Kto plávait?",
+    "it": "Questo è il mare: l'acqua, le onde, un pesce. Chi nuota?"
    },
    "lines": [
     {
      "n": 1,
-     "speaker": "narratore",
-     "speaker_label": "Narratore",
-     "ru": "Э́то мо́ре. Да́рио пла́вает бы́стро.",
-     "tr": "Éta mórie. Dário plávait býstra.",
-     "it": "Questo è il mare. Dario nuota veloce."
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Я пла́ваю бы́стро!",
+     "tr": "Ia plávaiu býstra!",
+     "it": "Io nuoto veloce!"
     },
     {
      "n": 2,
-     "speaker": "dario",
-     "speaker_label": "Dario",
-     "ru": "Я пла́ваю! Дава́й вме́сте!",
-     "tr": "Ia plávaiu! Davái vmiésti!",
-     "it": "Nuoto! Dai, nuotiamo insieme!"
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "А я пла́ваю ме́дленно…",
+     "tr": "A ia plávaiu miédlinna…",
+     "it": "E io nuoto piano…"
     },
     {
      "n": 3,
-     "speaker": "milo",
-     "speaker_label": "Milo",
-     "ru": "Я пла́ваю ме́дленно…",
-     "tr": "Ia plávaiu miédlinna…",
-     "it": "Io nuoto piano…"
-    },
-    {
-     "n": 4,
      "speaker": "tomas",
      "speaker_label": "Tomás",
      "ru": "Ми́ло, молоде́ц!",
      "tr": "Mílo, maladiéts!",
-     "it": "Bravo, Milo!"
+     "it": "Milo, bravo!"
     }
    ]
   },
@@ -411,22 +379,14 @@
     21
    ],
    "refrain": {
-    "speaker": "romy",
-    "ru": "Ты броса́ешь? Да, я броса́ю!",
-    "tr": "Ty brasáish? Da, ia brasáiu!",
-    "it": "Tiri? Sì, tiro!"
+    "speaker": "narratore",
+    "ru": "Э́то мяч. Он кра́сный и бе́лый.",
+    "tr": "Éta miac'. On krásnyi i biélyi.",
+    "it": "Questa è la palla. È rossa e bianca."
    },
    "lines": [
     {
      "n": 1,
-     "speaker": "narratore",
-     "speaker_label": "Narratore",
-     "ru": "Э́то мяч. Он кра́сный и бе́лый.",
-     "tr": "Éta miac'. On krásnyi i biélyi.",
-     "it": "Questa è una palla. È rossa e bianca."
-    },
-    {
-     "n": 2,
      "speaker": "romy",
      "speaker_label": "Romy",
      "ru": "Я броса́ю мяч! То́мас, ты ло́вишь?",
@@ -434,20 +394,20 @@
      "it": "Tiro la palla! Tomás, la prendi?"
     },
     {
-     "n": 3,
+     "n": 2,
      "speaker": "tomas",
      "speaker_label": "Tomás",
-     "ru": "Да! Я ловлю́!",
-     "tr": "Da! Ia lavliú!",
-     "it": "Sì! La prendo!"
+     "ru": "Да!… Ой! Мяч высоко́!",
+     "tr": "Da!… Oi! Miac' vysakó!",
+     "it": "Sì!… Oh! La palla è troppo in alto!"
     },
     {
-     "n": 4,
+     "n": 3,
      "speaker": "fleur",
      "speaker_label": "Fleur",
-     "ru": "Ой! Где мяч?",
-     "tr": "Oi! Gdie miac'?",
-     "it": "Oh! Dov'è la palla?"
+     "ru": "Я ловлю́! Я высо́кая! То́мас, тепе́рь ты — лови́!",
+     "tr": "Ia lavliú! Ia vysókaia! Tómas, tipiér ty — laví!",
+     "it": "La prendo io! Sono alta! Ecco, Tomás, adesso prendi tu!"
     }
    ]
   },
@@ -458,43 +418,43 @@
     23
    ],
    "refrain": {
-    "speaker": "kalyna",
-    "ru": "Где бо́льно? Вот здесь!",
-    "tr": "Gdie bólna? Vot zdies!",
-    "it": "Dove fa male? Proprio qui!"
+    "speaker": "narratore",
+    "ru": "Мяч бы́стро… Бум!",
+    "tr": "Miac' býstra… Bum!",
+    "it": "La palla va veloce… Bum!"
    },
    "lines": [
     {
      "n": 1,
-     "speaker": "narratore",
-     "speaker_label": "Narratore",
-     "ru": "То́мас тро́гает мяч, но… Бум! Мяч ло́пнул!",
-     "tr": "Tómas trógait miac', no… Bum! Miac' lópnul!",
-     "it": "Tomás tocca la palla, ma… bum! La palla esplode!"
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ой! Бо́льно!",
+     "tr": "Oi! Bólna!",
+     "it": "Ahi! Fa male!"
     },
     {
      "n": 2,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "Ой! Бо́льно! Нога́!",
-     "tr": "Oi! Bólna! Nagá!",
-     "it": "Ahi! Fa male! La zampa!"
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Извини́, То́мас!",
+     "tr": "Izviní, Tómas!",
+     "it": "Scusa, Tomás!"
     },
     {
      "n": 3,
      "speaker": "kalyna",
      "speaker_label": "Kalyna",
-     "ru": "Где бо́льно? Живо́т? Нога́? Нет, па́лец!",
-     "tr": "Gdie bólna? Zhivót? Nagá? Niet, pálits!",
-     "it": "Dove fa male? La pancia? La zampa? No, il dito!"
+     "ru": "То́мас, где бо́льно? Нога́?",
+     "tr": "Tómas, gdie bólna? Nagá?",
+     "it": "Tomás, dove ti fa male? Il piede?"
     },
     {
      "n": 4,
-     "speaker": "milo",
-     "speaker_label": "Milo",
-     "ru": "Бе́дный То́мас!",
-     "tr": "Biédnyi Tómas!",
-     "it": "Povero Tomás!"
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Нет, па́лец!",
+     "tr": "Niet, pálits!",
+     "it": "No, il dito!"
     }
    ]
   },
@@ -506,42 +466,58 @@
    ],
    "refrain": {
     "speaker": "milo",
-    "ru": "Ты отдыха́ешь? Да, я отдыха́ю!",
-    "tr": "Ty addykháish? Da, ia addykháiu!",
-    "it": "Riposi? Sì, riposo!"
+    "ru": "Я уста́л. Я отдыха́ю!",
+    "tr": "Ia ustál. Ia addykháiu!",
+    "it": "Sono stanco. Mi riposo!"
    },
    "lines": [
     {
      "n": 1,
-     "speaker": "narratore",
-     "speaker_label": "Narratore",
-     "ru": "Друзья́ отдыха́ют. Там сок и я́блоко.",
-     "tr": "Druziá addykháiut. Tam sok i iáblaka.",
-     "it": "Gli amici riposano. Ci sono il succo e una mela."
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "ru": "Мо́ем ру́ки!",
+     "tr": "Móiem rúki!",
+     "it": "Laviamoci le mani!"
     },
     {
      "n": 2,
-     "speaker": "milo",
-     "speaker_label": "Milo",
-     "ru": "Я отдыха́ю. Сок о́чень вку́сный!",
-     "tr": "Ia addykháiu. Sok ócin fkúsnyi!",
-     "it": "Io riposo. Il succo è buonissimo!"
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "Там хлеб, сыр, бана́н, сок и вода́.",
+     "tr": "Tam khliep, syr, banán, sok i vadá.",
+     "it": "Ci sono pane, formaggio, una banana, succo e acqua."
     },
     {
      "n": 3,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "Спаси́бо, Кали́на! Уже́ не бо́льно!",
-     "tr": "Spasíba, Kalína! Uzhé ni bólna!",
-     "it": "Grazie, Kalyna! Non fa più male!"
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "ru": "То́мас, ты ешь бана́н?",
+     "tr": "Tómas, ty iesh banán?",
+     "it": "Tomás, mangi la banana?"
     },
     {
      "n": 4,
-     "speaker": "esmee",
-     "speaker_label": "Esmee",
-     "ru": "Фью-фью! Игра́ем ещё раз! Ещё раз!",
-     "tr": "Fiu-fiu! Igráim isció ras! Isció ras!",
-     "it": "Fiu fiu! Giochiamo ancora una volta! Ancora!"
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Да, я ем!",
+     "tr": "Da, ia iem!",
+     "it": "Sì, la mangio!"
+    },
+    {
+     "n": 5,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Флёр, ты пьёшь сок?",
+     "tr": "Fliór, ty piósh sok?",
+     "it": "Fleur, bevi il succo?"
+    },
+    {
+     "n": 6,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "ru": "Нет, я пью во́ду. Вода́ холо́дная!",
+     "tr": "Niet, ia piu vódu. Vadá khalódnaia!",
+     "it": "No, bevo l'acqua. L'acqua è fresca!"
     }
    ]
   },
@@ -552,51 +528,59 @@
     27
    ],
    "refrain": {
-    "speaker": "tomas",
-    "ru": "Ты ло́вишь? Да, я ловлю́!",
-    "tr": "Ty lóvish? Da, ia lavliú!",
-    "it": "La prendi? Sì, la prendo!"
+    "speaker": "kalyna",
+    "ru": "То́мас, как дела́?",
+    "tr": "Tómas, kak dilá?",
+    "it": "Tomás, come stai?"
    },
    "lines": [
     {
      "n": 1,
-     "speaker": "romy",
-     "speaker_label": "Romy",
-     "ru": "Ещё раз! Вот но́вый мяч! Я броса́ю!",
-     "tr": "Isció ras! Vot nóvyi miac'! Ia brasáiu!",
-     "it": "Ancora una volta! Ecco una palla nuova! La tiro!"
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Хорошо́! Уже́ не бо́льно!",
+     "tr": "Kharashó! Uzhé ni bólna!",
+     "it": "Bene! Non fa più male!"
     },
     {
      "n": 2,
      "speaker": "tomas",
      "speaker_label": "Tomás",
-     "ru": "Вот мяч! Я ловлю́!",
-     "tr": "Vot miac'! Ia lavliú!",
-     "it": "Ecco la palla! La prendo!"
+     "ru": "Гол!",
+     "tr": "Gol!",
+     "it": "Gol!"
     },
     {
      "n": 3,
-     "speaker": "tutti",
-     "speaker_label": "Tutti",
-     "ru": "То́мас, молоде́ц!",
-     "tr": "Tómas, maladiéts!",
-     "it": "Bravo, Tomás!"
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "ru": "Фью-фью! Мы победи́ли!",
+     "tr": "Fiu-fiu! My pabidíli!",
+     "it": "Fiii! Abbiamo vinto!"
     },
     {
      "n": 4,
-     "speaker": "milo",
-     "speaker_label": "Milo",
-     "ru": "Вот ку́бок для кома́нды! Мы игра́ем вме́сте и побежда́ем!",
-     "tr": "Vot kúbak dlia kamándy! My igráim vmiésti i pabizhdáim!",
-     "it": "Ecco la coppa per la squadra! Vinciamo giocando insieme!"
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Ку́бок не для меня́. Ку́бок для кома́нды!",
+     "tr": "Kúbak ni dlia miniá. Kúbak dlia kamándy!",
+     "it": "La coppa non è per me. È per la squadra!"
     },
     {
      "n": 5,
-     "speaker": "fleur",
-     "speaker_label": "Fleur",
-     "ru": "Что там? Сюрпри́з для Ро́ми!",
-     "tr": "Shto tam? Siurprís dlia Rómi!",
-     "it": "Cos'è quello? Una sorpresa per Romy!"
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "ru": "А в ку́бке — кусо́к ка́рты. Там раке́та!",
+     "tr": "A f kúpkie — kusók kárty. Tam rakiéta!",
+     "it": "E nella coppa c'è un pezzo di mappa. C'è un razzo!"
+    },
+    {
+     "n": 6,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "ru": "Раке́та? Ура́!",
+     "tr": "Rakiéta? Urá!",
+     "it": "Un razzo? Evviva!"
     }
    ]
   },
@@ -615,19 +599,19 @@
    "lines": [
     {
      "n": 1,
-     "speaker": "tomas",
-     "speaker_label": "Tomás",
-     "ru": "Споко́йной но́чи, ку́бок, мяч, флаг и свисто́к! Споко́йной но́чи, голова́, рука́, нога́, живо́т и па́лец! Споко́йной но́чи, глаз, нос, рот и у́хо! Споко́йной но́чи, кома́нда!",
-     "tr": "Spakóinai nóci, kúbak, miac', flak i svistók! Spakóinai nóci, galavá, ruká, nagá, zhivót i pálits! Spakóinai nóci, glas, nos, rot i úkha! Spakóinai nóci, kamánda!",
-     "it": "Buonanotte, coppa, palla, bandiera e fischietto! Buonanotte, testa, braccio, gamba, pancia e dito! Buonanotte, occhio, naso, bocca e orecchio! Buonanotte, squadra!"
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "ru": "Кусо́к ка́рты — там! Ура́!",
+     "tr": "Kusók kárty — tam! Urá!",
+     "it": "Il pezzo di mappa va lì! Evviva!"
     },
     {
      "n": 2,
      "speaker": "romy",
      "speaker_label": "Romy",
-     "ru": "Что там?",
-     "tr": "Shto tam?",
-     "it": "Cosa c'è lì?"
+     "ru": "Что там? Раке́та?",
+     "tr": "Shto tam? Rakiéta?",
+     "it": "Cosa c'è? Un razzo?"
     },
     {
      "n": 3,
@@ -635,15 +619,23 @@
      "speaker_label": "Milo",
      "ru": "Хм. Посмо́трим!",
      "tr": "Khm. Pasmótrim!",
-     "it": "Hmm. Vediamo!"
+     "it": "Hmm. Vedremo!"
     },
     {
      "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "ru": "Споко́йной но́чи, ку́бок, мяч, флаг и свисто́к! Споко́йной но́чи, голова́, рука́, нога́, живо́т и па́лец! Споко́йной но́чи, глаз, нос, рот и у́хо! Споко́йной но́чи, кома́нда!",
+     "tr": "Spakóinai nóci, kúbak, miac', flak i svistók! Spakóinai nóci, galavá, ruká, nagá, zhivót i pálits! Spakóinai nóci, glas, nos, rot i úkha! Spakóinai nóci, kamánda!",
+     "it": "Buonanotte, coppa, palla, bandiera e fischietto! Buonanotte, testa, mano, piede, pancia e dito! Buonanotte, occhio, naso, bocca e orecchio! Buonanotte, squadra!"
+    },
+    {
+     "n": 5,
      "speaker": "tutti",
      "speaker_label": "Tutti",
-     "ru": "Посмо́трим в сле́дующий раз! Пока́!",
-     "tr": "Pasmótrim f sliéduiushii ras! Paká!",
-     "it": "Lo vedremo la prossima volta! Ciao!"
+     "ru": "Пока́!",
+     "tr": "Paká!",
+     "it": "Ciao!"
     }
    ]
   }
