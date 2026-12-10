@@ -41,9 +41,13 @@ export const VOLUMES: Volume[] = [
 /** Volumi con una pagina propria sul sito (priorità alessio: 1 e 2 per primi). */
 export const SITE_VOLUMES = VOLUMES.filter((v) => v.n <= 2);
 
-export const LANGS = [
+/** Date annunciate da alessio (10/12/2026): collana IT→RU completa su Amazon entro gennaio 2027, collana IT→EN a febbraio 2027. */
+export const RU_SERIES_DONE = 'gennaio 2027';
+export const EN_LAUNCH = 'febbraio 2027';
+
+export const LANGS: { name: string; native: string; state: string; label?: string }[] = [
   { name: 'Russo', native: 'Русский', state: 'disponibile' },
-  { name: 'Inglese', native: 'English', state: 'in preparazione' },
+  { name: 'Inglese', native: 'English', state: 'in preparazione', label: 'da febbraio 2027' },
   { name: 'Spagnolo', native: 'Español', state: 'in programma' },
   { name: 'Tedesco', native: 'Deutsch', state: 'in programma' },
   { name: 'Olandese', native: 'Nederlands', state: 'in programma' },

@@ -5,7 +5,7 @@
 	const desc = 'Libri illustrati con QR, audio letti da voci native, carte parola, ripasso e giochi per imparare il russo partendo dall’italiano. Presto anche inglese, spagnolo, tedesco, olandese e francese.';
 	const LANGS = [
 		{ flag: '🇷🇺', name: 'Italiano → Russo', state: 'Disponibile', on: true },
-		{ flag: '🇬🇧', name: 'Italiano → Inglese', state: 'In preparazione', on: false },
+		{ flag: '🇬🇧', name: 'Italiano → Inglese', state: 'Da febbraio 2027', on: false },
 		{ flag: '🇪🇸', name: 'Italiano → Spagnolo', state: 'Prossimamente', on: false },
 		{ flag: '🇩🇪', name: 'Italiano → Tedesco', state: 'Prossimamente', on: false },
 		{ flag: '🇳🇱', name: 'Italiano → Olandese', state: 'Prossimamente', on: false },

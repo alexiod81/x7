@@ -8,5 +8,5 @@ export const HOME_FAQ: [string, string][] = [
   ['Cosa è gratis e cosa è a pagamento?', 'Leggere le pagine dal QR è gratis e senza registrazione. Con un account gratuito hai le carte delle parole del tuo libro e l’alfabeto. Con l’abbonamento sblocchi tutte le carte del percorso, giochi, ripasso e i profili per tutta la famiglia o la classe.'],
   ['Funziona anche per un adulto che parte da zero?', 'Sì. Il percorso porta dal livello A0 all’A1: alfabeto, pronuncia, parole di tutti i giorni e frasi complete. Le storie sono semplici ma le frasi sono vere e naturali.'],
   ['Dove compro i libri?', 'Su Amazon, in copertina flessibile a colori e in formato Kindle. Ogni volume ha i QR stampati su ogni doppia pagina.'],
-  ['Quali lingue ci sono?', 'Oggi il russo per chi parla italiano. L’inglese è in preparazione; poi spagnolo, tedesco, olandese e francese.']
+  ['Quali lingue ci sono?', 'Oggi il russo per chi parla italiano. L’inglese arriva a febbraio 2027; poi spagnolo, tedesco, olandese e francese.']
 ];

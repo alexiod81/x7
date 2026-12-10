@@ -21,3 +21,9 @@ Ritmo (alessio, 10/12/2026): **ogni settimana un articolo sul russo e uno genera
 - 500–1.300 parole. Titolo ≤ 80 caratteri, descrizione 70–170.
 - Mai dati personali della famiglia di alessio. Niente promesse mediche.
 - Contenuti in russo: segnalarli nella pull request perché li veda Olga.
+
+## Date da citare negli articoli
+
+- Collana italiano-russo completa (7 volumi) su Amazon entro gennaio 2027.
+- Collana italiano-inglese su Amazon a febbraio 2027.
+- Non promettere altre date senza conferma di alessio.
