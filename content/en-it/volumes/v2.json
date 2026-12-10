@@ -1,0 +1,685 @@
+{
+ "series": "isola",
+ "volume": 2,
+ "title_en": "Kalyna's Surprise Party",
+ "title_tr": "Kalínaz sepráiz páati",
+ "title_it": "La festa a sorpresa",
+ "pair": "it-en",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "Hello!",
+    "tr": "helóu!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the lighthouse.",
+     "tr": "dhis iz dhe láit-haus.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, lighthouse! Hello, sea!",
+     "tr": "helóu, láit-haus! helóu, sii!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è quello?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a snail. It's Lup.",
+     "tr": "its e sneil. its Lup.",
+     "it": "È una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, Lup!",
+     "tr": "helóu, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "What's that? It's a present.",
+    "tr": "uots dhèt? its e prézent.",
+    "it": "Cos'è quello? È un regalo."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "A present! What's inside?",
+     "tr": "e prézent! uots insáid?",
+     "it": "Un regalo! Cosa c'è dentro?"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm. Let's see.",
+     "tr": "hmm. lets sii.",
+     "it": "Hmm. Vediamo."
+    },
+    {
+     "n": 3,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "On the card, there's a cake with candles.",
+     "tr": "on dhe kaad, dhèaz e keik uidh kèndelz.",
+     "it": "Sul biglietto ci sono una torta e le candeline."
+    },
+    {
+     "n": 4,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "It's for Kalyna! It's her birthday!",
+     "tr": "its foo Kalína! its hö böthdei!",
+     "it": "È per Kalyna! È il suo compleanno!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "en": "What if… we have a surprise party?",
+    "tr": "uot if… uii hèv e sepráiz páati?",
+    "it": "E se le facessimo una festa a sorpresa?"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Shh… listen. It's a surprise.",
+     "tr": "sh… lísen. its e sepráiz.",
+     "it": "Ssh… ascolta. È una sorpresa."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Cake, balloons, a present! Let's go!",
+     "tr": "keik, belúunz, e prézent! lets góu!",
+     "it": "Torta, palloncini, regalo! Via, si parte!"
+    },
+    {
+     "n": 3,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hooray!",
+     "tr": "huréi!",
+     "it": "Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "en": "What's that? It's a house.",
+    "tr": "uots dhèt? its e haus.",
+    "it": "Cos'è quello? È una casa."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is a house. It's got a door and a window.",
+     "tr": "dhis iz e haus. its got e doo ènd e uíndou.",
+     "it": "Questa è una casa. Ha una porta e una finestra."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Who's there?",
+     "tr": "huuz dhèa?",
+     "it": "Chi c'è?"
+    },
+    {
+     "n": 3,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Knock, knock! We knock on the door.",
+     "tr": "nok, nok! uii nok on dhe doo.",
+     "it": "Toc toc! Bussiamo alla porta."
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "en": "Who's that? It's Kalyna's mum.",
+    "tr": "huuz dhèt? its Kalínaz mam.",
+    "it": "Chi è? È la mamma di Kalyna."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Good morning!",
+     "tr": "gud móoning!",
+     "it": "Buongiorno!"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "There's a window. And there's Kalyna.",
+     "tr": "dhèaz e uíndou. ènd dhèaz Kalína.",
+     "it": "Lì c'è una finestra. E lì c'è Kalyna."
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "I'm sad.",
+     "tr": "aim sèd.",
+     "it": "Sono triste."
+    },
+    {
+     "n": 4,
+     "speaker": "mamma",
+     "speaker_label": "Mamma",
+     "en": "Hello! Shh… Please don't tell Kalyna! It's a surprise!",
+     "tr": "helóu! sh… pliiz dount tel Kalína! its e sepráiz!",
+     "it": "Ciao! Ssh… Per favore, non ditelo a Kalyna! È una sorpresa!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Yes, yes…",
+     "tr": "ies, ies…",
+     "it": "Sì, sì…"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "en": "Who's that? It's Kalyna's grandma.",
+    "tr": "huuz dhèt? its Kalínaz grènmaa.",
+    "it": "Chi è? È la nonna di Kalyna."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the kitchen. There's a table.",
+     "tr": "dhis iz dhe kíc'in. dhèaz e téibel.",
+     "it": "Questa è la cucina. Lì c'è un tavolo."
+    },
+    {
+     "n": 2,
+     "speaker": "nonna",
+     "speaker_label": "Nonna",
+     "en": "Hello! This is my kitchen. And here's the cake with the candles!",
+     "tr": "helóu! dhis iz mai kíc'in. ènd hiaz dhe keik uidh dhe kèndelz!",
+     "it": "Ciao! Questa è la mia cucina. Ed ecco la torta con le candeline!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Thank you, Grandma!",
+     "tr": "thènk iu, grènmaa!",
+     "it": "Grazie, nonna!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Cake! Hooray!",
+     "tr": "keik! huréi!",
+     "it": "La torta! Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "en": "Who's that? It's Kalyna's grandpa.",
+    "tr": "huuz dhèt? its Kalínaz grènpaa.",
+    "it": "Chi è? È il nonno di Kalyna."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is a room. There's a chair, and there are balloons.",
+     "tr": "dhis iz e ruum. dhèaz e c'èa, ènd dhèar a belúunz.",
+     "it": "Questa è una stanza. C'è una sedia e ci sono i palloncini."
+    },
+    {
+     "n": 2,
+     "speaker": "nonno",
+     "speaker_label": "Nonno",
+     "en": "Would you like a balloon?",
+     "tr": "ud iu laik e belúun?",
+     "it": "Gradite un palloncino?"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Yes, please! Thank you, Grandpa!",
+     "tr": "ies, pliiz! thènk iu, grènpaa!",
+     "it": "Sì, grazie! Grazie, nonno!"
+    },
+    {
+     "n": 4,
+     "speaker": "nonno",
+     "speaker_label": "Nonno",
+     "en": "You're welcome!",
+     "tr": "ioo uélkam!",
+     "it": "Prego!"
+    },
+    {
+     "n": 5,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "A balloon! Hooray!",
+     "tr": "e belúun! huréi!",
+     "it": "Un palloncino! Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "en": "Who are they? Kalyna's brother and sister.",
+    "tr": "huu aa dhei? Kalínaz brádhe ènd síste.",
+    "it": "Chi sono? Il fratello e la sorella di Kalyna."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Her brother is a boy. Her sister is a girl.",
+     "tr": "hö brádhe iz e boi. hö síste iz e göl.",
+     "it": "Suo fratello è un bambino. Sua sorella è una bambina."
+    },
+    {
+     "n": 2,
+     "speaker": "sorella",
+     "speaker_label": "Sorella",
+     "en": "There's a toy. It's a present!",
+     "tr": "dhèaz e toi. its e prézent!",
+     "it": "Lì c'è un giocattolo. È un regalo!"
+    },
+    {
+     "n": 3,
+     "speaker": "fratello",
+     "speaker_label": "Fratello",
+     "en": "The toy is a surprise!",
+     "tr": "dhe toi iz e sepráiz!",
+     "it": "Il giocattolo è una sorpresa!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Shh… listen. It's Kalyna!",
+     "tr": "sh… lísen. its Kalína!",
+     "it": "Ssh… ascolta. È Kalyna!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "Who are they? Two cats!",
+    "tr": "huu aa dhei? tuu kèts!",
+    "it": "Chi sono? Due gatti!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the dog.",
+     "tr": "dhis iz dhe dog.",
+     "it": "Questo è il cane."
+    },
+    {
+     "n": 2,
+     "speaker": "cane",
+     "speaker_label": "Cane",
+     "en": "Woof, woof!",
+     "tr": "uf, uf!",
+     "it": "Bau bau!"
+    },
+    {
+     "n": 3,
+     "speaker": "gatta",
+     "speaker_label": "Gatta",
+     "en": "Miaow!",
+     "tr": "miáu!",
+     "it": "Miao!"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "The cat touches a balloon and… Bang! The balloon pops!",
+     "tr": "dhe kèt tác'iz e belúun ènd… bèng! dhe belúun pops!",
+     "it": "Il gatto tocca il palloncino e… Bum! Il palloncino scoppia!"
+    },
+    {
+     "n": 5,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Oh no! My balloon!",
+     "tr": "ou nou! mai belúun!",
+     "it": "Oh no! Il mio palloncino!"
+    },
+    {
+     "n": 6,
+     "speaker": "gatto",
+     "speaker_label": "Gatto",
+     "en": "Miaow… Sorry!",
+     "tr": "miáu… sóri!",
+     "it": "Miao… Scusa!"
+    },
+    {
+     "n": 7,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep, found it! Here's a balloon!",
+     "tr": "biip-biip, fáund it! hiaz e belúun!",
+     "it": "Bip-bip, trovato! Ecco un palloncino!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "en": "Who's that? It's Kalyna's dad.",
+    "tr": "huuz dhèt? its Kalínaz dèd.",
+    "it": "Chi è? È il papà di Kalyna."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "papa",
+     "speaker_label": "Papà",
+     "en": "Hello! This is my family. My boy, my girl!",
+     "tr": "helóu! dhis iz mai fèmeli. mai boi, mai göl!",
+     "it": "Ciao! Questa è la mia famiglia. Il mio bambino, la mia bambina!"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "There's the cake, the balloons and the present.",
+     "tr": "dhèaz dhe keik, dhe belúunz ènd dhe prézent.",
+     "it": "Lì ci sono la torta, i palloncini e il regalo."
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Shh! It's a surprise!",
+     "tr": "sh! its e sepráiz!",
+     "it": "Ssh! È una sorpresa!"
+    },
+    {
+     "n": 4,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Shh!",
+     "tr": "sh!",
+     "it": "Ssh!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "I'm sad.",
+    "tr": "aim sèd.",
+    "it": "Sono triste."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is a room. There's Kalyna.",
+     "tr": "dhis iz e ruum. dhèaz Kalína.",
+     "it": "Questa è una stanza. Lì c'è Kalyna."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "I'm sad… It's my birthday, but where's my present? There isn't one.",
+     "tr": "aim sèd… its mai böthdei, bat uèaz mai prézent? dhèar ízent uan.",
+     "it": "Sono triste… È il mio compleanno, ma il regalo? Niente."
+    },
+    {
+     "n": 3,
+     "speaker": "mamma",
+     "speaker_label": "Mamma",
+     "en": "Kalyna, come to the door, please!",
+     "tr": "Kalína, kam tu dhe doo, pliiz!",
+     "it": "Kalyna, vieni alla porta, per favore!"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "Surprise!",
+    "tr": "sepráiz!",
+    "it": "Sorpresa!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Happy birthday, Kalyna!",
+     "tr": "hèpi böthdei, Kalína!",
+     "it": "Buon compleanno, Kalyna!"
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Oh! Hooray! I'm so happy!",
+     "tr": "ou! huréi! aim sou hèpi!",
+     "it": "Oh! Evviva! Sono così contenta!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "I'm happy!",
+     "tr": "aim hèpi!",
+     "it": "Sono contento!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "I'm happy too!",
+     "tr": "aim hèpi tuu!",
+     "it": "Anch'io sono contento!"
+    },
+    {
+     "n": 5,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Here are her family and her friends. And here's the cake with the candles!",
+     "tr": "hiar a hö fèmeli ènd hö frendz. ènd hiaz dhe keik uidh dhe kèndelz!",
+     "it": "Ecco la sua famiglia e i suoi amici. Ed ecco la torta con le candeline!"
+    },
+    {
+     "n": 6,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Thank you, Mum! Thank you, Dad! Thank you, friends! This is my family!",
+     "tr": "thènk iu, mam! thènk iu, dèd! thènk iu, frendz! dhis iz mai fèmeli!",
+     "it": "Grazie, mamma! Grazie, papà! Grazie, amici! Questa è la mia famiglia!"
+    },
+    {
+     "n": 7,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Kalyna, how old are you?",
+     "tr": "Kalína, hau ould aa iu?",
+     "it": "Kalyna, quanti anni hai?"
+    },
+    {
+     "n": 8,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "I'm seven!",
+     "tr": "aim séven!",
+     "it": "Ne ho sette!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "Goodnight!",
+    "tr": "gudnáit!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è quello?"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "A toy… and a piece of the map!",
+     "tr": "e toi… ènd e piis ov dhe mèp!",
+     "it": "Un giocattolo… e un pezzo della mappa!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "A piece of the map? Hooray!",
+     "tr": "e piis ov dhe mèp? huréi!",
+     "it": "Un pezzo della mappa? Evviva!"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Goodnight, Mum, Dad, Grandma, Grandpa, brother, sister! Goodnight, cats and dog! Goodnight, house, kitchen, room, window, table and chair!",
+     "tr": "gudnáit, mam, dèd, grènmaa, grènpaa, brádhe, síste! gudnáit, kèts ènd dog! gudnáit, haus, kíc'in, ruum, uíndou, téibel ènd c'èa!",
+     "it": "Buonanotte, mamma, papà, nonna, nonno, fratello, sorella! Buonanotte, gatti e cane! Buonanotte, casa, cucina, stanza, finestra, tavolo e sedia!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Bye!",
+     "tr": "bai!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}

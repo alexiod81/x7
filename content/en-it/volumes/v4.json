@@ -1,0 +1,653 @@
+{
+ "series": "isola",
+ "volume": 4,
+ "title_en": "Fleur's Garden of Colours",
+ "title_tr": "Flöz gáaden ov kález",
+ "title_it": "Il giardino dei colori",
+ "pair": "it-en",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "Hello!",
+    "tr": "helóu!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the lighthouse.",
+     "tr": "dhis iz dhe láit-haus.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, lighthouse! Hello, sea!",
+     "tr": "helóu, láit-haus! helóu, sii!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è quello?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a snail. It's Lup.",
+     "tr": "its e sneil. its Lup.",
+     "it": "È una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, Lup!",
+     "tr": "helóu, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "en": "What's the garden like? It's small!",
+    "tr": "uots dhe gáaden laik? its smool!",
+    "it": "Com'è il giardino? Piccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is Fleur's garden. There's grass, a tree and a basket.",
+     "tr": "dhis iz Fliörz gáaden. dhèaz graas, e trii ènd e báaskit.",
+     "it": "Questo è il giardino di Fleur. Ci sono l'erba, un albero e un cesto."
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "My garden is small. I'm sad.",
+     "tr": "mai gáaden iz smool. aim sèd.",
+     "it": "Il mio giardino è piccolo. Sono triste."
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "The piece of the map! There's a flower on it. But where's the flower?",
+     "tr": "dhe piis ov dhe mèp! dhèaz e fláue on it. bat uèaz dhe fláue?",
+     "it": "Il pezzo di mappa! C'è un fiore. Ma dov'è il fiore?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm. Let's see!",
+     "tr": "hmm. lets sii!",
+     "it": "Hmm. Vedremo!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "Here are our friends' favourite colours!",
+    "tr": "hiar a áua frendz féivrit kález!",
+    "it": "Ecco i colori preferiti dei nostri amici!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "My favourite colour is pink!",
+     "tr": "mai féivrit kále iz pink!",
+     "it": "Il mio colore preferito è il rosa!"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "And mine is green!",
+     "tr": "ènd main iz griin!",
+     "it": "E il mio è il verde!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "And mine is light blue, like the sea!",
+     "tr": "ènd main iz lait bluu, laik dhe sii!",
+     "it": "E il mio è l'azzurro, come il mare!"
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "And mine is purple!",
+     "tr": "ènd main iz pöpel!",
+     "it": "E il mio è il viola!"
+    },
+    {
+     "n": 5,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "And mine is yellow!",
+     "tr": "ènd main iz iélou!",
+     "it": "E il mio è il giallo!"
+    },
+    {
+     "n": 6,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "And mine is grey!",
+     "tr": "ènd main iz grei!",
+     "it": "E il mio è il grigio!"
+    },
+    {
+     "n": 7,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "And mine is brown!",
+     "tr": "ènd main iz braun!",
+     "it": "E il mio è il marrone!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "What colour are the strawberries? Red!",
+    "tr": "uot kále aa dhe stróoberiz? red!",
+    "it": "Di che colore sono le fragole? Rosse!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the basket. There are strawberries and a tomato in it.",
+     "tr": "dhis iz dhe báaskit. dhèar a stróoberiz ènd e temáatou in it.",
+     "it": "Questo è il cesto. Dentro ci sono le fragole e un pomodoro."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Kalyna, have you got any strawberries?",
+     "tr": "Kalína, hèv iu got éni stróoberiz?",
+     "it": "Kalyna, hai delle fragole?"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Yes, I have! Here you are!",
+     "tr": "ies, ai hèv! hiar iu aa!",
+     "it": "Sì, ce le ho! Ecco!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "The tomato is red too!",
+     "tr": "dhe temáatou iz red tuu!",
+     "it": "Anche il pomodoro è rosso!"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "en": "What colour are the carrots? Orange!",
+    "tr": "uot kále aa dhe kèrets? órin'g'!",
+    "it": "Di che colore sono le carote? Arancioni!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the table. There are carrots and bread. And there's the cat.",
+     "tr": "dhis iz dhe téibel. dhèar a kèrets ènd bred. ènd dhèaz dhe kèt.",
+     "it": "Questo è il tavolo. Ci sono le carote e il pane. C'è il gatto."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "The bread is brown.",
+     "tr": "dhe bred iz braun.",
+     "it": "Il pane è marrone."
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Is the bread yummy?",
+     "tr": "iz dhe bred iámi?",
+     "it": "E il pane è buono?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Yes! It's very yummy!",
+     "tr": "ies! its véri iámi!",
+     "it": "Sì! Buonissimo!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "What colour is the banana? Yellow!",
+    "tr": "uot kále iz dhe benáane? iélou!",
+    "it": "Di che colore è la banana? Gialla!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Here's a banana and some cheese.",
+     "tr": "hiaz e benáane ènd sam c'iiz.",
+     "it": "Ecco una banana e il formaggio."
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep! The cheese is yellow!",
+     "tr": "biip-biip! dhe c'iiz iz iélou!",
+     "it": "Bip-bip! Il formaggio è giallo!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Yum! The banana is sweet! Yum! The cheese is salty!",
+     "tr": "iam! dhe benáane iz suiit! iam! dhe c'iiz iz sóolti!",
+     "it": "Gnam! La banana è dolce! Gnam! Il formaggio è salato!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "en": "What colour is the sky? Grey!",
+    "tr": "uot kále iz dhe skai? grei!",
+    "it": "Di che colore è il cielo? Grigio!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "The sky is grey. It's raining and it's windy.",
+     "tr": "dhe skai iz grei. its réining ènd its uíndi.",
+     "it": "Il cielo è grigio. Piove e tira vento."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Oh! Where's the basket?",
+     "tr": "ou! uèaz dhe báaskit?",
+     "it": "Oh! Dov'è il cesto?"
+    },
+    {
+     "n": 3,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "There's the snail. Lup is happy: it's raining!",
+     "tr": "dhèaz dhe sneil. Lup iz hèpi: its réining!",
+     "it": "C'è la lumaca. Lup è contento: piove!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Rain is water for the garden! Hooray!",
+     "tr": "rein iz uóote foo dhe gáaden! huréi!",
+     "it": "La pioggia è acqua per il giardino! Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "en": "What colour is the grass? Green!",
+    "tr": "uot kále iz dhe graas? griin!",
+    "it": "Di che colore è l'erba? Verde!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Oh! What's that?",
+     "tr": "ou! uots dhèt?",
+     "it": "Oh! Cos'è quello?"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a little flower. It's pink!",
+     "tr": "its e lítel fláue. its pink!",
+     "it": "È un fiorellino. È rosa!"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Look! The flower on the map… and the flower in the garden!",
+     "tr": "luk! dhe fláue on dhe mèp… ènd dhe fláue in dhe gáaden!",
+     "it": "Guardate! Il fiore sulla mappa… e il fiore nel giardino!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "It's my flower!",
+     "tr": "its mai fláue!",
+     "it": "È il mio fiore!"
+    },
+    {
+     "n": 5,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "It's very small. And tomorrow? Let's see!",
+     "tr": "its véri smool. ènd temórou? lets sii!",
+     "it": "È piccolino. E domani? Vedremo!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "en": "What's the soup like? Yummy!",
+    "tr": "uots dhe suup laik? iámi!",
+    "it": "Com'è la minestra? Buona!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Here's the table: soup, an egg, juice, milk, tea and an apple.",
+     "tr": "hiaz dhe téibel: suup, en eg, g'uus, milk, tii ènd en èpel.",
+     "it": "Ecco la tavola: minestra, un uovo, succo, latte, tè e una mela."
+    },
+    {
+     "n": 2,
+     "speaker": "nonna",
+     "speaker_label": "Nonna",
+     "en": "Enjoy your meal!",
+     "tr": "in-g'ói ioo miil!",
+     "it": "Buon appetito!"
+    },
+    {
+     "n": 3,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Thank you!",
+     "tr": "thènk iu!",
+     "it": "Grazie!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Mmm… Yummy!",
+     "tr": "mmm… iámi!",
+     "it": "Mmm… Che buono!"
+    },
+    {
+     "n": 5,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep! Milk is white, like snow!",
+     "tr": "biip-biip! milk iz uait, laik snou!",
+     "it": "Bip-bip! Il latte è bianco come la neve!"
+    },
+    {
+     "n": 6,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "And the apple? It's green!",
+     "tr": "ènd dhi èpel? its griin!",
+     "it": "E la mela? È verde!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "en": "What colour is the butterfly? Blue!",
+    "tr": "uot kále iz dhe báteflai? bluu!",
+    "it": "Di che colore è la farfalla? Blu!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "The butterfly is very beautiful. There's a bird too.",
+     "tr": "dhe báteflai iz véri biútiful. dhèaz e böd tuu.",
+     "it": "La farfalla è bellissima. C'è anche un uccellino."
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "The butterfly is blue. But the sky and the sea are light blue, like my colour!",
+     "tr": "dhe báteflai iz bluu. bat dhe skai ènd dhe sii aa lait bluu, laik mai kále!",
+     "it": "La farfalla è blu. Il cielo e il mare invece sono azzurri, come il mio colore!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "What colour is the sky? Black!",
+    "tr": "uot kále iz dhe skai? blèk!",
+    "it": "Di che colore è il cielo? Nero!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "The sky is black. The star is white.",
+     "tr": "dhe skai iz blèk. dhe staa iz uait.",
+     "it": "Il cielo è nero. La stella è bianca."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Where's the flower? There it is! It's big!",
+     "tr": "uèaz dhe fláue? dhèar it iz! its big!",
+     "it": "Dov'è il fiore? Eccolo! È grande!"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Is it purple? No, it's pink!",
+     "tr": "iz it pöpel? nou, its pink!",
+     "it": "È viola? No, rosa!"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "en": "What's the garden like? It's very beautiful!",
+    "tr": "uots dhe gáaden laik? its véri biútiful!",
+    "it": "Com'è il giardino? Bellissimo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "There are red, yellow, blue and pink flowers!",
+     "tr": "dhèar a red, iélou, bluu ènd pink fláuez!",
+     "it": "Ci sono fiori rossi, gialli, blu e rosa!"
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "My garden is small, but it's very beautiful! Thank you, friends!",
+     "tr": "mai gáaden iz smool, bat its véri biútiful! thènk iu, frendz!",
+     "it": "Il mio giardino è piccolo, ma bellissimo! Grazie, amici!"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep… Found it! Under the flower, there's a piece of the map. And there's a cup on it!",
+     "tr": "biip-biip… fáund it! ánde dhe fláue, dhèaz e piis ov dhe mèp. ènd dhèaz e kap on it!",
+     "it": "Bip-bip… Trovato! Sotto il fiore c'è un pezzo di mappa. E c'è una coppa!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "A cup? Hooray!",
+     "tr": "e kap? huréi!",
+     "it": "Una coppa? Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "en": "Goodnight!",
+    "tr": "gudnáit!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "The piece of the map goes there! Hooray!",
+     "tr": "dhe piis ov dhe mèp gouz dhèa! huréi!",
+     "it": "Il pezzo di mappa va lì! Evviva!"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "What's that? A cup?",
+     "tr": "uots dhèt? e kap?",
+     "it": "Cosa c'è? Una coppa?"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm. Let's see!",
+     "tr": "hmm. lets sii!",
+     "it": "Hmm. Vedremo!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Goodnight, garden, grass, flower and butterfly! Goodnight, paints and basket! Goodnight, apple, banana, strawberry, tomato and carrot! Goodnight, bread, cheese, egg, soup, juice, tea and milk! Goodnight, red, orange, yellow, green, light blue, blue, purple! Goodnight, pink, brown, white, grey and black!",
+     "tr": "gudnáit, gáaden, graas, fláue ènd báteflai! gudnáit, peints ènd báaskit! gudnáit, èpel, benáane, stróoberi, temáatou ènd kèret! gudnáit, bred, c'iiz, eg, suup, g'uus, tii ènd milk! gudnáit, red, órin'g', iélou, griin, lait bluu, bluu, pöpel! gudnáit, pink, braun, uait, grei ènd blèk!",
+     "it": "Buonanotte, giardino, erba, fiore e farfalla! Buonanotte, colori e cesto! Buonanotte, mela, banana, fragola, pomodoro e carota! Buonanotte, pane, formaggio, uovo, minestra, succo, tè e latte! Buonanotte, rosso, arancione, giallo, verde, azzurro, blu, viola! Buonanotte, rosa, marrone, bianco, grigio e nero!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Bye!",
+     "tr": "bai!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}

@@ -15,6 +15,8 @@
 		void initAccount();
 	});
 	const me = $derived(activeLearner());
+	// pagine italiano → inglese: menu proprio (le altre sezioni sono per ora solo russo)
+	const en = $derived(page.url.pathname === '/en' || page.url.pathname.startsWith('/en/'));
 </script>
 
 <svelte:head>
@@ -35,12 +37,19 @@
 			Accedi
 		{/if}
 	</a>
+	{#if en}
+	<nav>
+		<a href="/en" aria-current={page.url.pathname === '/en' || page.url.pathname.startsWith('/en/r') ? 'page' : undefined}>🇬🇧 Libri</a>
+		<a href="/en/parole" aria-current={page.url.pathname.startsWith('/en/parol') || page.url.pathname.startsWith('/en/carte') ? 'page' : undefined}>Carte</a>
+	</nav>
+	{:else}
 	<nav>
 		<a href="/parole" aria-current={page.url.pathname.startsWith('/parol') || page.url.pathname.startsWith('/carte') ? 'page' : undefined}>Carte</a>
 		<a href="/ripasso" aria-current={page.url.pathname.startsWith('/ripasso') ? 'page' : undefined}>Ripasso</a>
 		<a href="/giochi" aria-current={page.url.pathname.startsWith('/giochi') ? 'page' : undefined}>Giochi</a>
 		<a href="/alfabeto" aria-current={page.url.pathname.startsWith('/alfabeto') ? 'page' : undefined}>Alfabeto</a>
 	</nav>
+	{/if}
 </header>
 
 <main>

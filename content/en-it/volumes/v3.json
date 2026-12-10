@@ -1,0 +1,709 @@
+{
+ "series": "isola",
+ "volume": 3,
+ "title_en": "Milo's Journey to the Snow",
+ "title_tr": "Míloz g'öni tu dhe snou",
+ "title_it": "Il viaggio verso la neve",
+ "pair": "it-en",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "Hello!",
+    "tr": "helóu!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the lighthouse.",
+     "tr": "dhis iz dhe láit-haus.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, lighthouse! Hello, sea!",
+     "tr": "helóu, láit-haus! helóu, sii!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è quello?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a snail. It's Lup.",
+     "tr": "its e sneil. its Lup.",
+     "it": "È una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, Lup!",
+     "tr": "helóu, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "This is Milo's house. There's a piece of the map: a mountain with snow.",
+    "tr": "dhis iz Mílouz haus. dhèaz e piis ov dhe mèp: e máuntin uidh snou.",
+    "it": "Questa è la casa di Milo. Ecco il pezzo di mappa: una montagna con la neve."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Where's the mountain? There it is!",
+     "tr": "uèaz dhe máuntin? dhèar it iz!",
+     "it": "Dov'è la montagna? Eccola!"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Snow! Hooray!",
+     "tr": "snou! huréi!",
+     "it": "La neve! Evviva!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Is the mountain far?",
+     "tr": "iz dhe máuntin faa?",
+     "it": "La montagna è lontana?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Yes, it's far. Here's my backpack: a hat, a jacket, a scarf, mittens and boots!",
+     "tr": "ies, its faa. hiaz mai bèkpèk: e hèt, e g'èkit, e skaaf, mítenz ènd buuts!",
+     "it": "Sì, è lontana. Ecco lo zaino: berretto, giacca, sciarpa, muffole e stivali!"
+    },
+    {
+     "n": 5,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Let's go!",
+     "tr": "lets góu!",
+     "it": "Si parte!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "en": "Where's the train? There it is!",
+    "tr": "uèaz dhe trein? dhèar it iz!",
+    "it": "Dov'è il treno? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the train. It's got windows and a door.",
+     "tr": "dhis iz dhe trein. its got uíndouz ènd e doo.",
+     "it": "Questo è il treno. Ha i finestrini e una porta."
+    },
+    {
+     "n": 2,
+     "speaker": "controllore",
+     "speaker_label": "Controllore",
+     "en": "Good morning! Tickets, please!",
+     "tr": "gud móoning! tíkits, pliiz!",
+     "it": "Buongiorno! I biglietti, per favore!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Good morning! Here you are!",
+     "tr": "gud móoning! hiar iu aa!",
+     "it": "Buongiorno! Ecco qua!"
+    },
+    {
+     "n": 4,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Bye, friends! Bye, train!",
+     "tr": "bai, frendz! bai, trein!",
+     "it": "Ciao, amici! Ciao, treno!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Bye, Dario!",
+     "tr": "bai, Dário!",
+     "it": "Ciao, Dario!"
+    },
+    {
+     "n": 6,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Dario is a dolphin. He swims down the river.",
+     "tr": "Dário iz e dólfin. hii suimz daun dhe ríve.",
+     "it": "Dario è un delfino. Va a nuoto lungo il fiume."
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "controllore",
+    "en": "Goodbye!",
+    "tr": "gudbái!",
+    "it": "Arrivederci!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Goodbye!",
+     "tr": "gudbái!",
+     "it": "Arrivederci!"
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Where's the town? There it is!",
+     "tr": "uèaz dhe taun? dhèar it iz!",
+     "it": "Dov'è la città? Eccola!"
+    },
+    {
+     "n": 3,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the town: a street, a market, a shop and a school.",
+     "tr": "dhis iz dhe taun: e striit, e máakit, e shop ènd e skuul.",
+     "it": "Questa è la città: una via, il mercato, un negozio e una scuola."
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "A car! A bus! Hooray!",
+     "tr": "e kaa! e bas! huréi!",
+     "it": "Una macchina! Un autobus! Evviva!"
+    },
+    {
+     "n": 5,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Look! There's a boy and a girl.",
+     "tr": "luk! dhèaz e boi ènd e göl.",
+     "it": "Guarda! Lì ci sono un bambino e una bambina."
+    },
+    {
+     "n": 6,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "And where's the park? Is it near?",
+     "tr": "ènd uèaz dhe paak? iz it nia?",
+     "it": "E dov'è il parco? È vicino?"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "Where's the park? There it is!",
+    "tr": "uèaz dhe paak? dhèar it iz!",
+    "it": "Dov'è il parco? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the park. There's a tree, a bird and a dog.",
+     "tr": "dhis iz dhe paak. dhèaz e trii, e böd ènd e dog.",
+     "it": "Questo è il parco. Lì ci sono un albero, un uccellino e un cane."
+    },
+    {
+     "n": 2,
+     "speaker": "uccello",
+     "speaker_label": "Uccello",
+     "en": "Tweet, tweet!",
+     "tr": "tuiit, tuiit!",
+     "it": "Cip cip!"
+    },
+    {
+     "n": 3,
+     "speaker": "cane",
+     "speaker_label": "Cane",
+     "en": "Woof, woof!",
+     "tr": "uf, uf!",
+     "it": "Bau bau!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Here's a postcard: the park and the bird. A postcard for Dario!",
+     "tr": "hiaz e póustkaad: dhe paak ènd dhe böd. e póustkaad foo Dário!",
+     "it": "Ecco una cartolina: il parco e l'uccellino. Una cartolina per Dario!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "en": "Where's the road? There it is!",
+    "tr": "uèaz dhe roud? dhèar it iz!",
+    "it": "Dov'è la strada? Eccola!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the road. There's the bus. It's sunny and windy.",
+     "tr": "dhis iz dhe roud. dhèaz dhe bas. its sáni ènd uíndi.",
+     "it": "Questa è la strada. Lì c'è l'autobus. C'è il sole e tira vento."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Is the village far?",
+     "tr": "iz dhe vílig' faa?",
+     "it": "Il villaggio è lontano?"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep! No, it's near!",
+     "tr": "biip-biip! nou, its nia!",
+     "it": "Bip-bip! No, è vicino!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "Where's the village? There it is!",
+    "tr": "uèaz dhe vílig'? dhèar it iz!",
+    "it": "Dov'è il villaggio? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the village. There's a cow and a horse here.",
+     "tr": "dhis iz dhe vílig'. dhèaz e kau ènd e hoos hia.",
+     "it": "Questo è il villaggio. Qui ci sono una mucca e un cavallo."
+    },
+    {
+     "n": 2,
+     "speaker": "mucca",
+     "speaker_label": "Mucca",
+     "en": "Moo!",
+     "tr": "muu!",
+     "it": "Muu!"
+    },
+    {
+     "n": 3,
+     "speaker": "cavallo",
+     "speaker_label": "Cavallo",
+     "en": "Neigh!",
+     "tr": "nei!",
+     "it": "Hiii!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Hello, cow! Hello, horse!",
+     "tr": "helóu, kau! helóu, hoos!",
+     "it": "Ciao, mucca! Ciao, cavallo!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "en": "Where's the field? There it is!",
+    "tr": "uèaz dhe fiild? dhèar it iz!",
+    "it": "Dov'è il campo? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the field. There's a tree.",
+     "tr": "dhis iz dhe fiild. dhèaz e trii.",
+     "it": "Questo è il campo. Lì c'è un albero."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "I'm tired.",
+     "tr": "aim táied.",
+     "it": "Sono stanco."
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "I'm tired too.",
+     "tr": "aim táied tuu.",
+     "it": "Anch'io sono stanca."
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Oh! Who's that? What's your name?",
+     "tr": "ou! huuz dhèt? uots ioo neim?",
+     "it": "Oh! Chi è? Come ti chiami?"
+    },
+    {
+     "n": 5,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "My name's… Milo!",
+     "tr": "mai neimz… Mílo!",
+     "it": "Mi chiamo… Milo!"
+    },
+    {
+     "n": 6,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "No! I'm Milo! And you're Tomás!",
+     "tr": "nou! aim Mílo! ènd ioo Tómas!",
+     "it": "No! Milo sono io! E tu sei Tomás!"
+    },
+    {
+     "n": 7,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Milo, how old are you?",
+     "tr": "Mílo, hau ould aa iu?",
+     "it": "Milo, e quanti anni hai?"
+    },
+    {
+     "n": 8,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm… It's a secret!",
+     "tr": "hmm… its e síikrit!",
+     "it": "Ehm… È un segreto!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "en": "Where's the bridge? There it is!",
+    "tr": "uèaz dhe brig'? dhèar it iz!",
+    "it": "Dov'è il ponte? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the river, and this is the bridge. There's a boat and a fish.",
+     "tr": "dhis iz dhe ríve, ènd dhis iz dhe brig'. dhèaz e bout ènd e fish.",
+     "it": "Questo è il fiume con il ponte. Lì ci sono una barca e un pesce."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "There's Dario! Hooray!",
+     "tr": "dhèaz Dário! huréi!",
+     "it": "C'è Dario! Evviva!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Hi! I'm here! The river is my road!",
+     "tr": "hai! aim hia! dhe ríve iz mai roud!",
+     "it": "Ciao! Sono qui! Il fiume è la mia strada!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Dario, here's your postcard!",
+     "tr": "Dário, hiaz ioo póustkaad!",
+     "it": "Dario, ecco la tua cartolina!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "Where's the lake? There it is!",
+    "tr": "uèaz dhe leik? dhèar it iz!",
+    "it": "Dov'è il lago? Eccolo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the lake, and that's the forest.",
+     "tr": "dhis iz dhe leik, ènd dhèts dhe fórist.",
+     "it": "Questo è il lago, e quello è il bosco."
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Shh… listen. What's that?",
+     "tr": "sh… lísen. uots dhèt?",
+     "it": "Ssh… ascolta. Cos'è?"
+    },
+    {
+     "n": 3,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's the wind.",
+     "tr": "its dhe uind.",
+     "it": "È il vento."
+    },
+    {
+     "n": 4,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "The lake is near. The mountain is far! Bye, friends!",
+     "tr": "dhe leik iz nia. dhe máuntin iz faa! bai, frendz!",
+     "it": "Il lago è vicino. La montagna è lontana! Ciao, amici!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "en": "Where's the mountain? Here it is!",
+    "tr": "uèaz dhe máuntin? hiar it iz!",
+    "it": "Dov'è la montagna? Eccola qui!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the mountain. There's snow here!",
+     "tr": "dhis iz dhe máuntin. dhèaz snou hia!",
+     "it": "Questa è la montagna. Qui c'è la neve!"
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Oh! It's cold!",
+     "tr": "ou! its kould!",
+     "it": "Oh! Fa freddo!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Put on your hat, your scarf and your mittens! Put on your jacket and your boots!",
+     "tr": "put on ioo hèt, ioo skaaf ènd ioo mítenz! put on ioo g'èkit ènd ioo buuts!",
+     "it": "Mettetevi berretto, sciarpa e muffole! Mettetevi giacca e stivali!"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Milo, are you tired?",
+     "tr": "Mílo, aa iu táied?",
+     "it": "Milo, sei stanco?"
+    },
+    {
+     "n": 5,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "No! There's snow here. I'm happy!",
+     "tr": "nou! dhèaz snou hia. aim hèpi!",
+     "it": "No! Qui c'è la neve. Sono contento!"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "Beep-beep… Found it! A piece of the map!",
+    "tr": "biip-biip… fáund it! e piis ov dhe mèp!",
+    "it": "Bip-bip… Trovato! Un pezzo di mappa!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a piece of the map. There's a flower on it.",
+     "tr": "its e piis ov dhe mèp. dhèaz e fláue on it.",
+     "it": "È un pezzo di mappa. C'è disegnato un fiore."
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "A flower? Hooray!",
+     "tr": "e fláue? huréi!",
+     "it": "Un fiore? Evviva!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Here's the plane! Goodbye, mountain! Goodbye, snow!",
+     "tr": "hiaz dhe plein! gudbái, máuntin! gudbái, snou!",
+     "it": "Ecco l'aereo! Ciao, montagna! Ciao, neve!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Thank you, friends!",
+     "tr": "thènk iu, frendz!",
+     "it": "Grazie, amici!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "en": "Goodnight!",
+    "tr": "gudnáit!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "The piece of the map goes there! Hooray!",
+     "tr": "dhe piis ov dhe mèp gouz dhèa! huréi!",
+     "it": "Il pezzo di mappa va lì! Evviva!"
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "What's that? A flower?",
+     "tr": "uots dhèt? e fláue?",
+     "it": "Cos'è? Un fiore?"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Hmm. Let's see!",
+     "tr": "hmm. lets sii!",
+     "it": "Hmm. Vedremo!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Goodnight, backpack, ticket and postcard! Goodnight, hat, jacket, scarf, mittens and boots! Goodnight, train, bus, car and plane! Goodnight, town, street, market, shop, school and park! Goodnight, village, field, forest, river, bridge, lake and mountain! Goodnight, cow, horse and bird!",
+     "tr": "gudnáit, bèkpèk, tíkit ènd póustkaad! gudnáit, hèt, g'èkit, skaaf, mítenz ènd buuts! gudnáit, trein, bas, kaa ènd plein! gudnáit, taun, striit, máakit, shop, skuul ènd paak! gudnáit, vílig', fiild, fórist, ríve, brig', leik ènd máuntin! gudnáit, kau, hoos ènd böd!",
+     "it": "Buonanotte, zaino, biglietto e cartolina! Buonanotte, berretto, giacca, sciarpa, muffole e stivali! Buonanotte, treno, autobus, macchina, aereo! Buonanotte, città, via, mercato, negozio, scuola e parco! Buonanotte, villaggio, campo, bosco, fiume, ponte, lago e montagna! Buonanotte, mucca, cavallo e uccellino!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Bye!",
+     "tr": "bai!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}
