@@ -6,7 +6,7 @@ export const letters: Letter[] = alphabet;
 export const GROUPS: Record<string, { label: string; color: string }> = {
 	same: { label: 'Uguali all’italiano', color: '#3e8e6e' },
 	false_friend: { label: 'Falsi amici: sembrano lettere nostre, ma suonano diverse', color: '#e07b24' },
-	new: { label: 'Lettere nuove', color: '#1f6f8b' },
+	new: { label: 'Lettere nuove', color: '#1F6FB2' },
 	sign: { label: 'Segni senza suono', color: '#7a5c9e' }
 };
 export const letterAudio = (l: Letter) => `/audio/lettere/ru/${l.lower}.mp3`;

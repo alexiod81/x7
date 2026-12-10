@@ -6,6 +6,10 @@
 	import { page } from '$app/state';
 	import { isPublicPath } from '#lib/site';
 	let { children } = $props();
+	import '@fontsource/nunito/400.css';
+	import '@fontsource/nunito/700.css';
+	import '@fontsource/nunito/800.css';
+	import '@fontsource/baloo-2/800.css';
 	onMount(() => {
 		initSettings();
 		void initAccount();
@@ -18,21 +22,24 @@
 </svelte:head>
 
 <header>
-	<a href="/" class="logo" aria-label="Home">X7</a>
+	<a href="/" class="logo" aria-label="Paroloop, home">
+		<img src="/img/amici/lup.svg" alt="" width="46" height="33" />
+		<span>Paroloop</span>
+	</a>
+	<a href="/profili" class="me">
+		{#if me}
+			<span class="dot" style={`background:${character(me.avatar ?? '').color}`}></span>{me.nickname}
+		{:else if account.session}
+			Profili
+		{:else}
+			Accedi
+		{/if}
+	</a>
 	<nav>
-		<a href="/parole">Carte</a>
-		<a href="/ripasso">Ripasso</a>
-		<a href="/giochi">Giochi</a>
-		<a href="/alfabeto">Alfabeto</a>
-		<a href="/profili" class="me">
-			{#if me}
-				<span class="dot" style={`background:${character(me.avatar ?? '').color}`}></span>{me.nickname}
-			{:else if account.session}
-				Profili
-			{:else}
-				Accedi
-			{/if}
-		</a>
+		<a href="/parole" aria-current={page.url.pathname.startsWith('/parol') || page.url.pathname.startsWith('/carte') ? 'page' : undefined}>Carte</a>
+		<a href="/ripasso" aria-current={page.url.pathname.startsWith('/ripasso') ? 'page' : undefined}>Ripasso</a>
+		<a href="/giochi" aria-current={page.url.pathname.startsWith('/giochi') ? 'page' : undefined}>Giochi</a>
+		<a href="/alfabeto" aria-current={page.url.pathname.startsWith('/alfabeto') ? 'page' : undefined}>Alfabeto</a>
 	</nav>
 </header>
 
@@ -40,77 +47,76 @@
 	{@render children()}
 </main>
 
+<footer>
+	<a href="https://paroloop.com">paroloop.com</a> · <a href="/alfabeto">Alfabeto russo</a> · <a href="/abbonamento">Abbonamento</a>
+</footer>
+
 <style>
-	:global(*) {
-		box-sizing: border-box;
+	:global(:root) {
+		--ink: #2a2438; --muted: #5a5368; --cream: #fff8ee; --cta: #ffb547; --blue: #1f6fb2; --accent: #c2510f;
+		--head: 'Baloo 2', Nunito, system-ui, sans-serif; --body: Nunito, system-ui, sans-serif;
 	}
+	:global(*) { box-sizing: border-box; }
 	:global(body) {
 		margin: 0;
-		font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-		background: #fffaf0;
-		color: #1f2937;
+		font-family: var(--body);
+		background: var(--cream);
+		color: var(--ink);
 		-webkit-text-size-adjust: 100%;
+		-webkit-font-smoothing: antialiased;
 	}
-	:global(a) {
-		color: #1f6f8b;
-	}
-	:global(button.primary) {
-		border: none;
+	:global(h1), :global(h2), :global(h3) { font-family: var(--head); font-weight: 800; letter-spacing: -0.3px; line-height: 1.15; }
+	:global(a) { color: var(--blue); }
+	:global(button.primary), :global(a.btn) {
+		border: 3px solid var(--ink);
 		border-radius: 999px;
-		padding: 0.65rem 1.2rem;
-		background: #1f6f8b;
-		color: white;
+		padding: 0.6rem 1.2rem;
+		background: var(--cta);
+		color: var(--ink);
+		font: inherit;
+		font-weight: 800;
 		font-size: 1rem;
 		cursor: pointer;
+		box-shadow: 0 4px 0 var(--ink);
+		text-decoration: none;
 	}
-	:global(button.primary:disabled) {
-		opacity: 0.5;
-	}
+	:global(button.primary:disabled) { opacity: 0.5; }
 	header {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
 		justify-content: space-between;
-		padding: 0.6rem 1rem;
-		background: #1f6f8b;
-		color: white;
+		gap: 0.3rem 1rem;
+		padding: 0.5rem 1rem;
+		background: var(--cream);
+		border-bottom: 4px solid var(--ink);
 		position: sticky;
 		top: 0;
 		z-index: 10;
 	}
-	header a {
-		color: white;
-		text-decoration: none;
-		font-weight: 600;
-	}
-	nav {
-		display: flex;
-		gap: 0.9rem;
-		align-items: center;
-		overflow-x: auto;
-		white-space: nowrap;
-	}
+	header a { color: var(--ink); text-decoration: none; font-weight: 800; }
+	.logo { display: flex; align-items: center; gap: 0.5rem; font-family: var(--head); font-size: 1.6rem; }
+	nav { display: flex; gap: 1.1rem; align-items: center; overflow-x: auto; white-space: nowrap; }
+	nav a { padding: 2px 0; border-bottom: 3px solid transparent; }
+	nav a[aria-current] { border-color: var(--cta); }
 	.me {
 		display: flex;
 		align-items: center;
 		gap: 0.4rem;
-		background: rgb(255 255 255 / 0.15);
-		padding: 0.25rem 0.7rem;
+		background: var(--cta);
+		border: 3px solid var(--ink);
+		padding: 0.2rem 0.8rem;
 		border-radius: 999px;
+		box-shadow: 0 3px 0 var(--ink);
 	}
-	.dot {
-		width: 0.8rem;
-		height: 0.8rem;
-		border-radius: 50%;
-		border: 2px solid white;
+	.dot { width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 2px solid var(--ink); }
+	@media (max-width: 720px) {
+		nav { order: 3; flex-basis: 100%; }
 	}
-	.logo {
-		font-size: 1.4rem;
-		font-weight: 800;
-		letter-spacing: 0.05em;
+	@media (min-width: 721px) {
+		.me { order: 3; }
+		nav { flex: 1; justify-content: center; }
 	}
-	main {
-		max-width: 720px;
-		margin: 0 auto;
-		padding: 1rem;
-	}
+	main { max-width: 720px; margin: 0 auto; padding: 1rem; }
+	footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 1.5rem 1rem 2rem; border-top: 2px dashed #e5dccb; margin-top: 2rem; }
 </style>

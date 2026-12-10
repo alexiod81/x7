@@ -51,7 +51,7 @@
 	const mm = $derived(`${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`);
 </script>
 
-<svelte:head><title>X7 · Ripasso</title></svelte:head>
+<svelte:head><title>Paroloop · Ripasso</title></svelte:head>
 
 <h1>Ripasso di {MINUTES} minuti</h1>
 <LoginGate what="il ripasso" paid>
@@ -106,8 +106,8 @@
 	}
 	.ru { font-size: 2.2rem; font-weight: 700; }
 	.tr { color: #92400e; font-style: italic; }
-	.it { font-size: 1.3rem; color: #1f6f8b; }
-	.listen { color: #1f6f8b; font-size: 1rem; }
+	.it { font-size: 1.3rem; color: #1F6FB2; }
+	.listen { color: #1F6FB2; font-size: 1rem; }
 	.tap { color: #9ca3af; font-size: 0.85rem; }
 	.grade { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-top: 1rem; }
 	.grade button { border: none; border-radius: 999px; padding: 0.8rem; font-size: 1.05rem; color: white; cursor: pointer; }

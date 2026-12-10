@@ -21,7 +21,7 @@
 	const fmt = (d?: string | null) => (d ? new Date(d).toLocaleDateString('it-IT') : '');
 </script>
 
-<svelte:head><title>X7 · Abbonamento</title></svelte:head>
+<svelte:head><title>Paroloop · Abbonamento</title></svelte:head>
 
 <h1>Abbonamento</h1>
 <LoginGate what="l’abbonamento">
@@ -64,5 +64,4 @@
 	.big { font-size: 1.2rem; font-weight: 700; }
 	.small { color: #6b7280; font-size: 0.9rem; }
 	.plans { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 0.4rem; }
-	.btn { background: #1f6f8b; color: white; border-radius: 999px; padding: 0.7rem 1.2rem; text-decoration: none; font-weight: 700; }
 </style>

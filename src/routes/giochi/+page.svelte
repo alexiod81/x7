@@ -32,7 +32,7 @@
 	}
 </script>
 
-<svelte:head><title>X7 · Giochi</title></svelte:head>
+<svelte:head><title>Paroloop · Giochi</title></svelte:head>
 
 <h1>Giochi</h1>
 <LoginGate what="i giochi" paid>
@@ -104,10 +104,10 @@
 		width: 100%; display: flex; gap: 0.9rem; align-items: center; text-align: left; border: none;
 		background: white; border-radius: 16px; padding: 0.9rem; box-shadow: 0 1px 4px rgb(0 0 0 / 0.07); font: inherit; cursor: pointer;
 	}
-	.n { background: #1f6f8b; color: white; border-radius: 50%; width: 2.2rem; height: 2.2rem; display: grid; place-items: center; font-weight: 700; flex: none; }
+	.n { background: #1F6FB2; color: white; border-radius: 50%; width: 2.2rem; height: 2.2rem; display: grid; place-items: center; font-weight: 700; flex: none; }
 	small { color: #6b7280; }
 	.bar { display: flex; justify-content: space-between; color: #6b7280; }
-	.link { background: none; border: none; color: #1f6f8b; font: inherit; cursor: pointer; padding: 0; }
+	.link { background: none; border: none; color: #1F6FB2; font: inherit; cursor: pointer; padding: 0; }
 	.q { background: white; border-radius: 20px; padding: 1.2rem; text-align: center; box-shadow: 0 2px 8px rgb(0 0 0 / 0.07); }
 	.q .ru { font-size: 1.8rem; font-weight: 700; margin: 0; }
 	.q .it { font-size: 1.5rem; margin: 0; }

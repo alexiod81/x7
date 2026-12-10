@@ -23,6 +23,12 @@
 	<meta property="og:locale" content="it_IT" />
 </svelte:head>
 
+<div class="friends" aria-hidden="true">
+	{#each ['dario_esulta', 'kalyna_esulta', 'milo_esulta', 'fleur_esulta', 'tomas_esulta', 'romy_esulta', 'esmee_esulta'] as f (f)}
+		<img src={`/img/amici/${f}.svg`} alt="" width="64" height="64" />
+	{/each}
+</div>
+
 <section class="hero">
 	<h1>Imparare le lingue a ogni età, partendo dall’italiano</h1>
 	<p class="lead">Storie illustrate da leggere insieme, con un QR su ogni pagina: lo inquadri e senti il testo letto da voci native. Poi carte parola con immagini e audio, ripasso di 5 minuti e giochi, dal livello zero (A0) fino all’A1.</p>
@@ -60,6 +66,8 @@
 </ul>
 
 <style>
+	.friends { display: flex; justify-content: center; gap: 0.2rem; margin-top: 0.4rem; }
+	.friends img { width: 13%; max-width: 72px; height: auto; }
 	.hero h1 { font-size: 1.6rem; line-height: 1.25; margin: 0.6rem 0; }
 	h2 { font-size: 1.15rem; margin: 1.4rem 0 0.6rem; }
 	.who { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
@@ -96,7 +104,7 @@
 		width: 2.6rem;
 		height: 2.6rem;
 		border-radius: 50%;
-		background: #1f6f8b;
+		background: #1F6FB2;
 		color: white;
 		display: grid;
 		place-items: center;

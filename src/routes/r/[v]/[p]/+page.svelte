@@ -34,7 +34,7 @@
 	});
 </script>
 
-<svelte:head><title>X7 · {data.vol.volume} · pp. {s.pages.join('–')}</title></svelte:head>
+<svelte:head><title>Paroloop · {data.vol.volume} · pp. {s.pages.join('–')}</title></svelte:head>
 
 <p class="where"><a href={`/r/${data.vol.volume}`}>Volume {data.vol.volume} · {data.vol.title}</a> · pagine {s.pages.join('–')}</p>
 
@@ -122,12 +122,16 @@
 	}
 	.play {
 		margin-left: auto;
-		border: none;
+		border: 3px solid var(--ink);
 		border-radius: 999px;
-		padding: 0.55rem 1rem;
-		background: #1f6f8b;
-		color: white;
+		padding: 0.55rem 1.1rem;
+		background: var(--cta);
+		color: var(--ink);
+		font: inherit;
+		font-weight: 800;
 		font-size: 1rem;
+		box-shadow: 0 4px 0 var(--ink);
+		cursor: pointer;
 	}
 	.pulse {
 		animation: pulse 1.2s ease-in-out infinite;

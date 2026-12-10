@@ -3,7 +3,7 @@
 	let { data } = $props();
 </script>
 
-<svelte:head><title>X7 · Volume {data.volume}</title></svelte:head>
+<svelte:head><title>Paroloop · Volume {data.volume}</title></svelte:head>
 
 <p class="where">Volume {data.volume}</p>
 <h1>{data.title ?? `Volume ${data.volume}`}</h1>
@@ -48,6 +48,5 @@
 	.it { color: #6b7280; font-size: 0.85rem; }
 	.more { text-align: center; margin: 1.4rem 0 2rem; display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; }
 	.more a { background: white; border-radius: 999px; padding: 0.5rem 0.9rem; text-decoration: none; box-shadow: 0 1px 3px rgb(0 0 0 / 0.08); }
-	.more .btn { background: #1f6f8b; color: white; }
 	.more p { width: 100%; color: #4b5563; margin: 0; }
 </style>

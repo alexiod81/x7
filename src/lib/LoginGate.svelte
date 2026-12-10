@@ -30,6 +30,5 @@
 <style>
 	.gate { text-align: center; margin-top: 1.5rem; }
 	.big { font-size: 2rem; margin: 0.2rem; }
-	.btn { display: inline-block; background: #1f6f8b; color: white; padding: 0.65rem 1.4rem; border-radius: 999px; text-decoration: none; }
 	.small { color: #6b7280; font-size: 0.85rem; }
 </style>

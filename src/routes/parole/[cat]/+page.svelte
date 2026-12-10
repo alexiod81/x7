@@ -5,7 +5,7 @@
 	let { data } = $props();
 </script>
 
-<svelte:head><title>X7 · {data.cat.name}</title></svelte:head>
+<svelte:head><title>Paroloop · {data.cat.name}</title></svelte:head>
 
 <p class="crumb"><a href="/parole">Carte parola</a> ›</p>
 <h1>{data.cat.emoji} {data.cat.name}</h1>

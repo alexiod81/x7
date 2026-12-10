@@ -14,7 +14,7 @@
 	const GENDER: Record<string, string> = { m: 'maschile', f: 'femminile', n: 'neutro', pl: 'plurale' };
 </script>
 
-<svelte:head><title>X7 · Carta parola</title></svelte:head>
+<svelte:head><title>Paroloop · Carta parola</title></svelte:head>
 
 <p class="crumb"><a href="/parole">Carte parola</a> › <a href={`/parole/${data.cat.id}`}>{data.cat.emoji} {data.cat.name}</a></p>
 <LoginGate what="le carte parola">

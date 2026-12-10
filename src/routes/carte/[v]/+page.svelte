@@ -5,7 +5,7 @@
 	let { data } = $props();
 </script>
 
-<svelte:head><title>X7 · Carte parola · volume {data.volume}</title></svelte:head>
+<svelte:head><title>Paroloop · Carte parola · volume {data.volume}</title></svelte:head>
 
 <h1>Carte parola</h1>
 <LoginGate what="le carte parola">
@@ -44,7 +44,7 @@
 		box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
 	}
 	.vols a.active {
-		background: #1f6f8b;
+		background: #1F6FB2;
 		color: white;
 	}
 	.hint {

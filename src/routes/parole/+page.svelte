@@ -4,7 +4,7 @@
 	const count = (id: string) => words.filter((w) => w.cat === id);
 </script>
 
-<svelte:head><title>X7 · Carte parola</title></svelte:head>
+<svelte:head><title>Paroloop · Carte parola</title></svelte:head>
 
 <h1>Carte parola</h1>
 <p class="hint">Tutte le {words.length} parole del percorso A0→A1, con immagine e voce.

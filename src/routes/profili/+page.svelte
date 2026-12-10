@@ -73,7 +73,7 @@
 		});
 </script>
 
-<svelte:head><title>X7 · Profili</title></svelte:head>
+<svelte:head><title>Paroloop · Profili</title></svelte:head>
 
 {#if !configured}
 	<p>L'accesso sarà attivo a breve.</p>
@@ -94,7 +94,7 @@
 		</form>
 	{/if}
 {:else if !account.profile}
-	<h1>Chi usa X7?</h1>
+	<h1>Chi usa Paroloop?</h1>
 	<div class="kinds">
 		<button onclick={() => run(() => createProfile('family'))} disabled={busy}>
 			<strong>Famiglia</strong><span>Un genitore e uno o più bambini</span>
@@ -236,11 +236,11 @@
 		box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
 	}
 	.learner.active {
-		border-color: #1f6f8b;
+		border-color: #1F6FB2;
 	}
 	.learner.add {
 		font-size: 1.8rem;
-		color: #1f6f8b;
+		color: #1F6FB2;
 	}
 	.learner small {
 		color: #6b7280;
@@ -284,7 +284,7 @@
 	.link {
 		background: none;
 		border: none;
-		color: #1f6f8b;
+		color: #1F6FB2;
 		text-decoration: underline;
 		font: inherit;
 		cursor: pointer;

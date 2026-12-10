@@ -23,6 +23,8 @@
     "#lib/*": "./src/lib/*.ts"
   },
   "dependencies": {
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
     "@supabase/supabase-js": "^2.120.0"
   }
 }

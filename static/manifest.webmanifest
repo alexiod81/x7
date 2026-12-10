@@ -1,9 +1,9 @@
 {
-	"name": "X7",
-	"short_name": "X7",
+	"name": "Paroloop",
+	"short_name": "Paroloop",
 	"start_url": "/",
 	"display": "standalone",
-	"background_color": "#fffaf0",
-	"theme_color": "#1f6f8b",
+	"background_color": "#FFF8EE",
+	"theme_color": "#FFB547",
 	"icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
 }
