@@ -10,7 +10,6 @@
 	let picked = $state<string | null>(null);
 	let typed = $state('');
 	const q = $derived(round[i]);
-	const subscribed = $derived(!!account.profile?.subscribed);
 
 	function play(n: number) {
 		level = n;
@@ -36,15 +35,10 @@
 <svelte:head><title>X7 · Giochi</title></svelte:head>
 
 <h1>Giochi</h1>
-<LoginGate what="i giochi">
+<LoginGate what="i giochi" paid>
 
 {#if !account.ready}
 	<p>Carico…</p>
-{:else if !subscribed}
-	<section class="lock">
-		<p class="big">🔒</p>
-		<p>I giochi fanno parte dell’abbonamento. Con il libro e un account gratuito hai l’ascolto delle pagine, le carte parola e il ripasso.</p>
-	</section>
 {:else if level === null}
 	<ul class="levels">
 		{#each LEVELS as l (l.n)}

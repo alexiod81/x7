@@ -1,0 +1,332 @@
+[
+ {
+  "upper": "А",
+  "lower": "а",
+  "name": "a",
+  "group": "same",
+  "sound_it": "a come in «casa»",
+  "example": "C-102",
+  "example_ru": "пока́",
+  "example_it": "ciao (saluto finale)"
+ },
+ {
+  "upper": "Б",
+  "lower": "б",
+  "name": "bè",
+  "group": "new",
+  "sound_it": "b",
+  "example": "C-126",
+  "example_ru": "буты́лка",
+  "example_it": "bottiglia"
+ },
+ {
+  "upper": "В",
+  "lower": "в",
+  "name": "vè",
+  "group": "false_friend",
+  "sound_it": "v (sembra una B!)",
+  "example": "C-118",
+  "example_ru": "вода́",
+  "example_it": "acqua"
+ },
+ {
+  "upper": "Г",
+  "lower": "г",
+  "name": "ghè",
+  "group": "new",
+  "sound_it": "g dura, come in «gatto»",
+  "example": "C-111",
+  "example_ru": "флами́нго",
+  "example_it": "fenicottero"
+ },
+ {
+  "upper": "Д",
+  "lower": "д",
+  "name": "dè",
+  "group": "new",
+  "sound_it": "d",
+  "example": "C-106",
+  "example_ru": "да",
+  "example_it": "sì"
+ },
+ {
+  "upper": "Е",
+  "lower": "е",
+  "name": "ié",
+  "group": "false_friend",
+  "sound_it": "ie, come in «ieri»",
+  "example": "C-101",
+  "example_ru": "приве́т",
+  "example_it": "ciao (arrivo)"
+ },
+ {
+  "upper": "Ё",
+  "lower": "ё",
+  "name": "iò",
+  "group": "new",
+  "sound_it": "io, come in «iodio»; sempre accentata",
+  "example": null,
+  "example_ru": null,
+  "example_it": null
+ },
+ {
+  "upper": "Ж",
+  "lower": "ж",
+  "name": "zhè",
+  "group": "new",
+  "sound_it": "j francese, come in «jour»",
+  "example": "C-135",
+  "example_ru": "дождь",
+  "example_it": "pioggia"
+ },
+ {
+  "upper": "З",
+  "lower": "з",
+  "name": "zè",
+  "group": "new",
+  "sound_it": "s dolce, come in «rosa»",
+  "example": "C-236",
+  "example_ru": "здра́вствуйте",
+  "example_it": "buongiorno (agli adulti)"
+ },
+ {
+  "upper": "И",
+  "lower": "и",
+  "name": "i",
+  "group": "false_friend",
+  "sound_it": "i (sembra una N al contrario!)",
+  "example": "C-204",
+  "example_ru": "и",
+  "example_it": "e"
+ },
+ {
+  "upper": "Й",
+  "lower": "й",
+  "name": "i krátkoie",
+  "group": "new",
+  "sound_it": "i breve, come in «noi»",
+  "example": "C-128",
+  "example_ru": "ча́йка",
+  "example_it": "gabbiano"
+ },
+ {
+  "upper": "К",
+  "lower": "к",
+  "name": "ka",
+  "group": "same",
+  "sound_it": "k",
+  "example": "C-109",
+  "example_ru": "коа́ла",
+  "example_it": "koala"
+ },
+ {
+  "upper": "Л",
+  "lower": "л",
+  "name": "el",
+  "group": "new",
+  "sound_it": "l",
+  "example": "C-123",
+  "example_ru": "ло́дка",
+  "example_it": "barca"
+ },
+ {
+  "upper": "М",
+  "lower": "м",
+  "name": "em",
+  "group": "same",
+  "sound_it": "m",
+  "example": "C-110",
+  "example_ru": "ма́монт",
+  "example_it": "mammut"
+ },
+ {
+  "upper": "Н",
+  "lower": "н",
+  "name": "en",
+  "group": "false_friend",
+  "sound_it": "n (sembra una H!)",
+  "example": "C-107",
+  "example_ru": "нет",
+  "example_it": "no"
+ },
+ {
+  "upper": "О",
+  "lower": "о",
+  "name": "o",
+  "group": "same",
+  "sound_it": "o (se non accentata suona a)",
+  "example": "C-220",
+  "example_ru": "окно́",
+  "example_it": "finestra"
+ },
+ {
+  "upper": "П",
+  "lower": "п",
+  "name": "pè",
+  "group": "new",
+  "sound_it": "p",
+  "example": "C-101",
+  "example_ru": "приве́т",
+  "example_it": "ciao (arrivo)"
+ },
+ {
+  "upper": "Р",
+  "lower": "р",
+  "name": "er",
+  "group": "false_friend",
+  "sound_it": "r (sembra una P!)",
+  "example": "C-113",
+  "example_ru": "ро́бот",
+  "example_it": "robot"
+ },
+ {
+  "upper": "С",
+  "lower": "с",
+  "name": "es",
+  "group": "false_friend",
+  "sound_it": "s (sembra una C!)",
+  "example": "C-133",
+  "example_ru": "со́лнце",
+  "example_it": "sole"
+ },
+ {
+  "upper": "Т",
+  "lower": "т",
+  "name": "tè",
+  "group": "same",
+  "sound_it": "t",
+  "example": "C-104",
+  "example_ru": "там",
+  "example_it": "lì"
+ },
+ {
+  "upper": "У",
+  "lower": "у",
+  "name": "u",
+  "group": "false_friend",
+  "sound_it": "u (sembra una Y!)",
+  "example": "C-115",
+  "example_ru": "ули́тка",
+  "example_it": "lumaca"
+ },
+ {
+  "upper": "Ф",
+  "lower": "ф",
+  "name": "ef",
+  "group": "new",
+  "sound_it": "f",
+  "example": "C-111",
+  "example_ru": "флами́нго",
+  "example_it": "fenicottero"
+ },
+ {
+  "upper": "Х",
+  "lower": "х",
+  "name": "kha",
+  "group": "false_friend",
+  "sound_it": "h aspirata, come la j spagnola (sembra una X!)",
+  "example": "C-218",
+  "example_ru": "ку́хня",
+  "example_it": "cucina"
+ },
+ {
+  "upper": "Ц",
+  "lower": "ц",
+  "name": "tsè",
+  "group": "new",
+  "sound_it": "z di «pizza»",
+  "example": "C-133",
+  "example_ru": "со́лнце",
+  "example_it": "sole"
+ },
+ {
+  "upper": "Ч",
+  "lower": "ч",
+  "name": "cià",
+  "group": "new",
+  "sound_it": "c di «ciao»",
+  "example": "C-103",
+  "example_ru": "что",
+  "example_it": "cosa?"
+ },
+ {
+  "upper": "Ш",
+  "lower": "ш",
+  "name": "sha",
+  "group": "new",
+  "sound_it": "sc di «scena»",
+  "example": "C-136",
+  "example_ru": "шторм",
+  "example_it": "tempesta"
+ },
+ {
+  "upper": "Щ",
+  "lower": "щ",
+  "name": "scià",
+  "group": "new",
+  "sound_it": "sc lunga e morbida",
+  "example": "C-121",
+  "example_ru": "пеще́ра",
+  "example_it": "grotta"
+ },
+ {
+  "upper": "Ъ",
+  "lower": "ъ",
+  "name": "tviórdyi znak",
+  "group": "sign",
+  "sound_it": "segno duro: non ha suono, separa",
+  "example": null,
+  "example_ru": null,
+  "example_it": null
+ },
+ {
+  "upper": "Ы",
+  "lower": "ы",
+  "name": "y",
+  "group": "new",
+  "sound_it": "una i cupa, con la lingua indietro",
+  "example": "C-126",
+  "example_ru": "буты́лка",
+  "example_it": "bottiglia"
+ },
+ {
+  "upper": "Ь",
+  "lower": "ь",
+  "name": "miákhkii znak",
+  "group": "sign",
+  "sound_it": "segno molle: addolcisce la consonante prima",
+  "example": "C-108",
+  "example_ru": "дельфи́н",
+  "example_it": "delfino"
+ },
+ {
+  "upper": "Э",
+  "lower": "э",
+  "name": "e",
+  "group": "new",
+  "sound_it": "e aperta, come in «bello»",
+  "example": "C-105",
+  "example_ru": "э́то",
+  "example_it": "questo, è"
+ },
+ {
+  "upper": "Ю",
+  "lower": "ю",
+  "name": "iu",
+  "group": "new",
+  "sound_it": "iu, come in «iuta»",
+  "example": "C-129",
+  "example_ru": "тюле́нь",
+  "example_it": "foca"
+ },
+ {
+  "upper": "Я",
+  "lower": "я",
+  "name": "ia",
+  "group": "false_friend",
+  "sound_it": "ia, come in «ieri» (sembra una R al contrario!)",
+  "example": "C-122",
+  "example_ru": "мая́к",
+  "example_it": "faro"
+ }
+]

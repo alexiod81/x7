@@ -54,7 +54,7 @@
 <svelte:head><title>X7 · Ripasso</title></svelte:head>
 
 <h1>Ripasso di {MINUTES} minuti</h1>
-<LoginGate what="il ripasso">
+<LoginGate what="il ripasso" paid>
 <p class="hint">
 	Parole dei volumi pubblicati. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
 	{#if !account.activeId}<br /><a href="/profili">Crea un profilo</a> per salvare i progressi di ogni bambino.{/if}
