@@ -45,6 +45,10 @@ EXTRA_CAT = {
 SAME_EN = {"C-E512": "C-233", "C-E330": "C-308", "C-E159": "C-343", "C-E539": "C-506"}
 # italiano delle carte A1 pensato per il russo (note sul russo) → versione per l'inglese
 IT_EN = {"C-E276": "da, presso (da qualcuno)"}
+# carte del corso russo che per l'inglese non servono (c'è già la versione inglese, o è solo russa)
+SKIP_EN = {"C-E407", "C-E761"}
+# il russo distingue maschile/femminile e tu/voi; l'inglese no: si toglie la precisazione e si fa una carta sola
+QUAL = re.compile(r" \((?:fe)?male\)| \((?:wo)?man\)| \(informal\)| \(plural/formal\)| \(formal\)")
 
 def rng(s):
     out = []
@@ -143,11 +147,33 @@ def lexicon(texts):
         if c in used: continue
         if c in SAME_EN:
             alias[c] = SAME_EN[c]; continue
+        if c in SKIP_EN: continue
         w = ruw.get(c, {})
         x = {"concept": c, "volume": int(r["unit"]), "en": r["en"], "tr": r["pron_en"] or None, "it": IT_EN.get(c, r["it"]),
              "origin": "extra", "cat": w.get("cat", "parole"), "presenter": r["presenter"] or "lup", "kind": r["kind"]}
         if w.get("img"): x["img"] = w["img"]
         lex.append(x)
+    # 2b) precisazioni di genere/formalità: una carta sola (prima la parola del libro)
+    norm = {}
+    for x in lex:
+        if QUAL.search(x["en"]) or x["en"].lower() in ("friend", "you", "your", "italian", "russian", "excuse me"):
+            k = QUAL.sub("", x["en"]).lower()
+            norm.setdefault(k, []).append(x)
+    drop = set()
+    for k, xs in norm.items():
+        xs.sort(key=lambda x: (x["origin"] != "book", x["concept"]))
+        keep = xs[0]
+        keep["en"] = QUAL.sub("", keep["en"])
+        keep["tr"] = keep["tr"]
+        its = []
+        for x in xs:
+            for part in re.split(r", ", x["it"]):
+                part = re.sub(r" \((?:uomo|donna)\)", "", part)
+                if part not in its: its.append(part)
+            if x is not keep:
+                alias[x["concept"]] = keep["concept"]; drop.add(x["concept"])
+        keep["it"] = ", ".join(its)
+    lex[:] = [x for x in lex if x["concept"] not in drop]
     # 3) parole e costrutti solo inglesi
     ecat = {f"C-E{n}": cat for cat, s in EXTRA_CAT.items() for n in rng(s)}
     for r in extra:

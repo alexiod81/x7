@@ -391,18 +391,12 @@
 "volume": 1,
 "en": "friend",
 "tr": "frend",
-"it": "amico",
+"it": "amico, amica",
 "origin": "book",
 "book_vol": 1,
 "cat": "persone",
 "presenter": "lup",
-"img": "/img/parole/C-116.webp",
-"rel": [
-{
-"c": "C-E157",
-"t": "pair"
-}
-]
+"img": "/img/parole/C-116.webp"
 },
 {
 "concept": "C-117",
@@ -3105,7 +3099,7 @@
 "volume": 5,
 "en": "you",
 "tr": "iuu",
-"it": "tu",
+"it": "tu, voi, Lei (formale)",
 "origin": "book",
 "book_vol": 5,
 "cat": "parole",
@@ -3115,10 +3109,6 @@
 {
 "c": "C-501",
 "t": "pair"
-},
-{
-"c": "C-E102",
-"t": "sim"
 },
 {
 "c": "C-201",
@@ -5441,29 +5431,11 @@
 ]
 },
 {
-"concept": "C-E102",
-"volume": 1,
-"en": "you (plural/formal)",
-"tr": "iu",
-"it": "voi, Lei (formale)",
-"origin": "book",
-"cat": "parole",
-"presenter": "lup",
-"kind": "function_word",
-"book_vol": 2,
-"rel": [
-{
-"c": "C-502",
-"t": "sim"
-}
-]
-},
-{
 "concept": "C-E103",
 "volume": 1,
-"en": "your (informal)",
+"en": "your",
 "tr": "ioo",
-"it": "tuo",
+"it": "tuo, vostro, Suo (formale)",
 "origin": "book",
 "cat": "parole",
 "presenter": "lup",
@@ -5475,15 +5447,15 @@
 "t": "sim"
 },
 {
-"c": "C-E105",
-"t": "sound"
-},
-{
 "c": "C-219",
 "t": "sound"
 },
 {
 "c": "C-604",
+"t": "sound"
+},
+{
+"c": "C-E475",
 "t": "sound"
 }
 ]
@@ -5499,32 +5471,6 @@
 "presenter": "lup",
 "kind": "function_word",
 "book_vol": 4
-},
-{
-"concept": "C-E105",
-"volume": 1,
-"en": "your (plural/formal)",
-"tr": "ioo",
-"it": "vostro, Suo (formale)",
-"origin": "book",
-"cat": "parole",
-"presenter": "lup",
-"kind": "function_word",
-"book_vol": 3,
-"rel": [
-{
-"c": "C-E103",
-"t": "sound"
-},
-{
-"c": "C-219",
-"t": "sound"
-},
-{
-"c": "C-604",
-"t": "sound"
-}
-]
 },
 {
 "concept": "C-E106",
@@ -5953,10 +5899,6 @@
 {
 "c": "C-E142",
 "t": "sound"
-},
-{
-"c": "C-E143",
-"t": "sound"
 }
 ]
 },
@@ -6089,77 +6031,27 @@
 {
 "concept": "C-E140",
 "volume": 1,
-"en": "Italian (man)",
+"en": "Italian",
 "tr": "itèlien",
-"it": "italiano (uomo)",
+"it": "italiano, italiana",
 "origin": "extra",
 "cat": "persone",
 "presenter": "dario",
 "kind": "object",
-"img": "/img/parole/C-E140.svg",
-"rel": [
-{
-"c": "C-E141",
-"t": "pair"
-}
-]
-},
-{
-"concept": "C-E141",
-"volume": 1,
-"en": "Italian (woman)",
-"tr": "itèlien",
-"it": "italiana (donna)",
-"origin": "extra",
-"cat": "persone",
-"presenter": "dario",
-"kind": "object",
-"img": "/img/parole/C-E141.svg",
-"rel": [
-{
-"c": "C-E140",
-"t": "pair"
-}
-]
+"img": "/img/parole/C-E140.svg"
 },
 {
 "concept": "C-E142",
 "volume": 1,
-"en": "Russian (man)",
+"en": "Russian",
 "tr": "ráshen",
-"it": "russo (uomo)",
+"it": "russo, russa",
 "origin": "extra",
 "cat": "persone",
 "presenter": "dario",
 "kind": "object",
 "img": "/img/parole/C-E142.svg",
 "rel": [
-{
-"c": "C-E143",
-"t": "pair"
-},
-{
-"c": "C-E130",
-"t": "sound"
-}
-]
-},
-{
-"concept": "C-E143",
-"volume": 1,
-"en": "Russian (woman)",
-"tr": "ráshen",
-"it": "russa (donna)",
-"origin": "extra",
-"cat": "persone",
-"presenter": "dario",
-"kind": "object",
-"img": "/img/parole/C-E143.svg",
-"rel": [
-{
-"c": "C-E142",
-"t": "pair"
-},
 {
 "c": "C-E130",
 "t": "sound"
@@ -6371,25 +6263,6 @@
 "img": "/img/parole/C-E156.svg"
 },
 {
-"concept": "C-E157",
-"volume": 1,
-"en": "friend (female)",
-"tr": "frend",
-"it": "amica",
-"origin": "book",
-"cat": "persone",
-"presenter": "dario",
-"kind": "object",
-"img": "/img/parole/C-E157.svg",
-"book_vol": 1,
-"rel": [
-{
-"c": "C-116",
-"t": "pair"
-}
-]
-},
-{
 "concept": "C-E158",
 "volume": 1,
 "en": "my name is…",
@@ -6446,7 +6319,7 @@
 {
 "concept": "C-E163",
 "volume": 1,
-"en": "excuse me (formal)",
+"en": "excuse me",
 "tr": "ikskiúuz mii",
 "it": "mi scusi",
 "origin": "extra",
@@ -6862,38 +6735,14 @@
 {
 "concept": "C-E212",
 "volume": 2,
-"en": "neighbour (male)",
+"en": "neighbour",
 "tr": "néibe",
-"it": "vicino di casa",
+"it": "vicino di casa, vicina di casa",
 "origin": "extra",
 "cat": "persone",
 "presenter": "kalyna",
 "kind": "object",
-"img": "/img/parole/C-E212.svg",
-"rel": [
-{
-"c": "C-E213",
-"t": "pair"
-}
-]
-},
-{
-"concept": "C-E213",
-"volume": 2,
-"en": "neighbour (female)",
-"tr": "néibe",
-"it": "vicina di casa",
-"origin": "extra",
-"cat": "persone",
-"presenter": "kalyna",
-"kind": "object",
-"img": "/img/parole/C-E213.svg",
-"rel": [
-{
-"c": "C-E212",
-"t": "pair"
-}
-]
+"img": "/img/parole/C-E212.svg"
 },
 {
 "concept": "C-E214",
@@ -9217,18 +9066,6 @@
 "t": "sound"
 }
 ]
-},
-{
-"concept": "C-E407",
-"volume": 4,
-"en": "rouble",
-"tr": "rúubel",
-"it": "rublo",
-"origin": "extra",
-"cat": "negozi",
-"presenter": "fleur",
-"kind": "object",
-"img": "/img/parole/C-E407.svg"
 },
 {
 "concept": "C-E408",
@@ -12506,38 +12343,14 @@
 {
 "concept": "C-E707",
 "volume": 7,
-"en": "teacher (male)",
+"en": "teacher",
 "tr": "tíic'e",
-"it": "insegnante (uomo)",
+"it": "insegnante",
 "origin": "extra",
 "cat": "scuola",
 "presenter": "esmee",
 "kind": "object",
-"img": "/img/parole/C-E707.svg",
-"rel": [
-{
-"c": "C-E708",
-"t": "pair"
-}
-]
-},
-{
-"concept": "C-E708",
-"volume": 7,
-"en": "teacher (female)",
-"tr": "tíic'e",
-"it": "insegnante (donna)",
-"origin": "extra",
-"cat": "scuola",
-"presenter": "esmee",
-"kind": "object",
-"img": "/img/parole/C-E708.svg",
-"rel": [
-{
-"c": "C-E707",
-"t": "pair"
-}
-]
+"img": "/img/parole/C-E707.svg"
 },
 {
 "concept": "C-E709",
@@ -12606,38 +12419,14 @@
 {
 "concept": "C-E713",
 "volume": 7,
-"en": "student (male)",
+"en": "student",
 "tr": "stiúudent",
-"it": "studente",
+"it": "studente, studentessa",
 "origin": "extra",
 "cat": "scuola",
 "presenter": "esmee",
 "kind": "object",
-"img": "/img/parole/C-E713.svg",
-"rel": [
-{
-"c": "C-E714",
-"t": "pair"
-}
-]
-},
-{
-"concept": "C-E714",
-"volume": 7,
-"en": "student (female)",
-"tr": "stiúudent",
-"it": "studentessa",
-"origin": "extra",
-"cat": "scuola",
-"presenter": "esmee",
-"kind": "object",
-"img": "/img/parole/C-E714.svg",
-"rel": [
-{
-"c": "C-E713",
-"t": "pair"
-}
-]
+"img": "/img/parole/C-E713.svg"
 },
 {
 "concept": "C-E715",
@@ -13307,18 +13096,6 @@
 "presenter": "esmee",
 "kind": "phrase",
 "img": "/img/parole/C-E760.svg"
-},
-{
-"concept": "C-E761",
-"volume": 7,
-"en": "How do you say … in Russian?",
-"tr": "hau du iu sei … in ráshen?",
-"it": "come si dice in russo…?",
-"origin": "extra",
-"cat": "saluti",
-"presenter": "esmee",
-"kind": "phrase",
-"img": "/img/parole/C-E761.svg"
 },
 {
 "concept": "C-E762",
@@ -14068,10 +13845,6 @@
 "rel": [
 {
 "c": "C-E103",
-"t": "sound"
-},
-{
-"c": "C-E105",
 "t": "sound"
 }
 ]
@@ -16454,6 +16227,14 @@
 "C-E159": "C-343",
 "C-E330": "C-308",
 "C-E512": "C-233",
-"C-E539": "C-506"
+"C-E539": "C-506",
+"C-E157": "C-116",
+"C-E102": "C-502",
+"C-E105": "C-E103",
+"C-E141": "C-E140",
+"C-E143": "C-E142",
+"C-E213": "C-E212",
+"C-E708": "C-E707",
+"C-E714": "C-E713"
 }
 }
