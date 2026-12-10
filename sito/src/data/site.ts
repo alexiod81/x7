@@ -15,6 +15,8 @@ export const LINKS = {
 
 /** Prezzi: da riempire quando i prodotti Lemon Squeezy sono pronti (vuoto = «prezzo in arrivo»). */
 export const PRICES = { mese: '', anno: '' };
+/** Abbonamento online (alessio 10/12/2026): italiano-russo da gennaio 2027, italiano-inglese da febbraio 2027. Finché OPEN è false la pagina prezzi invita a creare l’account gratuito. */
+export const SUBSCRIPTION = { open: false, ru: 'gennaio 2027', en: 'febbraio 2027' };
 
 export type Friend = { id: string; name: string; kind: string; detail: string; color: string; ru: string; pron: string; it: string; tint: string; img: string; pose: string };
 export const FRIENDS: Friend[] = [
