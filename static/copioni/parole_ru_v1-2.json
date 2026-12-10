@@ -1,0 +1,402 @@
+[
+{
+"concept": "C-101",
+"ru": "приве́т",
+"presenter": "lup"
+},
+{
+"concept": "C-102",
+"ru": "пока́",
+"presenter": "lup"
+},
+{
+"concept": "C-103",
+"ru": "что",
+"presenter": "lup"
+},
+{
+"concept": "C-104",
+"ru": "там",
+"presenter": "lup"
+},
+{
+"concept": "C-105",
+"ru": "э́то",
+"presenter": "lup"
+},
+{
+"concept": "C-106",
+"ru": "да",
+"presenter": "lup"
+},
+{
+"concept": "C-107",
+"ru": "нет",
+"presenter": "lup"
+},
+{
+"concept": "C-108",
+"ru": "дельфи́н",
+"presenter": "dario"
+},
+{
+"concept": "C-109",
+"ru": "коа́ла",
+"presenter": "kalyna"
+},
+{
+"concept": "C-110",
+"ru": "ма́монт",
+"presenter": "milo"
+},
+{
+"concept": "C-111",
+"ru": "флами́нго",
+"presenter": "fleur"
+},
+{
+"concept": "C-112",
+"ru": "тигр",
+"presenter": "tomas"
+},
+{
+"concept": "C-113",
+"ru": "ро́бот",
+"presenter": "romy"
+},
+{
+"concept": "C-114",
+"ru": "эльф",
+"presenter": "esmee"
+},
+{
+"concept": "C-115",
+"ru": "ули́тка",
+"presenter": "lup"
+},
+{
+"concept": "C-116",
+"ru": "друг",
+"presenter": "lup"
+},
+{
+"concept": "C-117",
+"ru": "мо́ре",
+"presenter": "dario"
+},
+{
+"concept": "C-118",
+"ru": "вода́",
+"presenter": "dario"
+},
+{
+"concept": "C-119",
+"ru": "волна́",
+"presenter": "dario"
+},
+{
+"concept": "C-120",
+"ru": "песо́к",
+"presenter": "dario"
+},
+{
+"concept": "C-121",
+"ru": "пеще́ра",
+"presenter": "dario"
+},
+{
+"concept": "C-122",
+"ru": "мая́к",
+"presenter": "romy"
+},
+{
+"concept": "C-123",
+"ru": "ло́дка",
+"presenter": "dario"
+},
+{
+"concept": "C-124",
+"ru": "ка́рта",
+"presenter": "dario"
+},
+{
+"concept": "C-125",
+"ru": "кусо́к",
+"presenter": "dario"
+},
+{
+"concept": "C-126",
+"ru": "буты́лка",
+"presenter": "dario"
+},
+{
+"concept": "C-127",
+"ru": "ры́ба",
+"presenter": "dario"
+},
+{
+"concept": "C-128",
+"ru": "ча́йка",
+"presenter": "dario"
+},
+{
+"concept": "C-129",
+"ru": "тюле́нь",
+"presenter": "dario"
+},
+{
+"concept": "C-130",
+"ru": "меду́за",
+"presenter": "dario"
+},
+{
+"concept": "C-131",
+"ru": "морска́я звезда́",
+"presenter": "dario"
+},
+{
+"concept": "C-132",
+"ru": "не́бо",
+"presenter": "fleur"
+},
+{
+"concept": "C-133",
+"ru": "со́лнце",
+"presenter": "fleur"
+},
+{
+"concept": "C-134",
+"ru": "ве́тер",
+"presenter": "fleur"
+},
+{
+"concept": "C-135",
+"ru": "дождь",
+"presenter": "fleur"
+},
+{
+"concept": "C-136",
+"ru": "шторм",
+"presenter": "fleur"
+},
+{
+"concept": "C-137",
+"ru": "доска́",
+"presenter": "milo"
+},
+{
+"concept": "C-138",
+"ru": "пошли́!",
+"presenter": "lup"
+},
+{
+"concept": "C-139",
+"ru": "нашла́!",
+"presenter": "romy"
+},
+{
+"concept": "C-201",
+"ru": "кто",
+"presenter": "lup"
+},
+{
+"concept": "C-202",
+"ru": "мой",
+"presenter": "kalyna"
+},
+{
+"concept": "C-203",
+"ru": "моя́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-204",
+"ru": "и",
+"presenter": "lup"
+},
+{
+"concept": "C-205",
+"ru": "спаси́бо",
+"presenter": "lup"
+},
+{
+"concept": "C-206",
+"ru": "пожа́луйста",
+"presenter": "lup"
+},
+{
+"concept": "C-207",
+"ru": "ма́ма",
+"presenter": "kalyna"
+},
+{
+"concept": "C-208",
+"ru": "па́па",
+"presenter": "kalyna"
+},
+{
+"concept": "C-209",
+"ru": "ба́бушка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-210",
+"ru": "де́душка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-211",
+"ru": "брат",
+"presenter": "kalyna"
+},
+{
+"concept": "C-212",
+"ru": "сестра́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-213",
+"ru": "семья́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-214",
+"ru": "ма́льчик",
+"presenter": "kalyna"
+},
+{
+"concept": "C-215",
+"ru": "де́вочка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-216",
+"ru": "дом",
+"presenter": "kalyna"
+},
+{
+"concept": "C-217",
+"ru": "ко́мната",
+"presenter": "kalyna"
+},
+{
+"concept": "C-218",
+"ru": "ку́хня",
+"presenter": "kalyna"
+},
+{
+"concept": "C-219",
+"ru": "дверь",
+"presenter": "kalyna"
+},
+{
+"concept": "C-220",
+"ru": "окно́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-221",
+"ru": "стол",
+"presenter": "kalyna"
+},
+{
+"concept": "C-222",
+"ru": "стул",
+"presenter": "kalyna"
+},
+{
+"concept": "C-223",
+"ru": "кот",
+"presenter": "milo"
+},
+{
+"concept": "C-224",
+"ru": "ко́шка",
+"presenter": "milo"
+},
+{
+"concept": "C-225",
+"ru": "соба́ка",
+"presenter": "milo"
+},
+{
+"concept": "C-226",
+"ru": "день рожде́ния",
+"presenter": "kalyna"
+},
+{
+"concept": "C-227",
+"ru": "пода́рок",
+"presenter": "kalyna"
+},
+{
+"concept": "C-228",
+"ru": "торт",
+"presenter": "kalyna"
+},
+{
+"concept": "C-229",
+"ru": "све́чки",
+"presenter": "kalyna"
+},
+{
+"concept": "C-230",
+"ru": "ша́рик",
+"presenter": "kalyna"
+},
+{
+"concept": "C-231",
+"ru": "сюрпри́з",
+"presenter": "kalyna"
+},
+{
+"concept": "C-232",
+"ru": "игру́шка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-233",
+"ru": "рад / ра́да",
+"presenter": "esmee"
+},
+{
+"concept": "C-234",
+"ru": "мне гру́стно",
+"presenter": "esmee"
+},
+{
+"concept": "C-235",
+"ru": "ура́",
+"presenter": "tomas"
+},
+{
+"concept": "C-236",
+"ru": "здра́вствуйте",
+"presenter": "lup"
+},
+{
+"concept": "C-237",
+"ru": "извини́",
+"presenter": "lup"
+},
+{
+"concept": "C-238",
+"ru": "стуча́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-239",
+"ru": "тро́гать",
+"presenter": "tomas"
+},
+{
+"concept": "C-240",
+"ru": "ло́пнул",
+"presenter": "kalyna"
+},
+{
+"concept": "C-241",
+"ru": "ско́лько тебе́ лет?",
+"presenter": "romy"
+}
+]

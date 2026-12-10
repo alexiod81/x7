@@ -36,7 +36,7 @@
 
 <svelte:head><title>X7 · {data.vol.volume} · pp. {s.pages.join('–')}</title></svelte:head>
 
-<p class="where">Volume {data.vol.volume} · {data.vol.title} · pagine {s.pages.join('–')}</p>
+<p class="where"><a href={`/r/${data.vol.volume}`}>Volume {data.vol.volume} · {data.vol.title}</a> · pagine {s.pages.join('–')}</p>
 
 <section class="refrain">
 	<p class="ru" lang="ru">{s.refrain.ru}</p>

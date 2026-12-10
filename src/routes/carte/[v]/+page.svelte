@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { publishedVolumes as volumes } from '#lib/content';
+	import { publishedVolumes as volumes, playWord, wordAudioUrl, presenter, character } from '#lib/content';
 	import { logEvent } from '#lib/account.svelte';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	let { data } = $props();
@@ -26,6 +26,7 @@
 			onclick={() => {
 				flipped[w.concept] = !flipped[w.concept];
 				if (flipped[w.concept]) void logEvent('card_flip', w.concept);
+				else playWord(w.concept);
 			}}
 		>
 			{#if flipped[w.concept]}
@@ -33,6 +34,7 @@
 			{:else}
 				<span class="ru" lang="ru">{w.ru}</span>
 				{#if w.tr}<span class="tr">{w.tr}</span>{/if}
+				{#if wordAudioUrl(w.concept)}<span class="voice" style={`color:${character(presenter(w.concept) ?? '').color}`}>🔊 {character(presenter(w.concept) ?? '').name}</span>{/if}
 			{/if}
 		</button>
 	{/each}
@@ -40,6 +42,7 @@
 </LoginGate>
 
 <style>
+	.voice { font-size: 0.75rem; }
 	h1 {
 		font-size: 1.5rem;
 		margin: 0.5rem 0;

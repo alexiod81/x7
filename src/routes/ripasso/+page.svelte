@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { publishedWords, type Word } from '#lib/content';
+	import { publishedWords, playWord, wordAudioUrl, type Word } from '#lib/content';
 	import { account, logEvent } from '#lib/account.svelte';
 	import LoginGate from '../../lib/LoginGate.svelte';
 	import { review, loadStates, isDue, answer, shuffle } from '#lib/review.svelte';
@@ -74,6 +74,16 @@
 	<button type="button" class="card" onclick={() => (shown = true)}>
 		<span class="ru" lang="ru">{current.ru}</span>
 		{#if current.tr}<span class="tr">{current.tr}</span>{/if}
+		{#if wordAudioUrl(current.concept)}<span
+				class="listen"
+				role="button"
+				tabindex="0"
+				onclick={(e) => {
+					e.stopPropagation();
+					playWord(current.concept);
+				}}
+				onkeydown={(e) => e.key === 'Enter' && playWord(current.concept)}>🔊 Ascolta</span
+			>{/if}
 		{#if shown}<span class="it">{current.it}</span>{:else}<span class="tap">Tocca per vedere che cosa significa</span>{/if}
 	</button>
 	{#if shown}
@@ -97,6 +107,7 @@
 	.ru { font-size: 2.2rem; font-weight: 700; }
 	.tr { color: #92400e; font-style: italic; }
 	.it { font-size: 1.3rem; color: #1f6f8b; }
+	.listen { color: #1f6f8b; font-size: 1rem; }
 	.tap { color: #9ca3af; font-size: 0.85rem; }
 	.grade { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-top: 1rem; }
 	.grade button { border: none; border-radius: 999px; padding: 0.8rem; font-size: 1.05rem; color: white; cursor: pointer; }

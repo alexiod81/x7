@@ -47,3 +47,22 @@ export const characters: Record<string, { name: string; color: string }> = {
 export function character(id: string) {
 	return characters[id] ?? { name: id, color: '#6b7280' };
 }
+
+import wordAudio from '../../content/ru-it/word_audio.json';
+import presenters from '../../content/ru-it/presenters.json';
+/** Personaggio che presenta la parola (la sua voce la legge). */
+export function presenter(concept: string): string | null {
+	return (presenters as Record<string, string>)[concept] ?? null;
+}
+/** Audio della parola, se registrato. */
+export function wordAudioUrl(concept: string): string | null {
+	return (wordAudio.ru as string[]).includes(concept) ? `/audio/parole/ru/${concept}.mp3` : null;
+}
+let wordPlayer: HTMLAudioElement | null = null;
+export function playWord(concept: string) {
+	const url = wordAudioUrl(concept);
+	if (!url) return;
+	wordPlayer?.pause();
+	wordPlayer = new Audio(url);
+	void wordPlayer.play();
+}

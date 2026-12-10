@@ -12,7 +12,7 @@
 			<div>
 				<strong>{v.title_it ?? `Volume ${v.volume}`}</strong>
 				<div class="links">
-					<a href={`/r/${v.volume}/04`}>Leggi e ascolta</a>
+					<a href={`/r/${v.volume}`}>Leggi e ascolta</a>
 					<a href={`/carte/${v.volume}`}>Carte parola</a>
 				</div>
 			</div>
