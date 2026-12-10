@@ -2,8 +2,26 @@
 	import { character } from '#lib/content';
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { account, logEvent } from '#lib/account.svelte';
+	import audioIndex from '../../../../../content/ru-it/audio.json';
 	let { data } = $props();
 	const s = $derived(data.spread);
+	// audio della doppia pagina (letta tutta in russo, una voce per personaggio)
+	const key = $derived(`v${data.vol.volume}/${s.slug}`);
+	const src = $derived((audioIndex.ru as string[]).includes(key) ? `/audio/ru/${key}.mp3` : null);
+	let player: HTMLAudioElement | undefined = $state();
+	let playing = $state(false);
+	$effect(() => {
+		void key;
+		playing = false;
+	});
+	function toggle() {
+		if (!player) return;
+		if (playing) player.pause();
+		else {
+			void player.play();
+			if (account.activeId) void logEvent('page_listen', key);
+		}
+	}
 	// registra la pagina vista quando c'è un profilo attivo
 	$effect(() => {
 		const item = `v${data.vol.volume}/${s.slug}`;
@@ -24,7 +42,12 @@
 <div class="toggles">
 	<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
 	<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> Italiano</label>
-	<button type="button" class="play" disabled title="L'audio arriva con le voci dei personaggi">▶ Ascolta la pagina</button>
+	{#if src}
+		<audio bind:this={player} {src} preload="none" onplay={() => (playing = true)} onpause={() => (playing = false)} onended={() => (playing = false)}></audio>
+		<button type="button" class="play" onclick={toggle}>{playing ? '❚❚ Pausa' : '▶ Ascolta la pagina'}</button>
+	{:else}
+		<button type="button" class="play" disabled title="Audio in preparazione">▶ Ascolta la pagina</button>
+	{/if}
 </div>
 
 <ol class="lines">
