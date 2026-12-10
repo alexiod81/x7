@@ -9,7 +9,8 @@ export const CLUSTERS = {
   'famiglie-multilingui': 'Famiglie multilingui',
   'metodo-pratico': 'Metodo pratico',
   'adulti-da-zero': 'Adulti da zero',
-  'russo-pratico': 'Russo pratico'
+  'russo-pratico': 'Russo pratico',
+  'inglese-pratico': 'Inglese pratico'
 } as const;
 
 const blog = defineCollection({

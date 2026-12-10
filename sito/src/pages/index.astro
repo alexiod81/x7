@@ -6,11 +6,11 @@ import Steps from '../components/Steps.astro';
 import Friends from '../components/Friends.astro';
 import Langs from '../components/Langs.astro';
 import Faq from '../components/Faq.astro';
-import { LINKS, VOLUMES } from '../data/site';
+import { LINKS, VOLUMES, RU_SERIES_DONE, EN_LAUNCH } from '../data/site';
 import { HOME_FAQ, faqSchema } from '../data/faq';
 const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Paroloop', url: 'https://paroloop.com', inLanguage: 'it' };
 ---
-<Base title="Paroloop · Imparare le lingue ad ogni età, con storie illustrate" description="Libri illustrati bilingui con un QR su ogni pagina: ascolti i personaggi, ripeti le parole e giochi. Il russo per bambini dai 2 anni e per adulti da zero, in famiglia, con gli amici o da soli." jsonld={[site, faqSchema(HOME_FAQ)]}>
+<Base title="Paroloop · Imparare le lingue ad ogni età, con storie illustrate" description="Libri illustrati bilingui con un QR su ogni pagina: ascolti i personaggi, ripeti le parole e giochi. Russo e inglese per bambini dai 2 anni e per adulti da zero, in famiglia, con gli amici o da soli." jsonld={[site, faqSchema(HOME_FAQ)]}>
   <section class="wrap hero split">
     <div>
       <p class="pill">Russo disponibile ora · Inglese da febbraio 2027</p>
@@ -20,6 +20,14 @@ const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Paro
       <p style="margin-top: 18px; font-size: .95rem; color: var(--muted)">Libri su Amazon · Audio e carte sul telefono · Revisione di madrelingua</p>
     </div>
     <Island />
+  </section>
+
+  <section class="wrap section pick">
+    <h2 class="center">Scegli la lingua</h2>
+    <div class="grid">
+      <a class="card lang" href="/russo" style="background: var(--ice)"><span class="hi">Приве́т!</span><span class="pron">Priviét!</span><h3>Russo</h3><p>Disponibile ora: alfabeto e prime parole gratis, i primi libri, la collana completa entro {RU_SERIES_DONE}.</p><b>Inizia con il russo →</b></a>
+      <a class="card lang" href="/inglese" style="background: var(--mint)"><span class="hi" lang="en">Hello!</span><span class="pron">helóu!</span><h3>Inglese</h3><p>Le stesse storie in inglese britannico: libri e percorso da {EN_LAUNCH}.</p><b>Scopri l’inglese →</b></a>
+    </div>
   </section>
 
   <Modes />
@@ -62,4 +70,10 @@ const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Paro
   .c0 { transform: rotate(-4deg); } .c1 { transform: translateY(-14px); } .c2 { transform: rotate(4deg); opacity: .6; }
   .final { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; background: var(--lemon); border-radius: 36px; padding: 36px; }
   .final > div { flex: 1 1 360px; }
+  .pick { padding-top: 24px; }
+  .lang { display: flex; flex-direction: column; gap: 6px; text-decoration: none; }
+  .lang:hover { color: var(--ink); transform: translateY(-3px); }
+  .lang .hi { font-family: var(--head); font-weight: 800; font-size: 2.4rem; line-height: 1; }
+  .lang h3 { font-size: 1.6rem; margin-top: 6px; }
+  .lang b { margin-top: auto; }
 </style>

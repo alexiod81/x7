@@ -1,7 +1,7 @@
 // Controlli automatici sugli articoli del blog (lanciare dalla cartella sito/: node tools/controlla_articoli.mjs).
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 const dir = 'src/content/blog';
-const pages = new Set(['/', '/libri', '/metodo', '/famiglie', '/adulti', '/scuole', '/abbonamento', '/russo', '/blog', '/chi-siamo', '/contatti']);
+const pages = new Set(['/', '/libri', '/metodo', '/famiglie', '/adulti', '/scuole', '/abbonamento', '/russo', '/inglese', '/blog', '/chi-siamo', '/contatti']);
 const posts = readdirSync(dir).filter((f) => f.endsWith('.md'));
 const slugs = new Set(posts.map((f) => f.replace(/\.md$/, '')));
 let errors = 0;

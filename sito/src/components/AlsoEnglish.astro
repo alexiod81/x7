@@ -1,0 +1,17 @@
+---
+import { EN_LAUNCH } from '../data/site';
+interface Props { text: string }
+const { text } = Astro.props;
+---
+<section class="wrap section">
+  <a class="card also" href="/inglese">
+    <img src="/img/amici/dario_esulta.svg" alt="" width="90" height="90" loading="lazy">
+    <div><h2>E l’inglese?</h2><p>{text} Libri e percorso da {EN_LAUNCH}.</p><b>Scopri l’inglese →</b></div>
+  </a>
+</section>
+<style>
+  .also { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; background: var(--mint); text-decoration: none; }
+  .also:hover { color: var(--ink); transform: translateY(-3px); }
+  .also > div { flex: 1 1 280px; }
+  .also h2 { font-size: 1.6rem; margin: 0 0 6px; }
+</style>
