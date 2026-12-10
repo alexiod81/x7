@@ -6,119 +6,260 @@
 	import { logEvent } from '#lib/account.svelte';
 	import Exercise from './Exercise.svelte';
 	let { u, pair, lang }: { u: Unit; pair: string; lang: string } = $props();
+
+	// L'unità è divisa in tappe (una alla volta), con l'indirizzo #tappa così «indietro» del telefono funziona.
+	const STEPS = [
+		{ id: 'obiettivi', icon: '🎯', label: 'Obiettivi' },
+		{ id: 'lup', icon: '🐌', label: 'Lup spiega' },
+		{ id: 'dialoghi', icon: '💬', label: 'Dialoghi' },
+		{ id: 'esercizi', icon: '✏️', label: 'Esercizi' },
+		{ id: 'test', icon: '🏁', label: 'Mini test' }
+	] as const;
+	type StepId = (typeof STEPS)[number]['id'];
+	let step = $state<StepId>('obiettivi');
+	const si = $derived(STEPS.findIndex((s) => s.id === step));
+	// pagina interna di ogni tappa (regola: intro + un punto per pagina; dialoghi; esercizi e test uno alla volta)
+	let gp = $state(0);
+	let dp = $state(0);
+	let ep = $state(0);
+	let tp = $state(0);
+	const gPages = $derived(1 + u.grammar.points.length);
+
+	function fromHash() {
+		const h = location.hash.slice(1) as StepId;
+		step = STEPS.some((s) => s.id === h) ? h : 'obiettivi';
+	}
+	function go(id: StepId) {
+		if (id === step) return;
+		history.pushState(null, '', `#${id}`);
+		step = id;
+		window.scrollTo({ top: 0, behavior: 'smooth' });
+	}
+	function top() {
+		window.scrollTo({ top: 0, behavior: 'smooth' });
+	}
+
 	let checked = $state<boolean[]>([]);
+	let seen = $state<Record<string, boolean>>({});
+	const seenKey = $derived(`paroloop.tappe.${pair}.${u.unit}`);
 	onMount(() => {
 		checked = JSON.parse(localStorage.getItem(candoKey(pair, u.unit)) ?? '[]');
+		seen = JSON.parse(localStorage.getItem(seenKey) ?? '{}');
+		fromHash();
+		addEventListener('popstate', fromHash);
+		return () => removeEventListener('popstate', fromHash);
+	});
+	$effect(() => {
+		if (seen[step]) return;
+		seen[step] = true;
+		localStorage.setItem(seenKey, JSON.stringify(seen));
 	});
 	function tick(i: number) {
 		checked[i] = !checked[i];
 		localStorage.setItem(candoKey(pair, u.unit), JSON.stringify(checked));
 	}
+
+	let exDone = $state<boolean[]>([]);
+	let exOk = $state(0);
+	let tDone = $state<boolean[]>([]);
 	let score = $state(0);
-	let answered = $state(0);
+	const answered = $derived(tDone.filter(Boolean).length);
 	function answer(kind: 'ex' | 'test', i: number, ok: boolean) {
 		void logEvent('a1_answer', `${pair}:u${u.unit}:${kind}${i + 1}`, { ok });
-		if (kind === 'test') {
-			answered++;
+		if (kind === 'ex') {
+			exDone[i] = true;
+			if (ok) exOk++;
+		} else {
+			tDone[i] = true;
 			if (ok) score++;
 		}
 	}
 	const name = (who: string) => character(who).name;
 </script>
 
-<section class="cando">
-	<h2>Alla fine dell’unità so…</h2>
-	<ul>
-		{#each u.cando as c, i (i)}
-			<li><label><input type="checkbox" checked={!!checked[i]} onchange={() => tick(i)} /> {c}</label></li>
-		{/each}
-	</ul>
-</section>
-
-<section>
-	<h2>🐌 Lup spiega: {u.grammar.title}</h2>
-	<p>{u.grammar.intro}</p>
-	{#if u.grammar.table}
-		<div class="tw">
-			<table>
-				<thead><tr>{#each u.grammar.table.head as h, i (i)}<th>{h}</th>{/each}</tr></thead>
-				<tbody>
-					{#each u.grammar.table.rows as r, i (i)}
-						<tr>{#each r as c, j (j)}<td {...(j > 0 ? { lang } : {})}>{c}</td>{/each}</tr>
-					{/each}
-				</tbody>
-			</table>
-		</div>
-	{/if}
-	{#each u.grammar.points as p (p.h)}
-		<h3>{p.h}</h3>
-		<p>{p.text}</p>
-		{#each p.ex as x (x.t)}
-			<p class="exl"><span {lang}>{x.t}</span>{#if settings.showTr}<i>{x.tr}</i>{/if}<small>{x.it}</small></p>
-		{/each}
+<nav class="steps" id="unit-steps" aria-label="Tappe dell’unità">
+	{#each STEPS as s, i (s.id)}
+		<button type="button" class:on={s.id === step} class:seen={seen[s.id] && s.id !== step} aria-current={s.id === step ? 'step' : undefined} onclick={() => go(s.id)}>
+			<span class="n">{seen[s.id] && s.id !== step ? '✓' : i + 1}</span><span class="l">{s.icon}<span class="lt"> {s.label}</span></span>
+		</button>
 	{/each}
-</section>
+</nav>
 
-<section>
-	<h2>💬 Dialoghi</h2>
-	<div class="toggles">
-		<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
-		<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> Italiano</label>
-	</div>
-	{#each u.dialogues as d (d.title)}
-		<h3>{d.title}</h3>
-		<p class="scene">{d.scene}</p>
-		<ol class="lines">
-			{#each d.lines as l, i (i)}
-				<li style={`--c:${character(l.who).color}`}>
-					<span class="who">{name(l.who)}</span>
-					<p class="t" {lang}>{l.t}</p>
-					{#if settings.showTr}<p class="tr">{l.tr}</p>{/if}
-					{#if settings.showIt}<p class="it">{l.it}</p>{/if}
-				</li>
+{#if step === 'obiettivi'}
+	<section class="cando">
+		<h2>🎯 Alla fine dell’unità so…</h2>
+		<p class="hint">Spunta ogni frase quando ti senti sicuro. Le spunte restano salvate su questo telefono.</p>
+		<ul>
+			{#each u.cando as c, i (i)}
+				<li><label><input type="checkbox" checked={!!checked[i]} onchange={() => tick(i)} /> {c}</label></li>
 			{/each}
+		</ul>
+	</section>
+	<section class="plan">
+		<h2>Come funziona</h2>
+		<ol>
+			<li><strong>🐌 Lup spiega</strong> la regola in {gPages} schede brevi.</li>
+			<li><strong>💬 Dialoghi</strong>: {u.dialogues.length} scenette con i personaggi, con pronuncia e traduzione.</li>
+			<li><strong>✏️ Esercizi</strong>: {u.exercises.length}, uno alla volta, con la spiegazione dell’errore.</li>
+			<li><strong>🏁 Mini test</strong>: {u.test.length} domande per vedere se l’unità è superata.</li>
 		</ol>
-	{/each}
-</section>
+	</section>
+{:else if step === 'lup'}
+	<section>
+		<h2>🐌 Lup spiega: {u.grammar.title}</h2>
+		<div class="toggles">
+			<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
+		</div>
+		<p class="pager">Scheda {gp + 1} di {gPages}</p>
+		<div class="card">
+			{#if gp === 0}
+				<p>{u.grammar.intro}</p>
+				{#if u.grammar.table}
+					<div class="tw">
+						<table>
+							<thead><tr>{#each u.grammar.table.head as h, i (i)}<th>{h}</th>{/each}</tr></thead>
+							<tbody>
+								{#each u.grammar.table.rows as r, i (i)}
+									<tr>{#each r as c, j (j)}<td {...(j > 0 ? { lang } : {})}>{c}</td>{/each}</tr>
+								{/each}
+							</tbody>
+						</table>
+					</div>
+				{/if}
+			{:else}
+				{@const p = u.grammar.points[gp - 1]}
+				<h3>{p.h}</h3>
+				<p>{p.text}</p>
+				{#each p.ex as x (x.t)}
+					<p class="exl"><span {lang}>{x.t}</span>{#if settings.showTr}<i>{x.tr}</i>{/if}<small>{x.it}</small></p>
+				{/each}
+			{/if}
+		</div>
+		<div class="dots">{#each Array(gPages) as _, i (i)}<button type="button" aria-label={`Scheda ${i + 1}`} class:on={i === gp} onclick={() => (gp = i)}></button>{/each}</div>
+		<div class="inner">
+			<button type="button" disabled={gp === 0} onclick={() => { gp--; top(); }}>← Scheda prima</button>
+			{#if gp < gPages - 1}<button type="button" class="cta" onclick={() => { gp++; top(); }}>Scheda dopo →</button>{/if}
+		</div>
+	</section>
+{:else if step === 'dialoghi'}
+	<section>
+		<h2>💬 Dialoghi</h2>
+		<div class="tabs">
+			{#each u.dialogues as d, i (d.title)}
+				<button type="button" class:on={i === dp} onclick={() => (dp = i)}><span {lang}>{i + 1}. {d.title}</span></button>
+			{/each}
+		</div>
+		<div class="toggles">
+			<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
+			<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> Italiano</label>
+		</div>
+		{#each u.dialogues as d, k (d.title)}
+			<div hidden={k !== dp}>
+				<p class="scene">{d.scene}</p>
+				<ol class="lines">
+					{#each d.lines as l, i (i)}
+						<li style={`--c:${character(l.who).color}`}>
+							<span class="who">{name(l.who)}</span>
+							<p class="t" {lang}>{l.t}</p>
+							{#if settings.showTr}<p class="tr">{l.tr}</p>{/if}
+							{#if settings.showIt}<p class="it">{l.it}</p>{/if}
+						</li>
+					{/each}
+				</ol>
+			</div>
+		{/each}
+		<div class="inner">
+			<button type="button" disabled={dp === 0} onclick={() => { dp--; top(); }}>← Dialogo prima</button>
+			{#if dp < u.dialogues.length - 1}<button type="button" class="cta" onclick={() => { dp++; top(); }}>Dialogo dopo →</button>{/if}
+		</div>
+	</section>
+{/if}
 
-<section>
+<!-- esercizi e test restano montati (nascosti) per non perdere le risposte cambiando tappa -->
+<section hidden={step !== 'esercizi'}>
 	<h2>✏️ Esercizi</h2>
-	<div class="list">
-		{#each u.exercises as e, i (i)}<Exercise {e} {lang} onanswer={(ok) => answer('ex', i, ok)} />{/each}
+	<div class="bar"><div style={`width:${(exDone.filter(Boolean).length / u.exercises.length) * 100}%`}></div></div>
+	<p class="pager">Esercizio {ep + 1} di {u.exercises.length} · giuste {exOk}</p>
+	{#each u.exercises as e, i (i)}
+		<div hidden={i !== ep}><Exercise {e} {lang} onanswer={(ok) => answer('ex', i, ok)} /></div>
+	{/each}
+	<div class="inner">
+		<button type="button" disabled={ep === 0} onclick={() => ep--}>← Prima</button>
+		{#if ep < u.exercises.length - 1}
+			<button type="button" class:cta={exDone[ep]} onclick={() => ep++}>{exDone[ep] ? 'Avanti →' : 'Salta →'}</button>
+		{:else if exDone[ep]}
+			<button type="button" class="cta" onclick={() => go('test')}>Vai al mini test →</button>
+		{/if}
 	</div>
 </section>
 
-<section>
+<section hidden={step !== 'test'}>
 	<h2>🏁 Mini test</h2>
-	<div class="list">
-		{#each u.test as e, i (i)}<Exercise {e} {lang} onanswer={(ok) => answer('test', i, ok)} />{/each}
+	<div class="bar"><div style={`width:${(answered / u.test.length) * 100}%`}></div></div>
+	<p class="pager">Domanda {tp + 1} di {u.test.length}</p>
+	{#each u.test as e, i (i)}
+		<div hidden={i !== tp}><Exercise {e} {lang} onanswer={(ok) => answer('test', i, ok)} /></div>
+	{/each}
+	<div class="inner">
+		<button type="button" disabled={tp === 0} onclick={() => tp--}>← Prima</button>
+		{#if tp < u.test.length - 1}<button type="button" class:cta={tDone[tp]} disabled={!tDone[tp]} onclick={() => tp++}>Avanti →</button>{/if}
 	</div>
 	{#if answered === u.test.length}
 		<p class="score">Risultato: {score} su {u.test.length}. {score >= Math.ceil(u.test.length * 0.75) ? 'Bravissimo, unità superata! 🎉' : 'Rileggi «Lup spiega» e riprova.'}</p>
 	{/if}
 </section>
 
+<div class="next">
+	{#if si > 0}<button type="button" onclick={() => go(STEPS[si - 1].id)}>← {STEPS[si - 1].label}</button>{:else}<span></span>{/if}
+	{#if si < STEPS.length - 1}<button type="button" class="cta" onclick={() => go(STEPS[si + 1].id)}>{STEPS[si + 1].label} →</button>{/if}
+</div>
+
 <style>
-	section { margin: 1.2rem 0; }
+	.steps { position: sticky; top: 0; z-index: 5; display: flex; gap: 0.35rem; overflow-x: auto; padding: 0.5rem 0; background: var(--cream, #fffaf0); scrollbar-width: none; }
+	.steps button { flex: 0 0 auto; display: flex; align-items: center; gap: 0.35rem; border: 2px solid var(--ink, #1f2937); background: white; border-radius: 999px; padding: 0.3rem 0.6rem 0.3rem 0.3rem; font: inherit; font-size: 0.9rem; cursor: pointer; }
+	.steps .n { display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: #f3f4f6; font-weight: 800; font-size: 0.8rem; }
+	.steps button:not(.on) .lt { display: none; }
+	@media (min-width: 640px) { .steps button:not(.on) .lt { display: inline; } }
+	.steps button.on { background: var(--ink, #1f2937); color: white; }
+	.steps button.on .n { background: var(--cta, #f59e0b); color: var(--ink, #1f2937); }
+	.steps button.seen .n { background: #bbf7d0; }
+	section { margin: 1rem 0; }
 	h2 { font-size: 1.15rem; margin: 0 0 0.5rem; }
-	h3 { font-size: 1rem; margin: 1rem 0 0.3rem; }
+	h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+	.hint, .pager { color: #6b7280; font-size: 0.85rem; margin: 0.2rem 0 0.5rem; }
 	.cando { background: #fff3c4; border-radius: 16px; padding: 0.8rem 1rem; }
-	.cando ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.3rem; }
+	.cando ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+	.plan ol { padding-left: 1.2rem; display: grid; gap: 0.3rem; }
+	.card { background: white; border: 2px solid var(--ink, #1f2937); border-radius: 16px; padding: 0.8rem 1rem; }
+	.card p { margin: 0 0 0.6rem; }
 	.tw { overflow-x: auto; }
-	table { border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; width: 100%; font-size: 0.95rem; }
+	table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 	th, td { padding: 0.4rem 0.6rem; border-bottom: 1px solid #f3f4f6; text-align: left; }
 	th { color: #6b7280; font-weight: 600; }
-	.exl { background: white; border-radius: 12px; padding: 0.5rem 0.8rem; margin: 0.3rem 0; display: flex; flex-direction: column; }
+	.exl { background: #f9fafb; border-radius: 12px; padding: 0.5rem 0.8rem; margin: 0.3rem 0; display: flex; flex-direction: column; }
 	.exl span { font-weight: 700; font-size: 1.05rem; }
 	.exl i, .tr { color: #92400e; font-style: italic; }
 	.exl small, .it { color: #4b5563; }
-	.scene { color: #6b7280; font-size: 0.9rem; margin: 0 0 0.4rem; }
-	.toggles { display: flex; gap: 1rem; font-size: 0.9rem; }
+	.dots { display: flex; justify-content: center; gap: 0.4rem; margin: 0.7rem 0; }
+	.dots button { width: 0.7rem; height: 0.7rem; border-radius: 50%; border: 2px solid var(--ink, #1f2937); background: white; padding: 0; cursor: pointer; }
+	.dots button.on { background: var(--ink, #1f2937); }
+	.tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem; }
+	.tabs button { border: 2px solid var(--ink, #1f2937); background: white; border-radius: 12px; padding: 0.3rem 0.6rem; font: inherit; font-size: 0.9rem; cursor: pointer; }
+	.tabs button.on { background: var(--blue, #dbeafe); font-weight: 700; }
+	.scene { color: #6b7280; font-size: 0.9rem; margin: 0.4rem 0; }
+	.toggles { display: flex; gap: 1rem; font-size: 0.9rem; margin-bottom: 0.3rem; }
 	.lines { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
 	.lines li { background: white; border-left: 6px solid var(--c); border-radius: 12px; padding: 0.5rem 0.8rem; }
 	.who { font-size: 0.75rem; font-weight: 700; color: var(--c); text-transform: uppercase; }
 	.t { font-size: 1.15rem; margin: 0.1rem 0 0; }
 	.tr, .it { margin: 0.1rem 0 0; }
-	.list { display: grid; gap: 0.6rem; }
+	.bar { height: 0.5rem; background: #e5e7eb; border-radius: 999px; overflow: hidden; }
+	.bar div { height: 100%; background: var(--cta, #f59e0b); transition: width 0.3s; }
+	.inner, .next { display: flex; justify-content: space-between; gap: 0.5rem; margin-top: 0.8rem; }
+	.next { border-top: 2px dashed #d1d5db; padding-top: 0.8rem; margin-top: 1.2rem; }
+	.inner button, .next button { border: 2px solid var(--ink, #1f2937); background: white; border-radius: 12px; padding: 0.45rem 0.8rem; font: inherit; font-weight: 700; cursor: pointer; }
+	.inner button:disabled { opacity: 0.35; cursor: default; }
+	button.cta { background: var(--cta, #f59e0b); }
 	.score { font-weight: 800; font-size: 1.1rem; margin-top: 0.8rem; }
+	[hidden] { display: none !important; }
 </style>
