@@ -383,6 +383,10 @@
 {
 "c": "C-E1939",
 "t": "sound"
+},
+{
+"c": "C-E1974",
+"t": "sound"
 }
 ]
 },
@@ -485,11 +489,11 @@
 "t": "sound"
 },
 {
-"c": "C-642",
+"c": "C-E6982",
 "t": "sound"
 },
 {
-"c": "C-E514",
+"c": "C-642",
 "t": "sound"
 }
 ]
@@ -540,6 +544,10 @@
 "presenter": "dario",
 "img": "/img/parole/C-123.webp",
 "rel": [
+{
+"c": "C-E1978",
+"t": "sound"
+},
 {
 "c": "C-E527",
 "t": "sound"
@@ -604,7 +612,13 @@
 "book_vol": 1,
 "cat": "casa",
 "presenter": "dario",
-"img": "/img/parole/C-126.webp"
+"img": "/img/parole/C-126.webp",
+"rel": [
+{
+"c": "C-E3990",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-127",
@@ -616,7 +630,9 @@
 "book_vol": 1,
 "cat": "animali",
 "presenter": "dario",
-"img": "/img/parole/C-127.webp"
+"img": "/img/parole/C-127.webp",
+"forms": "plurale: fish",
+"forms_tr": "fish"
 },
 {
 "concept": "C-128",
@@ -734,6 +750,10 @@
 "presenter": "fleur",
 "img": "/img/parole/C-134.webp",
 "rel": [
+{
+"c": "C-E5984",
+"t": "sound"
+},
 {
 "c": "C-E3950",
 "t": "sound"
@@ -896,6 +916,10 @@
 "presenter": "lup",
 "img": "/img/parole/C-204.webp",
 "rel": [
+{
+"c": "C-E6982",
+"t": "sound"
+},
 {
 "c": "C-642",
 "t": "sound"
@@ -1064,7 +1088,9 @@
 "book_vol": 2,
 "cat": "persone",
 "presenter": "kalyna",
-"img": "/img/parole/C-213.webp"
+"img": "/img/parole/C-213.webp",
+"forms": "plurale: families",
+"forms_tr": "fèmeliz"
 },
 {
 "concept": "C-214",
@@ -1111,6 +1137,10 @@
 {
 "c": "C-214",
 "t": "pair"
+},
+{
+"c": "C-E2971",
+"t": "sound"
 },
 {
 "c": "C-540",
@@ -1235,15 +1265,15 @@
 "img": "/img/parole/C-223.webp",
 "rel": [
 {
+"c": "C-E1985",
+"t": "sound"
+},
+{
+"c": "C-E6979",
+"t": "sound"
+},
+{
 "c": "C-336",
-"t": "sound"
-},
-{
-"c": "C-E2923",
-"t": "sound"
-},
-{
-"c": "C-E5944",
 "t": "sound"
 }
 ]
@@ -1260,6 +1290,10 @@
 "presenter": "milo",
 "img": "/img/parole/C-225.webp",
 "rel": [
+{
+"c": "C-E2971",
+"t": "sound"
+},
 {
 "c": "C-219",
 "t": "sound"
@@ -1319,11 +1353,11 @@
 "t": "sound"
 },
 {
-"c": "C-328",
+"c": "C-E3982",
 "t": "sound"
 },
 {
-"c": "C-121",
+"c": "C-328",
 "t": "sound"
 }
 ]
@@ -1387,6 +1421,10 @@
 "t": "sound"
 },
 {
+"c": "C-E3989",
+"t": "sound"
+},
+{
 "c": "C-440",
 "t": "sound"
 }
@@ -1403,6 +1441,8 @@
 "cat": "emozioni",
 "presenter": "esmee",
 "img": "/img/parole/C-233.webp",
+"forms": "più… / il più…: happier, the happiest",
+"forms_tr": "hèpie, dhe hèpiest",
 "rel": [
 {
 "c": "C-234",
@@ -1681,6 +1721,8 @@
 "cat": "parole",
 "presenter": "lup",
 "img": "/img/parole/C-307.webp",
+"forms": "più… / il più…: further, the furthest",
+"forms_tr": "födhe, dhe födhest",
 "rel": [
 {
 "c": "C-308",
@@ -1785,6 +1827,8 @@
 "cat": "viaggi",
 "presenter": "lup",
 "img": "/img/parole/C-311.webp",
+"forms": "plurale: buses",
+"forms_tr": "básiz",
 "rel": [
 {
 "c": "C-309",
@@ -1947,15 +1991,15 @@
 "img": "/img/parole/C-320.webp",
 "rel": [
 {
+"c": "C-E5974",
+"t": "sound"
+},
+{
 "c": "C-E303",
 "t": "sound"
 },
 {
 "c": "C-E174",
-"t": "sound"
-},
-{
-"c": "C-E173",
 "t": "sound"
 }
 ]
@@ -1982,7 +2026,13 @@
 "book_vol": 3,
 "cat": "citta",
 "presenter": "lup",
-"img": "/img/parole/C-322.webp"
+"img": "/img/parole/C-322.webp",
+"rel": [
+{
+"c": "C-E7984",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-323",
@@ -2102,6 +2152,10 @@
 },
 {
 "c": "C-440",
+"t": "sound"
+},
+{
+"c": "C-E6976",
 "t": "sound"
 }
 ]
@@ -2239,15 +2293,15 @@
 "img": "/img/parole/C-336.webp",
 "rel": [
 {
+"c": "C-E1985",
+"t": "sound"
+},
+{
 "c": "C-E124",
 "t": "sound"
 },
 {
-"c": "C-223",
-"t": "sound"
-},
-{
-"c": "C-E2923",
+"c": "C-E6979",
 "t": "sound"
 }
 ]
@@ -2311,6 +2365,8 @@
 "cat": "azioni",
 "presenter": "lup",
 "img": "/img/parole/C-341.webp",
+"forms": "passato: swam",
+"forms_tr": "suèm",
 "rel": [
 {
 "c": "C-510",
@@ -2441,6 +2497,8 @@
 "cat": "qualita",
 "presenter": "lup",
 "img": "/img/parole/C-404.webp",
+"forms": "più… / il più…: bigger, the biggest",
+"forms_tr": "bíghe, dhe bíghest",
 "rel": [
 {
 "c": "C-405",
@@ -2471,6 +2529,8 @@
 "cat": "qualita",
 "presenter": "lup",
 "img": "/img/parole/C-405.webp",
+"forms": "più… / il più…: smaller, the smallest",
+"forms_tr": "smóole, dhe smóolest",
 "rel": [
 {
 "c": "C-404",
@@ -2488,7 +2548,9 @@
 "book_vol": 4,
 "cat": "qualita",
 "presenter": "lup",
-"img": "/img/parole/C-406.webp"
+"img": "/img/parole/C-406.webp",
+"forms": "più… / il più…: more beautiful, the most beautiful",
+"forms_tr": "moo biúutiful, dhe moust biúutiful"
 },
 {
 "concept": "C-407",
@@ -2663,15 +2725,15 @@
 "t": "pair"
 },
 {
+"c": "C-E2972",
+"t": "sound"
+},
+{
 "c": "C-535",
 "t": "sound"
 },
 {
 "c": "C-633",
-"t": "sound"
-},
-{
-"c": "C-E111",
 "t": "sound"
 }
 ]
@@ -2756,7 +2818,9 @@
 "book_vol": 4,
 "cat": "cibo",
 "presenter": "lup",
-"img": "/img/parole/C-422.webp"
+"img": "/img/parole/C-422.webp",
+"forms": "plurale: strawberries",
+"forms_tr": "stróobriz"
 },
 {
 "concept": "C-423",
@@ -2768,7 +2832,9 @@
 "book_vol": 4,
 "cat": "cibo",
 "presenter": "lup",
-"img": "/img/parole/C-423.webp"
+"img": "/img/parole/C-423.webp",
+"forms": "plurale: tomatoes",
+"forms_tr": "teméitouz"
 },
 {
 "concept": "C-424",
@@ -2932,7 +2998,9 @@
 "book_vol": 4,
 "cat": "animali",
 "presenter": "lup",
-"img": "/img/parole/C-433.webp"
+"img": "/img/parole/C-433.webp",
+"forms": "plurale: butterflies",
+"forms_tr": "báteflaiz"
 },
 {
 "concept": "C-434",
@@ -2944,7 +3012,13 @@
 "book_vol": 4,
 "cat": "colori",
 "presenter": "lup",
-"img": "/img/parole/C-434.webp"
+"img": "/img/parole/C-434.webp",
+"rel": [
+{
+"c": "C-E7983",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-435",
@@ -2989,6 +3063,10 @@
 {
 "c": "C-E473",
 "t": "ant"
+},
+{
+"c": "C-E2976",
+"t": "sound"
 }
 ]
 },
@@ -3195,6 +3273,8 @@
 "cat": "qualita",
 "presenter": "lup",
 "img": "/img/parole/C-506.webp",
+"forms": "più… / il più…: faster, the fastest",
+"forms_tr": "fáaste, dhe fáastest",
 "rel": [
 {
 "c": "C-507",
@@ -3281,6 +3361,8 @@
 "cat": "azioni",
 "presenter": "lup",
 "img": "/img/parole/C-510.webp",
+"forms": "passato: swam",
+"forms_tr": "suèm",
 "rel": [
 {
 "c": "C-341",
@@ -3299,9 +3381,15 @@
 "cat": "azioni",
 "presenter": "lup",
 "img": "/img/parole/C-511.webp",
+"forms": "passato: threw",
+"forms_tr": "thruu",
 "rel": [
 {
 "c": "C-E510",
+"t": "sound"
+},
+{
+"c": "C-E3972",
 "t": "sound"
 }
 ]
@@ -3316,7 +3404,9 @@
 "book_vol": 5,
 "cat": "azioni",
 "presenter": "lup",
-"img": "/img/parole/C-512.webp"
+"img": "/img/parole/C-512.webp",
+"forms": "passato: caught",
+"forms_tr": "koot"
 },
 {
 "concept": "C-513",
@@ -3328,7 +3418,13 @@
 "book_vol": 5,
 "cat": "azioni",
 "presenter": "lup",
-"img": "/img/parole/C-513.webp"
+"img": "/img/parole/C-513.webp",
+"rel": [
+{
+"c": "C-E1987",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-514",
@@ -3365,15 +3461,15 @@
 "img": "/img/parole/C-515.webp",
 "rel": [
 {
+"c": "C-E5976",
+"t": "sound"
+},
+{
 "c": "C-E2934",
 "t": "sound"
 },
 {
 "c": "C-E222",
-"t": "sound"
-},
-{
-"c": "C-137",
 "t": "sound"
 }
 ]
@@ -3508,7 +3604,9 @@
 "book_vol": 5,
 "cat": "corpo",
 "presenter": "lup",
-"img": "/img/parole/C-522.webp"
+"img": "/img/parole/C-522.webp",
+"forms": "plurale: feet · legs",
+"forms_tr": "fiit · legz"
 },
 {
 "concept": "C-523",
@@ -3665,6 +3763,8 @@
 "cat": "azioni",
 "presenter": "lup",
 "img": "/img/parole/C-532.webp",
+"forms": "passato: ran",
+"forms_tr": "rèn",
 "rel": [
 {
 "c": "C-533",
@@ -3733,6 +3833,8 @@
 "cat": "qualita",
 "presenter": "lup",
 "img": "/img/parole/C-534.webp",
+"forms": "più… / il più…: heavier, the heaviest",
+"forms_tr": "hévie, dhe héviest",
 "rel": [
 {
 "c": "C-535",
@@ -3761,15 +3863,15 @@
 "t": "ant"
 },
 {
+"c": "C-E2972",
+"t": "sound"
+},
+{
 "c": "C-E663",
 "t": "sound"
 },
 {
 "c": "C-633",
-"t": "sound"
-},
-{
-"c": "C-417",
 "t": "sound"
 }
 ]
@@ -3785,6 +3887,8 @@
 "cat": "qualita",
 "presenter": "lup",
 "img": "/img/parole/C-536.webp",
+"forms": "più… / il più…: taller, the tallest · higher, the highest",
+"forms_tr": "tóole, dhe tóolest · háie, dhe háiest",
 "rel": [
 {
 "c": "C-E534",
@@ -3803,6 +3907,8 @@
 "cat": "azioni",
 "presenter": "lup",
 "img": "/img/parole/C-537.webp",
+"forms": "passato: drank",
+"forms_tr": "drènk",
 "rel": [
 {
 "c": "C-E466",
@@ -3821,6 +3927,8 @@
 "cat": "qualita",
 "presenter": "lup",
 "img": "/img/parole/C-538.webp",
+"forms": "più… / il più…: colder, the coldest",
+"forms_tr": "kóulde, dhe kóuldest",
 "rel": [
 {
 "c": "C-E366",
@@ -3833,6 +3941,10 @@
 {
 "c": "C-E471",
 "t": "ant"
+},
+{
+"c": "C-E5978",
+"t": "sound"
 },
 {
 "c": "C-E260",
@@ -3880,6 +3992,10 @@
 },
 {
 "c": "C-215",
+"t": "sound"
+},
+{
+"c": "C-E1978",
 "t": "sound"
 }
 ]
@@ -4008,7 +4124,13 @@
 "book_vol": 6,
 "cat": "numeri",
 "presenter": "lup",
-"img": "/img/parole/C-605.webp"
+"img": "/img/parole/C-605.webp",
+"rel": [
+{
+"c": "C-E1991",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-606",
@@ -4083,11 +4205,15 @@
 "img": "/img/parole/C-609.webp",
 "rel": [
 {
-"c": "C-E465",
+"c": "C-E1991",
 "t": "sound"
 },
 {
-"c": "C-633",
+"c": "C-E7974",
+"t": "sound"
+},
+{
+"c": "C-E1993",
 "t": "sound"
 }
 ]
@@ -4215,6 +4341,10 @@
 {
 "c": "C-E626",
 "t": "sim"
+},
+{
+"c": "C-E4983",
+"t": "sound"
 }
 ]
 },
@@ -4567,15 +4697,15 @@
 "t": "sim"
 },
 {
+"c": "C-E2972",
+"t": "sound"
+},
+{
 "c": "C-535",
 "t": "sound"
 },
 {
 "c": "C-417",
-"t": "sound"
-},
-{
-"c": "C-E465",
 "t": "sound"
 }
 ]
@@ -4735,6 +4865,10 @@
 "t": "sound"
 },
 {
+"c": "C-E6982",
+"t": "sound"
+},
+{
 "c": "C-120",
 "t": "sound"
 }
@@ -4853,6 +4987,8 @@
 "cat": "azioni",
 "presenter": "lup",
 "img": "/img/parole/C-706.webp",
+"forms": "passato: sang",
+"forms_tr": "sèng",
 "rel": [
 {
 "c": "C-710",
@@ -4879,9 +5015,15 @@
 "cat": "azioni",
 "presenter": "lup",
 "img": "/img/parole/C-707.webp",
+"forms": "passato: drew",
+"forms_tr": "druu",
 "rel": [
 {
 "c": "C-219",
+"t": "sound"
+},
+{
+"c": "C-E5977",
 "t": "sound"
 }
 ]
@@ -4915,6 +5057,8 @@
 "cat": "azioni",
 "presenter": "lup",
 "img": "/img/parole/C-709.webp",
+"forms": "passato: read",
+"forms_tr": "red",
 "rel": [
 {
 "c": "C-722",
@@ -4962,7 +5106,19 @@
 "book_vol": 7,
 "cat": "azioni",
 "presenter": "lup",
-"img": "/img/parole/C-711.webp"
+"img": "/img/parole/C-711.webp",
+"forms": "passato: slept",
+"forms_tr": "slept",
+"rel": [
+{
+"c": "C-E3986",
+"t": "sound"
+},
+{
+"c": "C-E1979",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-712",
@@ -5870,7 +6026,9 @@
 "cat": "citta",
 "presenter": "dario",
 "kind": "object",
-"img": "/img/parole/C-E128.svg"
+"img": "/img/parole/C-E128.svg",
+"forms": "plurale: countries",
+"forms_tr": "kántriz"
 },
 {
 "concept": "C-E129",
@@ -6068,7 +6226,9 @@
 "cat": "azioni",
 "presenter": "dario",
 "kind": "action",
-"img": "/img/parole/C-E144.svg"
+"img": "/img/parole/C-E144.svg",
+"forms": "passato: spoke",
+"forms_tr": "spouk"
 },
 {
 "concept": "C-E145",
@@ -6081,6 +6241,8 @@
 "presenter": "dario",
 "kind": "action",
 "img": "/img/parole/C-E145.svg",
+"forms": "passato: understood",
+"forms_tr": "andestúd",
 "rel": [
 {
 "c": "C-E758",
@@ -6098,7 +6260,9 @@
 "cat": "azioni",
 "presenter": "dario",
 "kind": "action",
-"img": "/img/parole/C-E146.svg"
+"img": "/img/parole/C-E146.svg",
+"forms": "passato: knew",
+"forms_tr": "niuu"
 },
 {
 "concept": "C-E147",
@@ -6200,7 +6364,9 @@
 "cat": "persone",
 "presenter": "dario",
 "kind": "object",
-"img": "/img/parole/C-E153.svg"
+"img": "/img/parole/C-E153.svg",
+"forms": "plurale: people",
+"forms_tr": "píipel"
 },
 {
 "concept": "C-E154",
@@ -6213,6 +6379,8 @@
 "presenter": "dario",
 "kind": "object",
 "img": "/img/parole/C-E154.svg",
+"forms": "plurale: women",
+"forms_tr": "uímin",
 "rel": [
 {
 "c": "C-E155",
@@ -6231,6 +6399,8 @@
 "presenter": "dario",
 "kind": "object",
 "img": "/img/parole/C-E155.svg",
+"forms": "plurale: men",
+"forms_tr": "men",
 "rel": [
 {
 "c": "C-E154",
@@ -6260,7 +6430,9 @@
 "cat": "persone",
 "presenter": "dario",
 "kind": "object",
-"img": "/img/parole/C-E156.svg"
+"img": "/img/parole/C-E156.svg",
+"forms": "plurale: children",
+"forms_tr": "c'íldren"
 },
 {
 "concept": "C-E158",
@@ -6357,6 +6529,8 @@
 "presenter": "dario",
 "kind": "quality",
 "img": "/img/parole/C-E165.svg",
+"forms": "più… / il più…: worse, the worst",
+"forms_tr": "uös, dhe uöst",
 "rel": [
 {
 "c": "C-539",
@@ -6499,6 +6673,14 @@
 "img": "/img/parole/C-E174.svg",
 "rel": [
 {
+"c": "C-E1979",
+"t": "sound"
+},
+{
+"c": "C-E5975",
+"t": "sound"
+},
+{
 "c": "C-320",
 "t": "sound"
 }
@@ -6593,6 +6775,8 @@
 "presenter": "kalyna",
 "kind": "object",
 "img": "/img/parole/C-E204.svg",
+"forms": "plurale: wives",
+"forms_tr": "uaivz",
 "rel": [
 {
 "c": "C-E203",
@@ -6885,11 +7069,11 @@
 "t": "sound"
 },
 {
-"c": "C-E2934",
+"c": "C-E5976",
 "t": "sound"
 },
 {
-"c": "C-533",
+"c": "C-E2934",
 "t": "sound"
 }
 ]
@@ -6953,6 +7137,8 @@
 "presenter": "kalyna",
 "kind": "object",
 "img": "/img/parole/C-E227.svg",
+"forms": "plurale: shelves",
+"forms_tr": "shelvz",
 "rel": [
 {
 "c": "C-E1934",
@@ -7130,6 +7316,8 @@
 "presenter": "kalyna",
 "kind": "action",
 "img": "/img/parole/C-E239.svg",
+"forms": "passato: gave",
+"forms_tr": "geiv",
 "rel": [
 {
 "c": "C-227",
@@ -7148,6 +7336,8 @@
 "presenter": "kalyna",
 "kind": "action",
 "img": "/img/parole/C-E240.svg",
+"forms": "passato: got up",
+"forms_tr": "got ap",
 "rel": [
 {
 "c": "C-E251",
@@ -7165,7 +7355,9 @@
 "cat": "casa",
 "presenter": "kalyna",
 "kind": "action",
-"img": "/img/parole/C-E241.svg"
+"img": "/img/parole/C-E241.svg",
+"forms": "passato: woke up",
+"forms_tr": "uouk ap"
 },
 {
 "concept": "C-E242",
@@ -7279,7 +7471,9 @@
 "cat": "azioni",
 "presenter": "kalyna",
 "kind": "action",
-"img": "/img/parole/C-E249.svg"
+"img": "/img/parole/C-E249.svg",
+"forms": "passato: did · made",
+"forms_tr": "did · meid"
 },
 {
 "concept": "C-E250",
@@ -7327,7 +7521,9 @@
 "cat": "azioni",
 "presenter": "kalyna",
 "kind": "action",
-"img": "/img/parole/C-E252.svg"
+"img": "/img/parole/C-E252.svg",
+"forms": "plurale: watches",
+"forms_tr": "uóc'iz"
 },
 {
 "concept": "C-E253",
@@ -7339,7 +7535,9 @@
 "cat": "azioni",
 "presenter": "kalyna",
 "kind": "action",
-"img": "/img/parole/C-E253.svg"
+"img": "/img/parole/C-E253.svg",
+"forms": "passato: saw",
+"forms_tr": "soo"
 },
 {
 "concept": "C-E254",
@@ -7351,7 +7549,9 @@
 "cat": "azioni",
 "presenter": "kalyna",
 "kind": "action",
-"img": "/img/parole/C-E254.svg"
+"img": "/img/parole/C-E254.svg",
+"forms": "passato: sat",
+"forms_tr": "sèt"
 },
 {
 "concept": "C-E255",
@@ -7363,7 +7563,9 @@
 "cat": "azioni",
 "presenter": "kalyna",
 "kind": "action",
-"img": "/img/parole/C-E255.svg"
+"img": "/img/parole/C-E255.svg",
+"forms": "passato: stood",
+"forms_tr": "stud"
 },
 {
 "concept": "C-E256",
@@ -7434,6 +7636,8 @@
 "presenter": "kalyna",
 "kind": "quality",
 "img": "/img/parole/C-E260.svg",
+"forms": "più… / il più…: older, the oldest",
+"forms_tr": "óulde, dhi óuldest",
 "book_vol": 2,
 "rel": [
 {
@@ -7445,7 +7649,15 @@
 "t": "ant"
 },
 {
+"c": "C-E5978",
+"t": "sound"
+},
+{
 "c": "C-538",
+"t": "sound"
+},
+{
+"c": "C-E4980",
 "t": "sound"
 }
 ]
@@ -7461,6 +7673,8 @@
 "presenter": "kalyna",
 "kind": "quality",
 "img": "/img/parole/C-E261.svg",
+"forms": "più… / il più…: younger, the youngest",
+"forms_tr": "iánghe, dhe iánghest",
 "rel": [
 {
 "c": "C-E260",
@@ -7479,6 +7693,8 @@
 "presenter": "kalyna",
 "kind": "quality",
 "img": "/img/parole/C-E262.svg",
+"forms": "più… / il più…: better, the best",
+"forms_tr": "béte, dhe best",
 "book_vol": 2,
 "rel": [
 {
@@ -7498,6 +7714,8 @@
 "presenter": "kalyna",
 "kind": "quality",
 "img": "/img/parole/C-E263.svg",
+"forms": "più… / il più…: worse, the worst",
+"forms_tr": "uös, dhe uöst",
 "rel": [
 {
 "c": "C-E262",
@@ -7553,6 +7771,10 @@
 },
 {
 "c": "C-E612",
+"t": "sound"
+},
+{
+"c": "C-E2981",
 "t": "sound"
 },
 {
@@ -7795,6 +8017,10 @@
 },
 {
 "c": "C-320",
+"t": "sound"
+},
+{
+"c": "C-E3989",
 "t": "sound"
 }
 ]
@@ -8238,6 +8464,10 @@
 {
 "c": "C-E336",
 "t": "sound"
+},
+{
+"c": "C-E1977",
+"t": "sound"
 }
 ]
 },
@@ -8276,6 +8506,10 @@
 },
 {
 "c": "C-E334",
+"t": "sound"
+},
+{
+"c": "C-E1977",
 "t": "sound"
 }
 ]
@@ -8331,6 +8565,8 @@
 "presenter": "milo",
 "kind": "action",
 "img": "/img/parole/C-E340.svg",
+"forms": "passato: went",
+"forms_tr": "uent",
 "rel": [
 {
 "c": "C-533",
@@ -8353,6 +8589,8 @@
 "presenter": "milo",
 "kind": "action",
 "img": "/img/parole/C-E341.svg",
+"forms": "passato: went",
+"forms_tr": "uent",
 "rel": [
 {
 "c": "C-E340",
@@ -8371,6 +8609,8 @@
 "presenter": "milo",
 "kind": "action",
 "img": "/img/parole/C-E342.svg",
+"forms": "passato: went",
+"forms_tr": "uent",
 "rel": [
 {
 "c": "C-533",
@@ -8388,7 +8628,9 @@
 "cat": "viaggi",
 "presenter": "milo",
 "kind": "action",
-"img": "/img/parole/C-E343.svg"
+"img": "/img/parole/C-E343.svg",
+"forms": "passato: flew",
+"forms_tr": "fluu"
 },
 {
 "concept": "C-E344",
@@ -8401,6 +8643,8 @@
 "presenter": "milo",
 "kind": "action",
 "img": "/img/parole/C-E344.svg",
+"forms": "passato: came",
+"forms_tr": "keim",
 "rel": [
 {
 "c": "C-E345",
@@ -8419,6 +8663,8 @@
 "presenter": "milo",
 "kind": "action",
 "img": "/img/parole/C-E345.svg",
+"forms": "passato: left",
+"forms_tr": "left",
 "rel": [
 {
 "c": "C-E344",
@@ -8645,6 +8891,10 @@
 {
 "c": "C-E363",
 "t": "sim"
+},
+{
+"c": "C-E3990",
+"t": "sound"
 }
 ]
 },
@@ -8793,6 +9043,8 @@
 "presenter": "milo",
 "kind": "quality",
 "img": "/img/parole/C-E367.svg",
+"forms": "più… / il più…: hotter, the hottest",
+"forms_tr": "hóte, dhe hótest",
 "rel": [
 {
 "c": "C-538",
@@ -8980,6 +9232,8 @@
 "presenter": "fleur",
 "kind": "action",
 "img": "/img/parole/C-E401.svg",
+"forms": "passato: bought",
+"forms_tr": "boot",
 "rel": [
 {
 "c": "C-E402",
@@ -8998,6 +9252,8 @@
 "presenter": "fleur",
 "kind": "action",
 "img": "/img/parole/C-E402.svg",
+"forms": "passato: bought",
+"forms_tr": "boot",
 "rel": [
 {
 "c": "C-E401",
@@ -9015,7 +9271,9 @@
 "cat": "negozi",
 "presenter": "fleur",
 "kind": "action",
-"img": "/img/parole/C-E403.svg"
+"img": "/img/parole/C-E403.svg",
+"forms": "passato: cost",
+"forms_tr": "kost"
 },
 {
 "concept": "C-E404",
@@ -9094,6 +9352,10 @@
 {
 "c": "C-E429",
 "t": "sound"
+},
+{
+"c": "C-E2973",
+"t": "sound"
 }
 ]
 },
@@ -9144,6 +9406,8 @@
 "presenter": "fleur",
 "kind": "quality",
 "img": "/img/parole/C-E412.svg",
+"forms": "più… / il più…: cheaper, the cheapest",
+"forms_tr": "c'íipe, dhe c'íipest",
 "rel": [
 {
 "c": "C-E413",
@@ -9166,6 +9430,8 @@
 "presenter": "fleur",
 "kind": "quality",
 "img": "/img/parole/C-E413.svg",
+"forms": "più… / il più…: more expensive, the most expensive",
+"forms_tr": "moor ikspénsiv, dhe moust ikspénsiv",
 "rel": [
 {
 "c": "C-E412",
@@ -9219,7 +9485,9 @@
 "cat": "negozi",
 "presenter": "fleur",
 "kind": "action",
-"img": "/img/parole/C-E417.svg"
+"img": "/img/parole/C-E417.svg",
+"forms": "passato: paid",
+"forms_tr": "peid"
 },
 {
 "concept": "C-E418",
@@ -9348,6 +9616,10 @@
 "t": "sound"
 },
 {
+"c": "C-E2976",
+"t": "sound"
+},
+{
 "c": "C-E4943",
 "t": "sound"
 }
@@ -9412,11 +9684,11 @@
 "t": "sound"
 },
 {
-"c": "C-E409",
+"c": "C-E1990",
 "t": "sound"
 },
 {
-"c": "C-E3941",
+"c": "C-E409",
 "t": "sound"
 }
 ]
@@ -9659,7 +9931,13 @@
 "presenter": "fleur",
 "kind": "object",
 "img": "/img/parole/C-E446.svg",
-"book_vol": 4
+"book_vol": 4,
+"rel": [
+{
+"c": "C-E2976",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E447",
@@ -9774,6 +10052,10 @@
 {
 "c": "C-E5928",
 "t": "sound"
+},
+{
+"c": "C-E2982",
+"t": "sound"
 }
 ]
 },
@@ -9815,6 +10097,10 @@
 "rel": [
 {
 "c": "C-404",
+"t": "sound"
+},
+{
+"c": "C-E6975",
 "t": "sound"
 }
 ]
@@ -9937,6 +10223,8 @@
 "presenter": "fleur",
 "kind": "object",
 "img": "/img/parole/C-E462.svg",
+"forms": "plurale: glasses",
+"forms_tr": "gláasiz",
 "rel": [
 {
 "c": "C-432",
@@ -9999,6 +10287,8 @@
 "presenter": "fleur",
 "kind": "object",
 "img": "/img/parole/C-E465.svg",
+"forms": "plurale: knives",
+"forms_tr": "naivz",
 "rel": [
 {
 "c": "C-E204",
@@ -10009,7 +10299,7 @@
 "t": "sound"
 },
 {
-"c": "C-633",
+"c": "C-E1990",
 "t": "sound"
 }
 ]
@@ -10025,6 +10315,8 @@
 "presenter": "fleur",
 "kind": "action",
 "img": "/img/parole/C-E466.svg",
+"forms": "passato: ate",
+"forms_tr": "et",
 "rel": [
 {
 "c": "C-537",
@@ -10054,7 +10346,9 @@
 "cat": "cibo",
 "presenter": "fleur",
 "kind": "action",
-"img": "/img/parole/C-E468.svg"
+"img": "/img/parole/C-E468.svg",
+"forms": "passato: took",
+"forms_tr": "tuk"
 },
 {
 "concept": "C-E469",
@@ -10091,6 +10385,8 @@
 "presenter": "fleur",
 "kind": "quality",
 "img": "/img/parole/C-E471.svg",
+"forms": "più… / il più…: hotter, the hottest",
+"forms_tr": "hóte, dhe hótest",
 "rel": [
 {
 "c": "C-538",
@@ -10310,7 +10606,9 @@
 "cat": "corpo",
 "presenter": "tomas",
 "kind": "object",
-"img": "/img/parole/C-E508.svg"
+"img": "/img/parole/C-E508.svg",
+"forms": "plurale: teeth",
+"forms_tr": "tiith"
 },
 {
 "concept": "C-E509",
@@ -10586,6 +10884,8 @@
 "presenter": "tomas",
 "kind": "object",
 "img": "/img/parole/C-E524.svg",
+"forms": "plurale: dresses",
+"forms_tr": "drésiz",
 "rel": [
 {
 "c": "C-E152",
@@ -10645,6 +10945,10 @@
 "rel": [
 {
 "c": "C-123",
+"t": "sound"
+},
+{
+"c": "C-E1978",
 "t": "sound"
 },
 {
@@ -10731,7 +11035,9 @@
 "cat": "vestiti",
 "presenter": "tomas",
 "kind": "action",
-"img": "/img/parole/C-E532.svg"
+"img": "/img/parole/C-E532.svg",
+"forms": "passato: wore",
+"forms_tr": "uoo"
 },
 {
 "concept": "C-E533",
@@ -10756,6 +11062,8 @@
 "presenter": "tomas",
 "kind": "quality",
 "img": "/img/parole/C-E534.svg",
+"forms": "più… / il più…: shorter, the shortest",
+"forms_tr": "shóote, dhe shóotest",
 "rel": [
 {
 "c": "C-536",
@@ -10774,6 +11082,8 @@
 "presenter": "tomas",
 "kind": "quality",
 "img": "/img/parole/C-E535.svg",
+"forms": "più… / il più…: longer, the longest",
+"forms_tr": "lónghe, dhe lónghest",
 "rel": [
 {
 "c": "C-E536",
@@ -10800,6 +11110,8 @@
 "presenter": "tomas",
 "kind": "quality",
 "img": "/img/parole/C-E536.svg",
+"forms": "più… / il più…: shorter, the shortest",
+"forms_tr": "shóote, dhe shóotest",
 "rel": [
 {
 "c": "C-E535",
@@ -10830,6 +11142,8 @@
 "presenter": "tomas",
 "kind": "quality",
 "img": "/img/parole/C-E537.svg",
+"forms": "più… / il più…: stronger, the strongest",
+"forms_tr": "strónghe, dhe strónghest",
 "rel": [
 {
 "c": "C-E538",
@@ -10874,6 +11188,8 @@
 "presenter": "tomas",
 "kind": "quality",
 "img": "/img/parole/C-E540.svg",
+"forms": "più… / il più…: slower, the slowest",
+"forms_tr": "slóue, dhe slóuest",
 "rel": [
 {
 "c": "C-506",
@@ -10900,6 +11216,8 @@
 "presenter": "tomas",
 "kind": "quality",
 "img": "/img/parole/C-E541.svg",
+"forms": "più… / il più…: more difficult, the most difficult",
+"forms_tr": "moo dífikelt, dhe moust dífikelt",
 "rel": [
 {
 "c": "C-E542",
@@ -10918,6 +11236,8 @@
 "presenter": "tomas",
 "kind": "quality",
 "img": "/img/parole/C-E542.svg",
+"forms": "più… / il più…: easier, the easiest",
+"forms_tr": "íizie, dhi íiziest",
 "rel": [
 {
 "c": "C-E541",
@@ -10979,7 +11299,9 @@
 "cat": "azioni",
 "presenter": "tomas",
 "kind": "action",
-"img": "/img/parole/C-E545.svg"
+"img": "/img/parole/C-E545.svg",
+"forms": "passato: thought",
+"forms_tr": "thoot"
 },
 {
 "concept": "C-E546",
@@ -11059,7 +11381,9 @@
 "cat": "azioni",
 "presenter": "tomas",
 "kind": "action",
-"img": "/img/parole/C-E551.svg"
+"img": "/img/parole/C-E551.svg",
+"forms": "passato: began",
+"forms_tr": "bighèn"
 },
 {
 "concept": "C-E552",
@@ -11072,6 +11396,8 @@
 "presenter": "tomas",
 "kind": "action",
 "img": "/img/parole/C-E552.svg",
+"forms": "passato: lost",
+"forms_tr": "lost",
 "rel": [
 {
 "c": "C-541",
@@ -11341,6 +11667,10 @@
 "t": "sound"
 },
 {
+"c": "C-E2981",
+"t": "sound"
+},
+{
 "c": "C-E628",
 "t": "sound"
 }
@@ -11516,7 +11846,13 @@
 "cat": "numeri",
 "presenter": "romy",
 "kind": "object",
-"img": "/img/parole/C-E625.svg"
+"img": "/img/parole/C-E625.svg",
+"rel": [
+{
+"c": "C-E2979",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E626",
@@ -12070,6 +12406,10 @@
 {
 "c": "C-E663",
 "t": "ant"
+},
+{
+"c": "C-E2982",
+"t": "sound"
 }
 ]
 },
@@ -12301,14 +12641,16 @@
 {
 "concept": "C-E704",
 "volume": 7,
-"en": "to learn, to teach",
-"tr": "tu löön, tu tiic'",
-"it": "imparare, insegnare",
+"en": "to learn",
+"tr": "tu löön",
+"it": "imparare",
 "origin": "extra",
 "cat": "azioni",
 "presenter": "esmee",
 "kind": "action",
-"img": "/img/parole/C-E704.svg"
+"img": "/img/parole/C-E704.svg",
+"forms": "passato: learnt / learned",
+"forms_tr": "lönt / lönd"
 },
 {
 "concept": "C-E705",
@@ -12408,6 +12750,10 @@
 "rel": [
 {
 "c": "C-722",
+"t": "sound"
+},
+{
+"c": "C-E3982",
 "t": "sound"
 },
 {
@@ -12569,7 +12915,7 @@
 "t": "sound"
 },
 {
-"c": "C-103",
+"c": "C-E4982",
 "t": "sound"
 }
 ]
@@ -12789,7 +13135,13 @@
 "cat": "gioco",
 "presenter": "esmee",
 "kind": "object",
-"img": "/img/parole/C-E737.svg"
+"img": "/img/parole/C-E737.svg",
+"rel": [
+{
+"c": "C-E5972",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E738",
@@ -12837,7 +13189,9 @@
 "cat": "azioni",
 "presenter": "esmee",
 "kind": "action",
-"img": "/img/parole/C-E741.svg"
+"img": "/img/parole/C-E741.svg",
+"forms": "passato: wrote",
+"forms_tr": "rout"
 },
 {
 "concept": "C-E742",
@@ -12849,7 +13203,9 @@
 "cat": "azioni",
 "presenter": "esmee",
 "kind": "action",
-"img": "/img/parole/C-E742.svg"
+"img": "/img/parole/C-E742.svg",
+"forms": "passato: told",
+"forms_tr": "tould"
 },
 {
 "concept": "C-E743",
@@ -12904,6 +13260,8 @@
 "presenter": "esmee",
 "kind": "action",
 "img": "/img/parole/C-E746.svg",
+"forms": "passato: forgot",
+"forms_tr": "fegót",
 "rel": [
 {
 "c": "C-E745",
@@ -12921,7 +13279,9 @@
 "cat": "azioni",
 "presenter": "esmee",
 "kind": "action",
-"img": "/img/parole/C-E747.svg"
+"img": "/img/parole/C-E747.svg",
+"forms": "passato: met",
+"forms_tr": "met"
 },
 {
 "concept": "C-E748",
@@ -12933,7 +13293,9 @@
 "cat": "azioni",
 "presenter": "esmee",
 "kind": "action",
-"img": "/img/parole/C-E748.svg"
+"img": "/img/parole/C-E748.svg",
+"forms": "passato: met",
+"forms_tr": "met"
 },
 {
 "concept": "C-E749",
@@ -12945,7 +13307,9 @@
 "cat": "azioni",
 "presenter": "esmee",
 "kind": "action",
-"img": "/img/parole/C-E749.svg"
+"img": "/img/parole/C-E749.svg",
+"forms": "passato: gave",
+"forms_tr": "geiv"
 },
 {
 "concept": "C-E750",
@@ -12969,7 +13333,9 @@
 "cat": "azioni",
 "presenter": "esmee",
 "kind": "action",
-"img": "/img/parole/C-E751.svg"
+"img": "/img/parole/C-E751.svg",
+"forms": "passato: sent",
+"forms_tr": "sent"
 },
 {
 "concept": "C-E752",
@@ -13405,6 +13771,10 @@
 "t": "sound"
 },
 {
+"c": "C-E1986",
+"t": "sound"
+},
+{
 "c": "C-119",
 "t": "sound"
 }
@@ -13469,7 +13839,7 @@
 "t": "sound"
 },
 {
-"c": "C-E1935",
+"c": "C-E1986",
 "t": "sound"
 }
 ]
@@ -13495,6 +13865,8 @@
 "cat": "scuola",
 "presenter": "lup",
 "kind": "word",
+"forms": "passato: said",
+"forms_tr": "sed",
 "rel": [
 {
 "c": "C-631",
@@ -13711,6 +14083,8 @@
 "cat": "persone",
 "presenter": "lup",
 "kind": "word",
+"forms": "plurale: babies",
+"forms_tr": "béibiz",
 "rel": [
 {
 "c": "C-640",
@@ -13752,15 +14126,15 @@
 "kind": "word",
 "rel": [
 {
+"c": "C-E1985",
+"t": "sound"
+},
+{
+"c": "C-E6979",
+"t": "sound"
+},
+{
 "c": "C-336",
-"t": "sound"
-},
-{
-"c": "C-223",
-"t": "sound"
-},
-{
-"c": "C-E439",
 "t": "sound"
 }
 ]
@@ -13861,15 +14235,15 @@
 "kind": "word",
 "rel": [
 {
+"c": "C-E5974",
+"t": "sound"
+},
+{
 "c": "C-E367",
 "t": "sound"
 },
 {
 "c": "C-E471",
-"t": "sound"
-},
-{
-"c": "C-E5922",
 "t": "sound"
 }
 ]
@@ -13923,11 +14297,11 @@
 "t": "sound"
 },
 {
-"c": "C-E222",
+"c": "C-E5976",
 "t": "sound"
 },
 {
-"c": "C-333",
+"c": "C-E222",
 "t": "sound"
 }
 ]
@@ -14035,6 +14409,10 @@
 {
 "c": "C-E473",
 "t": "sound"
+},
+{
+"c": "C-E5979",
+"t": "sound"
 }
 ]
 },
@@ -14114,6 +14492,8 @@
 "cat": "casa",
 "presenter": "lup",
 "kind": "word",
+"forms": "plurale: boxes",
+"forms_tr": "bóksiz",
 "rel": [
 {
 "c": "C-E374",
@@ -14223,6 +14603,8 @@
 "cat": "citta",
 "presenter": "lup",
 "kind": "word",
+"forms": "plurale: cities",
+"forms_tr": "sítiz",
 "rel": [
 {
 "c": "C-E616",
@@ -14265,7 +14647,9 @@
 "origin": "extra",
 "cat": "citta",
 "presenter": "lup",
-"kind": "word"
+"kind": "word",
+"forms": "plurale: bus stops",
+"forms_tr": "bas stops"
 },
 {
 "concept": "C-E3924",
@@ -14406,6 +14790,10 @@
 "kind": "word",
 "rel": [
 {
+"c": "C-E2975",
+"t": "sound"
+},
+{
 "c": "C-E663",
 "t": "sound"
 }
@@ -14494,6 +14882,8 @@
 "cat": "viaggi",
 "presenter": "lup",
 "kind": "word",
+"forms": "passato: drove",
+"forms_tr": "drouv",
 "rel": [
 {
 "c": "C-E711",
@@ -14511,6 +14901,8 @@
 "cat": "viaggi",
 "presenter": "lup",
 "kind": "word",
+"forms": "passato: rode",
+"forms_tr": "roud",
 "rel": [
 {
 "c": "C-709",
@@ -14701,6 +15093,10 @@
 "kind": "word",
 "rel": [
 {
+"c": "C-E1990",
+"t": "sound"
+},
+{
 "c": "C-E429",
 "t": "sound"
 }
@@ -14760,6 +15156,8 @@
 "cat": "negozi",
 "presenter": "lup",
 "kind": "word",
+"forms": "passato: sold",
+"forms_tr": "sould",
 "rel": [
 {
 "c": "C-E1934",
@@ -14770,7 +15168,7 @@
 "t": "sound"
 },
 {
-"c": "C-E514",
+"c": "C-E7988",
 "t": "sound"
 }
 ]
@@ -14784,7 +15182,13 @@
 "origin": "extra",
 "cat": "negozi",
 "presenter": "lup",
-"kind": "word"
+"kind": "word",
+"rel": [
+{
+"c": "C-E3991",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E4922",
@@ -14867,7 +15271,9 @@
 "origin": "extra",
 "cat": "cibo",
 "presenter": "lup",
-"kind": "word"
+"kind": "word",
+"forms": "plurale: sandwiches",
+"forms_tr": "sènuic'iz"
 },
 {
 "concept": "C-E4929",
@@ -14912,6 +15318,8 @@
 "cat": "cibo",
 "presenter": "lup",
 "kind": "word",
+"forms": "plurale: potatoes",
+"forms_tr": "petéitouz",
 "rel": [
 {
 "c": "C-E428",
@@ -15334,6 +15742,10 @@
 "t": "sound"
 },
 {
+"c": "C-E5983",
+"t": "sound"
+},
+{
 "c": "C-238",
 "t": "sound"
 }
@@ -15488,7 +15900,13 @@
 "origin": "extra",
 "cat": "emozioni",
 "presenter": "lup",
-"kind": "word"
+"kind": "word",
+"rel": [
+{
+"c": "C-E5980",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E5943",
@@ -15639,7 +16057,13 @@
 "origin": "extra",
 "cat": "qualita",
 "presenter": "lup",
-"kind": "word"
+"kind": "word",
+"rel": [
+{
+"c": "C-E6977",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E5954",
@@ -15723,11 +16147,11 @@
 "t": "sound"
 },
 {
-"c": "C-E233",
+"c": "C-E3982",
 "t": "sound"
 },
 {
-"c": "C-E712",
+"c": "C-E7978",
 "t": "sound"
 }
 ]
@@ -15742,6 +16166,8 @@
 "cat": "gioco",
 "presenter": "lup",
 "kind": "word",
+"forms": "passato: hit",
+"forms_tr": "hit",
 "rel": [
 {
 "c": "C-608",
@@ -15856,7 +16282,13 @@
 "origin": "extra",
 "cat": "numeri",
 "presenter": "lup",
-"kind": "word"
+"kind": "word",
+"rel": [
+{
+"c": "C-E3974",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E6921",
@@ -16219,6 +16651,2041 @@
 "cat": "saluti",
 "presenter": "lup",
 "kind": "word"
+},
+{
+"concept": "C-E1970",
+"volume": 1,
+"en": "crocodile",
+"tr": "krókedail",
+"it": "coccodrillo",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1971",
+"volume": 1,
+"en": "elephant",
+"tr": "élifent",
+"it": "elefante",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1972",
+"volume": 1,
+"en": "giraffe",
+"tr": "g'iráaf",
+"it": "giraffa",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1973",
+"volume": 1,
+"en": "monkey",
+"tr": "mánki",
+"it": "scimmia",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E406",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1974",
+"volume": 1,
+"en": "snake",
+"tr": "sneik",
+"it": "serpente",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-115",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1975",
+"volume": 1,
+"en": "spider",
+"tr": "spáide",
+"it": "ragno",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1976",
+"volume": 1,
+"en": "duck",
+"tr": "dak",
+"it": "anatra",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1977",
+"volume": 1,
+"en": "frog",
+"tr": "frog",
+"it": "rana",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E334",
+"t": "sound"
+},
+{
+"c": "C-E336",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1978",
+"volume": 1,
+"en": "goat",
+"tr": "gout",
+"it": "capra",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-123",
+"t": "sound"
+},
+{
+"c": "C-E527",
+"t": "sound"
+},
+{
+"c": "C-540",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1979",
+"volume": 1,
+"en": "sheep",
+"tr": "shiip",
+"it": "pecora, pecore",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word",
+"forms": "plurale: sheep",
+"forms_tr": "shiip",
+"rel": [
+{
+"c": "C-E174",
+"t": "sound"
+},
+{
+"c": "C-711",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1980",
+"volume": 1,
+"en": "donkey",
+"tr": "dónki",
+"it": "asino",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1981",
+"volume": 1,
+"en": "hippo",
+"tr": "hípou",
+"it": "ippopotamo",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1982",
+"volume": 1,
+"en": "lizard",
+"tr": "lízed",
+"it": "lucertola",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1983",
+"volume": 1,
+"en": "kangaroo",
+"tr": "kèngerúu",
+"it": "canguro",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1984",
+"volume": 1,
+"en": "panda",
+"tr": "pènde",
+"it": "panda",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1985",
+"volume": 1,
+"en": "bat",
+"tr": "bèt",
+"it": "pipistrello",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E6979",
+"t": "sound"
+},
+{
+"c": "C-336",
+"t": "sound"
+},
+{
+"c": "C-223",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1986",
+"volume": 1,
+"en": "tail",
+"tr": "teil",
+"it": "coda",
+"origin": "extra",
+"cat": "animali",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E1939",
+"t": "sound"
+},
+{
+"c": "C-E1935",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1987",
+"volume": 1,
+"en": "nest",
+"tr": "nest",
+"it": "nido",
+"origin": "extra",
+"cat": "natura",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-513",
+"t": "sound"
+},
+{
+"c": "C-E5983",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1988",
+"volume": 1,
+"en": "people",
+"tr": "píipel",
+"it": "persone, gente",
+"origin": "book",
+"cat": "persone",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 7
+},
+{
+"concept": "C-E1989",
+"volume": 1,
+"en": "name",
+"tr": "neim",
+"it": "nome",
+"origin": "book",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 3
+},
+{
+"concept": "C-E1990",
+"volume": 1,
+"en": "nice",
+"tr": "nais",
+"it": "carino, simpatico",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E3953",
+"t": "sound"
+},
+{
+"c": "C-E429",
+"t": "sound"
+},
+{
+"c": "C-E465",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1991",
+"volume": 1,
+"en": "fine",
+"tr": "fain",
+"it": "bene (sto bene)",
+"origin": "book",
+"cat": "saluti",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 5,
+"rel": [
+{
+"c": "C-E7974",
+"t": "sound"
+},
+{
+"c": "C-E1993",
+"t": "sound"
+},
+{
+"c": "C-609",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E1992",
+"volume": 1,
+"en": "oh dear!",
+"tr": "ou día!",
+"it": "oh, povero me!",
+"origin": "extra",
+"cat": "saluti",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E1993",
+"volume": 1,
+"en": "mine",
+"tr": "main",
+"it": "mio, mia (pronome: è mio)",
+"origin": "book",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 4,
+"rel": [
+{
+"c": "C-E1991",
+"t": "sound"
+},
+{
+"c": "C-E7974",
+"t": "sound"
+},
+{
+"c": "C-609",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2970",
+"volume": 2,
+"en": "party",
+"tr": "páati",
+"it": "festa",
+"origin": "book",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 2,
+"rel": [
+{
+"c": "C-E7984",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2971",
+"volume": 2,
+"en": "doll",
+"tr": "dol",
+"it": "bambola",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-215",
+"t": "sound"
+},
+{
+"c": "C-225",
+"t": "sound"
+},
+{
+"c": "C-219",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2972",
+"volume": 2,
+"en": "kite",
+"tr": "kait",
+"it": "aquilone",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-535",
+"t": "sound"
+},
+{
+"c": "C-633",
+"t": "sound"
+},
+{
+"c": "C-417",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2973",
+"volume": 2,
+"en": "prize",
+"tr": "praiz",
+"it": "premio",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E409",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2974",
+"volume": 2,
+"en": "basement",
+"tr": "béisment",
+"it": "seminterrato, cantina",
+"origin": "extra",
+"cat": "casa",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2975",
+"volume": 2,
+"en": "lift",
+"tr": "lift",
+"it": "ascensore",
+"origin": "extra",
+"cat": "casa",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E3933",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2976",
+"volume": 2,
+"en": "seat",
+"tr": "siit",
+"it": "posto a sedere",
+"origin": "extra",
+"cat": "casa",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E425",
+"t": "sound"
+},
+{
+"c": "C-437",
+"t": "sound"
+},
+{
+"c": "C-E446",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2977",
+"volume": 2,
+"en": "brush",
+"tr": "brash",
+"it": "spazzola; spazzolare",
+"origin": "extra",
+"cat": "casa",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2978",
+"volume": 2,
+"en": "smile",
+"tr": "smail",
+"it": "sorridere; sorriso",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2979",
+"volume": 2,
+"en": "laugh",
+"tr": "laaf",
+"it": "ridere",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E625",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2980",
+"volume": 2,
+"en": "cry",
+"tr": "krai",
+"it": "piangere",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E6976",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2981",
+"volume": 2,
+"en": "naughty",
+"tr": "nóoti",
+"it": "birichino, monello",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E265",
+"t": "sound"
+},
+{
+"c": "C-E612",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2982",
+"volume": 2,
+"en": "curly",
+"tr": "köli",
+"it": "riccio (capelli)",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E662",
+"t": "sound"
+},
+{
+"c": "C-E453",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2983",
+"volume": 2,
+"en": "blonde",
+"tr": "blond",
+"it": "biondo",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2984",
+"volume": 2,
+"en": "moustache",
+"tr": "mestáash",
+"it": "baffi",
+"origin": "extra",
+"cat": "corpo",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2985",
+"volume": 2,
+"en": "grown-up",
+"tr": "gróun-ap",
+"it": "adulto",
+"origin": "extra",
+"cat": "persone",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2986",
+"volume": 2,
+"en": "mat",
+"tr": "mèt",
+"it": "tappetino",
+"origin": "extra",
+"cat": "casa",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E1985",
+"t": "sound"
+},
+{
+"c": "C-E6979",
+"t": "sound"
+},
+{
+"c": "C-336",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E2987",
+"volume": 2,
+"en": "handbag",
+"tr": "hèndbèg",
+"it": "borsetta",
+"origin": "extra",
+"cat": "vestiti",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2988",
+"volume": 2,
+"en": "dress up",
+"tr": "dres ap",
+"it": "travestirsi, mascherarsi",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2989",
+"volume": 2,
+"en": "look after",
+"tr": "luk áafte",
+"it": "prendersi cura di",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E2990",
+"volume": 2,
+"en": "get undressed",
+"tr": "get andrést",
+"it": "spogliarsi",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3970",
+"volume": 3,
+"en": "between",
+"tr": "bitúiin",
+"it": "tra, in mezzo a",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3971",
+"volume": 3,
+"en": "over",
+"tr": "óuve",
+"it": "sopra, al di là di",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3972",
+"volume": 3,
+"en": "through",
+"tr": "thruu",
+"it": "attraverso",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-511",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E3973",
+"volume": 3,
+"en": "station",
+"tr": "stéishen",
+"it": "stazione",
+"origin": "extra",
+"cat": "viaggi",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3974",
+"volume": 3,
+"en": "tent",
+"tr": "tent",
+"it": "tenda (campeggio)",
+"origin": "extra",
+"cat": "viaggi",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-610",
+"t": "sound"
+},
+{
+"c": "C-E6920",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E3975",
+"volume": 3,
+"en": "leaf",
+"tr": "liif",
+"it": "foglia, foglie",
+"origin": "extra",
+"cat": "natura",
+"presenter": "lup",
+"kind": "word",
+"forms": "plurale: leaves",
+"forms_tr": "liivz"
+},
+{
+"concept": "C-E3976",
+"volume": 3,
+"en": "plant",
+"tr": "plaant",
+"it": "pianta",
+"origin": "extra",
+"cat": "natura",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3977",
+"volume": 3,
+"en": "grow",
+"tr": "grou",
+"it": "crescere",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: grew",
+"forms_tr": "gruu"
+},
+{
+"concept": "C-E3978",
+"volume": 3,
+"en": "pool",
+"tr": "puul",
+"it": "piscina",
+"origin": "extra",
+"cat": "citta",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3979",
+"volume": 3,
+"en": "playground",
+"tr": "pléigraund",
+"it": "parco giochi",
+"origin": "extra",
+"cat": "citta",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3980",
+"volume": 3,
+"en": "helicopter",
+"tr": "hélikopte",
+"it": "elicottero",
+"origin": "extra",
+"cat": "viaggi",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3981",
+"volume": 3,
+"en": "busy",
+"tr": "bízi",
+"it": "occupato, impegnato",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3982",
+"volume": 3,
+"en": "quick",
+"tr": "kuik",
+"it": "veloce, rapido",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-228",
+"t": "sound"
+},
+{
+"c": "C-E5960",
+"t": "sound"
+},
+{
+"c": "C-E712",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E3983",
+"volume": 3,
+"en": "quickly",
+"tr": "kuíkli",
+"it": "velocemente",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3984",
+"volume": 3,
+"en": "careful",
+"tr": "kéaful",
+"it": "attento",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E3985",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E3985",
+"volume": 3,
+"en": "carefully",
+"tr": "kéafuli",
+"it": "con attenzione",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E3984",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E3986",
+"volume": 3,
+"en": "asleep",
+"tr": "eslíip",
+"it": "addormentato",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-711",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E3987",
+"volume": 3,
+"en": "awake",
+"tr": "euéik",
+"it": "sveglio",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3988",
+"volume": 3,
+"en": "pirate",
+"tr": "páiret",
+"it": "pirata",
+"origin": "extra",
+"cat": "fantasia",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E3989",
+"volume": 3,
+"en": "top",
+"tr": "top",
+"it": "cima, parte alta",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E5974",
+"t": "sound"
+},
+{
+"c": "C-E303",
+"t": "sound"
+},
+{
+"c": "C-232",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E3990",
+"volume": 3,
+"en": "bottom",
+"tr": "bótem",
+"it": "fondo, parte bassa",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E359",
+"t": "sound"
+},
+{
+"c": "C-126",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E3991",
+"volume": 3,
+"en": "round",
+"tr": "raund",
+"it": "rotondo",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E4921",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E4970",
+"volume": 4,
+"en": "coconut",
+"tr": "kóukenat",
+"it": "noce di cocco",
+"origin": "extra",
+"cat": "cibo",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E4971",
+"volume": 4,
+"en": "mango",
+"tr": "mèngou",
+"it": "mango",
+"origin": "extra",
+"cat": "cibo",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E4972",
+"volume": 4,
+"en": "meatballs",
+"tr": "míitboolz",
+"it": "polpette",
+"origin": "extra",
+"cat": "cibo",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E4973",
+"volume": 4,
+"en": "noodles",
+"tr": "núudelz",
+"it": "spaghetti cinesi",
+"origin": "extra",
+"cat": "cibo",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E4974",
+"volume": 4,
+"en": "rich",
+"tr": "ric'",
+"it": "ricco",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E4975",
+"volume": 4,
+"en": "choose",
+"tr": "c'uuz",
+"it": "scegliere",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: chose",
+"forms_tr": "c'ouz"
+},
+{
+"concept": "C-E4976",
+"volume": 4,
+"en": "than",
+"tr": "dhèn",
+"it": "di (nei paragoni: più alto di)",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-104",
+"t": "sound"
+},
+{
+"c": "C-E108",
+"t": "sound"
+},
+{
+"c": "C-E101",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E4977",
+"volume": 4,
+"en": "most",
+"tr": "moust",
+"it": "il più, la maggior parte",
+"origin": "extra",
+"cat": "numeri",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E4978",
+"volume": 4,
+"en": "once",
+"tr": "uans",
+"it": "una volta",
+"origin": "extra",
+"cat": "numeri",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-601",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E4979",
+"volume": 4,
+"en": "twice",
+"tr": "tuais",
+"it": "due volte",
+"origin": "extra",
+"cat": "numeri",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E4980",
+"volume": 4,
+"en": "older",
+"tr": "óulde",
+"it": "più vecchio, più grande (età)",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E260",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E4981",
+"volume": 4,
+"en": "oldest",
+"tr": "óuldest",
+"it": "il più vecchio, il più grande",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E4982",
+"volume": 4,
+"en": "worse",
+"tr": "uös",
+"it": "peggio, peggiore",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E723",
+"t": "sound"
+},
+{
+"c": "C-E4983",
+"t": "sound"
+},
+{
+"c": "C-103",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E4983",
+"volume": 4,
+"en": "worst",
+"tr": "uöst",
+"it": "il peggiore",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-615",
+"t": "sound"
+},
+{
+"c": "C-E4982",
+"t": "sound"
+},
+{
+"c": "C-103",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E4984",
+"volume": 4,
+"en": "ugly",
+"tr": "ágli",
+"it": "brutto",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E5970",
+"volume": 5,
+"en": "badminton",
+"tr": "bèdminten",
+"it": "badminton, volano",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E5971",
+"volume": 5,
+"en": "baseball",
+"tr": "béisbool",
+"it": "baseball",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E5972",
+"volume": 5,
+"en": "hockey",
+"tr": "hóki",
+"it": "hockey",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E737",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5973",
+"volume": 5,
+"en": "bounce",
+"tr": "bauns",
+"it": "far rimbalzare",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E5974",
+"volume": 5,
+"en": "hop",
+"tr": "hop",
+"it": "saltellare su un piede",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-320",
+"t": "sound"
+},
+{
+"c": "C-E3989",
+"t": "sound"
+},
+{
+"c": "C-E367",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5975",
+"volume": 5,
+"en": "skip",
+"tr": "skip",
+"it": "saltare la corda",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E174",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5976",
+"volume": 5,
+"en": "fall",
+"tr": "fool",
+"it": "cadere",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: fell",
+"forms_tr": "fel",
+"rel": [
+{
+"c": "C-515",
+"t": "sound"
+},
+{
+"c": "C-E2934",
+"t": "sound"
+},
+{
+"c": "C-E222",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5977",
+"volume": 5,
+"en": "drop",
+"tr": "drop",
+"it": "far cadere",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-707",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5978",
+"volume": 5,
+"en": "hold",
+"tr": "hould",
+"it": "tenere (in mano)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: held",
+"forms_tr": "held",
+"rel": [
+{
+"c": "C-538",
+"t": "sound"
+},
+{
+"c": "C-E260",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5979",
+"volume": 5,
+"en": "shout",
+"tr": "shaut",
+"it": "gridare",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E2942",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5980",
+"volume": 5,
+"en": "break",
+"tr": "breik",
+"it": "rompere",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: broke",
+"forms_tr": "brouk",
+"rel": [
+{
+"c": "C-E5942",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5981",
+"volume": 5,
+"en": "broken",
+"tr": "bróuken",
+"it": "rotto",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E5982",
+"volume": 5,
+"en": "happily",
+"tr": "hèpili",
+"it": "felicemente",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E5983",
+"volume": 5,
+"en": "net",
+"tr": "net",
+"it": "rete",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E1985",
+"t": "sound"
+},
+{
+"c": "C-E6979",
+"t": "sound"
+},
+{
+"c": "C-336",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E6970",
+"volume": 6,
+"en": "alien",
+"tr": "éilien",
+"it": "alieno",
+"origin": "extra",
+"cat": "fantasia",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E6971",
+"volume": 6,
+"en": "monster",
+"tr": "mónste",
+"it": "mostro",
+"origin": "extra",
+"cat": "fantasia",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E6972",
+"volume": 6,
+"en": "star",
+"tr": "staa",
+"it": "stella",
+"origin": "book",
+"cat": "fantasia",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 4,
+"rel": [
+{
+"c": "C-E6974",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E6973",
+"volume": 6,
+"en": "lunchtime",
+"tr": "lánc'taim",
+"it": "ora di pranzo",
+"origin": "extra",
+"cat": "tempo",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E6974",
+"volume": 6,
+"en": "start",
+"tr": "staat",
+"it": "cominciare",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E6972",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E6975",
+"volume": 6,
+"en": "build",
+"tr": "bild",
+"it": "costruire",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: built",
+"forms_tr": "bilt",
+"rel": [
+{
+"c": "C-E456",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E6976",
+"volume": 6,
+"en": "try",
+"tr": "trai",
+"it": "provare",
+"origin": "book",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 6,
+"rel": [
+{
+"c": "C-E2980",
+"t": "sound"
+},
+{
+"c": "C-330",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E6977",
+"volume": 6,
+"en": "find",
+"tr": "faind",
+"it": "trovare",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: found",
+"forms_tr": "faund",
+"rel": [
+{
+"c": "C-E5953",
+"t": "sound"
+},
+{
+"c": "C-E1991",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E6978",
+"volume": 6,
+"en": "find out",
+"tr": "faind aut",
+"it": "scoprire",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E6979",
+"volume": 6,
+"en": "get",
+"tr": "get",
+"it": "prendere, ricevere, diventare",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: got",
+"forms_tr": "got",
+"rel": [
+{
+"c": "C-E1985",
+"t": "sound"
+},
+{
+"c": "C-336",
+"t": "sound"
+},
+{
+"c": "C-223",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E6980",
+"volume": 6,
+"en": "put",
+"tr": "put",
+"it": "mettere",
+"origin": "book",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: put",
+"forms_tr": "put",
+"book_vol": 3,
+"rel": [
+{
+"c": "C-E2923",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E6981",
+"volume": 6,
+"en": "pick up",
+"tr": "pik ap",
+"it": "raccogliere, prendere su",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E6982",
+"volume": 6,
+"en": "end",
+"tr": "end",
+"it": "fine",
+"origin": "extra",
+"cat": "tempo",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-204",
+"t": "sound"
+},
+{
+"c": "C-642",
+"t": "sound"
+},
+{
+"c": "C-120",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E7970",
+"volume": 7,
+"en": "alphabet",
+"tr": "èlfabet",
+"it": "alfabeto",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7971",
+"volume": 7,
+"en": "sentence",
+"tr": "séntens",
+"it": "frase",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7972",
+"volume": 7,
+"en": "story",
+"tr": "stóori",
+"it": "storia, racconto",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7973",
+"volume": 7,
+"en": "example",
+"tr": "igzáampel",
+"it": "esempio",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7974",
+"volume": 7,
+"en": "line",
+"tr": "lain",
+"it": "riga, linea",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E1991",
+"t": "sound"
+},
+{
+"c": "C-E1993",
+"t": "sound"
+},
+{
+"c": "C-609",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E7975",
+"volume": 7,
+"en": "rubber",
+"tr": "rábe",
+"it": "gomma (per cancellare)",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7976",
+"volume": 7,
+"en": "ruler",
+"tr": "rúule",
+"it": "righello",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7977",
+"volume": 7,
+"en": "drawing",
+"tr": "dróoing",
+"it": "disegno",
+"origin": "book",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 7
+},
+{
+"concept": "C-E7978",
+"volume": 7,
+"en": "tick",
+"tr": "tik",
+"it": "segno di spunta ✓; spuntare",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-E5960",
+"t": "sound"
+},
+{
+"c": "C-440",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E7979",
+"volume": 7,
+"en": "cross",
+"tr": "kros",
+"it": "croce ✗; barrare",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7980",
+"volume": 7,
+"en": "add",
+"tr": "èd",
+"it": "aggiungere",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7981",
+"volume": 7,
+"en": "complete",
+"tr": "kemplíit",
+"it": "completare",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7982",
+"volume": 7,
+"en": "mistake",
+"tr": "mistéik",
+"it": "errore",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7983",
+"volume": 7,
+"en": "point",
+"tr": "point",
+"it": "indicare",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-434",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E7984",
+"volume": 7,
+"en": "part",
+"tr": "paat",
+"it": "parte",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word",
+"rel": [
+{
+"c": "C-322",
+"t": "sound"
+},
+{
+"c": "C-E2970",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E7985",
+"volume": 7,
+"en": "everyone",
+"tr": "évriuan",
+"it": "tutti (ognuno)",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7986",
+"volume": 7,
+"en": "everything",
+"tr": "évrithing",
+"it": "tutto (ogni cosa)",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7987",
+"volume": 7,
+"en": "fishing",
+"tr": "físhing",
+"it": "pesca (andare a pescare)",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word"
+},
+{
+"concept": "C-E7988",
+"volume": 7,
+"en": "well",
+"tr": "uel",
+"it": "bene (avverbio: canta bene)",
+"origin": "book",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "word",
+"book_vol": 5,
+"rel": [
+{
+"c": "C-E4920",
+"t": "sound"
+},
+{
+"c": "C-301",
+"t": "sound"
+},
+{
+"c": "C-E1935",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E5984",
+"volume": 5,
+"en": "win",
+"tr": "uin",
+"it": "vincere",
+"origin": "extra",
+"cat": "gioco",
+"presenter": "lup",
+"kind": "word",
+"forms": "passato: won",
+"forms_tr": "uan",
+"rel": [
+{
+"c": "C-503",
+"t": "sound"
+},
+{
+"c": "C-134",
+"t": "sound"
+},
+{
+"c": "C-601",
+"t": "sound"
+}
+]
 }
 ],
 "alias": {

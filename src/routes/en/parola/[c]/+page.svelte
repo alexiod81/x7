@@ -1,12 +1,12 @@
 <script lang="ts">
 	import type { Rel } from '#lib/content';
-	import { getWordEn, isFreeWordEn, BASE, LAUNCH_EN, PUBLISHED_EN, SUBSCRIPTION_EN } from '#lib/en';
+	import { getWordEn, isFreeWordEn, hasTextEn, BASE, LAUNCH_EN, PUBLISHED_EN, SUBSCRIPTION_EN } from '#lib/en';
 	import { account } from '#lib/account.svelte';
 	import LoginGate from '../../../../lib/LoginGate.svelte';
 	import WordCardEn from '../../../../lib/WordCardEn.svelte';
 	let { data } = $props();
-	const w = $derived(data.w);
-	const locked = $derived(!isFreeWordEn(w) && !account.profile?.subscribed);
+	const w = $derived(getWordEn(data.w.concept) ?? data.w);
+	const locked = $derived(!isFreeWordEn(w) && (!account.profile?.subscribed || !hasTextEn(w)));
 	const groups = $derived(
 		(['ant', 'pair', 'sim', 'sound'] as Rel['t'][])
 			.map((t) => ({ t, ws: (w.rel ?? []).filter((r) => r.t === t).map((r) => getWordEn(r.c)!).filter(Boolean) }))
@@ -33,6 +33,7 @@
 			<p class="en" lang="en-GB">{w.en}</p>
 			{#if w.tr}<p class="tr">{w.tr}</p>{/if}
 			<p class="it">{w.it}</p>
+			{#if w.forms}<p class="info" lang="en-GB">{w.forms}{#if w.forms_tr}<br /><i>{w.forms_tr}</i>{/if}</p>{/if}
 			{#if w.kind === 'construction'}<p class="info">🧩 Costruzione della frase</p>{/if}
 			{#if w.book_vol}<p class="info">📖 Nel libro <a href={`${BASE}/carte/${w.book_vol}`}>{w.book_vol}</a></p>{/if}
 		</section>

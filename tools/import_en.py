@@ -45,6 +45,8 @@ EXTRA_CAT = {
 SAME_EN = {"C-E512": "C-233", "C-E330": "C-308", "C-E159": "C-343", "C-E539": "C-506"}
 # italiano delle carte A1 pensato per il russo (note sul russo) → versione per l'inglese
 IT_EN = {"C-E276": "da, presso (da qualcuno)"}
+# inglese delle carte A1 nate dal russo che in inglese sono due parole diverse (учить = imparare e insegnare)
+EN_FIX = {"C-E704": ("to learn", "tu löön", "imparare")}
 # carte del corso russo che per l'inglese non servono (c'è già la versione inglese, o è solo russa)
 SKIP_EN = {"C-E407", "C-E761"}
 # il russo distingue maschile/femminile e tu/voi; l'inglese no: si toglie la precisazione e si fa una carta sola
@@ -148,6 +150,7 @@ def lexicon(texts):
         if c in SAME_EN:
             alias[c] = SAME_EN[c]; continue
         if c in SKIP_EN: continue
+        if c in EN_FIX: r = dict(r, en=EN_FIX[c][0], pron_en=EN_FIX[c][1], it=EN_FIX[c][2])
         w = ruw.get(c, {})
         x = {"concept": c, "volume": int(r["unit"]), "en": r["en"], "tr": r["pron_en"] or None, "it": IT_EN.get(c, r["it"]),
              "origin": "extra", "cat": w.get("cat", "parole"), "presenter": r["presenter"] or "lup", "kind": r["kind"]}
@@ -182,6 +185,24 @@ def lexicon(texts):
         lex.append({"concept": c, "volume": int(r["unit"]), "en": r["en"], "tr": r["pron_en"] or None, "it": r["it"],
                     "origin": "extra", "cat": "costrutti" if cons else ecat[c], "presenter": "lup",
                     "kind": "construction" if cons else "word"})
+    # 4) parole Cambridge Starters/Movers che mancavano (revisione A1 del 10/12/2026)
+    for r in csv.DictReader(open(f"{SRC}/inglese/a1_en_cambridge.tsv", encoding="utf-8"), delimiter="\t"):
+        lex.append({"concept": r["code"], "volume": int(r["unit"]), "en": r["en"], "tr": r["pron_en"], "it": r["it"],
+                    "origin": "extra", "cat": r["cat"], "presenter": "lup", "kind": "word"})
+    # forme: plurali irregolari, passato dei verbi irregolari, comparativi
+    forms = {}
+    for r in csv.DictReader(open(f"{SRC}/inglese/forme_en.tsv", encoding="utf-8"), delimiter="\t"):
+        forms[r["en"]] = r
+    FLABEL = {"plurale": "plurale", "passato": "passato", "paragone": "più… / il più…"}
+    nf = 0
+    for x in lex:
+        alts = [re.sub(r"^to ", "", a.strip()) for a in re.split(r" / |, ", re.sub(r"\(.*?\)", "", x["en"]).lower())]
+        fs = [forms[a] for a in alts if a in forms]
+        if x.get("kind") == "construction" or not fs: continue
+        t = fs[0]["tipo"]; fs = [f for f in fs if f["tipo"] == t]
+        x["forms"] = f"{FLABEL[t]}: " + " · ".join(f["forme"] for f in fs)
+        x["forms_tr"] = " · ".join(f["pron"] for f in fs); nf += 1
+    print("carte con forme:", nf)
     # parole del corso già scritte in un libro inglese → gratuite come quelle del libro
     for x in lex:
         if x["origin"] == "book" or x.get("kind") == "construction": continue
@@ -218,6 +239,19 @@ def lexicon(texts):
         if not x["rel"]: del x["rel"]
     cats = rul["categories"] + [{"id": "costrutti", "name": "Come si costruisce la frase", "emoji": "🧩"}]
     json.dump({"categories": cats, "words": lex, "alias": alias}, open(os.path.join(OUT, "lessico.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    # come per il russo: nel codice del portale solo le parole gratuite complete + segnaposto;
+    # le altre (lessico_extra.json) le dà il Worker agli abbonati (/api/parole-extra?pair=en-it)
+    published = json.load(open(os.path.join(OUT, "published.json")))
+    KEEP = ("concept", "volume", "origin", "book_vol", "cat", "presenter", "img", "kind")
+    pub, extra = [], []
+    for x in lex:
+        if x.get("book_vol") in published:
+            pub.append(x)
+        else:
+            pub.append({k: x[k] for k in KEEP if k in x}); extra.append(x)
+    json.dump({"categories": cats, "words": pub, "alias": alias}, open(os.path.join(OUT, "lessico_public.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(extra, open(os.path.join(OUT, "lessico_extra.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("pubbliche complete:", len(lex) - len(extra), "riservate:", len(extra))
     print(len(lex), "carte;", Counter(x["origin"] for x in lex), "senza immagine:", sum("img" not in x for x in lex))
     print("libro per volume:", sorted(Counter(x["book_vol"] for x in lex if x["origin"] == "book").items()))
     print("unite:", alias)
