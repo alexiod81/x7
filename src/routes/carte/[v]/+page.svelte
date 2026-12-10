@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { volumes } from '#lib/content';
+	import { publishedVolumes as volumes } from '#lib/content';
 	import { logEvent } from '#lib/account.svelte';
 	let { data } = $props();
 	let flipped = $state<Record<string, boolean>>({});

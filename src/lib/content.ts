@@ -20,6 +20,11 @@ export type Word = { concept: string; volume: number; ru: string; tr: string | n
 export const volumes: Volume[] = [v1, v2, v3, v4, v5, v6, v7] as Volume[];
 export const words: Word[] = wordsJson as Word[];
 
+/** Volumi pubblicati su KDP (alessio 10/12: max 2 titoli a settimana). Gli altri restano raggiungibili dal QR ma non in elenco. */
+export const PUBLISHED = [1, 2];
+export const publishedVolumes = volumes.filter((v) => PUBLISHED.includes(v.volume));
+export const publishedWords = words.filter((w) => PUBLISHED.includes(w.volume));
+
 export function getVolume(v: number): Volume | undefined {
 	return volumes.find((x) => x.volume === v);
 }

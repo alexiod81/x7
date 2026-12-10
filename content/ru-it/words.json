@@ -535,14 +535,14 @@
   "concept": "C-238",
   "volume": 2,
   "ru": "стуча́ть",
-  "tr": null,
+  "tr": "stuciát",
   "it": "bussare"
  },
  {
   "concept": "C-239",
   "volume": 2,
   "ru": "тро́гать",
-  "tr": null,
+  "tr": "trógat",
   "it": "toccare"
  },
  {
@@ -843,7 +843,7 @@
   "concept": "C-341",
   "volume": 3,
   "ru": "плыть",
-  "tr": null,
+  "tr": "plyt",
   "it": "nuotare, andare a nuoto"
  },
  {
@@ -1389,14 +1389,14 @@
   "concept": "C-532",
   "volume": 5,
   "ru": "бежа́ть",
-  "tr": null,
+  "tr": "bizhát",
   "it": "correre"
  },
  {
   "concept": "C-533",
   "volume": 5,
   "ru": "идти́",
-  "tr": null,
+  "tr": "ittí",
   "it": "andare (a piedi)"
  },
  {
@@ -1410,28 +1410,28 @@
   "concept": "C-535",
   "volume": 5,
   "ru": "лёгкий",
-  "tr": null,
+  "tr": "liókhkii",
   "it": "leggero"
  },
  {
   "concept": "C-536",
   "volume": 5,
   "ru": "высо́кий",
-  "tr": null,
+  "tr": "vysókii",
   "it": "alto"
  },
  {
   "concept": "C-537",
   "volume": 5,
   "ru": "пить",
-  "tr": null,
+  "tr": "pit",
   "it": "bere"
  },
  {
   "concept": "C-538",
   "volume": 5,
   "ru": "холо́дный",
-  "tr": null,
+  "tr": "khalódnyi",
   "it": "freddo"
  },
  {
@@ -1697,7 +1697,7 @@
   "concept": "C-635",
   "volume": 6,
   "ru": "нажа́ть",
-  "tr": null,
+  "tr": "nazhát",
   "it": "premere"
  },
  {
@@ -1711,7 +1711,7 @@
   "concept": "C-637",
   "volume": 6,
   "ru": "чини́ть",
-  "tr": null,
+  "tr": "cinít",
   "it": "riparare"
  },
  {
@@ -1746,14 +1746,14 @@
   "concept": "C-642",
   "volume": 6,
   "ru": "приземля́ться",
-  "tr": null,
+  "tr": "prizimliátsa",
   "it": "atterrare"
  },
  {
   "concept": "C-643",
   "volume": 6,
   "ru": "ле́стница",
-  "tr": null,
+  "tr": "liésnitsa",
   "it": "scala"
  },
  {
@@ -1998,7 +1998,7 @@
   "concept": "C-734",
   "volume": 7,
   "ru": "боя́ться",
-  "tr": null,
+  "tr": "baiátsa",
   "it": "aver paura"
  },
  {
@@ -2019,21 +2019,21 @@
   "concept": "C-737",
   "volume": 7,
   "ru": "открыва́ть",
-  "tr": null,
+  "tr": "atkryvát",
   "it": "aprire"
  },
  {
   "concept": "C-738",
   "volume": 7,
   "ru": "пока́зывать",
-  "tr": null,
+  "tr": "pakázyvat",
   "it": "indicare, mostrare"
  },
  {
   "concept": "C-739",
   "volume": 7,
   "ru": "кусо́чек",
-  "tr": null,
+  "tr": "kusóc'ik",
   "it": "pezzetto"
  }
 ]

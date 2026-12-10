@@ -9,7 +9,7 @@ comparire nei contenuti: lo script si ferma se lo trova.
 import json, os, re, sys, unicodedata
 
 SECRET = re.compile(r"paroloop", re.I)
-TITLES = {}  # titoli mancanti nei sorgenti, se servono
+TITLES = {1: "Il pezzo della mappa"}  # titoli decisi da alessio: hanno la precedenza sui sorgenti
 SPEAKER_ID = {"Narratore": "narratore", "Tutti": "tutti", "Gli amici": "amici", "Dario": "dario",
               "Kalyna": "kalyna", "Milo": "milo", "Fleur": "fleur", "Tomás": "tomas", "Romy": "romy",
               "Esmee": "esmee", "Lup": "lup"}
@@ -47,12 +47,20 @@ def main(root, out):
     os.makedirs(os.path.join(out, "volumes"), exist_ok=True)
     all_tr = [run(find(root, x, "translit.py"))["tr"] for x in range(1, 8)]
 
+    # parole del dizionario che nessun translit.py copre (stesse regole: akanye, devocalizzazione, ci/c'): da far vedere a Olga
+    EXTRA_TR = {
+        "стуча́ть": "stuciát", "тро́гать": "trógat", "плыть": "plyt", "бежа́ть": "bizhát", "идти́": "ittí",
+        "лёгкий": "liókhkii", "высо́кий": "vysókii", "пить": "pit", "холо́дный": "khalódnyi", "нажа́ть": "nazhát",
+        "чини́ть": "cinít", "приземля́ться": "prizimliátsa", "ле́стница": "liésnitsa", "боя́ться": "baiátsa",
+        "открыва́ть": "atkryvát", "пока́зывать": "pakázyvat", "кусо́чек": "kusóc'ik",
+    }
+
     def any_tr(s):
         for f in all_tr:
             r = safe_tr(f, s)
             if r:
                 return r
-        return None
+        return EXTRA_TR.get(s)
     all_words, missing_tr = [], []
     for v in range(1, 8):
         tns = run(find(root, v, "translit.py"))
@@ -60,7 +68,7 @@ def main(root, out):
         lpath = find(root, v, "lines.py")
         first = open(lpath, encoding="utf-8").readline()
         m = re.search(r"Volume \d+ · ([^.]+)\.", first)
-        title = re.split(r" — | \(", m.group(1))[0].strip() if m else TITLES.get(v)
+        title = TITLES.get(v) or (re.split(r" — | \(", m.group(1))[0].strip() if m else None)
         lns = run(lpath)
         L = lns["L"]
         refr, refit = lns.get("REFR"), lns.get("REFIT")

@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { volumes } from '#lib/content';
+	import { publishedVolumes as volumes } from '#lib/content';
 </script>
 
 <h1>La collana dell'isola</h1>
-<p class="lead">Scegli un volume: ascolta le pagine e gioca con le carte parola.</p>
+<p class="lead">Scegli un volume: ascolta le pagine e gioca con le carte parola. Poi fai il <a href="/ripasso">ripasso di 5 minuti</a> o i <a href="/giochi">giochi</a>.</p>
 
 <ul class="vols">
 	{#each volumes as v (v.volume)}

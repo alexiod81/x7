@@ -15,6 +15,8 @@
 	<a href="/" class="logo" aria-label="Home">X7</a>
 	<nav>
 		<a href="/carte/1">Carte</a>
+		<a href="/ripasso">Ripasso</a>
+		<a href="/giochi">Giochi</a>
 		<a href="/profili" class="me">
 			{#if me}
 				<span class="dot" style={`background:${character(me.avatar ?? '').color}`}></span>{me.nickname}
