@@ -1,0 +1,9 @@
+// Cloudflare Workers: serve il sito statico generato in build/ (nessun codice lato server)
+{
+	"name": "x7",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./build",
+		"not_found_handling": "404-page"
+	}
+}
