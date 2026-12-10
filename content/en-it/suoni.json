@@ -1,0 +1,1593 @@
+{
+ "groups": {
+  "short": {
+   "label": "Vocali brevi",
+   "color": "#1f8fbf"
+  },
+  "long": {
+   "label": "Vocali lunghe",
+   "color": "#3e8e6e"
+  },
+  "diph": {
+   "label": "Dittonghi (due vocali che scivolano)",
+   "color": "#b04fc9"
+  },
+  "same": {
+   "label": "Consonanti quasi come in italiano",
+   "color": "#6b7280"
+  },
+  "new": {
+   "label": "Consonanti nuove o diverse",
+   "color": "#e07b24"
+  }
+ },
+ "sounds": [
+  {
+   "slug": "i-breve",
+   "ipa": "ɪ",
+   "group": "short",
+   "ours": "i",
+   "how": "una i breve e rilassata, un po' verso la e: la lingua è più bassa che nella i italiana",
+   "spell": "i, y",
+   "ex": [
+    {
+     "en": "fish",
+     "tr": "fish",
+     "it": "pesce",
+     "img": "/img/parole/C-127.webp"
+    },
+    {
+     "en": "milk",
+     "tr": "milk",
+     "it": "latte",
+     "img": "/img/parole/C-427.webp"
+    },
+    {
+     "en": "pink",
+     "tr": "pink",
+     "it": "rosa",
+     "img": "/img/parole/C-415.webp"
+    },
+    {
+     "en": "sister",
+     "tr": "síste",
+     "it": "sorella",
+     "img": "/img/parole/C-212.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "ship",
+     "sheep"
+    ],
+    [
+     "live",
+     "leave"
+    ],
+    [
+     "sit",
+     "seat"
+    ]
+   ]
+  },
+  {
+   "slug": "e",
+   "ipa": "e",
+   "group": "short",
+   "ours": "e",
+   "how": "una e breve, a metà tra la e chiusa di «sera» e quella aperta di «bene»",
+   "spell": "e, ea",
+   "ex": [
+    {
+     "en": "bed",
+     "tr": "bed",
+     "it": "letto",
+     "img": "/img/parole/C-728.webp"
+    },
+    {
+     "en": "egg",
+     "tr": "eg",
+     "it": "uovo",
+     "img": "/img/parole/C-439.webp"
+    },
+    {
+     "en": "red",
+     "tr": "red",
+     "it": "rosso",
+     "img": "/img/parole/C-408.webp"
+    },
+    {
+     "en": "bread",
+     "tr": "bred",
+     "it": "pane",
+     "img": "/img/parole/C-425.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "pen",
+     "pan"
+    ],
+    [
+     "men",
+     "man"
+    ],
+    [
+     "bed",
+     "bad"
+    ]
+   ]
+  },
+  {
+   "slug": "ae",
+   "ipa": "æ",
+   "group": "short",
+   "ours": "è",
+   "how": "una a molto aperta, quasi una è: bocca larga, come per sorridere",
+   "spell": "a",
+   "ex": [
+    {
+     "en": "cat",
+     "tr": "kèt",
+     "it": "gatto",
+     "img": "/img/parole/C-223.webp"
+    },
+    {
+     "en": "hat",
+     "tr": "hèt",
+     "it": "cappello",
+     "img": "/img/parole/C-336.webp"
+    },
+    {
+     "en": "apple",
+     "tr": "èpel",
+     "it": "mela",
+     "img": "/img/parole/C-420.webp"
+    },
+    {
+     "en": "black",
+     "tr": "blèk",
+     "it": "nero",
+     "img": "/img/parole/C-419.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "cat",
+     "cut"
+    ],
+    [
+     "hat",
+     "hut"
+    ],
+    [
+     "man",
+     "men"
+    ]
+   ]
+  },
+  {
+   "slug": "a-breve",
+   "ipa": "ʌ",
+   "group": "short",
+   "ours": "a",
+   "how": "una a breve e scura, con la bocca poco aperta: non è la a di «casa»",
+   "spell": "u, o, ou",
+   "ex": [
+    {
+     "en": "cup",
+     "tr": "kap",
+     "it": "tazza, coppa",
+     "img": "/img/parole/C-518.webp"
+    },
+    {
+     "en": "bus",
+     "tr": "bas",
+     "it": "autobus",
+     "img": "/img/parole/C-311.webp"
+    },
+    {
+     "en": "sun",
+     "tr": "san",
+     "it": "sole",
+     "img": "/img/parole/C-133.webp"
+    },
+    {
+     "en": "mum",
+     "tr": "mam",
+     "it": "mamma",
+     "img": "/img/parole/C-207.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "cup",
+     "cap"
+    ],
+    [
+     "cut",
+     "cat"
+    ],
+    [
+     "run",
+     "ran"
+    ]
+   ]
+  },
+  {
+   "slug": "o-breve",
+   "ipa": "ɒ",
+   "group": "short",
+   "ours": "o",
+   "how": "una o breve e aperta, con le labbra arrotondate",
+   "spell": "o, a (dopo w)",
+   "ex": [
+    {
+     "en": "dog",
+     "tr": "dog",
+     "it": "cane",
+     "img": "/img/parole/C-225.webp"
+    },
+    {
+     "en": "box",
+     "tr": "boks",
+     "it": "scatola"
+    },
+    {
+     "en": "hot",
+     "tr": "hot",
+     "it": "caldo",
+     "img": "/img/parole/C-E367.svg"
+    },
+    {
+     "en": "watch",
+     "tr": "uoc'",
+     "it": "guardare",
+     "img": "/img/parole/C-E252.svg"
+    }
+   ],
+   "pairs": [
+    [
+     "hot",
+     "hat"
+    ],
+    [
+     "shot",
+     "short"
+    ],
+    [
+     "cot",
+     "caught"
+    ]
+   ]
+  },
+  {
+   "slug": "u-breve",
+   "ipa": "ʊ",
+   "group": "short",
+   "ours": "u",
+   "how": "una u breve e rilassata, labbra poco spinte in avanti",
+   "spell": "oo, u",
+   "ex": [
+    {
+     "en": "book",
+     "tr": "buk",
+     "it": "libro",
+     "img": "/img/parole/C-722.webp"
+    },
+    {
+     "en": "foot",
+     "tr": "fut",
+     "it": "piede",
+     "img": "/img/parole/C-522.webp"
+    },
+    {
+     "en": "good",
+     "tr": "gud",
+     "it": "buono",
+     "img": "/img/parole/C-E262.svg"
+    },
+    {
+     "en": "put",
+     "tr": "put",
+     "it": "mettere"
+    }
+   ],
+   "pairs": [
+    [
+     "full",
+     "fool"
+    ],
+    [
+     "pull",
+     "pool"
+    ],
+    [
+     "look",
+     "Luke"
+    ]
+   ]
+  },
+  {
+   "slug": "schwa",
+   "ipa": "ə",
+   "group": "short",
+   "ours": "e",
+   "how": "la vocale «neutra», debole e veloce, la più frequente dell'inglese: si usa nelle sillabe senza accento. Non c'è in italiano standard, ma somiglia alla e muta di molti dialetti",
+   "spell": "a, e, er, or, o… senza accento",
+   "ex": [
+    {
+     "en": "banana",
+     "tr": "benáane",
+     "it": "banana",
+     "img": "/img/parole/C-421.webp"
+    },
+    {
+     "en": "sister",
+     "tr": "síste",
+     "it": "sorella",
+     "img": "/img/parole/C-212.webp"
+    },
+    {
+     "en": "doctor",
+     "tr": "dókte",
+     "it": "medico",
+     "img": "/img/parole/C-E501.svg"
+    },
+    {
+     "en": "the",
+     "tr": "dhe",
+     "it": "il, la"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "ii",
+   "ipa": "iː",
+   "group": "long",
+   "ours": "ii",
+   "how": "una i lunga e tesa, come in «vino» ma tenuta di più",
+   "spell": "ee, ea, e",
+   "ex": [
+    {
+     "en": "sea",
+     "tr": "sii",
+     "it": "mare",
+     "img": "/img/parole/C-117.webp"
+    },
+    {
+     "en": "tree",
+     "tr": "trii",
+     "it": "albero",
+     "img": "/img/parole/C-330.webp"
+    },
+    {
+     "en": "green",
+     "tr": "griin",
+     "it": "verde",
+     "img": "/img/parole/C-411.webp"
+    },
+    {
+     "en": "cheese",
+     "tr": "c'iiz",
+     "it": "formaggio",
+     "img": "/img/parole/C-426.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "sheep",
+     "ship"
+    ],
+    [
+     "leave",
+     "live"
+    ],
+    [
+     "seat",
+     "sit"
+    ]
+   ]
+  },
+  {
+   "slug": "aa",
+   "ipa": "ɑː",
+   "group": "long",
+   "ours": "aa",
+   "how": "una a lunga e profonda, in fondo alla bocca. La r scritta dopo la vocale non si pronuncia",
+   "spell": "ar, a",
+   "ex": [
+    {
+     "en": "car",
+     "tr": "kaa",
+     "it": "macchina",
+     "img": "/img/parole/C-310.webp"
+    },
+    {
+     "en": "star",
+     "tr": "staa",
+     "it": "stella"
+    },
+    {
+     "en": "garden",
+     "tr": "gáaden",
+     "it": "giardino",
+     "img": "/img/parole/C-430.webp"
+    },
+    {
+     "en": "grass",
+     "tr": "graas",
+     "it": "erba",
+     "img": "/img/parole/C-432.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "heart",
+     "hat"
+    ],
+    [
+     "cart",
+     "cut"
+    ]
+   ]
+  },
+  {
+   "slug": "oo",
+   "ipa": "ɔː",
+   "group": "long",
+   "ours": "oo",
+   "how": "una o lunga e aperta, labbra arrotondate. Anche qui la r non si sente",
+   "spell": "or, al, aw, our, oor",
+   "ex": [
+    {
+     "en": "ball",
+     "tr": "bool",
+     "it": "palla",
+     "img": "/img/parole/C-515.webp"
+    },
+    {
+     "en": "door",
+     "tr": "doo",
+     "it": "porta",
+     "img": "/img/parole/C-219.webp"
+    },
+    {
+     "en": "horse",
+     "tr": "hoos",
+     "it": "cavallo",
+     "img": "/img/parole/C-333.webp"
+    },
+    {
+     "en": "water",
+     "tr": "uóote",
+     "it": "acqua",
+     "img": "/img/parole/C-118.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "short",
+     "shot"
+    ],
+    [
+     "caught",
+     "cot"
+    ],
+    [
+     "walk",
+     "work"
+    ]
+   ]
+  },
+  {
+   "slug": "uu",
+   "ipa": "uː",
+   "group": "long",
+   "ours": "uu",
+   "how": "una u lunga, con le labbra spinte in avanti",
+   "spell": "oo, u, ue, ew",
+   "ex": [
+    {
+     "en": "blue",
+     "tr": "bluu",
+     "it": "blu",
+     "img": "/img/parole/C-413.webp"
+    },
+    {
+     "en": "moon",
+     "tr": "muun",
+     "it": "luna",
+     "img": "/img/parole/C-619.webp"
+    },
+    {
+     "en": "school",
+     "tr": "skuul",
+     "it": "scuola",
+     "img": "/img/parole/C-323.webp"
+    },
+    {
+     "en": "shoes",
+     "tr": "shuuz",
+     "it": "scarpe",
+     "img": "/img/parole/C-E528.svg"
+    }
+   ],
+   "pairs": [
+    [
+     "pool",
+     "pull"
+    ],
+    [
+     "fool",
+     "full"
+    ]
+   ]
+  },
+  {
+   "slug": "oe",
+   "ipa": "ɜː",
+   "group": "long",
+   "ours": "ö",
+   "how": "come la «eu» francese o la ö tedesca, lunga e con le labbra rilassate. La r non si sente",
+   "spell": "ir, ur, er, or",
+   "ex": [
+    {
+     "en": "bird",
+     "tr": "böd",
+     "it": "uccello",
+     "img": "/img/parole/C-334.webp"
+    },
+    {
+     "en": "girl",
+     "tr": "göl",
+     "it": "bambina",
+     "img": "/img/parole/C-215.webp"
+    },
+    {
+     "en": "shirt",
+     "tr": "shöt",
+     "it": "camicia",
+     "img": "/img/parole/C-E520.svg"
+    },
+    {
+     "en": "purple",
+     "tr": "pöpel",
+     "it": "viola",
+     "img": "/img/parole/C-414.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "work",
+     "walk"
+    ],
+    [
+     "bird",
+     "bed"
+    ],
+    [
+     "hurt",
+     "heart"
+    ]
+   ]
+  },
+  {
+   "slug": "ei",
+   "ipa": "eɪ",
+   "group": "diph",
+   "ours": "ei",
+   "how": "e che scivola in i, come in «sei» ma più legata",
+   "spell": "a…e, ai, ay, ey",
+   "ex": [
+    {
+     "en": "cake",
+     "tr": "keik",
+     "it": "torta",
+     "img": "/img/parole/C-228.webp"
+    },
+    {
+     "en": "rain",
+     "tr": "rein",
+     "it": "pioggia",
+     "img": "/img/parole/C-135.webp"
+    },
+    {
+     "en": "grey",
+     "tr": "grei",
+     "it": "grigio",
+     "img": "/img/parole/C-418.webp"
+    },
+    {
+     "en": "snake",
+     "tr": "sneik",
+     "it": "serpente"
+    }
+   ],
+   "pairs": [
+    [
+     "late",
+     "let"
+    ],
+    [
+     "pain",
+     "pen"
+    ]
+   ]
+  },
+  {
+   "slug": "ai",
+   "ipa": "aɪ",
+   "group": "diph",
+   "ours": "ai",
+   "how": "a che scivola in i, come in «mai»",
+   "spell": "i…e, y, igh",
+   "ex": [
+    {
+     "en": "five",
+     "tr": "faiv",
+     "it": "cinque",
+     "img": "/img/parole/C-605.webp"
+    },
+    {
+     "en": "kite",
+     "tr": "kait",
+     "it": "aquilone"
+    },
+    {
+     "en": "fly",
+     "tr": "flai",
+     "it": "volare",
+     "img": "/img/parole/C-E343.svg"
+    },
+    {
+     "en": "night",
+     "tr": "nait",
+     "it": "notte",
+     "img": "/img/parole/C-633.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "oi",
+   "ipa": "ɔɪ",
+   "group": "diph",
+   "ours": "oi",
+   "how": "o aperta che scivola in i, come in «poi»",
+   "spell": "oy, oi",
+   "ex": [
+    {
+     "en": "boy",
+     "tr": "boi",
+     "it": "bambino",
+     "img": "/img/parole/C-214.webp"
+    },
+    {
+     "en": "toy",
+     "tr": "toi",
+     "it": "giocattolo",
+     "img": "/img/parole/C-232.webp"
+    },
+    {
+     "en": "point",
+     "tr": "point",
+     "it": "indicare"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "au",
+   "ipa": "aʊ",
+   "group": "diph",
+   "ours": "au",
+   "how": "a che scivola in u, come in «auto»",
+   "spell": "ou, ow",
+   "ex": [
+    {
+     "en": "house",
+     "tr": "haus",
+     "it": "casa",
+     "img": "/img/parole/C-216.webp"
+    },
+    {
+     "en": "mouse",
+     "tr": "maus",
+     "it": "topo"
+    },
+    {
+     "en": "brown",
+     "tr": "braun",
+     "it": "marrone",
+     "img": "/img/parole/C-416.webp"
+    },
+    {
+     "en": "cow",
+     "tr": "kau",
+     "it": "mucca",
+     "img": "/img/parole/C-332.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "ou",
+   "ipa": "əʊ",
+   "group": "diph",
+   "ours": "ou",
+   "how": "una e neutra che scivola in u: non è la o italiana! «no» si dice «nou»",
+   "spell": "o…e, oa, ow, o",
+   "ex": [
+    {
+     "en": "boat",
+     "tr": "bout",
+     "it": "barca",
+     "img": "/img/parole/C-123.webp"
+    },
+    {
+     "en": "snow",
+     "tr": "snou",
+     "it": "neve",
+     "img": "/img/parole/C-331.webp"
+    },
+    {
+     "en": "nose",
+     "tr": "nouz",
+     "it": "naso",
+     "img": "/img/parole/C-524.webp"
+    },
+    {
+     "en": "home",
+     "tr": "houm",
+     "it": "casa",
+     "img": "/img/parole/C-216.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "coat",
+     "caught"
+    ],
+    [
+     "boat",
+     "bought"
+    ]
+   ]
+  },
+  {
+   "slug": "ia",
+   "ipa": "ɪə",
+   "group": "diph",
+   "ours": "ia",
+   "how": "i che scivola nella vocale neutra: la r finale non si sente",
+   "spell": "ear, ere, eer",
+   "ex": [
+    {
+     "en": "ear",
+     "tr": "ia",
+     "it": "orecchio",
+     "img": "/img/parole/C-526.webp"
+    },
+    {
+     "en": "here",
+     "tr": "hia",
+     "it": "qui",
+     "img": "/img/parole/C-303.webp"
+    },
+    {
+     "en": "near",
+     "tr": "nia",
+     "it": "vicino",
+     "img": "/img/parole/C-308.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "ea",
+   "ipa": "eə",
+   "group": "diph",
+   "ours": "èa",
+   "how": "una è aperta e lunga che finisce in una a leggera; oggi molti la dicono quasi come una è lunga",
+   "spell": "air, are, ear, ere",
+   "ex": [
+    {
+     "en": "chair",
+     "tr": "c'èa",
+     "it": "sedia",
+     "img": "/img/parole/C-222.webp"
+    },
+    {
+     "en": "bear",
+     "tr": "bèa",
+     "it": "orso",
+     "img": "/img/parole/C-E372.svg"
+    },
+    {
+     "en": "hair",
+     "tr": "hèa",
+     "it": "capelli"
+    },
+    {
+     "en": "there",
+     "tr": "dhèa",
+     "it": "là",
+     "img": "/img/parole/C-104.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "p",
+   "ipa": "p",
+   "group": "same",
+   "ours": "p",
+   "how": "come la p italiana, ma a inizio parola con un soffio d'aria dopo (p-h)",
+   "spell": "p, pp",
+   "ex": [
+    {
+     "en": "pen",
+     "tr": "pen",
+     "it": "penna",
+     "img": "/img/parole/C-E721.svg"
+    },
+    {
+     "en": "pink",
+     "tr": "pink",
+     "it": "rosa",
+     "img": "/img/parole/C-415.webp"
+    },
+    {
+     "en": "apple",
+     "tr": "èpel",
+     "it": "mela",
+     "img": "/img/parole/C-420.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "pin",
+     "bin"
+    ]
+   ]
+  },
+  {
+   "slug": "b",
+   "ipa": "b",
+   "group": "same",
+   "ours": "b",
+   "how": "come in italiano",
+   "spell": "b, bb",
+   "ex": [
+    {
+     "en": "ball",
+     "tr": "bool",
+     "it": "palla",
+     "img": "/img/parole/C-515.webp"
+    },
+    {
+     "en": "boat",
+     "tr": "bout",
+     "it": "barca",
+     "img": "/img/parole/C-123.webp"
+    },
+    {
+     "en": "rabbit",
+     "tr": "rèbit",
+     "it": "coniglio"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "t",
+   "ipa": "t",
+   "group": "same",
+   "ours": "t",
+   "how": "la punta della lingua tocca i denti più in alto che in italiano (sulle gengive), con un soffio a inizio parola",
+   "spell": "t, tt",
+   "ex": [
+    {
+     "en": "ten",
+     "tr": "ten",
+     "it": "dieci",
+     "img": "/img/parole/C-610.webp"
+    },
+    {
+     "en": "tree",
+     "tr": "trii",
+     "it": "albero",
+     "img": "/img/parole/C-330.webp"
+    },
+    {
+     "en": "cat",
+     "tr": "kèt",
+     "it": "gatto",
+     "img": "/img/parole/C-223.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "d",
+   "ipa": "d",
+   "group": "same",
+   "ours": "d",
+   "how": "come la t: lingua sulle gengive, non sui denti",
+   "spell": "d, dd",
+   "ex": [
+    {
+     "en": "dog",
+     "tr": "dog",
+     "it": "cane",
+     "img": "/img/parole/C-225.webp"
+    },
+    {
+     "en": "door",
+     "tr": "doo",
+     "it": "porta",
+     "img": "/img/parole/C-219.webp"
+    },
+    {
+     "en": "red",
+     "tr": "red",
+     "it": "rosso",
+     "img": "/img/parole/C-408.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "k",
+   "ipa": "k",
+   "group": "same",
+   "ours": "k",
+   "how": "come la c di «casa», con un soffio a inizio parola",
+   "spell": "c, k, ck",
+   "ex": [
+    {
+     "en": "cat",
+     "tr": "kèt",
+     "it": "gatto",
+     "img": "/img/parole/C-223.webp"
+    },
+    {
+     "en": "king",
+     "tr": "king",
+     "it": "re",
+     "img": "/img/parole/C-724.webp"
+    },
+    {
+     "en": "duck",
+     "tr": "dak",
+     "it": "anatra"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "g",
+   "ipa": "ɡ",
+   "group": "same",
+   "ours": "g",
+   "how": "come la g di «gatto», anche davanti a e e i (girl = göl)",
+   "spell": "g, gg",
+   "ex": [
+    {
+     "en": "girl",
+     "tr": "göl",
+     "it": "bambina",
+     "img": "/img/parole/C-215.webp"
+    },
+    {
+     "en": "green",
+     "tr": "griin",
+     "it": "verde",
+     "img": "/img/parole/C-411.webp"
+    },
+    {
+     "en": "dog",
+     "tr": "dog",
+     "it": "cane",
+     "img": "/img/parole/C-225.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "f",
+   "ipa": "f",
+   "group": "same",
+   "ours": "f",
+   "how": "come in italiano",
+   "spell": "f, ph",
+   "ex": [
+    {
+     "en": "fish",
+     "tr": "fish",
+     "it": "pesce",
+     "img": "/img/parole/C-127.webp"
+    },
+    {
+     "en": "five",
+     "tr": "faiv",
+     "it": "cinque",
+     "img": "/img/parole/C-605.webp"
+    },
+    {
+     "en": "photo",
+     "tr": "fóutou",
+     "it": "foto",
+     "img": "/img/parole/C-736.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "v",
+   "ipa": "v",
+   "group": "same",
+   "ours": "v",
+   "how": "come in italiano. Attenzione a non confonderla con la w",
+   "spell": "v",
+   "ex": [
+    {
+     "en": "van",
+     "tr": "vèn",
+     "it": "furgone"
+    },
+    {
+     "en": "five",
+     "tr": "faiv",
+     "it": "cinque",
+     "img": "/img/parole/C-605.webp"
+    },
+    {
+     "en": "violin",
+     "tr": "vaielín",
+     "it": "violino",
+     "img": "/img/parole/C-719.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "vest",
+     "west"
+    ]
+   ]
+  },
+  {
+   "slug": "m",
+   "ipa": "m",
+   "group": "same",
+   "ours": "m",
+   "how": "come in italiano",
+   "spell": "m, mm",
+   "ex": [
+    {
+     "en": "mum",
+     "tr": "mam",
+     "it": "mamma",
+     "img": "/img/parole/C-207.webp"
+    },
+    {
+     "en": "milk",
+     "tr": "milk",
+     "it": "latte",
+     "img": "/img/parole/C-427.webp"
+    },
+    {
+     "en": "moon",
+     "tr": "muun",
+     "it": "luna",
+     "img": "/img/parole/C-619.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "n",
+   "ipa": "n",
+   "group": "same",
+   "ours": "n",
+   "how": "come in italiano",
+   "spell": "n, nn, kn",
+   "ex": [
+    {
+     "en": "nose",
+     "tr": "nouz",
+     "it": "naso",
+     "img": "/img/parole/C-524.webp"
+    },
+    {
+     "en": "nine",
+     "tr": "nain",
+     "it": "nove",
+     "img": "/img/parole/C-609.webp"
+    },
+    {
+     "en": "knife",
+     "tr": "naif",
+     "it": "coltello",
+     "img": "/img/parole/C-E465.svg"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "l",
+   "ipa": "l",
+   "group": "same",
+   "ours": "l",
+   "how": "come in italiano a inizio parola; in fondo alla parola è più «scura», con la lingua indietro (ball)",
+   "spell": "l, ll",
+   "ex": [
+    {
+     "en": "lion",
+     "tr": "láien",
+     "it": "leone"
+    },
+    {
+     "en": "yellow",
+     "tr": "iélou",
+     "it": "giallo",
+     "img": "/img/parole/C-410.webp"
+    },
+    {
+     "en": "ball",
+     "tr": "bool",
+     "it": "palla",
+     "img": "/img/parole/C-515.webp"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "s",
+   "ipa": "s",
+   "group": "same",
+   "ours": "s",
+   "how": "la s sorda di «sole»",
+   "spell": "s, ss, c (davanti a e, i)",
+   "ex": [
+    {
+     "en": "sun",
+     "tr": "san",
+     "it": "sole",
+     "img": "/img/parole/C-133.webp"
+    },
+    {
+     "en": "bus",
+     "tr": "bas",
+     "it": "autobus",
+     "img": "/img/parole/C-311.webp"
+    },
+    {
+     "en": "city",
+     "tr": "síti",
+     "it": "città"
+    }
+   ],
+   "pairs": [
+    [
+     "sink",
+     "think"
+    ],
+    [
+     "bus",
+     "buzz"
+    ]
+   ]
+  },
+  {
+   "slug": "z",
+   "ipa": "z",
+   "group": "new",
+   "ours": "z",
+   "how": "la s sonora di «rosa» (non la z di «zio»!). Spesso scritta s: nose, is, shoes",
+   "spell": "z, s",
+   "ex": [
+    {
+     "en": "zoo",
+     "tr": "zuu",
+     "it": "zoo"
+    },
+    {
+     "en": "nose",
+     "tr": "nouz",
+     "it": "naso",
+     "img": "/img/parole/C-524.webp"
+    },
+    {
+     "en": "shoes",
+     "tr": "shuuz",
+     "it": "scarpe",
+     "img": "/img/parole/C-E528.svg"
+    }
+   ],
+   "pairs": [
+    [
+     "zoo",
+     "Sue"
+    ],
+    [
+     "buzz",
+     "bus"
+    ]
+   ]
+  },
+  {
+   "slug": "th-sorda",
+   "ipa": "θ",
+   "group": "new",
+   "ours": "th",
+   "how": "la punta della lingua tra i denti e si soffia: una s «tra i denti». Non è t e non è s",
+   "spell": "th",
+   "ex": [
+    {
+     "en": "three",
+     "tr": "thrii",
+     "it": "tre",
+     "img": "/img/parole/C-603.webp"
+    },
+    {
+     "en": "bath",
+     "tr": "baath",
+     "it": "vasca da bagno"
+    },
+    {
+     "en": "thank you",
+     "tr": "thènk iu",
+     "it": "grazie",
+     "img": "/img/parole/C-205.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "think",
+     "sink"
+    ],
+    [
+     "three",
+     "tree"
+    ],
+    [
+     "thank",
+     "tank"
+    ]
+   ]
+  },
+  {
+   "slug": "th-sonora",
+   "ipa": "ð",
+   "group": "new",
+   "ours": "dh",
+   "how": "come th sorda ma con la voce: lingua tra i denti, suona come una d morbida",
+   "spell": "th",
+   "ex": [
+    {
+     "en": "this",
+     "tr": "dhis",
+     "it": "questo",
+     "img": "/img/parole/C-105.webp"
+    },
+    {
+     "en": "mother",
+     "tr": "mádhe",
+     "it": "madre",
+     "img": "/img/parole/C-E207.svg"
+    },
+    {
+     "en": "the",
+     "tr": "dhe",
+     "it": "il, la"
+    }
+   ],
+   "pairs": [
+    [
+     "they",
+     "day"
+    ],
+    [
+     "then",
+     "den"
+    ]
+   ]
+  },
+  {
+   "slug": "sh",
+   "ipa": "ʃ",
+   "group": "same",
+   "ours": "sh",
+   "how": "come sc di «scena»",
+   "spell": "sh, ti (-tion)",
+   "ex": [
+    {
+     "en": "ship",
+     "tr": "ship",
+     "it": "nave",
+     "img": "/img/parole/C-E174.svg"
+    },
+    {
+     "en": "fish",
+     "tr": "fish",
+     "it": "pesce",
+     "img": "/img/parole/C-127.webp"
+    },
+    {
+     "en": "shoes",
+     "tr": "shuuz",
+     "it": "scarpe",
+     "img": "/img/parole/C-E528.svg"
+    }
+   ],
+   "pairs": [
+    [
+     "ship",
+     "chip"
+    ]
+   ]
+  },
+  {
+   "slug": "zh",
+   "ipa": "ʒ",
+   "group": "new",
+   "ours": "zh",
+   "how": "la sh con la voce, come la j francese di «jour». Rara: compare in -sion, -sure",
+   "spell": "s (-sion, -sure)",
+   "ex": [
+    {
+     "en": "television",
+     "tr": "télivizhen",
+     "it": "televisione"
+    },
+    {
+     "en": "usually",
+     "tr": "iúuzhueli",
+     "it": "di solito"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "ch",
+   "ipa": "tʃ",
+   "group": "same",
+   "ours": "c'",
+   "how": "come la c di «ciao»",
+   "spell": "ch, tch",
+   "ex": [
+    {
+     "en": "chair",
+     "tr": "c'èa",
+     "it": "sedia",
+     "img": "/img/parole/C-222.webp"
+    },
+    {
+     "en": "cheese",
+     "tr": "c'iiz",
+     "it": "formaggio",
+     "img": "/img/parole/C-426.webp"
+    },
+    {
+     "en": "watch",
+     "tr": "uoc'",
+     "it": "guardare",
+     "img": "/img/parole/C-E252.svg"
+    }
+   ],
+   "pairs": [
+    [
+     "chip",
+     "ship"
+    ]
+   ]
+  },
+  {
+   "slug": "j",
+   "ipa": "dʒ",
+   "group": "same",
+   "ours": "g'",
+   "how": "come la g di «gelato»",
+   "spell": "j, g (davanti a e, i), dge",
+   "ex": [
+    {
+     "en": "jacket",
+     "tr": "g'èkit",
+     "it": "giacca",
+     "img": "/img/parole/C-337.webp"
+    },
+    {
+     "en": "orange",
+     "tr": "órin(d)g'",
+     "it": "arancione",
+     "img": "/img/parole/C-409.webp"
+    },
+    {
+     "en": "giraffe",
+     "tr": "g'iráaf",
+     "it": "giraffa"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "h",
+   "ipa": "h",
+   "group": "new",
+   "ours": "h",
+   "how": "un soffio d'aria, come quando si appanna un vetro: si sente sempre! «hat» non è «at»",
+   "spell": "h",
+   "ex": [
+    {
+     "en": "hat",
+     "tr": "hèt",
+     "it": "cappello",
+     "img": "/img/parole/C-336.webp"
+    },
+    {
+     "en": "house",
+     "tr": "haus",
+     "it": "casa",
+     "img": "/img/parole/C-216.webp"
+    },
+    {
+     "en": "horse",
+     "tr": "hoos",
+     "it": "cavallo",
+     "img": "/img/parole/C-333.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "hat",
+     "at"
+    ],
+    [
+     "hear",
+     "ear"
+    ],
+    [
+     "hair",
+     "air"
+    ]
+   ]
+  },
+  {
+   "slug": "ng",
+   "ipa": "ŋ",
+   "group": "new",
+   "ours": "ng",
+   "how": "il suono di «panca» o «fango», ma la g finale non si pronuncia: sing = «sin» con la n in gola",
+   "spell": "ng, n (davanti a k)",
+   "ex": [
+    {
+     "en": "sing",
+     "tr": "sing",
+     "it": "cantare",
+     "img": "/img/parole/C-706.webp"
+    },
+    {
+     "en": "king",
+     "tr": "king",
+     "it": "re",
+     "img": "/img/parole/C-724.webp"
+    },
+    {
+     "en": "pink",
+     "tr": "pink",
+     "it": "rosa",
+     "img": "/img/parole/C-415.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "sing",
+     "sin"
+    ]
+   ]
+  },
+  {
+   "slug": "r",
+   "ipa": "r",
+   "group": "new",
+   "ours": "r",
+   "how": "non vibra: la lingua si arrotola indietro senza toccare il palato. In inglese britannico si pronuncia solo prima di una vocale (red sì, car no)",
+   "spell": "r, rr, wr",
+   "ex": [
+    {
+     "en": "red",
+     "tr": "red",
+     "it": "rosso",
+     "img": "/img/parole/C-408.webp"
+    },
+    {
+     "en": "rabbit",
+     "tr": "rèbit",
+     "it": "coniglio"
+    },
+    {
+     "en": "tree",
+     "tr": "trii",
+     "it": "albero",
+     "img": "/img/parole/C-330.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "right",
+     "light"
+    ]
+   ]
+  },
+  {
+   "slug": "w",
+   "ipa": "w",
+   "group": "new",
+   "ours": "u",
+   "how": "come la u di «uomo»: labbra arrotondate. Non è una v",
+   "spell": "w, wh",
+   "ex": [
+    {
+     "en": "water",
+     "tr": "uóote",
+     "it": "acqua",
+     "img": "/img/parole/C-118.webp"
+    },
+    {
+     "en": "window",
+     "tr": "uíndou",
+     "it": "finestra",
+     "img": "/img/parole/C-220.webp"
+    },
+    {
+     "en": "what",
+     "tr": "uot",
+     "it": "cosa",
+     "img": "/img/parole/C-103.webp"
+    }
+   ],
+   "pairs": [
+    [
+     "west",
+     "vest"
+    ],
+    [
+     "wine",
+     "vine"
+    ]
+   ]
+  },
+  {
+   "slug": "y",
+   "ipa": "j",
+   "group": "new",
+   "ours": "i",
+   "how": "come la i di «ieri»",
+   "spell": "y",
+   "ex": [
+    {
+     "en": "yes",
+     "tr": "ies",
+     "it": "sì",
+     "img": "/img/parole/C-106.webp"
+    },
+    {
+     "en": "yellow",
+     "tr": "iélou",
+     "it": "giallo",
+     "img": "/img/parole/C-410.webp"
+    },
+    {
+     "en": "you",
+     "tr": "iuu",
+     "it": "tu, voi",
+     "img": "/img/parole/C-502.webp"
+    }
+   ],
+   "pairs": []
+  }
+ ]
+}
