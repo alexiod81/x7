@@ -20,6 +20,17 @@
 		{ v: 'adult', l: 'Adulto' }
 	];
 
+	// dopo l'accesso torna alla pagina da cui si era partiti (carte, ripasso, giochi)
+	$effect(() => {
+		if (account.session && account.learners.length) {
+			const next = localStorage.getItem('x7.next');
+			if (next) {
+				localStorage.removeItem('x7.next');
+				location.href = next;
+			}
+		}
+	});
+
 	let email = $state('');
 	let sent = $state(false);
 	let busy = $state(false);

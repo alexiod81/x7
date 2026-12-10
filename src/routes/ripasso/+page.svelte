@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { publishedWords, type Word } from '#lib/content';
 	import { account, logEvent } from '#lib/account.svelte';
+	import LoginGate from '../../lib/LoginGate.svelte';
 	import { review, loadStates, isDue, answer, shuffle } from '#lib/review.svelte';
 
 	const MINUTES = 5;
@@ -53,9 +54,10 @@
 <svelte:head><title>X7 · Ripasso</title></svelte:head>
 
 <h1>Ripasso di {MINUTES} minuti</h1>
+<LoginGate what="il ripasso">
 <p class="hint">
 	Parole dei volumi pubblicati. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
-	{#if !account.activeId}<br />Stai ripassando come ospite: <a href="/profili">accedi</a> per salvare i progressi di ogni bambino.{/if}
+	{#if !account.activeId}<br /><a href="/profili">Crea un profilo</a> per salvare i progressi di ogni bambino.{/if}
 </p>
 
 {#if !ready}
@@ -81,6 +83,7 @@
 		</div>
 	{/if}
 {/if}
+</LoginGate>
 
 <style>
 	h1 { font-size: 1.4rem; margin: 0.4rem 0; }

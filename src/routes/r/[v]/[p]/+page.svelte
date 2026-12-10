@@ -10,9 +10,14 @@
 	const src = $derived((audioIndex.ru as string[]).includes(key) ? `/audio/ru/${key}.mp3` : null);
 	let player: HTMLAudioElement | undefined = $state();
 	let playing = $state(false);
+	let blocked = $state(false);
+	// dal QR si arriva qui: proviamo a far partire subito la lettura (il browser può chiedere un tocco)
 	$effect(() => {
 		void key;
 		playing = false;
+		blocked = false;
+		const p = player;
+		if (p && src) p.play().catch(() => (blocked = true));
 	});
 	function toggle() {
 		if (!player) return;
@@ -44,7 +49,7 @@
 	<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> Italiano</label>
 	{#if src}
 		<audio bind:this={player} {src} preload="none" onplay={() => (playing = true)} onpause={() => (playing = false)} onended={() => (playing = false)}></audio>
-		<button type="button" class="play" onclick={toggle}>{playing ? '❚❚ Pausa' : '▶ Ascolta la pagina'}</button>
+		<button type="button" class="play" class:pulse={blocked && !playing} onclick={toggle}>{playing ? '❚❚ Pausa' : '▶ Ascolta la pagina'}</button>
 	{:else}
 		<button type="button" class="play" disabled title="Audio in preparazione">▶ Ascolta la pagina</button>
 	{/if}
@@ -62,9 +67,15 @@
 	{/each}
 </ol>
 
+<nav class="more">
+	<a href={`/carte/${data.vol.volume}`}>🃏 Carte parola</a>
+	<a href="/ripasso">🔁 Ripasso</a>
+	<a href="/giochi">🎲 Giochi</a>
+</nav>
+
 <nav class="pager">
 	{#if data.prev}<a href={`/r/${data.vol.volume}/${data.prev}`}>← Indietro</a>{:else}<span></span>{/if}
-	<a href={`/carte/${data.vol.volume}`}>Carte parola</a>
+	<span></span>
 	{#if data.next}<a href={`/r/${data.vol.volume}/${data.next}`}>Avanti →</a>{:else}<span></span>{/if}
 </nav>
 
@@ -110,6 +121,28 @@
 		background: #1f6f8b;
 		color: white;
 		font-size: 1rem;
+	}
+	.pulse {
+		animation: pulse 1.2s ease-in-out infinite;
+	}
+	@keyframes pulse {
+		50% {
+			transform: scale(1.08);
+		}
+	}
+	.more {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6rem;
+		justify-content: center;
+		margin-top: 1.2rem;
+	}
+	.more a {
+		background: white;
+		border-radius: 999px;
+		padding: 0.5rem 0.9rem;
+		text-decoration: none;
+		box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
 	}
 	.play:disabled {
 		opacity: 0.45;

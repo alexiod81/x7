@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { publishedVolumes as volumes } from '#lib/content';
 	import { logEvent } from '#lib/account.svelte';
+	import LoginGate from '../../../lib/LoginGate.svelte';
 	let { data } = $props();
 	let flipped = $state<Record<string, boolean>>({});
 </script>
@@ -8,6 +9,7 @@
 <svelte:head><title>X7 · Carte parola · volume {data.volume}</title></svelte:head>
 
 <h1>Carte parola</h1>
+<LoginGate what="le carte parola">
 <nav class="vols">
 	{#each volumes as v (v.volume)}
 		<a href={`/carte/${v.volume}`} class:active={v.volume === data.volume}>{v.volume}</a>
@@ -35,6 +37,7 @@
 		</button>
 	{/each}
 </div>
+</LoginGate>
 
 <style>
 	h1 {

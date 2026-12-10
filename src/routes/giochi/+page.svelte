@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { account, logEvent } from '#lib/account.svelte';
+	import LoginGate from '../../lib/LoginGate.svelte';
 	import { LEVELS, makeRound, isRight, type Question } from '#lib/games';
 
 	let level = $state<number | null>(null);
@@ -35,14 +36,14 @@
 <svelte:head><title>X7 · Giochi</title></svelte:head>
 
 <h1>Giochi</h1>
+<LoginGate what="i giochi">
 
 {#if !account.ready}
 	<p>Carico…</p>
 {:else if !subscribed}
 	<section class="lock">
 		<p class="big">🔒</p>
-		<p>I giochi fanno parte dell’abbonamento. Con il libro hai già l’ascolto delle pagine, le carte parola e il ripasso.</p>
-		{#if !account.session}<p><a href="/profili">Accedi</a> se hai un abbonamento.</p>{/if}
+		<p>I giochi fanno parte dell’abbonamento. Con il libro e un account gratuito hai l’ascolto delle pagine, le carte parola e il ripasso.</p>
 	</section>
 {:else if level === null}
 	<ul class="levels">
@@ -98,6 +99,7 @@
 	{/if}
 	{#if picked !== null}<button class="primary next" onclick={next}>Avanti →</button>{/if}
 {/if}
+</LoginGate>
 
 <style>
 	h1 { font-size: 1.4rem; margin: 0.4rem 0; }
