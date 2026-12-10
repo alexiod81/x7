@@ -5,7 +5,7 @@ import v4 from '../../content/ru-it/volumes/v4.json';
 import v5 from '../../content/ru-it/volumes/v5.json';
 import v6 from '../../content/ru-it/volumes/v6.json';
 import v7 from '../../content/ru-it/volumes/v7.json';
-import wordsJson from '../../content/ru-it/words.json';
+import lessico from '../../content/ru-it/lessico.json';
 
 export type Line = { n: number; speaker: string; speaker_label: string; ru: string; tr: string | null; it: string };
 export type Spread = {
@@ -15,17 +15,30 @@ export type Spread = {
 	lines: Line[];
 };
 export type Volume = { series: string; volume: number; title_it: string | null; pair: string; spreads: Spread[] };
-/** origin: 'book' = parola scritta nel libro (carta gratuita); 'extra' = parola in più del corso (solo abbonati). */
-export type Word = { concept: string; volume: number; ru: string; tr: string | null; it: string; origin?: 'book' | 'extra' };
-export const isFreeWord = (w: Word) => (w.origin ?? 'book') === 'book';
+/** origin: 'book' = parola scritta nel libro; 'extra' = parola in più del corso A0→A1 (solo abbonati).
+ *  volume: per le parole extra è l'unità del corso (stesso tema del volume). book_vol: volume in cui la parola è scritta. */
+export type Rel = { c: string; t: 'ant' | 'pair' | 'sim' | 'sound' };
+export type Word = {
+	concept: string; volume: number; ru: string; tr: string | null; it: string;
+	origin: 'book' | 'extra'; book_vol?: number; cat: string; presenter: string; img?: string;
+	kind?: string; gender?: string; forms?: string; forms_tr?: string; rel?: Rel[];
+};
+export type Category = { id: string; name: string; emoji: string };
 
 export const volumes: Volume[] = [v1, v2, v3, v4, v5, v6, v7] as Volume[];
-export const words: Word[] = wordsJson as Word[];
+export const words: Word[] = lessico.words as Word[];
+export const categories: Category[] = lessico.categories;
+const byConcept = new Map(words.map((w) => [w.concept, w]));
+export const getWord = (c: string) => byConcept.get(c);
+export const REL_LABEL: Record<Rel['t'], string> = { ant: 'contrario', pair: 'coppia', sim: 'collegata', sound: 'suono simile' };
 
 /** Volumi pubblicati su KDP (alessio 10/12: max 2 titoli a settimana). Gli altri restano raggiungibili dal QR ma non in elenco. */
 export const PUBLISHED = [1, 2];
 export const publishedVolumes = volumes.filter((v) => PUBLISHED.includes(v.volume));
-export const publishedWords = words.filter((w) => PUBLISHED.includes(w.volume));
+/** Carta gratuita (con account): parola scritta in un libro già pubblicato. */
+export const isFreeWord = (w: Word) => w.book_vol != null && PUBLISHED.includes(w.book_vol);
+/** Parole dei libri pubblicati (giochi). */
+export const publishedWords = words.filter((w) => !w.concept.startsWith('C-E') && PUBLISHED.includes(w.volume));
 
 export function getVolume(v: number): Volume | undefined {
 	return volumes.find((x) => x.volume === v);
@@ -54,7 +67,7 @@ import wordAudio from '../../content/ru-it/word_audio.json';
 import presenters from '../../content/ru-it/presenters.json';
 /** Personaggio che presenta la parola (la sua voce la legge). */
 export function presenter(concept: string): string | null {
-	return (presenters as Record<string, string>)[concept] ?? null;
+	return byConcept.get(concept)?.presenter ?? (presenters as Record<string, string>)[concept] ?? null;
 }
 /** Audio della parola, se registrato. */
 export function wordAudioUrl(concept: string): string | null {
@@ -68,3 +81,6 @@ export function playWord(concept: string) {
 	wordPlayer = new Audio(url);
 	void wordPlayer.play();
 }
+
+/** Ordine del corso per le parole nuove del ripasso: prima le parole dei libri pubblicati, poi le altre del percorso A0→A1. */
+export const courseWords = [...publishedWords, ...words.filter((w) => !publishedWords.includes(w)).sort((a, b) => a.volume - b.volume)];

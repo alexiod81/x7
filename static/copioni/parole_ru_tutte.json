@@ -1,0 +1,3932 @@
+[
+{
+"concept": "C-101",
+"ru": "приве́т",
+"presenter": "lup"
+},
+{
+"concept": "C-102",
+"ru": "пока́",
+"presenter": "lup"
+},
+{
+"concept": "C-103",
+"ru": "что",
+"presenter": "lup"
+},
+{
+"concept": "C-104",
+"ru": "там",
+"presenter": "lup"
+},
+{
+"concept": "C-105",
+"ru": "э́то",
+"presenter": "lup"
+},
+{
+"concept": "C-106",
+"ru": "да",
+"presenter": "lup"
+},
+{
+"concept": "C-107",
+"ru": "нет",
+"presenter": "lup"
+},
+{
+"concept": "C-108",
+"ru": "дельфи́н",
+"presenter": "dario"
+},
+{
+"concept": "C-109",
+"ru": "коа́ла",
+"presenter": "kalyna"
+},
+{
+"concept": "C-110",
+"ru": "ма́монт",
+"presenter": "milo"
+},
+{
+"concept": "C-111",
+"ru": "флами́нго",
+"presenter": "fleur"
+},
+{
+"concept": "C-112",
+"ru": "тигр",
+"presenter": "tomas"
+},
+{
+"concept": "C-113",
+"ru": "ро́бот",
+"presenter": "romy"
+},
+{
+"concept": "C-114",
+"ru": "эльф",
+"presenter": "esmee"
+},
+{
+"concept": "C-115",
+"ru": "ули́тка",
+"presenter": "lup"
+},
+{
+"concept": "C-116",
+"ru": "друг",
+"presenter": "lup"
+},
+{
+"concept": "C-117",
+"ru": "мо́ре",
+"presenter": "dario"
+},
+{
+"concept": "C-118",
+"ru": "вода́",
+"presenter": "dario"
+},
+{
+"concept": "C-119",
+"ru": "волна́",
+"presenter": "dario"
+},
+{
+"concept": "C-120",
+"ru": "песо́к",
+"presenter": "dario"
+},
+{
+"concept": "C-121",
+"ru": "пеще́ра",
+"presenter": "dario"
+},
+{
+"concept": "C-122",
+"ru": "мая́к",
+"presenter": "romy"
+},
+{
+"concept": "C-123",
+"ru": "ло́дка",
+"presenter": "dario"
+},
+{
+"concept": "C-124",
+"ru": "ка́рта",
+"presenter": "dario"
+},
+{
+"concept": "C-125",
+"ru": "кусо́к",
+"presenter": "dario"
+},
+{
+"concept": "C-126",
+"ru": "буты́лка",
+"presenter": "dario"
+},
+{
+"concept": "C-127",
+"ru": "ры́ба",
+"presenter": "dario"
+},
+{
+"concept": "C-128",
+"ru": "ча́йка",
+"presenter": "dario"
+},
+{
+"concept": "C-129",
+"ru": "тюле́нь",
+"presenter": "dario"
+},
+{
+"concept": "C-130",
+"ru": "меду́за",
+"presenter": "dario"
+},
+{
+"concept": "C-131",
+"ru": "морска́я звезда́",
+"presenter": "dario"
+},
+{
+"concept": "C-132",
+"ru": "не́бо",
+"presenter": "fleur"
+},
+{
+"concept": "C-133",
+"ru": "со́лнце",
+"presenter": "fleur"
+},
+{
+"concept": "C-134",
+"ru": "ве́тер",
+"presenter": "fleur"
+},
+{
+"concept": "C-135",
+"ru": "дождь",
+"presenter": "fleur"
+},
+{
+"concept": "C-136",
+"ru": "шторм",
+"presenter": "fleur"
+},
+{
+"concept": "C-137",
+"ru": "доска́",
+"presenter": "milo"
+},
+{
+"concept": "C-138",
+"ru": "пошли́!",
+"presenter": "lup"
+},
+{
+"concept": "C-139",
+"ru": "нашла́!",
+"presenter": "romy"
+},
+{
+"concept": "C-201",
+"ru": "кто",
+"presenter": "lup"
+},
+{
+"concept": "C-202",
+"ru": "мой",
+"presenter": "kalyna"
+},
+{
+"concept": "C-203",
+"ru": "моя́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-204",
+"ru": "и",
+"presenter": "lup"
+},
+{
+"concept": "C-205",
+"ru": "спаси́бо",
+"presenter": "lup"
+},
+{
+"concept": "C-206",
+"ru": "пожа́луйста",
+"presenter": "lup"
+},
+{
+"concept": "C-207",
+"ru": "ма́ма",
+"presenter": "kalyna"
+},
+{
+"concept": "C-208",
+"ru": "па́па",
+"presenter": "kalyna"
+},
+{
+"concept": "C-209",
+"ru": "ба́бушка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-210",
+"ru": "де́душка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-211",
+"ru": "брат",
+"presenter": "kalyna"
+},
+{
+"concept": "C-212",
+"ru": "сестра́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-213",
+"ru": "семья́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-214",
+"ru": "ма́льчик",
+"presenter": "kalyna"
+},
+{
+"concept": "C-215",
+"ru": "де́вочка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-216",
+"ru": "дом",
+"presenter": "kalyna"
+},
+{
+"concept": "C-217",
+"ru": "ко́мната",
+"presenter": "kalyna"
+},
+{
+"concept": "C-218",
+"ru": "ку́хня",
+"presenter": "kalyna"
+},
+{
+"concept": "C-219",
+"ru": "дверь",
+"presenter": "kalyna"
+},
+{
+"concept": "C-220",
+"ru": "окно́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-221",
+"ru": "стол",
+"presenter": "kalyna"
+},
+{
+"concept": "C-222",
+"ru": "стул",
+"presenter": "kalyna"
+},
+{
+"concept": "C-223",
+"ru": "кот",
+"presenter": "milo"
+},
+{
+"concept": "C-224",
+"ru": "ко́шка",
+"presenter": "milo"
+},
+{
+"concept": "C-225",
+"ru": "соба́ка",
+"presenter": "milo"
+},
+{
+"concept": "C-226",
+"ru": "день рожде́ния",
+"presenter": "kalyna"
+},
+{
+"concept": "C-227",
+"ru": "пода́рок",
+"presenter": "kalyna"
+},
+{
+"concept": "C-228",
+"ru": "торт",
+"presenter": "kalyna"
+},
+{
+"concept": "C-229",
+"ru": "све́чки",
+"presenter": "kalyna"
+},
+{
+"concept": "C-230",
+"ru": "ша́рик",
+"presenter": "kalyna"
+},
+{
+"concept": "C-231",
+"ru": "сюрпри́з",
+"presenter": "kalyna"
+},
+{
+"concept": "C-232",
+"ru": "игру́шка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-233",
+"ru": "рад / ра́да",
+"presenter": "esmee"
+},
+{
+"concept": "C-234",
+"ru": "мне гру́стно",
+"presenter": "esmee"
+},
+{
+"concept": "C-235",
+"ru": "ура́",
+"presenter": "tomas"
+},
+{
+"concept": "C-236",
+"ru": "здра́вствуйте",
+"presenter": "lup"
+},
+{
+"concept": "C-237",
+"ru": "извини́",
+"presenter": "lup"
+},
+{
+"concept": "C-238",
+"ru": "стуча́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-239",
+"ru": "тро́гать",
+"presenter": "tomas"
+},
+{
+"concept": "C-240",
+"ru": "ло́пнул",
+"presenter": "kalyna"
+},
+{
+"concept": "C-241",
+"ru": "ско́лько тебе́ лет?",
+"presenter": "romy"
+},
+{
+"concept": "C-301",
+"ru": "где",
+"presenter": "lup"
+},
+{
+"concept": "C-302",
+"ru": "вот",
+"presenter": "lup"
+},
+{
+"concept": "C-303",
+"ru": "здесь",
+"presenter": "lup"
+},
+{
+"concept": "C-304",
+"ru": "он",
+"presenter": "lup"
+},
+{
+"concept": "C-305",
+"ru": "она́",
+"presenter": "lup"
+},
+{
+"concept": "C-306",
+"ru": "оно́",
+"presenter": "lup"
+},
+{
+"concept": "C-307",
+"ru": "далеко́",
+"presenter": "lup"
+},
+{
+"concept": "C-308",
+"ru": "бли́зко",
+"presenter": "lup"
+},
+{
+"concept": "C-309",
+"ru": "по́езд",
+"presenter": "lup"
+},
+{
+"concept": "C-310",
+"ru": "маши́на",
+"presenter": "lup"
+},
+{
+"concept": "C-311",
+"ru": "авто́бус",
+"presenter": "lup"
+},
+{
+"concept": "C-312",
+"ru": "самолёт",
+"presenter": "lup"
+},
+{
+"concept": "C-313",
+"ru": "доро́га",
+"presenter": "lup"
+},
+{
+"concept": "C-314",
+"ru": "мост",
+"presenter": "lup"
+},
+{
+"concept": "C-315",
+"ru": "рюкза́к",
+"presenter": "lup"
+},
+{
+"concept": "C-316",
+"ru": "биле́т",
+"presenter": "lup"
+},
+{
+"concept": "C-317",
+"ru": "откры́тка",
+"presenter": "lup"
+},
+{
+"concept": "C-318",
+"ru": "го́род",
+"presenter": "lup"
+},
+{
+"concept": "C-319",
+"ru": "у́лица",
+"presenter": "lup"
+},
+{
+"concept": "C-320",
+"ru": "магази́н",
+"presenter": "lup"
+},
+{
+"concept": "C-321",
+"ru": "ры́нок",
+"presenter": "lup"
+},
+{
+"concept": "C-322",
+"ru": "парк",
+"presenter": "lup"
+},
+{
+"concept": "C-323",
+"ru": "шко́ла",
+"presenter": "lup"
+},
+{
+"concept": "C-324",
+"ru": "дере́вня",
+"presenter": "lup"
+},
+{
+"concept": "C-325",
+"ru": "гора́",
+"presenter": "lup"
+},
+{
+"concept": "C-326",
+"ru": "лес",
+"presenter": "lup"
+},
+{
+"concept": "C-327",
+"ru": "река́",
+"presenter": "lup"
+},
+{
+"concept": "C-328",
+"ru": "о́зеро",
+"presenter": "lup"
+},
+{
+"concept": "C-329",
+"ru": "по́ле",
+"presenter": "lup"
+},
+{
+"concept": "C-330",
+"ru": "де́рево",
+"presenter": "lup"
+},
+{
+"concept": "C-331",
+"ru": "снег",
+"presenter": "lup"
+},
+{
+"concept": "C-332",
+"ru": "коро́ва",
+"presenter": "lup"
+},
+{
+"concept": "C-333",
+"ru": "ло́шадь",
+"presenter": "lup"
+},
+{
+"concept": "C-334",
+"ru": "пти́ца",
+"presenter": "lup"
+},
+{
+"concept": "C-335",
+"ru": "уста́л / уста́ла",
+"presenter": "lup"
+},
+{
+"concept": "C-336",
+"ru": "ша́пка",
+"presenter": "lup"
+},
+{
+"concept": "C-337",
+"ru": "ку́ртка",
+"presenter": "lup"
+},
+{
+"concept": "C-338",
+"ru": "шарф",
+"presenter": "lup"
+},
+{
+"concept": "C-339",
+"ru": "ва́режки",
+"presenter": "lup"
+},
+{
+"concept": "C-340",
+"ru": "сапоги́",
+"presenter": "lup"
+},
+{
+"concept": "C-341",
+"ru": "плыть",
+"presenter": "lup"
+},
+{
+"concept": "C-342",
+"ru": "до свида́ния",
+"presenter": "lup"
+},
+{
+"concept": "C-343",
+"ru": "как тебя́ зову́т?",
+"presenter": "lup"
+},
+{
+"concept": "C-344",
+"ru": "секре́т",
+"presenter": "lup"
+},
+{
+"concept": "C-345",
+"ru": "хо́лодно",
+"presenter": "lup"
+},
+{
+"concept": "C-401",
+"ru": "како́й / кака́я / како́е",
+"presenter": "lup"
+},
+{
+"concept": "C-402",
+"ru": "цвет",
+"presenter": "lup"
+},
+{
+"concept": "C-403",
+"ru": "о́чень",
+"presenter": "lup"
+},
+{
+"concept": "C-404",
+"ru": "большо́й",
+"presenter": "lup"
+},
+{
+"concept": "C-405",
+"ru": "ма́ленький",
+"presenter": "lup"
+},
+{
+"concept": "C-406",
+"ru": "краси́вый",
+"presenter": "lup"
+},
+{
+"concept": "C-407",
+"ru": "вку́сный",
+"presenter": "lup"
+},
+{
+"concept": "C-408",
+"ru": "кра́сный",
+"presenter": "lup"
+},
+{
+"concept": "C-409",
+"ru": "ора́нжевый",
+"presenter": "lup"
+},
+{
+"concept": "C-410",
+"ru": "жёлтый",
+"presenter": "lup"
+},
+{
+"concept": "C-411",
+"ru": "зелёный",
+"presenter": "lup"
+},
+{
+"concept": "C-412",
+"ru": "голубо́й",
+"presenter": "lup"
+},
+{
+"concept": "C-413",
+"ru": "си́ний",
+"presenter": "lup"
+},
+{
+"concept": "C-414",
+"ru": "фиоле́товый",
+"presenter": "lup"
+},
+{
+"concept": "C-415",
+"ru": "ро́зовый",
+"presenter": "lup"
+},
+{
+"concept": "C-416",
+"ru": "кори́чневый",
+"presenter": "lup"
+},
+{
+"concept": "C-417",
+"ru": "бе́лый",
+"presenter": "lup"
+},
+{
+"concept": "C-418",
+"ru": "се́рый",
+"presenter": "lup"
+},
+{
+"concept": "C-419",
+"ru": "чёрный",
+"presenter": "lup"
+},
+{
+"concept": "C-420",
+"ru": "я́блоко",
+"presenter": "lup"
+},
+{
+"concept": "C-421",
+"ru": "бана́н",
+"presenter": "lup"
+},
+{
+"concept": "C-422",
+"ru": "клубни́ка",
+"presenter": "lup"
+},
+{
+"concept": "C-423",
+"ru": "помидо́р",
+"presenter": "lup"
+},
+{
+"concept": "C-424",
+"ru": "морко́вь",
+"presenter": "lup"
+},
+{
+"concept": "C-425",
+"ru": "хлеб",
+"presenter": "lup"
+},
+{
+"concept": "C-426",
+"ru": "сыр",
+"presenter": "lup"
+},
+{
+"concept": "C-427",
+"ru": "молоко́",
+"presenter": "lup"
+},
+{
+"concept": "C-428",
+"ru": "суп",
+"presenter": "lup"
+},
+{
+"concept": "C-429",
+"ru": "сок",
+"presenter": "lup"
+},
+{
+"concept": "C-430",
+"ru": "сад",
+"presenter": "lup"
+},
+{
+"concept": "C-431",
+"ru": "цвето́к",
+"presenter": "lup"
+},
+{
+"concept": "C-432",
+"ru": "трава́",
+"presenter": "lup"
+},
+{
+"concept": "C-433",
+"ru": "ба́бочка",
+"presenter": "lup"
+},
+{
+"concept": "C-434",
+"ru": "кра́ска",
+"presenter": "lup"
+},
+{
+"concept": "C-435",
+"ru": "корзи́на",
+"presenter": "lup"
+},
+{
+"concept": "C-436",
+"ru": "люби́мый",
+"presenter": "lup"
+},
+{
+"concept": "C-437",
+"ru": "сла́дкий",
+"presenter": "lup"
+},
+{
+"concept": "C-438",
+"ru": "солёный",
+"presenter": "lup"
+},
+{
+"concept": "C-439",
+"ru": "яйцо́",
+"presenter": "lup"
+},
+{
+"concept": "C-440",
+"ru": "чай",
+"presenter": "lup"
+},
+{
+"concept": "C-441",
+"ru": "прия́тного аппети́та!",
+"presenter": "lup"
+},
+{
+"concept": "C-442",
+"ru": "под",
+"presenter": "lup"
+},
+{
+"concept": "C-501",
+"ru": "я",
+"presenter": "lup"
+},
+{
+"concept": "C-502",
+"ru": "ты",
+"presenter": "lup"
+},
+{
+"concept": "C-503",
+"ru": "мы",
+"presenter": "lup"
+},
+{
+"concept": "C-504",
+"ru": "дава́й",
+"presenter": "lup"
+},
+{
+"concept": "C-505",
+"ru": "вме́сте",
+"presenter": "lup"
+},
+{
+"concept": "C-506",
+"ru": "бы́стро",
+"presenter": "lup"
+},
+{
+"concept": "C-507",
+"ru": "ме́дленно",
+"presenter": "lup"
+},
+{
+"concept": "C-508",
+"ru": "игра́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-509",
+"ru": "пры́гать",
+"presenter": "lup"
+},
+{
+"concept": "C-510",
+"ru": "пла́вать",
+"presenter": "lup"
+},
+{
+"concept": "C-511",
+"ru": "броса́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-512",
+"ru": "лови́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-513",
+"ru": "отдыха́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-514",
+"ru": "спорт",
+"presenter": "lup"
+},
+{
+"concept": "C-515",
+"ru": "мяч",
+"presenter": "lup"
+},
+{
+"concept": "C-516",
+"ru": "кома́нда",
+"presenter": "lup"
+},
+{
+"concept": "C-517",
+"ru": "флаг",
+"presenter": "lup"
+},
+{
+"concept": "C-518",
+"ru": "ку́бок",
+"presenter": "lup"
+},
+{
+"concept": "C-519",
+"ru": "свисто́к",
+"presenter": "lup"
+},
+{
+"concept": "C-520",
+"ru": "голова́",
+"presenter": "lup"
+},
+{
+"concept": "C-521",
+"ru": "рука́",
+"presenter": "lup"
+},
+{
+"concept": "C-522",
+"ru": "нога́",
+"presenter": "lup"
+},
+{
+"concept": "C-523",
+"ru": "глаз",
+"presenter": "lup"
+},
+{
+"concept": "C-524",
+"ru": "нос",
+"presenter": "lup"
+},
+{
+"concept": "C-525",
+"ru": "рот",
+"presenter": "lup"
+},
+{
+"concept": "C-526",
+"ru": "у́хо",
+"presenter": "lup"
+},
+{
+"concept": "C-527",
+"ru": "живо́т",
+"presenter": "lup"
+},
+{
+"concept": "C-528",
+"ru": "па́лец",
+"presenter": "lup"
+},
+{
+"concept": "C-529",
+"ru": "молоде́ц",
+"presenter": "lup"
+},
+{
+"concept": "C-530",
+"ru": "ещё раз",
+"presenter": "lup"
+},
+{
+"concept": "C-531",
+"ru": "бо́льно",
+"presenter": "lup"
+},
+{
+"concept": "C-532",
+"ru": "бежа́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-533",
+"ru": "идти́",
+"presenter": "lup"
+},
+{
+"concept": "C-534",
+"ru": "тяжёлый",
+"presenter": "lup"
+},
+{
+"concept": "C-535",
+"ru": "лёгкий",
+"presenter": "lup"
+},
+{
+"concept": "C-536",
+"ru": "высо́кий",
+"presenter": "lup"
+},
+{
+"concept": "C-537",
+"ru": "пить",
+"presenter": "lup"
+},
+{
+"concept": "C-538",
+"ru": "холо́дный",
+"presenter": "lup"
+},
+{
+"concept": "C-539",
+"ru": "как дела́? — хорошо́!",
+"presenter": "lup"
+},
+{
+"concept": "C-540",
+"ru": "гол",
+"presenter": "lup"
+},
+{
+"concept": "C-541",
+"ru": "мы победи́ли!",
+"presenter": "lup"
+},
+{
+"concept": "C-601",
+"ru": "оди́н / одна́",
+"presenter": "lup"
+},
+{
+"concept": "C-602",
+"ru": "два",
+"presenter": "lup"
+},
+{
+"concept": "C-603",
+"ru": "три",
+"presenter": "lup"
+},
+{
+"concept": "C-604",
+"ru": "четы́ре",
+"presenter": "lup"
+},
+{
+"concept": "C-605",
+"ru": "пять",
+"presenter": "lup"
+},
+{
+"concept": "C-606",
+"ru": "шесть",
+"presenter": "lup"
+},
+{
+"concept": "C-607",
+"ru": "семь",
+"presenter": "lup"
+},
+{
+"concept": "C-608",
+"ru": "во́семь",
+"presenter": "lup"
+},
+{
+"concept": "C-609",
+"ru": "де́вять",
+"presenter": "lup"
+},
+{
+"concept": "C-610",
+"ru": "де́сять",
+"presenter": "lup"
+},
+{
+"concept": "C-611",
+"ru": "ско́лько",
+"presenter": "lup"
+},
+{
+"concept": "C-612",
+"ru": "мно́го",
+"presenter": "lup"
+},
+{
+"concept": "C-613",
+"ru": "ма́ло",
+"presenter": "lup"
+},
+{
+"concept": "C-614",
+"ru": "счита́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-615",
+"ru": "пе́рвый",
+"presenter": "lup"
+},
+{
+"concept": "C-616",
+"ru": "после́дний",
+"presenter": "lup"
+},
+{
+"concept": "C-617",
+"ru": "ко́смос",
+"presenter": "lup"
+},
+{
+"concept": "C-618",
+"ru": "раке́та",
+"presenter": "lup"
+},
+{
+"concept": "C-619",
+"ru": "луна́",
+"presenter": "lup"
+},
+{
+"concept": "C-620",
+"ru": "плане́та",
+"presenter": "lup"
+},
+{
+"concept": "C-621",
+"ru": "Земля́",
+"presenter": "lup"
+},
+{
+"concept": "C-622",
+"ru": "пуск",
+"presenter": "lup"
+},
+{
+"concept": "C-623",
+"ru": "замо́к",
+"presenter": "lup"
+},
+{
+"concept": "C-624",
+"ru": "код",
+"presenter": "lup"
+},
+{
+"concept": "C-625",
+"ru": "часы́",
+"presenter": "lup"
+},
+{
+"concept": "C-626",
+"ru": "кно́пка",
+"presenter": "lup"
+},
+{
+"concept": "C-627",
+"ru": "сего́дня",
+"presenter": "lup"
+},
+{
+"concept": "C-628",
+"ru": "за́втра",
+"presenter": "lup"
+},
+{
+"concept": "C-629",
+"ru": "сейча́с",
+"presenter": "lup"
+},
+{
+"concept": "C-630",
+"ru": "у́тро",
+"presenter": "lup"
+},
+{
+"concept": "C-631",
+"ru": "день",
+"presenter": "lup"
+},
+{
+"concept": "C-632",
+"ru": "ве́чер",
+"presenter": "lup"
+},
+{
+"concept": "C-633",
+"ru": "ночь",
+"presenter": "lup"
+},
+{
+"concept": "C-634",
+"ru": "до́брое у́тро!",
+"presenter": "lup"
+},
+{
+"concept": "C-635",
+"ru": "нажа́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-636",
+"ru": "пробле́ма",
+"presenter": "lup"
+},
+{
+"concept": "C-637",
+"ru": "чини́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-638",
+"ru": "когда́?",
+"presenter": "lup"
+},
+{
+"concept": "C-639",
+"ru": "не зна́ю",
+"presenter": "lup"
+},
+{
+"concept": "C-640",
+"ru": "мо́жет",
+"presenter": "lup"
+},
+{
+"concept": "C-641",
+"ru": "по о́череди",
+"presenter": "lup"
+},
+{
+"concept": "C-642",
+"ru": "приземля́ться",
+"presenter": "lup"
+},
+{
+"concept": "C-643",
+"ru": "ле́стница",
+"presenter": "lup"
+},
+{
+"concept": "C-644",
+"ru": "наде́юсь",
+"presenter": "lup"
+},
+{
+"concept": "C-701",
+"ru": "хочу́",
+"presenter": "lup"
+},
+{
+"concept": "C-702",
+"ru": "люблю́",
+"presenter": "lup"
+},
+{
+"concept": "C-703",
+"ru": "не",
+"presenter": "lup"
+},
+{
+"concept": "C-704",
+"ru": "то́же",
+"presenter": "lup"
+},
+{
+"concept": "C-705",
+"ru": "споко́йной но́чи",
+"presenter": "lup"
+},
+{
+"concept": "C-706",
+"ru": "петь",
+"presenter": "lup"
+},
+{
+"concept": "C-707",
+"ru": "рисова́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-708",
+"ru": "слу́шать",
+"presenter": "lup"
+},
+{
+"concept": "C-709",
+"ru": "чита́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-710",
+"ru": "танцева́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-711",
+"ru": "спать",
+"presenter": "lup"
+},
+{
+"concept": "C-712",
+"ru": "му́зыка",
+"presenter": "lup"
+},
+{
+"concept": "C-713",
+"ru": "конце́рт",
+"presenter": "lup"
+},
+{
+"concept": "C-714",
+"ru": "теа́тр",
+"presenter": "lup"
+},
+{
+"concept": "C-715",
+"ru": "сце́на",
+"presenter": "lup"
+},
+{
+"concept": "C-716",
+"ru": "гита́ра",
+"presenter": "lup"
+},
+{
+"concept": "C-717",
+"ru": "бараба́н",
+"presenter": "lup"
+},
+{
+"concept": "C-718",
+"ru": "пиани́но",
+"presenter": "lup"
+},
+{
+"concept": "C-719",
+"ru": "скри́пка",
+"presenter": "lup"
+},
+{
+"concept": "C-720",
+"ru": "карти́на",
+"presenter": "lup"
+},
+{
+"concept": "C-721",
+"ru": "каранда́ш",
+"presenter": "lup"
+},
+{
+"concept": "C-722",
+"ru": "кни́га",
+"presenter": "lup"
+},
+{
+"concept": "C-723",
+"ru": "ска́зка",
+"presenter": "lup"
+},
+{
+"concept": "C-724",
+"ru": "коро́ль",
+"presenter": "lup"
+},
+{
+"concept": "C-725",
+"ru": "драко́н",
+"presenter": "lup"
+},
+{
+"concept": "C-726",
+"ru": "за́мок",
+"presenter": "lup"
+},
+{
+"concept": "C-727",
+"ru": "сокро́вище",
+"presenter": "lup"
+},
+{
+"concept": "C-728",
+"ru": "крова́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-729",
+"ru": "сон",
+"presenter": "lup"
+},
+{
+"concept": "C-730",
+"ru": "бра́во",
+"presenter": "lup"
+},
+{
+"concept": "C-731",
+"ru": "дру́жба",
+"presenter": "lup"
+},
+{
+"concept": "C-732",
+"ru": "нужна́",
+"presenter": "lup"
+},
+{
+"concept": "C-733",
+"ru": "по́лный",
+"presenter": "lup"
+},
+{
+"concept": "C-734",
+"ru": "боя́ться",
+"presenter": "lup"
+},
+{
+"concept": "C-735",
+"ru": "сунду́к",
+"presenter": "lup"
+},
+{
+"concept": "C-736",
+"ru": "фо́то",
+"presenter": "lup"
+},
+{
+"concept": "C-737",
+"ru": "открыва́ть",
+"presenter": "lup"
+},
+{
+"concept": "C-738",
+"ru": "пока́зывать",
+"presenter": "lup"
+},
+{
+"concept": "C-739",
+"ru": "кусо́чек",
+"presenter": "lup"
+},
+{
+"concept": "C-E101",
+"ru": "они́",
+"presenter": "lup"
+},
+{
+"concept": "C-E102",
+"ru": "вы",
+"presenter": "lup"
+},
+{
+"concept": "C-E103",
+"ru": "твой",
+"presenter": "lup"
+},
+{
+"concept": "C-E104",
+"ru": "наш",
+"presenter": "lup"
+},
+{
+"concept": "C-E105",
+"ru": "ваш",
+"presenter": "lup"
+},
+{
+"concept": "C-E106",
+"ru": "его́",
+"presenter": "lup"
+},
+{
+"concept": "C-E107",
+"ru": "её",
+"presenter": "lup"
+},
+{
+"concept": "C-E108",
+"ru": "их",
+"presenter": "lup"
+},
+{
+"concept": "C-E109",
+"ru": "чей",
+"presenter": "lup"
+},
+{
+"concept": "C-E110",
+"ru": "как",
+"presenter": "lup"
+},
+{
+"concept": "C-E111",
+"ru": "почему́",
+"presenter": "lup"
+},
+{
+"concept": "C-E112",
+"ru": "отку́да",
+"presenter": "lup"
+},
+{
+"concept": "C-E113",
+"ru": "куда́",
+"presenter": "lup"
+},
+{
+"concept": "C-E114",
+"ru": "но",
+"presenter": "lup"
+},
+{
+"concept": "C-E115",
+"ru": "и́ли",
+"presenter": "lup"
+},
+{
+"concept": "C-E116",
+"ru": "потому́ что",
+"presenter": "lup"
+},
+{
+"concept": "C-E117",
+"ru": "поэ́тому",
+"presenter": "lup"
+},
+{
+"concept": "C-E118",
+"ru": "то́лько",
+"presenter": "lup"
+},
+{
+"concept": "C-E119",
+"ru": "ещё",
+"presenter": "lup"
+},
+{
+"concept": "C-E120",
+"ru": "уже́",
+"presenter": "lup"
+},
+{
+"concept": "C-E121",
+"ru": "все",
+"presenter": "lup"
+},
+{
+"concept": "C-E122",
+"ru": "ка́ждый",
+"presenter": "dario"
+},
+{
+"concept": "C-E123",
+"ru": "э́тот",
+"presenter": "lup"
+},
+{
+"concept": "C-E124",
+"ru": "тот",
+"presenter": "lup"
+},
+{
+"concept": "C-E125",
+"ru": "друго́й",
+"presenter": "dario"
+},
+{
+"concept": "C-E126",
+"ru": "так",
+"presenter": "lup"
+},
+{
+"concept": "C-E127",
+"ru": "немно́го",
+"presenter": "lup"
+},
+{
+"concept": "C-E128",
+"ru": "страна́",
+"presenter": "dario"
+},
+{
+"concept": "C-E129",
+"ru": "Ита́лия",
+"presenter": "dario"
+},
+{
+"concept": "C-E130",
+"ru": "Росси́я",
+"presenter": "dario"
+},
+{
+"concept": "C-E131",
+"ru": "А́нглия",
+"presenter": "dario"
+},
+{
+"concept": "C-E132",
+"ru": "Фра́нция",
+"presenter": "dario"
+},
+{
+"concept": "C-E133",
+"ru": "Герма́ния",
+"presenter": "dario"
+},
+{
+"concept": "C-E134",
+"ru": "Испа́ния",
+"presenter": "dario"
+},
+{
+"concept": "C-E135",
+"ru": "Аме́рика",
+"presenter": "dario"
+},
+{
+"concept": "C-E136",
+"ru": "язы́к",
+"presenter": "dario"
+},
+{
+"concept": "C-E137",
+"ru": "по-ру́сски",
+"presenter": "dario"
+},
+{
+"concept": "C-E138",
+"ru": "по-италья́нски",
+"presenter": "dario"
+},
+{
+"concept": "C-E139",
+"ru": "по-англи́йски",
+"presenter": "dario"
+},
+{
+"concept": "C-E140",
+"ru": "италья́нец",
+"presenter": "dario"
+},
+{
+"concept": "C-E141",
+"ru": "италья́нка",
+"presenter": "dario"
+},
+{
+"concept": "C-E142",
+"ru": "ру́сский",
+"presenter": "dario"
+},
+{
+"concept": "C-E143",
+"ru": "ру́сская",
+"presenter": "dario"
+},
+{
+"concept": "C-E144",
+"ru": "говори́ть",
+"presenter": "dario"
+},
+{
+"concept": "C-E145",
+"ru": "понима́ть",
+"presenter": "dario"
+},
+{
+"concept": "C-E146",
+"ru": "знать",
+"presenter": "dario"
+},
+{
+"concept": "C-E147",
+"ru": "жить",
+"presenter": "dario"
+},
+{
+"concept": "C-E148",
+"ru": "спра́шивать",
+"presenter": "dario"
+},
+{
+"concept": "C-E149",
+"ru": "отвеча́ть",
+"presenter": "dario"
+},
+{
+"concept": "C-E150",
+"ru": "и́мя",
+"presenter": "dario"
+},
+{
+"concept": "C-E151",
+"ru": "фами́лия",
+"presenter": "dario"
+},
+{
+"concept": "C-E152",
+"ru": "а́дрес",
+"presenter": "dario"
+},
+{
+"concept": "C-E153",
+"ru": "челове́к",
+"presenter": "dario"
+},
+{
+"concept": "C-E154",
+"ru": "же́нщина",
+"presenter": "dario"
+},
+{
+"concept": "C-E155",
+"ru": "мужчи́на",
+"presenter": "dario"
+},
+{
+"concept": "C-E156",
+"ru": "ребёнок",
+"presenter": "dario"
+},
+{
+"concept": "C-E157",
+"ru": "подру́га",
+"presenter": "dario"
+},
+{
+"concept": "C-E158",
+"ru": "меня́ зову́т…",
+"presenter": "dario"
+},
+{
+"concept": "C-E159",
+"ru": "как вас зову́т?",
+"presenter": "dario"
+},
+{
+"concept": "C-E160",
+"ru": "о́чень прия́тно",
+"presenter": "dario"
+},
+{
+"concept": "C-E161",
+"ru": "до́брый день",
+"presenter": "dario"
+},
+{
+"concept": "C-E162",
+"ru": "до́брый ве́чер",
+"presenter": "dario"
+},
+{
+"concept": "C-E163",
+"ru": "извини́те",
+"presenter": "dario"
+},
+{
+"concept": "C-E164",
+"ru": "коне́чно",
+"presenter": "lup"
+},
+{
+"concept": "C-E165",
+"ru": "пло́хо",
+"presenter": "dario"
+},
+{
+"concept": "C-E166",
+"ru": "отли́чно",
+"presenter": "dario"
+},
+{
+"concept": "C-E167",
+"ru": "норма́льно",
+"presenter": "dario"
+},
+{
+"concept": "C-E168",
+"ru": "на́до",
+"presenter": "lup"
+},
+{
+"concept": "C-E169",
+"ru": "мо́жно",
+"presenter": "lup"
+},
+{
+"concept": "C-E170",
+"ru": "нельзя́",
+"presenter": "lup"
+},
+{
+"concept": "C-E171",
+"ru": "пляж",
+"presenter": "dario"
+},
+{
+"concept": "C-E172",
+"ru": "о́стров",
+"presenter": "dario"
+},
+{
+"concept": "C-E173",
+"ru": "бе́рег",
+"presenter": "dario"
+},
+{
+"concept": "C-E174",
+"ru": "кора́бль",
+"presenter": "dario"
+},
+{
+"concept": "C-E201",
+"ru": "сын",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E202",
+"ru": "дочь",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E203",
+"ru": "муж",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E204",
+"ru": "жена́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E205",
+"ru": "роди́тели",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E206",
+"ru": "оте́ц",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E207",
+"ru": "мать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E208",
+"ru": "дя́дя",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E209",
+"ru": "тётя",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E210",
+"ru": "внук",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E211",
+"ru": "вну́чка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E212",
+"ru": "сосе́д",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E213",
+"ru": "сосе́дка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E214",
+"ru": "гость",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E215",
+"ru": "кварти́ра",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E216",
+"ru": "эта́ж",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E217",
+"ru": "спа́льня",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E218",
+"ru": "ва́нная",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E219",
+"ru": "туале́т",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E220",
+"ru": "балко́н",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E221",
+"ru": "пол",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E222",
+"ru": "стена́",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E223",
+"ru": "дива́н",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E224",
+"ru": "шкаф",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E225",
+"ru": "кре́сло",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E226",
+"ru": "ла́мпа",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E227",
+"ru": "по́лка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E228",
+"ru": "зе́ркало",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E229",
+"ru": "поду́шка",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E230",
+"ru": "телеви́зор",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E231",
+"ru": "компью́тер",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E232",
+"ru": "холоди́льник",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E233",
+"ru": "ключ",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E234",
+"ru": "пра́здник",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E235",
+"ru": "Но́вый год",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E236",
+"ru": "С днём рожде́ния!",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E237",
+"ru": "поздравля́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E238",
+"ru": "приглаша́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E239",
+"ru": "дари́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E240",
+"ru": "встава́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E241",
+"ru": "просыпа́ться",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E242",
+"ru": "умыва́ться",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E243",
+"ru": "одева́ться",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E244",
+"ru": "за́втракать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E245",
+"ru": "обе́дать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E246",
+"ru": "у́жинать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E247",
+"ru": "гото́вить",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E248",
+"ru": "убира́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E249",
+"ru": "де́лать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E250",
+"ru": "рабо́тать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E251",
+"ru": "ложи́ться спать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E252",
+"ru": "смотре́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E253",
+"ru": "ви́деть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E254",
+"ru": "сиде́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E255",
+"ru": "стоя́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E256",
+"ru": "лежа́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E257",
+"ru": "ждать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E258",
+"ru": "помога́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E259",
+"ru": "но́вый",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E260",
+"ru": "ста́рый",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E261",
+"ru": "молодо́й",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E262",
+"ru": "хоро́ший",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E263",
+"ru": "плохо́й",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E264",
+"ru": "чи́стый",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E265",
+"ru": "гря́зный",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E266",
+"ru": "удо́бный",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E267",
+"ru": "ти́хо",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E268",
+"ru": "гро́мко",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E269",
+"ru": "до́ма",
+"presenter": "lup"
+},
+{
+"concept": "C-E270",
+"ru": "домо́й",
+"presenter": "lup"
+},
+{
+"concept": "C-E271",
+"ru": "у́тром",
+"presenter": "lup"
+},
+{
+"concept": "C-E272",
+"ru": "днём",
+"presenter": "lup"
+},
+{
+"concept": "C-E273",
+"ru": "ве́чером",
+"presenter": "lup"
+},
+{
+"concept": "C-E274",
+"ru": "но́чью",
+"presenter": "lup"
+},
+{
+"concept": "C-E275",
+"ru": "обы́чно",
+"presenter": "lup"
+},
+{
+"concept": "C-E276",
+"ru": "у",
+"presenter": "lup"
+},
+{
+"concept": "C-E301",
+"ru": "вокза́л",
+"presenter": "milo"
+},
+{
+"concept": "C-E302",
+"ru": "аэропо́рт",
+"presenter": "milo"
+},
+{
+"concept": "C-E303",
+"ru": "остано́вка",
+"presenter": "milo"
+},
+{
+"concept": "C-E304",
+"ru": "метро́",
+"presenter": "milo"
+},
+{
+"concept": "C-E305",
+"ru": "такси́",
+"presenter": "milo"
+},
+{
+"concept": "C-E306",
+"ru": "трамва́й",
+"presenter": "milo"
+},
+{
+"concept": "C-E307",
+"ru": "велосипе́д",
+"presenter": "milo"
+},
+{
+"concept": "C-E308",
+"ru": "банк",
+"presenter": "milo"
+},
+{
+"concept": "C-E309",
+"ru": "апте́ка",
+"presenter": "milo"
+},
+{
+"concept": "C-E310",
+"ru": "больни́ца",
+"presenter": "milo"
+},
+{
+"concept": "C-E311",
+"ru": "по́чта",
+"presenter": "milo"
+},
+{
+"concept": "C-E312",
+"ru": "кафе́",
+"presenter": "milo"
+},
+{
+"concept": "C-E313",
+"ru": "рестора́н",
+"presenter": "milo"
+},
+{
+"concept": "C-E314",
+"ru": "гости́ница",
+"presenter": "milo"
+},
+{
+"concept": "C-E315",
+"ru": "музе́й",
+"presenter": "milo"
+},
+{
+"concept": "C-E316",
+"ru": "кино́",
+"presenter": "milo"
+},
+{
+"concept": "C-E317",
+"ru": "библиоте́ка",
+"presenter": "milo"
+},
+{
+"concept": "C-E318",
+"ru": "пло́щадь",
+"presenter": "milo"
+},
+{
+"concept": "C-E319",
+"ru": "центр",
+"presenter": "milo"
+},
+{
+"concept": "C-E320",
+"ru": "светофо́р",
+"presenter": "milo"
+},
+{
+"concept": "C-E321",
+"ru": "ме́сто",
+"presenter": "milo"
+},
+{
+"concept": "C-E322",
+"ru": "мир",
+"presenter": "milo"
+},
+{
+"concept": "C-E323",
+"ru": "нале́во",
+"presenter": "lup"
+},
+{
+"concept": "C-E324",
+"ru": "напра́во",
+"presenter": "lup"
+},
+{
+"concept": "C-E325",
+"ru": "пря́мо",
+"presenter": "lup"
+},
+{
+"concept": "C-E326",
+"ru": "сле́ва",
+"presenter": "lup"
+},
+{
+"concept": "C-E327",
+"ru": "спра́ва",
+"presenter": "lup"
+},
+{
+"concept": "C-E328",
+"ru": "ря́дом",
+"presenter": "lup"
+},
+{
+"concept": "C-E329",
+"ru": "напро́тив",
+"presenter": "lup"
+},
+{
+"concept": "C-E330",
+"ru": "о́коло",
+"presenter": "lup"
+},
+{
+"concept": "C-E331",
+"ru": "пешко́м",
+"presenter": "lup"
+},
+{
+"concept": "C-E332",
+"ru": "в",
+"presenter": "lup"
+},
+{
+"concept": "C-E333",
+"ru": "на",
+"presenter": "lup"
+},
+{
+"concept": "C-E334",
+"ru": "из",
+"presenter": "lup"
+},
+{
+"concept": "C-E335",
+"ru": "к",
+"presenter": "lup"
+},
+{
+"concept": "C-E336",
+"ru": "от",
+"presenter": "lup"
+},
+{
+"concept": "C-E337",
+"ru": "до",
+"presenter": "lup"
+},
+{
+"concept": "C-E338",
+"ru": "по",
+"presenter": "lup"
+},
+{
+"concept": "C-E339",
+"ru": "Где нахо́дится…?",
+"presenter": "milo"
+},
+{
+"concept": "C-E340",
+"ru": "е́хать",
+"presenter": "milo"
+},
+{
+"concept": "C-E341",
+"ru": "е́здить",
+"presenter": "milo"
+},
+{
+"concept": "C-E342",
+"ru": "ходи́ть",
+"presenter": "milo"
+},
+{
+"concept": "C-E343",
+"ru": "лете́ть",
+"presenter": "milo"
+},
+{
+"concept": "C-E344",
+"ru": "приходи́ть",
+"presenter": "milo"
+},
+{
+"concept": "C-E345",
+"ru": "уходи́ть",
+"presenter": "milo"
+},
+{
+"concept": "C-E346",
+"ru": "возвраща́ться",
+"presenter": "milo"
+},
+{
+"concept": "C-E347",
+"ru": "иска́ть",
+"presenter": "milo"
+},
+{
+"concept": "C-E348",
+"ru": "па́спорт",
+"presenter": "milo"
+},
+{
+"concept": "C-E349",
+"ru": "чемода́н",
+"presenter": "milo"
+},
+{
+"concept": "C-E350",
+"ru": "су́мка",
+"presenter": "milo"
+},
+{
+"concept": "C-E351",
+"ru": "тури́ст",
+"presenter": "milo"
+},
+{
+"concept": "C-E352",
+"ru": "путеше́ствие",
+"presenter": "milo"
+},
+{
+"concept": "C-E353",
+"ru": "вход",
+"presenter": "milo"
+},
+{
+"concept": "C-E354",
+"ru": "вы́ход",
+"presenter": "milo"
+},
+{
+"concept": "C-E355",
+"ru": "пого́да",
+"presenter": "milo"
+},
+{
+"concept": "C-E356",
+"ru": "зима́",
+"presenter": "milo"
+},
+{
+"concept": "C-E357",
+"ru": "весна́",
+"presenter": "milo"
+},
+{
+"concept": "C-E358",
+"ru": "ле́то",
+"presenter": "milo"
+},
+{
+"concept": "C-E359",
+"ru": "о́сень",
+"presenter": "milo"
+},
+{
+"concept": "C-E360",
+"ru": "зимо́й",
+"presenter": "lup"
+},
+{
+"concept": "C-E361",
+"ru": "весно́й",
+"presenter": "lup"
+},
+{
+"concept": "C-E362",
+"ru": "ле́том",
+"presenter": "lup"
+},
+{
+"concept": "C-E363",
+"ru": "о́сенью",
+"presenter": "lup"
+},
+{
+"concept": "C-E364",
+"ru": "тепло́",
+"presenter": "milo"
+},
+{
+"concept": "C-E365",
+"ru": "жа́рко",
+"presenter": "milo"
+},
+{
+"concept": "C-E366",
+"ru": "тёплый",
+"presenter": "milo"
+},
+{
+"concept": "C-E367",
+"ru": "жа́ркий",
+"presenter": "milo"
+},
+{
+"concept": "C-E368",
+"ru": "идёт дождь",
+"presenter": "milo"
+},
+{
+"concept": "C-E369",
+"ru": "идёт снег",
+"presenter": "milo"
+},
+{
+"concept": "C-E370",
+"ru": "о́блако",
+"presenter": "milo"
+},
+{
+"concept": "C-E371",
+"ru": "живо́тное",
+"presenter": "milo"
+},
+{
+"concept": "C-E372",
+"ru": "медве́дь",
+"presenter": "milo"
+},
+{
+"concept": "C-E373",
+"ru": "волк",
+"presenter": "milo"
+},
+{
+"concept": "C-E374",
+"ru": "лиса́",
+"presenter": "milo"
+},
+{
+"concept": "C-E375",
+"ru": "за́яц",
+"presenter": "milo"
+},
+{
+"concept": "C-E401",
+"ru": "покупа́ть",
+"presenter": "fleur"
+},
+{
+"concept": "C-E402",
+"ru": "купи́ть",
+"presenter": "fleur"
+},
+{
+"concept": "C-E403",
+"ru": "сто́ить",
+"presenter": "fleur"
+},
+{
+"concept": "C-E404",
+"ru": "Ско́лько сто́ит?",
+"presenter": "fleur"
+},
+{
+"concept": "C-E405",
+"ru": "да́йте, пожа́луйста…",
+"presenter": "fleur"
+},
+{
+"concept": "C-E406",
+"ru": "де́ньги",
+"presenter": "fleur"
+},
+{
+"concept": "C-E407",
+"ru": "рубль",
+"presenter": "fleur"
+},
+{
+"concept": "C-E408",
+"ru": "е́вро",
+"presenter": "fleur"
+},
+{
+"concept": "C-E409",
+"ru": "цена́",
+"presenter": "fleur"
+},
+{
+"concept": "C-E410",
+"ru": "дёшево",
+"presenter": "fleur"
+},
+{
+"concept": "C-E411",
+"ru": "до́рого",
+"presenter": "fleur"
+},
+{
+"concept": "C-E412",
+"ru": "дешёвый",
+"presenter": "fleur"
+},
+{
+"concept": "C-E413",
+"ru": "дорого́й",
+"presenter": "fleur"
+},
+{
+"concept": "C-E414",
+"ru": "ка́сса",
+"presenter": "fleur"
+},
+{
+"concept": "C-E415",
+"ru": "суперма́ркет",
+"presenter": "fleur"
+},
+{
+"concept": "C-E416",
+"ru": "проду́кты",
+"presenter": "fleur"
+},
+{
+"concept": "C-E417",
+"ru": "плати́ть",
+"presenter": "fleur"
+},
+{
+"concept": "C-E418",
+"ru": "ка́рточка",
+"presenter": "fleur"
+},
+{
+"concept": "C-E419",
+"ru": "килогра́мм",
+"presenter": "fleur"
+},
+{
+"concept": "C-E420",
+"ru": "литр",
+"presenter": "fleur"
+},
+{
+"concept": "C-E421",
+"ru": "паке́т",
+"presenter": "fleur"
+},
+{
+"concept": "C-E422",
+"ru": "откры́то",
+"presenter": "fleur"
+},
+{
+"concept": "C-E423",
+"ru": "закры́то",
+"presenter": "fleur"
+},
+{
+"concept": "C-E424",
+"ru": "Э́то всё.",
+"presenter": "fleur"
+},
+{
+"concept": "C-E425",
+"ru": "мя́со",
+"presenter": "fleur"
+},
+{
+"concept": "C-E426",
+"ru": "ку́рица",
+"presenter": "fleur"
+},
+{
+"concept": "C-E427",
+"ru": "колбаса́",
+"presenter": "fleur"
+},
+{
+"concept": "C-E428",
+"ru": "карто́шка",
+"presenter": "fleur"
+},
+{
+"concept": "C-E429",
+"ru": "рис",
+"presenter": "fleur"
+},
+{
+"concept": "C-E430",
+"ru": "макаро́ны",
+"presenter": "fleur"
+},
+{
+"concept": "C-E431",
+"ru": "ка́ша",
+"presenter": "fleur"
+},
+{
+"concept": "C-E432",
+"ru": "сала́т",
+"presenter": "fleur"
+},
+{
+"concept": "C-E433",
+"ru": "огуре́ц",
+"presenter": "fleur"
+},
+{
+"concept": "C-E434",
+"ru": "лук",
+"presenter": "fleur"
+},
+{
+"concept": "C-E435",
+"ru": "капу́ста",
+"presenter": "fleur"
+},
+{
+"concept": "C-E436",
+"ru": "фру́кты",
+"presenter": "fleur"
+},
+{
+"concept": "C-E437",
+"ru": "о́вощи",
+"presenter": "fleur"
+},
+{
+"concept": "C-E438",
+"ru": "апельси́н",
+"presenter": "fleur"
+},
+{
+"concept": "C-E439",
+"ru": "гру́ша",
+"presenter": "fleur"
+},
+{
+"concept": "C-E440",
+"ru": "виногра́д",
+"presenter": "fleur"
+},
+{
+"concept": "C-E441",
+"ru": "лимо́н",
+"presenter": "fleur"
+},
+{
+"concept": "C-E442",
+"ru": "арбу́з",
+"presenter": "fleur"
+},
+{
+"concept": "C-E443",
+"ru": "ма́сло",
+"presenter": "fleur"
+},
+{
+"concept": "C-E444",
+"ru": "смета́на",
+"presenter": "fleur"
+},
+{
+"concept": "C-E445",
+"ru": "бу́лочка",
+"presenter": "fleur"
+},
+{
+"concept": "C-E446",
+"ru": "конфе́та",
+"presenter": "fleur"
+},
+{
+"concept": "C-E447",
+"ru": "шокола́д",
+"presenter": "fleur"
+},
+{
+"concept": "C-E448",
+"ru": "пече́нье",
+"presenter": "fleur"
+},
+{
+"concept": "C-E449",
+"ru": "моро́женое",
+"presenter": "fleur"
+},
+{
+"concept": "C-E450",
+"ru": "пиро́г",
+"presenter": "fleur"
+},
+{
+"concept": "C-E451",
+"ru": "са́хар",
+"presenter": "fleur"
+},
+{
+"concept": "C-E452",
+"ru": "соль",
+"presenter": "fleur"
+},
+{
+"concept": "C-E453",
+"ru": "ко́фе",
+"presenter": "fleur"
+},
+{
+"concept": "C-E454",
+"ru": "меню́",
+"presenter": "fleur"
+},
+{
+"concept": "C-E455",
+"ru": "официа́нт",
+"presenter": "fleur"
+},
+{
+"concept": "C-E456",
+"ru": "счёт",
+"presenter": "fleur"
+},
+{
+"concept": "C-E457",
+"ru": "за́втрак",
+"presenter": "fleur"
+},
+{
+"concept": "C-E458",
+"ru": "обе́д",
+"presenter": "fleur"
+},
+{
+"concept": "C-E459",
+"ru": "у́жин",
+"presenter": "fleur"
+},
+{
+"concept": "C-E460",
+"ru": "таре́лка",
+"presenter": "fleur"
+},
+{
+"concept": "C-E461",
+"ru": "ча́шка",
+"presenter": "fleur"
+},
+{
+"concept": "C-E462",
+"ru": "стака́н",
+"presenter": "fleur"
+},
+{
+"concept": "C-E463",
+"ru": "ло́жка",
+"presenter": "fleur"
+},
+{
+"concept": "C-E464",
+"ru": "ви́лка",
+"presenter": "fleur"
+},
+{
+"concept": "C-E465",
+"ru": "нож",
+"presenter": "fleur"
+},
+{
+"concept": "C-E466",
+"ru": "есть",
+"presenter": "fleur"
+},
+{
+"concept": "C-E467",
+"ru": "хоте́ть",
+"presenter": "fleur"
+},
+{
+"concept": "C-E468",
+"ru": "брать",
+"presenter": "fleur"
+},
+{
+"concept": "C-E469",
+"ru": "заказа́ть",
+"presenter": "fleur"
+},
+{
+"concept": "C-E470",
+"ru": "голо́дный",
+"presenter": "fleur"
+},
+{
+"concept": "C-E471",
+"ru": "горя́чий",
+"presenter": "fleur"
+},
+{
+"concept": "C-E472",
+"ru": "све́жий",
+"presenter": "fleur"
+},
+{
+"concept": "C-E473",
+"ru": "ки́слый",
+"presenter": "fleur"
+},
+{
+"concept": "C-E474",
+"ru": "без",
+"presenter": "lup"
+},
+{
+"concept": "C-E475",
+"ru": "для",
+"presenter": "lup"
+},
+{
+"concept": "C-E501",
+"ru": "врач",
+"presenter": "tomas"
+},
+{
+"concept": "C-E502",
+"ru": "лека́рство",
+"presenter": "tomas"
+},
+{
+"concept": "C-E503",
+"ru": "боли́т",
+"presenter": "tomas"
+},
+{
+"concept": "C-E504",
+"ru": "боле́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E505",
+"ru": "больно́й",
+"presenter": "tomas"
+},
+{
+"concept": "C-E506",
+"ru": "здоро́вый",
+"presenter": "tomas"
+},
+{
+"concept": "C-E507",
+"ru": "температу́ра",
+"presenter": "tomas"
+},
+{
+"concept": "C-E508",
+"ru": "зуб",
+"presenter": "tomas"
+},
+{
+"concept": "C-E509",
+"ru": "спина́",
+"presenter": "tomas"
+},
+{
+"concept": "C-E510",
+"ru": "го́рло",
+"presenter": "tomas"
+},
+{
+"concept": "C-E511",
+"ru": "Как ты себя́ чу́вствуешь?",
+"presenter": "tomas"
+},
+{
+"concept": "C-E512",
+"ru": "счастли́вый",
+"presenter": "tomas"
+},
+{
+"concept": "C-E513",
+"ru": "весёлый",
+"presenter": "tomas"
+},
+{
+"concept": "C-E514",
+"ru": "гру́стный",
+"presenter": "tomas"
+},
+{
+"concept": "C-E515",
+"ru": "серди́тый",
+"presenter": "tomas"
+},
+{
+"concept": "C-E516",
+"ru": "споко́йный",
+"presenter": "tomas"
+},
+{
+"concept": "C-E517",
+"ru": "интере́сно",
+"presenter": "tomas"
+},
+{
+"concept": "C-E518",
+"ru": "ску́чно",
+"presenter": "tomas"
+},
+{
+"concept": "C-E519",
+"ru": "оде́жда",
+"presenter": "tomas"
+},
+{
+"concept": "C-E520",
+"ru": "руба́шка",
+"presenter": "tomas"
+},
+{
+"concept": "C-E521",
+"ru": "футбо́лка",
+"presenter": "tomas"
+},
+{
+"concept": "C-E522",
+"ru": "брю́ки",
+"presenter": "tomas"
+},
+{
+"concept": "C-E523",
+"ru": "джи́нсы",
+"presenter": "tomas"
+},
+{
+"concept": "C-E524",
+"ru": "пла́тье",
+"presenter": "tomas"
+},
+{
+"concept": "C-E525",
+"ru": "ю́бка",
+"presenter": "tomas"
+},
+{
+"concept": "C-E526",
+"ru": "сви́тер",
+"presenter": "tomas"
+},
+{
+"concept": "C-E527",
+"ru": "пальто́",
+"presenter": "tomas"
+},
+{
+"concept": "C-E528",
+"ru": "ту́фли",
+"presenter": "tomas"
+},
+{
+"concept": "C-E529",
+"ru": "кроссо́вки",
+"presenter": "tomas"
+},
+{
+"concept": "C-E530",
+"ru": "носки́",
+"presenter": "tomas"
+},
+{
+"concept": "C-E531",
+"ru": "очки́",
+"presenter": "tomas"
+},
+{
+"concept": "C-E532",
+"ru": "носи́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E533",
+"ru": "надева́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E534",
+"ru": "ни́зкий",
+"presenter": "tomas"
+},
+{
+"concept": "C-E535",
+"ru": "дли́нный",
+"presenter": "tomas"
+},
+{
+"concept": "C-E536",
+"ru": "коро́ткий",
+"presenter": "tomas"
+},
+{
+"concept": "C-E537",
+"ru": "си́льный",
+"presenter": "tomas"
+},
+{
+"concept": "C-E538",
+"ru": "сла́бый",
+"presenter": "tomas"
+},
+{
+"concept": "C-E539",
+"ru": "бы́стрый",
+"presenter": "tomas"
+},
+{
+"concept": "C-E540",
+"ru": "ме́дленный",
+"presenter": "tomas"
+},
+{
+"concept": "C-E541",
+"ru": "тру́дный",
+"presenter": "tomas"
+},
+{
+"concept": "C-E542",
+"ru": "просто́й",
+"presenter": "tomas"
+},
+{
+"concept": "C-E543",
+"ru": "пра́вильно",
+"presenter": "tomas"
+},
+{
+"concept": "C-E544",
+"ru": "непра́вильно",
+"presenter": "tomas"
+},
+{
+"concept": "C-E545",
+"ru": "ду́мать",
+"presenter": "tomas"
+},
+{
+"concept": "C-E546",
+"ru": "люби́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E547",
+"ru": "мочь",
+"presenter": "tomas"
+},
+{
+"concept": "C-E548",
+"ru": "уме́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E549",
+"ru": "быть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E550",
+"ru": "гуля́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E551",
+"ru": "начина́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E552",
+"ru": "проигра́ть",
+"presenter": "tomas"
+},
+{
+"concept": "C-E553",
+"ru": "занима́ться спо́ртом",
+"presenter": "tomas"
+},
+{
+"concept": "C-E554",
+"ru": "футбо́л",
+"presenter": "tomas"
+},
+{
+"concept": "C-E555",
+"ru": "те́ннис",
+"presenter": "tomas"
+},
+{
+"concept": "C-E556",
+"ru": "бассе́йн",
+"presenter": "tomas"
+},
+{
+"concept": "C-E557",
+"ru": "стадио́н",
+"presenter": "tomas"
+},
+{
+"concept": "C-E558",
+"ru": "лы́жи",
+"presenter": "tomas"
+},
+{
+"concept": "C-E559",
+"ru": "вчера́",
+"presenter": "lup"
+},
+{
+"concept": "C-E560",
+"ru": "ра́ньше",
+"presenter": "lup"
+},
+{
+"concept": "C-E601",
+"ru": "оди́ннадцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E602",
+"ru": "двена́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E603",
+"ru": "трина́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E604",
+"ru": "четы́рнадцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E605",
+"ru": "пятна́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E606",
+"ru": "шестна́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E607",
+"ru": "семна́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E608",
+"ru": "восемна́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E609",
+"ru": "девятна́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E610",
+"ru": "два́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E611",
+"ru": "три́дцать",
+"presenter": "romy"
+},
+{
+"concept": "C-E612",
+"ru": "со́рок",
+"presenter": "romy"
+},
+{
+"concept": "C-E613",
+"ru": "пятьдеся́т",
+"presenter": "romy"
+},
+{
+"concept": "C-E614",
+"ru": "шестьдеся́т",
+"presenter": "romy"
+},
+{
+"concept": "C-E615",
+"ru": "се́мьдесят",
+"presenter": "romy"
+},
+{
+"concept": "C-E616",
+"ru": "во́семьдесят",
+"presenter": "romy"
+},
+{
+"concept": "C-E617",
+"ru": "девяно́сто",
+"presenter": "romy"
+},
+{
+"concept": "C-E618",
+"ru": "сто",
+"presenter": "romy"
+},
+{
+"concept": "C-E619",
+"ru": "две́сти",
+"presenter": "romy"
+},
+{
+"concept": "C-E620",
+"ru": "три́ста",
+"presenter": "romy"
+},
+{
+"concept": "C-E621",
+"ru": "четы́реста",
+"presenter": "romy"
+},
+{
+"concept": "C-E622",
+"ru": "пятьсо́т",
+"presenter": "romy"
+},
+{
+"concept": "C-E623",
+"ru": "ты́сяча",
+"presenter": "romy"
+},
+{
+"concept": "C-E624",
+"ru": "ноль",
+"presenter": "romy"
+},
+{
+"concept": "C-E625",
+"ru": "полови́на",
+"presenter": "romy"
+},
+{
+"concept": "C-E626",
+"ru": "второ́й",
+"presenter": "romy"
+},
+{
+"concept": "C-E627",
+"ru": "тре́тий",
+"presenter": "romy"
+},
+{
+"concept": "C-E628",
+"ru": "четвёртый",
+"presenter": "romy"
+},
+{
+"concept": "C-E629",
+"ru": "пя́тый",
+"presenter": "romy"
+},
+{
+"concept": "C-E630",
+"ru": "час",
+"presenter": "romy"
+},
+{
+"concept": "C-E631",
+"ru": "мину́та",
+"presenter": "romy"
+},
+{
+"concept": "C-E632",
+"ru": "вре́мя",
+"presenter": "romy"
+},
+{
+"concept": "C-E633",
+"ru": "Кото́рый час?",
+"presenter": "romy"
+},
+{
+"concept": "C-E634",
+"ru": "неде́ля",
+"presenter": "romy"
+},
+{
+"concept": "C-E635",
+"ru": "ме́сяц",
+"presenter": "romy"
+},
+{
+"concept": "C-E636",
+"ru": "год",
+"presenter": "romy"
+},
+{
+"concept": "C-E637",
+"ru": "календа́рь",
+"presenter": "romy"
+},
+{
+"concept": "C-E638",
+"ru": "число́",
+"presenter": "romy"
+},
+{
+"concept": "C-E639",
+"ru": "понеде́льник",
+"presenter": "romy"
+},
+{
+"concept": "C-E640",
+"ru": "вто́рник",
+"presenter": "romy"
+},
+{
+"concept": "C-E641",
+"ru": "среда́",
+"presenter": "romy"
+},
+{
+"concept": "C-E642",
+"ru": "четве́рг",
+"presenter": "romy"
+},
+{
+"concept": "C-E643",
+"ru": "пя́тница",
+"presenter": "romy"
+},
+{
+"concept": "C-E644",
+"ru": "суббо́та",
+"presenter": "romy"
+},
+{
+"concept": "C-E645",
+"ru": "воскресе́нье",
+"presenter": "romy"
+},
+{
+"concept": "C-E646",
+"ru": "выходны́е",
+"presenter": "romy"
+},
+{
+"concept": "C-E647",
+"ru": "янва́рь",
+"presenter": "romy"
+},
+{
+"concept": "C-E648",
+"ru": "февра́ль",
+"presenter": "romy"
+},
+{
+"concept": "C-E649",
+"ru": "март",
+"presenter": "romy"
+},
+{
+"concept": "C-E650",
+"ru": "апре́ль",
+"presenter": "romy"
+},
+{
+"concept": "C-E651",
+"ru": "май",
+"presenter": "romy"
+},
+{
+"concept": "C-E652",
+"ru": "ию́нь",
+"presenter": "romy"
+},
+{
+"concept": "C-E653",
+"ru": "ию́ль",
+"presenter": "romy"
+},
+{
+"concept": "C-E654",
+"ru": "а́вгуст",
+"presenter": "romy"
+},
+{
+"concept": "C-E655",
+"ru": "сентя́брь",
+"presenter": "romy"
+},
+{
+"concept": "C-E656",
+"ru": "октя́брь",
+"presenter": "romy"
+},
+{
+"concept": "C-E657",
+"ru": "ноя́брь",
+"presenter": "romy"
+},
+{
+"concept": "C-E658",
+"ru": "дека́брь",
+"presenter": "romy"
+},
+{
+"concept": "C-E659",
+"ru": "по́сле",
+"presenter": "romy"
+},
+{
+"concept": "C-E660",
+"ru": "пото́м",
+"presenter": "romy"
+},
+{
+"concept": "C-E661",
+"ru": "снача́ла",
+"presenter": "romy"
+},
+{
+"concept": "C-E662",
+"ru": "ра́но",
+"presenter": "romy"
+},
+{
+"concept": "C-E663",
+"ru": "по́здно",
+"presenter": "romy"
+},
+{
+"concept": "C-E664",
+"ru": "ско́ро",
+"presenter": "romy"
+},
+{
+"concept": "C-E665",
+"ru": "до́лго",
+"presenter": "romy"
+},
+{
+"concept": "C-E666",
+"ru": "че́рез",
+"presenter": "romy"
+},
+{
+"concept": "C-E667",
+"ru": "наза́д",
+"presenter": "romy"
+},
+{
+"concept": "C-E668",
+"ru": "всегда́",
+"presenter": "romy"
+},
+{
+"concept": "C-E669",
+"ru": "иногда́",
+"presenter": "romy"
+},
+{
+"concept": "C-E670",
+"ru": "никогда́",
+"presenter": "romy"
+},
+{
+"concept": "C-E671",
+"ru": "ча́сто",
+"presenter": "romy"
+},
+{
+"concept": "C-E672",
+"ru": "ре́дко",
+"presenter": "romy"
+},
+{
+"concept": "C-E673",
+"ru": "опа́здывать",
+"presenter": "romy"
+},
+{
+"concept": "C-E701",
+"ru": "нра́виться",
+"presenter": "esmee"
+},
+{
+"concept": "C-E702",
+"ru": "учи́ться",
+"presenter": "esmee"
+},
+{
+"concept": "C-E703",
+"ru": "изуча́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E704",
+"ru": "учи́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E705",
+"ru": "рабо́та",
+"presenter": "esmee"
+},
+{
+"concept": "C-E706",
+"ru": "профе́ссия",
+"presenter": "esmee"
+},
+{
+"concept": "C-E707",
+"ru": "учи́тель",
+"presenter": "esmee"
+},
+{
+"concept": "C-E708",
+"ru": "учи́тельница",
+"presenter": "esmee"
+},
+{
+"concept": "C-E709",
+"ru": "инжене́р",
+"presenter": "esmee"
+},
+{
+"concept": "C-E710",
+"ru": "продаве́ц",
+"presenter": "esmee"
+},
+{
+"concept": "C-E711",
+"ru": "води́тель",
+"presenter": "esmee"
+},
+{
+"concept": "C-E712",
+"ru": "по́вар",
+"presenter": "esmee"
+},
+{
+"concept": "C-E713",
+"ru": "студе́нт",
+"presenter": "esmee"
+},
+{
+"concept": "C-E714",
+"ru": "студе́нтка",
+"presenter": "esmee"
+},
+{
+"concept": "C-E715",
+"ru": "о́фис",
+"presenter": "esmee"
+},
+{
+"concept": "C-E716",
+"ru": "университе́т",
+"presenter": "esmee"
+},
+{
+"concept": "C-E717",
+"ru": "класс",
+"presenter": "esmee"
+},
+{
+"concept": "C-E718",
+"ru": "уро́к",
+"presenter": "esmee"
+},
+{
+"concept": "C-E719",
+"ru": "уче́бник",
+"presenter": "esmee"
+},
+{
+"concept": "C-E720",
+"ru": "тетра́дь",
+"presenter": "esmee"
+},
+{
+"concept": "C-E721",
+"ru": "ру́чка",
+"presenter": "esmee"
+},
+{
+"concept": "C-E722",
+"ru": "слова́рь",
+"presenter": "esmee"
+},
+{
+"concept": "C-E723",
+"ru": "сло́во",
+"presenter": "esmee"
+},
+{
+"concept": "C-E724",
+"ru": "вопро́с",
+"presenter": "esmee"
+},
+{
+"concept": "C-E725",
+"ru": "отве́т",
+"presenter": "esmee"
+},
+{
+"concept": "C-E726",
+"ru": "письмо́",
+"presenter": "esmee"
+},
+{
+"concept": "C-E727",
+"ru": "сообще́ние",
+"presenter": "esmee"
+},
+{
+"concept": "C-E728",
+"ru": "телефо́н",
+"presenter": "esmee"
+},
+{
+"concept": "C-E729",
+"ru": "но́мер",
+"presenter": "esmee"
+},
+{
+"concept": "C-E730",
+"ru": "интерне́т",
+"presenter": "esmee"
+},
+{
+"concept": "C-E731",
+"ru": "фотогра́фия",
+"presenter": "esmee"
+},
+{
+"concept": "C-E732",
+"ru": "фильм",
+"presenter": "esmee"
+},
+{
+"concept": "C-E733",
+"ru": "игра́",
+"presenter": "esmee"
+},
+{
+"concept": "C-E734",
+"ru": "пе́сня",
+"presenter": "esmee"
+},
+{
+"concept": "C-E735",
+"ru": "та́нец",
+"presenter": "esmee"
+},
+{
+"concept": "C-E736",
+"ru": "гру́ппа",
+"presenter": "esmee"
+},
+{
+"concept": "C-E737",
+"ru": "хо́бби",
+"presenter": "esmee"
+},
+{
+"concept": "C-E738",
+"ru": "свобо́дное вре́мя",
+"presenter": "esmee"
+},
+{
+"concept": "C-E739",
+"ru": "кани́кулы",
+"presenter": "esmee"
+},
+{
+"concept": "C-E740",
+"ru": "звони́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E741",
+"ru": "писа́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E742",
+"ru": "расска́зывать",
+"presenter": "esmee"
+},
+{
+"concept": "C-E743",
+"ru": "повторя́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E744",
+"ru": "переводи́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E745",
+"ru": "по́мнить",
+"presenter": "esmee"
+},
+{
+"concept": "C-E746",
+"ru": "забыва́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E747",
+"ru": "встреча́ться",
+"presenter": "esmee"
+},
+{
+"concept": "C-E748",
+"ru": "знако́миться",
+"presenter": "esmee"
+},
+{
+"concept": "C-E749",
+"ru": "дава́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E750",
+"ru": "получа́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E751",
+"ru": "отправля́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E752",
+"ru": "закрыва́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E753",
+"ru": "проси́ть",
+"presenter": "esmee"
+},
+{
+"concept": "C-E754",
+"ru": "интере́сный",
+"presenter": "esmee"
+},
+{
+"concept": "C-E755",
+"ru": "поня́тно",
+"presenter": "esmee"
+},
+{
+"concept": "C-E756",
+"ru": "с",
+"presenter": "lup"
+},
+{
+"concept": "C-E757",
+"ru": "о",
+"presenter": "lup"
+},
+{
+"concept": "C-E758",
+"ru": "Я не понима́ю.",
+"presenter": "esmee"
+},
+{
+"concept": "C-E759",
+"ru": "Повтори́те, пожа́луйста.",
+"presenter": "esmee"
+},
+{
+"concept": "C-E760",
+"ru": "Говори́те ме́дленнее.",
+"presenter": "esmee"
+},
+{
+"concept": "C-E761",
+"ru": "Как по-ру́сски…?",
+"presenter": "esmee"
+},
+{
+"concept": "C-E762",
+"ru": "Что э́то зна́чит?",
+"presenter": "esmee"
+}
+]

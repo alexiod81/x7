@@ -14,7 +14,7 @@
 <header>
 	<a href="/" class="logo" aria-label="Home">X7</a>
 	<nav>
-		<a href="/carte/1">Carte</a>
+		<a href="/parole">Carte</a>
 		<a href="/ripasso">Ripasso</a>
 		<a href="/giochi">Giochi</a>
 		<a href="/alfabeto">Alfabeto</a>
@@ -78,8 +78,10 @@
 	}
 	nav {
 		display: flex;
-		gap: 1.1rem;
+		gap: 0.9rem;
 		align-items: center;
+		overflow-x: auto;
+		white-space: nowrap;
 	}
 	.me {
 		display: flex;

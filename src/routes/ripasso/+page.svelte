@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { publishedWords, playWord, wordAudioUrl, type Word } from '#lib/content';
+	import { words, courseWords, playWord, wordAudioUrl, type Word } from '#lib/content';
 	import { account, logEvent } from '#lib/account.svelte';
 	import LoginGate from '../../lib/LoginGate.svelte';
 	import { review, loadStates, isDue, answer, shuffle } from '#lib/review.svelte';
@@ -19,8 +19,8 @@
 
 	async function start() {
 		await loadStates();
-		const due = publishedWords.filter((w) => review.states[w.concept] && isDue(w.concept));
-		const fresh = publishedWords.filter((w) => !review.states[w.concept]).slice(0, NEW_PER_SESSION);
+		const due = words.filter((w) => review.states[w.concept] && isDue(w.concept));
+		const fresh = courseWords.filter((w) => !review.states[w.concept]).slice(0, NEW_PER_SESSION);
 		queue = shuffle([...due, ...fresh]);
 		done = ok = 0;
 		shown = false;
@@ -56,7 +56,7 @@
 <h1>Ripasso di {MINUTES} minuti</h1>
 <LoginGate what="il ripasso" paid>
 <p class="hint">
-	Parole dei volumi pubblicati. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
+	Prima le parole dei libri, poi tutte le altre del percorso A0→A1. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
 	{#if !account.activeId}<br /><a href="/profili">Crea un profilo</a> per salvare i progressi di ogni bambino.{/if}
 </p>
 
