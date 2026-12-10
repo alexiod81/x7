@@ -84,7 +84,7 @@ S = [
  ("ch", "tʃ", "same", "c'", "come la c di «ciao»", "ch, tch",
   [("chair", "c'èa", "sedia"), ("cheese", "c'iiz", "formaggio"), ("watch", "uoc'", "guardare")], [("chip", "ship")]),
  ("j", "dʒ", "same", "g'", "come la g di «gelato»", "j, g (davanti a e, i), dge",
-  [("jacket", "g'èkit", "giacca"), ("orange", "órin(d)g'", "arancione"), ("giraffe", "g'iráaf", "giraffa")], []),
+  [("jacket", "g'èkit", "giacca"), ("orange", "órin'g'", "arancione"), ("giraffe", "g'iráaf", "giraffa")], []),
  ("h", "h", "new", "h", "un soffio d'aria, come quando si appanna un vetro: si sente sempre! «hat» non è «at»", "h",
   [("hat", "hèt", "cappello"), ("house", "haus", "casa"), ("horse", "hoos", "cavallo")], [("hat", "at"), ("hear", "ear"), ("hair", "air")]),
  ("ng", "ŋ", "new", "ng", "il suono di «panca» o «fango», ma la g finale non si pronuncia: sing = «sin» con la n in gola", "ng, n (davanti a k)",
