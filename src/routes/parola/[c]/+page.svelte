@@ -1,12 +1,12 @@
 <script lang="ts">
-	import { getWord, isFreeWord, playWord, wordAudioUrl, character, REL_LABEL, type Rel } from '#lib/content';
+	import { getWord, isFreeWord, hasText, playWord, wordAudioUrl, character, REL_LABEL, type Rel } from '#lib/content';
 	import { account } from '#lib/account.svelte';
 	import { SUB_FROM, shopReady } from '#lib/abbonamento';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import WordCard from '../../../lib/WordCard.svelte';
 	let { data } = $props();
-	const w = $derived(data.w);
-	const locked = $derived(!isFreeWord(w) && !account.profile?.subscribed);
+	const w = $derived(getWord(data.w.concept) ?? data.w);
+	const locked = $derived(!isFreeWord(w) && !(account.profile?.subscribed && hasText(w)));
 	const groups = $derived(
 		(['ant', 'pair', 'sim', 'sound'] as Rel['t'][])
 			.map((t) => ({ t, ws: (w.rel ?? []).filter((r) => r.t === t).map((r) => getWord(r.c)!).filter(Boolean) }))

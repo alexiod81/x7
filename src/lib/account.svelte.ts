@@ -56,7 +56,13 @@ export async function loadAccount() {
 		supabase.from('account_profile').select('*').maybeSingle(),
 		supabase.from('learner').select('id, nickname, age_band, mode, avatar').order('created_at')
 	]);
-	account.profile = (prof as AccountProfile) ?? null;
+	const profile = (prof as AccountProfile) ?? null;
+	// abbonati: prima carichiamo le parole riservate, poi mostriamo il profilo (così le carte si sbloccano già complete)
+	if (profile?.subscribed && account.session) {
+		const { loadExtra } = await import('#lib/content');
+		await loadExtra(account.session.access_token);
+	}
+	account.profile = profile;
 	account.learners = (learners as Learner[]) ?? [];
 	const saved = localStorage.getItem(ACTIVE_KEY);
 	account.activeId = account.learners.some((l) => l.id === saved) ? saved : (account.learners[0]?.id ?? null);

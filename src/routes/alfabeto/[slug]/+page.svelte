@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { GROUPS, letterAudio, mark } from '#lib/alphabet';
-	import { playWord, wordAudioUrl, character } from '#lib/content';
+	import { wordAudioUrl, character } from '#lib/content';
 	import { SITE } from '#lib/site';
 	let { data } = $props();
 	const l = $derived(data.l);
@@ -50,7 +50,7 @@
 			{#each data.ex as w (w.concept)}
 				{@const [a, b, c] = mark(w.ru, l.lower)}
 				<li>
-					<button onclick={() => playWord(w.concept)} disabled={!wordAudioUrl(w.concept)}>
+					<button onclick={() => { const u = wordAudioUrl(w.concept); if (u) play(u); }} disabled={!wordAudioUrl(w.concept)}>
 						{#if w.img}<img src={w.img} alt={w.it} loading="lazy" width="64" height="64" />{/if}
 						<span class="ru" lang="ru">{a}<strong>{b}</strong>{c}</span>
 						{#if w.tr}<span class="tr">{w.tr}</span>{/if}

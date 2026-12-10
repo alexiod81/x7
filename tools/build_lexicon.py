@@ -1,6 +1,8 @@
 """X7 - lessico completo A0→A1: parole dei libri (words.json) + parole A1 (parole_a1.tsv).
 Uso:  python3 tools/build_lexicon.py
-Scrive content/ru-it/lessico.json e static/copioni/parole_ru_tutte.json (per gen_words.py).
+Scrive content/ru-it/lessico.json (completo, solo per la build), lessico_public.json (nel codice del portale:
+parole gratuite complete + segnaposto di quelle bloccate), lessico_extra.json (servito dal Worker agli abbonati)
+e tools/audio/parole_ru_tutte.json (per gen_words.py).
 Per ogni parola: categoria, immagine, presentatore, parole collegate
 (contrarie / coppie / simili di significato / suono simile).
 """
@@ -189,8 +191,33 @@ def main():
 
     out = {"categories": [{"id": i, "name": n, "emoji": e} for i, n, e in CATS], "words": lex}
     json.dump(out, open(os.path.join(C, "lessico.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    # Parte pubblica (nel codice del sito) e parte riservata (data dal Worker solo agli abbonati).
+    published = json.load(open(os.path.join(C, "published.json")))
+    KEEP = ("concept", "volume", "origin", "book_vol", "cat", "presenter", "img")
+    pub, extra = [], []
+    for x in lex:
+        if x.get("book_vol") in published:
+            pub.append(x)
+        else:
+            pub.append({k: x[k] for k in KEEP if k in x})
+            extra.append(x)
+    json.dump({"categories": out["categories"], "words": pub}, open(os.path.join(C, "lessico_public.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(extra, open(os.path.join(C, "lessico_extra.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("pubbliche complete:", len(lex) - len(extra), "riservate:", len(extra))
+    # Esempi delle pagine pubbliche dell'alfabeto (audio libero anche se la parola è riservata)
+    alpha = json.load(open(os.path.join(C, "alphabet.json"), encoding="utf-8"))
+    def score(x, low):
+        p = plain(x["ru"])
+        return ((0 if x.get("book_vol") in published else 2 if x["origin"] == "book" else 4)
+                + (0 if "img" in x else 3) + (0 if p.startswith(low) else 1), len(x["ru"]))
+    ex = {}
+    for l in alpha:
+        low = l["lower"]
+        has = [x for x in lex if low in plain(x["ru"]) and " " not in x["ru"] and (low != "е" or "ё" not in x["ru"].lower())]
+        ex[l["slug"]] = [x["concept"] for x in sorted(has, key=lambda x: score(x, low))[:6]]
+    json.dump(ex, open(os.path.join(C, "alfabeto_esempi.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     audio = [{"concept": x["concept"], "ru": x["ru"], "presenter": x["presenter"]} for x in lex]
-    json.dump(audio, open(os.path.join(ROOT, "static", "copioni", "parole_ru_tutte.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(audio, open(os.path.join(ROOT, "tools", "audio", "parole_ru_tutte.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     from collections import Counter
     print(len(lex), "parole;", Counter(x["origin"] for x in lex), "senza immagine:", sum("img" not in x for x in lex))
     print(Counter(x["cat"] for x in lex))
