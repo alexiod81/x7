@@ -15,7 +15,127 @@
   "grammar": "Il verbo «to be» (essere) e gli articoli",
   "n": {
    "dialogues": 3,
-   "exercises": 14,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 2,
+  "book": 2,
+  "theme": "Festa",
+  "title": "Una festa! Che cosa hai? Di chi è?",
+  "cando": [
+   "Dire che cosa ho e che cosa non ho: I've got a present. I haven't got a balloon.",
+   "Chiedere che cosa ha un altro: Have you got a brother? — Yes, I have.",
+   "Presentare la mia famiglia: This is my mum. These are my brothers.",
+   "Dire di chi è una cosa: It's Kalyna's cake. It's her present.",
+   "Fare gli auguri e ringraziare: Happy birthday! Thank you! You're welcome.",
+   "Usare il plurale, anche quello irregolare: one child, two children"
+  ],
+  "grammar": "Have got, this/these, il possessivo 's e il plurale",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 3,
+  "book": 3,
+  "theme": "Viaggio",
+  "title": "In viaggio! Dov'è? Che cosa c'è?",
+  "cando": [
+   "Dire che cosa c'è in un posto: There's a park. There are two shops.",
+   "Chiedere se c'è qualcosa: Is there a bus stop near here? Are there any trains?",
+   "Dire dov'è una cosa: The cat is under the table, next to the door.",
+   "Chiedere e dare indicazioni: How do I get to the station? Turn left, go straight on.",
+   "Dire che cosa so e posso fare: I can swim. Can I sit here?",
+   "Parlare dei mezzi: I go by bus. Dario goes on foot… in the river!"
+  ],
+  "grammar": "There is / there are, can e le preposizioni di luogo",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 4,
+  "book": 4,
+  "theme": "Colori e cibo",
+  "title": "A tavola e al mercato: quanto? quanti? vorrei…",
+  "cando": [
+   "Descrivere una cosa con colore e qualità: a big red apple, the bread is yummy",
+   "Dire che cosa c'è da mangiare: There's some cheese. There aren't any eggs.",
+   "Chiedere quanto e quanti: How many apples? How much milk?",
+   "Chiedere e offrire con cortesia: I'd like some juice, please. Would you like tea?",
+   "Fare la spesa: How much is it? — It's two pounds.",
+   "Dire che cosa mi piace mangiare: I like bananas. I don't like soup."
+  ],
+  "grammar": "Aggettivi, some/any, how much/how many, I'd like",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 5,
+  "book": 5,
+  "theme": "Sport",
+  "title": "Sport e salute: che cosa fai? Che cosa ti fa male?",
+  "cando": [
+   "Dire che cosa faccio di solito: I play football on Saturdays. I don't swim.",
+   "Dire che cosa fa un altro: Tomás runs fast. Milo doesn't run.",
+   "Fare domande sulle abitudini: Do you like sport? Does she play tennis?",
+   "Dire che cosa sto facendo adesso: I'm running! Are you eating?",
+   "Dire quanto spesso: always, usually, sometimes, never",
+   "Dire come sto e dove mi fa male: What's the matter? My foot hurts. I've got a headache."
+  ],
+  "grammar": "Il presente semplice e il presente progressivo",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 6,
+  "book": 6,
+  "theme": "Razzo",
+  "title": "Il razzo di Romy: che ore sono? Che cosa hai fatto? Che cosa farai?",
+  "cando": [
+   "Chiedere e dire l'ora: What time is it? It's three o'clock. It's half past six.",
+   "Dire i giorni della settimana e quando: on Monday, at seven o'clock, in the morning",
+   "Dire dove ero e com'era: I was at home. It was cold. We were happy.",
+   "Raccontare che cosa ho fatto ieri: I played, I watched, I went, I saw",
+   "Fare domande sul passato: Did you see the moon? — Yes, I did.",
+   "Dire che cosa farò: I'm going to fly to the moon tomorrow."
+  ],
+  "grammar": "L'ora, il passato (was, -ed, did) e il futuro con going to",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 7,
+  "book": 7,
+  "theme": "Concerto",
+  "title": "Il concerto di Esmee: che cosa ti piace? Vieni con me?",
+  "cando": [
+   "Dire che cosa mi piace fare: I love singing. I don't like dancing.",
+   "Chiedere che cosa piace a un altro: Do you like music? What do you like doing?",
+   "Invitare e rispondere: Would you like to come? — I'd love to! / Sorry, I can't.",
+   "Proporre: Let's sing! Shall we go? What about Saturday?",
+   "Usare me, you, him, her, us, them: Come with me! I like her songs.",
+   "Presentarmi e scrivere un breve messaggio di invito"
+  ],
+  "grammar": "Gusti, inviti e proposte: like + -ing, would like to, let's",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
    "test": 8
   }
  }
