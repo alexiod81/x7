@@ -19,8 +19,8 @@
 
 	async function start() {
 		await loadStates();
-		const due = words.filter((w) => review.states[w.concept] && isDue(w.concept));
-		const fresh = courseWords.filter((w) => !review.states[w.concept]).slice(0, NEW_PER_SESSION);
+		const due = words.filter((w) => w.ru && review.states[w.concept] && isDue(w.concept));
+		const fresh = courseWords().filter((w) => !review.states[w.concept]).slice(0, NEW_PER_SESSION);
 		queue = shuffle([...due, ...fresh]);
 		done = ok = 0;
 		shown = false;

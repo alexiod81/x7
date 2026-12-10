@@ -5,10 +5,10 @@ import { LANGS } from '../data/site';
   <div class="wrap section split">
     <div>
       <h2>Quale lingua impariamo dopo?</h2>
-      <p class="lead" style="margin-top: 12px">Il russo è pronto, l’inglese arriva presto. Le prossime lingue le scegliamo insieme a chi ci segue: scrivici quale vorresti.</p>
+      <p class="lead" style="margin-top: 12px">Il russo è pronto, l’inglese arriva a febbraio 2027. Le prossime lingue le scegliamo insieme a chi ci segue: scrivici quale vorresti.</p>
     </div>
     <ul class="langs">
-      {LANGS.map((l) => <li class={l.state.replace(' ', '-')}><b>{l.native}</b> <span>{l.name} · {l.state}</span></li>)}
+      {LANGS.map((l) => <li class={l.state.replace(' ', '-')}><b>{l.native}</b> <span>{l.name} · {l.label ?? l.state}</span></li>)}
     </ul>
   </div>
 </section>

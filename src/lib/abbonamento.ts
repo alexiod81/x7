@@ -1,5 +1,8 @@
 import { account } from '#lib/account.svelte';
 
+/** Abbonamento online disponibile da (alessio 10/12/2026): IT→RU gennaio 2027, IT→EN febbraio 2027. */
+export const SUB_FROM = 'gennaio 2027';
+
 /** Link "Buy" dei prodotti Lemon Squeezy (Products > Share > link checkout). Vuoti finché il negozio non è pronto. */
 export const PLANS: { id: string; name: string; price: string; url: string }[] = [
 	{ id: 'mese', name: 'Mensile', price: '', url: '' },

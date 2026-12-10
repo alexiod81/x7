@@ -16,7 +16,7 @@ const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 
             <p class="n">Volume {v.n}</p>
             <h2>{v.it}</h2>
             <p><span class="ru">{v.ru}</span> <span class="pron">{v.pron}</span></p>
-            {has ? <a class="btn btn-cta" href={`/libri/${v.slug}`}>Scopri il libro</a> : <p class="soon">In arrivo</p>}
+            {has ? <a class="btn btn-cta" href={`/libri/${v.slug}`}>Scopri il libro</a> : <p class="soon">In uscita entro gennaio 2027</p>}
           </article>
         );
       })}

@@ -1,9 +1,9 @@
 <script lang="ts">
-	import { type Word, isFreeWord, playWord, wordAudioUrl, character } from '#lib/content';
+	import { type Word, isFreeWord, hasText, playWord, wordAudioUrl, character } from '#lib/content';
 	import { account, logEvent } from '#lib/account.svelte';
 	let { w, small = false }: { w: Word; small?: boolean } = $props();
 	let flipped = $state(false);
-	const locked = $derived(!isFreeWord(w) && !account.profile?.subscribed);
+	const locked = $derived(!isFreeWord(w) && !(account.profile?.subscribed && hasText(w)));
 	const who = $derived(character(w.presenter));
 </script>
 

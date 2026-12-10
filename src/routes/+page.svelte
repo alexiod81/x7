@@ -1,11 +1,14 @@
 <script lang="ts">
-	import { publishedVolumes as volumes } from '#lib/content';
+	import { publishedVolumes as volumes, volumes as allVolumes, PUBLISHED } from '#lib/content';
+	/** Date previste (alessio 10/12/2026): collana russa completa entro gennaio 2027, collana inglese febbraio 2027. */
+	const RU_COMPLETE = 'gennaio 2027';
+	const upcoming = allVolumes.filter((v) => !PUBLISHED.includes(v.volume));
 	import { SITE } from '#lib/site';
 	const title = 'Imparare le lingue a ogni età partendo dall’italiano: libri illustrati, audio e carte parola';
 	const desc = 'Libri illustrati con QR, audio letti da voci native, carte parola, ripasso e giochi per imparare il russo partendo dall’italiano. Presto anche inglese, spagnolo, tedesco, olandese e francese.';
 	const LANGS = [
 		{ flag: '🇷🇺', name: 'Italiano → Russo', state: 'Disponibile', on: true },
-		{ flag: '🇬🇧', name: 'Italiano → Inglese', state: 'In preparazione · libri a febbraio 2027', on: false },
+		{ flag: '🇬🇧', name: 'Italiano → Inglese', state: 'Da febbraio 2027', on: false },
 		{ flag: '🇪🇸', name: 'Italiano → Spagnolo', state: 'Prossimamente', on: false },
 		{ flag: '🇩🇪', name: 'Italiano → Tedesco', state: 'Prossimamente', on: false },
 		{ flag: '🇳🇱', name: 'Italiano → Olandese', state: 'Prossimamente', on: false },
@@ -63,9 +66,20 @@
 			</div>
 		</li>
 	{/each}
+	{#each upcoming as v (v.volume)}
+		<li class="soon">
+			<span class="num">{v.volume}</span>
+			<div>
+				<strong>{v.title_it ?? `Volume ${v.volume}`}</strong>
+				<div class="when">In arrivo entro {RU_COMPLETE}</div>
+			</div>
+		</li>
+	{/each}
 </ul>
 
 <style>
+	.soon { opacity: 0.6; }
+	.when { color: var(--muted); font-size: 0.85rem; }
 	.friends { display: flex; justify-content: center; gap: 0.2rem; margin-top: 0.4rem; }
 	.friends img { width: 13%; max-width: 72px; height: auto; }
 	.hero h1 { font-size: 1.6rem; line-height: 1.25; margin: 0.6rem 0; }

@@ -1,5 +1,6 @@
 import { error } from '@sveltejs/kit';
-import { letters, examples } from '#lib/alphabet';
+import { letters } from '#lib/alphabet';
+import { examples } from '#lib/lexicon.server';
 
 export function entries() {
 	return letters.map((l) => ({ slug: l.slug }));

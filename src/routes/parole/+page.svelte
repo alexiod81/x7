@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { categories, words, isFreeWord, publishedVolumes } from '#lib/content';
 	import { account } from '#lib/account.svelte';
+	import { SUB_FROM, shopReady } from '#lib/abbonamento';
 	const count = (id: string) => words.filter((w) => w.cat === id);
 </script>
 
@@ -8,7 +9,7 @@
 
 <h1>Carte parola</h1>
 <p class="hint">Tutte le {words.length} parole del percorso A0→A1, con immagine e voce.
-	{#if !account.profile?.subscribed}Le parole scritte nei libri sono gratis con l’account, le altre si aprono con l’abbonamento.{/if}</p>
+	{#if !account.profile?.subscribed}Le parole scritte nei libri sono gratis con l’account, le altre si aprono con l’abbonamento{#if !shopReady()} (disponibile da {SUB_FROM}){/if}.{/if}</p>
 
 <h2>Per libro</h2>
 <nav class="books">
