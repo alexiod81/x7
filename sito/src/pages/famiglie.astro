@@ -9,6 +9,7 @@ const faq: [string, string][] = [
   ['Quanti minuti al giorno?', 'Bastano una storia la sera e 5 minuti di carte o ripasso. La costanza conta più della durata.'],
   ['Posso avere un profilo per ogni figlio?', 'Sì. Con un solo account crei un profilo per ogni bambino, con il suo nome o soprannome e la sua età. I bambini non hanno account propri.']
 ];
+import AlsoEnglish from '../components/AlsoEnglish.astro';
 ---
 <Base title="Russo per bambini in famiglia: libri bilingui e audio" description="Libri illustrati italiano-russo per bambini dai 2 anni: ritornelli da ripetere, pronuncia scritta per i genitori, QR per ascoltare madrelingua e un profilo per ogni figlio. Ideale per famiglie bilingui." jsonld={[faqSchema(faq)]}>
   <PageHero kicker="In famiglia" title="La storia della buonanotte, in un’altra lingua" lead="Per le famiglie bilingui che vogliono tenere viva la lingua di mamma o papà, e per chi vuole regalare ai figli una seconda lingua fin da piccoli." img="kalyna_esulta" bg="var(--pink)" cta={[[LINKS.prova, 'Prova gratis'], ['/libri', 'Vedi i libri']]} />
@@ -20,4 +21,5 @@ const faq: [string, string][] = [
     </div>
   </section>
   <Faq items={faq} />
+  <AlsoEnglish text="Le stesse storie e gli stessi personaggi arrivano anche in italiano-inglese, con la pronuncia scritta per i genitori." />
 </Base>

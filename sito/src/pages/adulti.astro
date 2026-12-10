@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import { LINKS } from '../data/site';
+import AlsoEnglish from '../components/AlsoEnglish.astro';
 ---
 <Base title="Imparare il russo da zero per adulti, con storie illustrate" description="Corso di russo per adulti principianti da A0 ad A1: alfabeto cirillico, pronuncia scritta all'italiana, audio di madrelingua, carte illustrate e ripasso di 5 minuti al giorno.">
   <PageHero kicker="Da soli" title="Il russo da zero, con gli occhi da bambino" lead="Le storie sono semplici, le frasi sono vere. Parti dall’alfabeto, leggi con la pronuncia accanto, ascolti i madrelingua e ripassi 5 minuti al giorno: da A0 ad A1." img="romy_esulta" bg="var(--lilac)" cta={[[LINKS.prova, 'Prova gratis'], [LINKS.alfabeto, 'Impara l’alfabeto']]} />
@@ -12,4 +13,5 @@ import { LINKS } from '../data/site';
       <article class="card"><h3>Ripasso intelligente</h3><p style="margin-top: 8px">Le carte che sbagli tornano prima, quelle che sai tornano dopo. Cinque minuti al giorno bastano.</p></article>
     </div>
   </section>
+  <AlsoEnglish text="Lo stesso metodo vale per l’inglese: frasi vere, pronuncia all’italiana e ripasso di pochi minuti al giorno." />
 </Base>
