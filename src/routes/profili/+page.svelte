@@ -110,7 +110,7 @@
 	<h1>Chi sta imparando?</h1>
 	<p class="hint">
 		{account.profile.kind === 'family' ? 'Famiglia' : account.profile.kind === 'school' ? 'Scuola' : 'Adulto'}
-		· {account.profile.subscribed ? 'abbonamento attivo (prova)' : 'accesso con il libro'}
+		· {account.profile.subscribed ? 'abbonamento attivo' : 'accesso con il libro'} · <a href="/abbonamento">abbonamento</a>
 	</p>
 
 	<div class="learners">

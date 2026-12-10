@@ -1,9 +1,13 @@
-// Cloudflare Workers: serve il sito statico generato in build/ (nessun codice lato server)
+// Cloudflare Workers: serve il sito statico generato in build/ e, su /api/*, il codice di worker/index.js
+// (webhook abbonamenti Lemon Squeezy). I segreti si impostano nel pannello Cloudflare, mai qui.
 {
 	"name": "x7",
+	"main": "./worker/index.js",
 	"compatibility_date": "2026-12-01",
 	"assets": {
 		"directory": "./build",
-		"not_found_handling": "404-page"
+		"binding": "ASSETS",
+		"not_found_handling": "404-page",
+		"run_worker_first": ["/api/*"]
 	}
 }

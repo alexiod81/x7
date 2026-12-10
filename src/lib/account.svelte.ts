@@ -8,7 +8,14 @@ export type Learner = {
 	avatar: string | null;
 };
 
-export type AccountProfile = { kind: 'family' | 'school' | 'adult'; subscribed: boolean };
+export type AccountProfile = {
+	kind: 'family' | 'school' | 'adult';
+	subscribed: boolean;
+	sub_status?: string | null;
+	sub_renews_at?: string | null;
+	sub_ends_at?: string | null;
+	sub_portal_url?: string | null;
+};
 
 const ACTIVE_KEY = 'x7.activeLearner';
 
@@ -46,7 +53,7 @@ export async function loadAccount() {
 		return;
 	}
 	const [{ data: prof }, { data: learners }] = await Promise.all([
-		supabase.from('account_profile').select('kind, subscribed').maybeSingle(),
+		supabase.from('account_profile').select('*').maybeSingle(),
 		supabase.from('learner').select('id, nickname, age_band, mode, avatar').order('created_at')
 	]);
 	account.profile = (prof as AccountProfile) ?? null;

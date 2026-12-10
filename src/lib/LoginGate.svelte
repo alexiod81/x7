@@ -20,6 +20,7 @@
 	<section class="gate">
 		<p class="big">🔒</p>
 		<p>Per usare {what} serve l’abbonamento.</p>
+		<p><a class="btn" href="/abbonamento">Scopri l’abbonamento</a></p>
 		<p class="small">Gratis restano l’ascolto delle pagine del libro e le carte parola.</p>
 	</section>
 {:else}
