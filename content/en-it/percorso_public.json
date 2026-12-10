@@ -1,0 +1,22 @@
+[
+ {
+  "unit": 1,
+  "book": 1,
+  "theme": "Mare",
+  "title": "Ciao! Chi sei? Che cos'è?",
+  "cando": [
+   "Salutare e presentarmi: Hello! I'm… / My name's…",
+   "Chiedere il nome e dire «piacere»: What's your name? Nice to meet you!",
+   "Chiedere e dire da dove vengo: Where are you from? I'm from Italy.",
+   "Chiedere che cos'è una cosa e rispondere: What's that? It's a shell.",
+   "Rispondere sì/no con le risposte brevi: Yes, it is. / No, it isn't.",
+   "Fare lo spelling del mio nome e dire il mio numero di telefono"
+  ],
+  "grammar": "Il verbo «to be» (essere) e gli articoli",
+  "n": {
+   "dialogues": 3,
+   "exercises": 14,
+   "test": 8
+  }
+ }
+]
