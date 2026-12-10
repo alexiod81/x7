@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { getWord, isFreeWord, playWord, wordAudioUrl, character, REL_LABEL, type Rel } from '#lib/content';
 	import { account } from '#lib/account.svelte';
+	import { SUB_FROM, shopReady } from '#lib/abbonamento';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import WordCard from '../../../lib/WordCard.svelte';
 	let { data } = $props();
@@ -21,7 +22,7 @@
 	{#if locked}
 		<section class="big locked">
 			{#if w.img}<img src={w.img} alt="" />{/if}
-			<p>🔒 Questa parola non è scritta nel libro: si apre con l’abbonamento.</p>
+			<p>🔒 Questa parola non è scritta nel libro: si apre con l’abbonamento{#if !shopReady()}, disponibile da {SUB_FROM}{/if}.</p>
 		</section>
 	{:else}
 		<section class="big">

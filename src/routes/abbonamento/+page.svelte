@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { account, loadAccount } from '#lib/account.svelte';
-	import { PLANS, shopReady, checkoutUrl } from '#lib/abbonamento';
+	import { PLANS, shopReady, checkoutUrl, SUB_FROM } from '#lib/abbonamento';
 	import LoginGate from '../../lib/LoginGate.svelte';
 	let waiting = $state(false);
 	// ritorno dal pagamento (?ok=1): il webhook arriva in pochi secondi, ricarichiamo lo stato
@@ -51,7 +51,7 @@
 				</div>
 				<p class="small">Pagamento sicuro tramite Lemon Squeezy. Puoi disdire quando vuoi.</p>
 			{:else}
-				<p class="small">Il pagamento online arriva a breve.</p>
+				<p class="when">L’abbonamento online sarà disponibile da {SUB_FROM}.</p>
 			{/if}
 		</section>
 	{/if}
@@ -62,6 +62,7 @@
 	.box { background: white; border-radius: 18px; padding: 1rem 1.2rem; box-shadow: 0 2px 6px rgb(0 0 0 / 0.08); }
 	.ok { background: #ecfdf5; }
 	.big { font-size: 1.2rem; font-weight: 700; }
+	.when { font-weight: 800; margin-top: 0.8rem; }
 	.small { color: #6b7280; font-size: 0.9rem; }
 	.plans { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 0.4rem; }
 </style>

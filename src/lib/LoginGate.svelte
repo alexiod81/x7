@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import { account } from '#lib/account.svelte';
+	import { SUB_FROM, shopReady } from '#lib/abbonamento';
 	let { children, what = 'questa parte del portale', paid = false }: { children: Snippet; what?: string; paid?: boolean } = $props();
 	function remember() {
 		localStorage.setItem('x7.next', location.pathname);
@@ -19,7 +20,7 @@
 {:else if paid && !account.profile?.subscribed}
 	<section class="gate">
 		<p class="big">🔒</p>
-		<p>Per usare {what} serve l’abbonamento.</p>
+		<p>Per usare {what} serve l’abbonamento.{#if !shopReady()} L’abbonamento online sarà disponibile da {SUB_FROM}.{/if}</p>
 		<p><a class="btn" href="/abbonamento">Scopri l’abbonamento</a></p>
 		<p class="small">Gratis restano l’ascolto delle pagine del libro e le carte parola.</p>
 	</section>
