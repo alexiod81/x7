@@ -38,4 +38,6 @@ export const getVolumeEn = (v: number) => volumesEn.find((x) => x.volume === v);
  *  ma le carte si aprono solo con l'abbonamento. Aggiungere i numeri dei volumi quando escono. */
 export const PUBLISHED_EN: number[] = [];
 export const LAUNCH_EN = 'febbraio 2027';
+/** Abbonamento italiano → inglese online da febbraio 2027 (alessio 10/12/2026). */
+export const SUBSCRIPTION_EN = 'febbraio 2027';
 export const isFreeWordEn = (w: WordEn) => w.book_vol != null && PUBLISHED_EN.includes(w.book_vol);

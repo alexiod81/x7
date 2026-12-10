@@ -4,7 +4,7 @@
 
 <svelte:head><title>Paroloop · Italiano → Inglese</title></svelte:head>
 
-<p class="where">🇬🇧 Italiano → Inglese · in preparazione, uscita dei libri: {LAUNCH_EN}</p>
+<p class="where">🇬🇧 Italiano → Inglese · in preparazione, libri e abbonamento da {LAUNCH_EN}</p>
 <h1>Il segreto dell’isola · inglese</h1>
 <p class="lead">Sette libri illustrati dal livello zero (A0) all’A1, in inglese britannico. Ogni pagina si legge qui con la pronuncia scritta per italiani e la traduzione. L’audio arriverà più avanti.</p>
 

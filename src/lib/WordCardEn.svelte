@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { character } from '#lib/content';
-	import { type WordEn, isFreeWordEn, BASE } from '#lib/en';
+	import { type WordEn, isFreeWordEn, BASE, SUBSCRIPTION_EN } from '#lib/en';
 	import { account, logEvent } from '#lib/account.svelte';
 	let { w, small = false }: { w: WordEn; small?: boolean } = $props();
 	let flipped = $state(false);
@@ -18,7 +18,7 @@
 {/snippet}
 
 {#if locked}
-	<a class="card locked" class:small href={`${BASE}/parola/${w.concept}`} title="Questa parola si apre con l’abbonamento">
+	<a class="card locked" class:small href={`${BASE}/parola/${w.concept}`} title={`Questa parola si apre con l’abbonamento (da ${SUBSCRIPTION_EN})`}>
 		{@render pic()}
 		<span class="tr">🔒 con l’abbonamento</span>
 	</a>

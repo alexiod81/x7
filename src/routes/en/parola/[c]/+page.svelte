@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Rel } from '#lib/content';
-	import { getWordEn, isFreeWordEn, BASE, LAUNCH_EN, PUBLISHED_EN } from '#lib/en';
+	import { getWordEn, isFreeWordEn, BASE, LAUNCH_EN, PUBLISHED_EN, SUBSCRIPTION_EN } from '#lib/en';
 	import { account } from '#lib/account.svelte';
 	import LoginGate from '../../../../lib/LoginGate.svelte';
 	import WordCardEn from '../../../../lib/WordCardEn.svelte';
@@ -22,9 +22,9 @@
 		<section class="big locked">
 			{#if w.img}<img src={w.img} alt="" />{/if}
 			{#if w.book_vol && !PUBLISHED_EN.includes(w.book_vol)}
-				<p>🔒 Questa parola è nel libro {w.book_vol}: sarà gratis con l’account quando il libro esce ({LAUNCH_EN}). Ora si apre con l’abbonamento.</p>
+				<p>🔒 Questa parola è nel libro {w.book_vol}: sarà gratis con l’account quando il libro esce ({LAUNCH_EN}). Prima si apre con l’abbonamento (online da {SUBSCRIPTION_EN}).</p>
 			{:else}
-				<p>🔒 Questa parola non è scritta nel libro: si apre con l’abbonamento.</p>
+				<p>🔒 Questa parola non è scritta nel libro: si apre con l’abbonamento (online da {SUBSCRIPTION_EN}).</p>
 			{/if}
 		</section>
 	{:else}
