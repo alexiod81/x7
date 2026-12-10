@@ -5,10 +5,10 @@
 	const upcoming = allVolumes.filter((v) => !PUBLISHED.includes(v.volume));
 	import { SITE } from '#lib/site';
 	const title = 'Imparare le lingue a ogni età partendo dall’italiano: libri illustrati, audio e carte parola';
-	const desc = 'Libri illustrati con QR, audio letti da voci native, carte parola, ripasso e giochi per imparare il russo partendo dall’italiano. Presto anche inglese, spagnolo, tedesco, olandese e francese.';
+	const desc = 'Libri illustrati con QR, audio letti da voci native, carte parola, ripasso e giochi per imparare il russo partendo dall’italiano. Inglese: suoni e percorso A1 già online, libri da febbraio 2027. Presto anche spagnolo, tedesco, olandese e francese.';
 	const LANGS = [
 		{ flag: '🇷🇺', name: 'Italiano → Russo', state: 'Disponibile', on: true },
-		{ flag: '🇬🇧', name: 'Italiano → Inglese', state: 'Da febbraio 2027', on: false },
+		{ flag: '🇬🇧', name: 'Italiano → Inglese', state: 'Libri da febbraio 2027', on: false, href: '/en' },
 		{ flag: '🇪🇸', name: 'Italiano → Spagnolo', state: 'Prossimamente', on: false },
 		{ flag: '🇩🇪', name: 'Italiano → Tedesco', state: 'Prossimamente', on: false },
 		{ flag: '🇳🇱', name: 'Italiano → Olandese', state: 'Prossimamente', on: false },
@@ -47,9 +47,10 @@
 <h2>Le lingue</h2>
 <ul class="langs">
 	{#each LANGS as l (l.name)}
-		<li class:on={l.on}><span class="flag">{l.flag}</span><span class="ln">{l.name}</span><span class="st">{l.state}</span></li>
+		<li class:on={l.on}><span class="flag">{l.flag}</span><span class="ln">{#if l.href}<a href={l.href}>{l.name}</a>{:else}{l.name}{/if}</span><span class="st">{l.state}</span></li>
 	{/each}
 </ul>
+<p class="lead">🇬🇧 Già online, gratis: <a href="/en/suoni">i suoni dell’inglese</a> spiegati a chi parla italiano, e il <a href="/en/percorso">percorso A1 di inglese</a> in sette unità.</p>
 
 <h2>Italiano → Russo: i libri</h2>
 <p class="lead">Scegli un volume: ascolta le pagine e gioca con le carte parola. Per iniziare da zero c’è l’<a href="/alfabeto">alfabeto russo</a> con pronuncia e audio, gratis per tutti.</p>
