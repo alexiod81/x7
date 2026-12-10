@@ -23,7 +23,7 @@ for (const f of posts) {
 const csv = 'blog/calendario.csv';
 if (existsSync(csv)) {
   const rows = readFileSync(csv, 'utf8').trim().split('\n').slice(1);
-  const titles = rows.map((r) => r.split(',')[2]);
+  const titles = rows.map((r) => r.split(',')[3]);
   if (new Set(titles).size !== titles.length) err(csv, 'titoli doppi nel calendario');
 }
 console.log(errors ? `${errors} problemi` : `OK: ${posts.length} articoli controllati`);

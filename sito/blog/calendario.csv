@@ -1,25 +1,29 @@
-stato,filone,titolo,ricerca,personaggio,link_interni
-pubblicato,bambini-lingue,Due lingue confondono i bambini? Cosa dice la ricerca,due lingue confondono i bambini,kalyna,/famiglie;/libri
-pubblicato,bilinguismo-famiglia,«Una persona una lingua»: funziona davvero?,una persona una lingua,milo,/famiglie;/libri
-da-fare,bambini-lingue,A che età un bambino può imparare una seconda lingua?,a che età imparare una seconda lingua bambini,tomas,/famiglie;/metodo
-da-fare,russo-pratico,I colori in russo: nomi e pronuncia con i disegni,colori in russo,fleur,https://app.paroloop.com/parole;/libri
-da-fare,bilinguismo-famiglia,Come mantenere la lingua di mamma quando a scuola si parla italiano,mantenere lingua madre figli,kalyna,/famiglie
-da-fare,adulti-da-zero,Imparare l'alfabeto cirillico in una settimana: il piano giorno per giorno,imparare alfabeto cirillico,romy,https://app.paroloop.com/alfabeto;/adulti
-da-fare,metodo-pratico,5 minuti al giorno: la routine che funziona per imparare una lingua in famiglia,routine imparare lingua bambini,esmee,/metodo
-da-fare,famiglie-multilingui,Tre lingue in casa: come organizzarsi senza stress,tre lingue in famiglia,dario,/famiglie
-da-fare,russo-pratico,Come si dice ciao in russo: privet e poka spiegati bene,come si dice ciao in russo,dario,https://app.paroloop.com/alfabeto;/libri/1-il-pezzo-della-mappa
-da-fare,bambini-lingue,Mio figlio capisce il russo ma risponde in italiano: cosa fare,bambino capisce ma non parla lingua,milo,/famiglie
-da-fare,metodo-pratico,Storie della buonanotte in un'altra lingua: come leggerle anche se non la parli,leggere libri in russo ai bambini,kalyna,/libri;/metodo
-da-fare,adulti-da-zero,Perché leggere libri per bambini aiuta anche gli adulti a imparare una lingua,libri per bambini per imparare una lingua,romy,/adulti
-da-fare,russo-pratico,I numeri in russo da 1 a 10 con la pronuncia,numeri in russo,romy,https://app.paroloop.com/parole
-da-fare,famiglie-multilingui,Il ruolo dei nonni che parlano un'altra lingua,nonni lingua straniera nipoti,milo,/famiglie
-da-fare,bilinguismo-famiglia,Le scuole russe del sabato in Italia: cosa sono e come sceglierle,scuola russa del sabato,tomas,/scuole
-da-fare,metodo-pratico,Giochi di parole da fare in macchina in due lingue,giochi di parole bambini,tomas,/metodo
-da-fare,russo-pratico,Gli animali in russo: 20 parole per bambini con la pronuncia,animali in russo,dario,https://app.paroloop.com/parole
-da-fare,bambini-lingue,Cartoni animati in lingua originale: aiutano davvero?,cartoni in lingua straniera bambini,esmee,/metodo
-da-fare,adulti-da-zero,L'accento in russo: perché cambia le parole e come impararlo,accento russo,fleur,https://app.paroloop.com/alfabeto
-da-fare,russo-pratico,La famiglia in russo: mamma papà nonni e fratelli,famiglia in russo,kalyna,/libri/2-la-festa-a-sorpresa
-da-fare,metodo-pratico,Canzoni e ritornelli: perché la ripetizione aiuta i bambini a imparare,ritornelli imparare lingua,esmee,/metodo
-da-fare,bilinguismo-famiglia,Bilinguismo e logopedista: quando preoccuparsi davvero,bilinguismo ritardo linguaggio,milo,/famiglie
-da-fare,adulti-da-zero,Le lettere russe «false amiche»: В Н Р С spiegate,lettere russe che sembrano latine,romy,https://app.paroloop.com/alfabeto
-da-fare,famiglie-multilingui,Coppie miste: in che lingua parlare tra genitori?,coppia mista lingua figli,fleur,/famiglie
+stato,tipo,filone,titolo,ricerca,personaggio,link_interni
+pubblicato,generale,bambini-lingue,Due lingue confondono i bambini? Cosa dice la ricerca,due lingue confondono i bambini,kalyna,/famiglie;/libri
+pubblicato,generale,bilinguismo-famiglia,«Una persona una lingua»: funziona davvero?,una persona una lingua,milo,/famiglie;/libri
+da-fare,generale,bambini-lingue,A che età un bambino può imparare una seconda lingua?,a che età imparare una seconda lingua bambini,tomas,/famiglie;/metodo
+da-fare,russo,russo-pratico,I colori in russo: nomi e pronuncia con i disegni,colori in russo,fleur,https://app.paroloop.com/parole;/libri
+da-fare,generale,bilinguismo-famiglia,Come mantenere la lingua di mamma quando a scuola si parla italiano,mantenere lingua madre figli,kalyna,/famiglie
+da-fare,russo,adulti-da-zero,Imparare l'alfabeto cirillico in una settimana: il piano giorno per giorno,imparare alfabeto cirillico,romy,https://app.paroloop.com/alfabeto;/adulti
+da-fare,generale,metodo-pratico,5 minuti al giorno: la routine che funziona per imparare una lingua in famiglia,routine imparare lingua bambini,esmee,/metodo
+da-fare,generale,famiglie-multilingui,Tre lingue in casa: come organizzarsi senza stress,tre lingue in famiglia,dario,/famiglie
+da-fare,russo,russo-pratico,Come si dice ciao in russo: privet e poka spiegati bene,come si dice ciao in russo,dario,https://app.paroloop.com/alfabeto;/libri/1-il-pezzo-della-mappa
+da-fare,russo,bambini-lingue,Mio figlio capisce il russo ma risponde in italiano: cosa fare,bambino capisce ma non parla lingua,milo,/famiglie
+da-fare,generale,metodo-pratico,Storie della buonanotte in un'altra lingua: come leggerle anche se non la parli,leggere libri in russo ai bambini,kalyna,/libri;/metodo
+da-fare,russo,adulti-da-zero,Perché leggere libri per bambini aiuta anche gli adulti a imparare una lingua,libri per bambini per imparare una lingua,romy,/adulti
+da-fare,russo,russo-pratico,I numeri in russo da 1 a 10 con la pronuncia,numeri in russo,romy,https://app.paroloop.com/parole
+da-fare,generale,famiglie-multilingui,Il ruolo dei nonni che parlano un'altra lingua,nonni lingua straniera nipoti,milo,/famiglie
+da-fare,russo,bilinguismo-famiglia,Le scuole russe del sabato in Italia: cosa sono e come sceglierle,scuola russa del sabato,tomas,/scuole
+da-fare,generale,metodo-pratico,Giochi di parole da fare in macchina in due lingue,giochi di parole bambini,tomas,/metodo
+da-fare,russo,russo-pratico,Gli animali in russo: 20 parole per bambini con la pronuncia,animali in russo,dario,https://app.paroloop.com/parole
+da-fare,generale,bambini-lingue,Cartoni animati in lingua originale: aiutano davvero?,cartoni in lingua straniera bambini,esmee,/metodo
+da-fare,russo,adulti-da-zero,L'accento in russo: perché cambia le parole e come impararlo,accento russo,fleur,https://app.paroloop.com/alfabeto
+da-fare,russo,russo-pratico,La famiglia in russo: mamma papà nonni e fratelli,famiglia in russo,kalyna,/libri/2-la-festa-a-sorpresa
+da-fare,generale,metodo-pratico,Canzoni e ritornelli: perché la ripetizione aiuta i bambini a imparare,ritornelli imparare lingua,esmee,/metodo
+da-fare,generale,bilinguismo-famiglia,Bilinguismo e logopedista: quando preoccuparsi davvero,bilinguismo ritardo linguaggio,milo,/famiglie
+da-fare,russo,adulti-da-zero,Le lettere russe «false amiche»: В Н Р С spiegate,lettere russe che sembrano latine,romy,https://app.paroloop.com/alfabeto
+da-fare,generale,famiglie-multilingui,Coppie miste: in che lingua parlare tra genitori?,coppia mista lingua figli,fleur,/famiglie
+da-fare,russo,russo-pratico,Le prime 30 parole russe da sapere prima di andare dai nonni,parole russe base,kalyna,/libri;https://app.paroloop.com/parole
+da-fare,russo,russo-pratico,Libri in russo per bambini da leggere in Italia: come sceglierli,libri in russo per bambini,dario,/libri;/famiglie
+da-fare,russo,adulti-da-zero,Come leggere il russo con la pronuncia scritta all'italiana,pronuncia russa per italiani,romy,https://app.paroloop.com/alfabeto;/adulti
+da-fare,russo,russo-pratico,Buonanotte in russo: le frasi della sera con la pronuncia,buonanotte in russo,esmee,/libri/1-il-pezzo-della-mappa

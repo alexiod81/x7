@@ -3,9 +3,11 @@
 Regola (alessio, 10/12/2026): **ogni articolo esce solo dopo il suo sì**, almeno per i primi 20.
 
 ## Il flusso
-1. `blog/calendario.csv`: la coda dei titoli (`stato` = da-fare | in-revisione | pubblicato), il filone, la ricerca Google da intercettare, il personaggio e le pagine interne da collegare.
+Ritmo (alessio, 10/12/2026): **ogni settimana un articolo sul russo e uno generale**. Il lunedì esce un articolo `tipo` = russo (porta clienti subito), il giovedì uno `tipo` = generale (costruisce autorità).
+
+1. `blog/calendario.csv`: la coda dei titoli (`stato` = da-fare | in-revisione | pubblicato; `tipo` = russo | generale), il filone, la ricerca Google da intercettare, il personaggio e le pagine interne da collegare.
 2. Lunedì e giovedì alle 7:00 (ora di Amsterdam) un'attività programmata:
-   - prende la prima riga `da-fare`;
+   - prende la prima riga `da-fare` del tipo del giorno (lunedì russo, giovedì generale);
    - cerca 2–4 fonti serie (università, enti pubblici, riviste scientifiche) e le APRE, niente citazioni da memoria;
    - scrive `sito/src/content/blog/<slug>.md` seguendo il modello degli articoli già usciti: risposta in grassetto nel primo paragrafo, sezioni brevi, 3 FAQ, fonti nel frontmatter, link interni dalla colonna `link_interni`;
    - parole russe sempre con accento e pronuncia all'italiana (convenzioni di `volume1/translit.py`);
