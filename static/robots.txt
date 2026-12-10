@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /$
+Allow: /sitemap.xml
+Allow: /robots.txt
+Allow: /icon.svg
+Allow: /manifest.webmanifest
 Allow: /alfabeto
 Allow: /audio/lettere/
 Allow: /audio/parole/
