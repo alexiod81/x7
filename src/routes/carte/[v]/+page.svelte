@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { publishedVolumes as volumes, playWord, wordAudioUrl, presenter, character } from '#lib/content';
-	import { logEvent } from '#lib/account.svelte';
+	import { publishedVolumes as volumes, playWord, wordAudioUrl, presenter, character, isFreeWord } from '#lib/content';
+	import { account, logEvent } from '#lib/account.svelte';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	let { data } = $props();
 	let flipped = $state<Record<string, boolean>>({});
@@ -19,6 +19,13 @@
 
 <div class="grid">
 	{#each data.words as w (w.concept)}
+		{@const locked = !isFreeWord(w) && !account.profile?.subscribed}
+		{#if locked}
+			<div class="card locked" title="Questa parola non è nel libro: si apre con l’abbonamento">
+				<span class="ru" lang="ru">🔒</span>
+				<span class="tr">con l’abbonamento</span>
+			</div>
+		{:else}
 		<button
 			type="button"
 			class="card"
@@ -37,12 +44,14 @@
 				{#if wordAudioUrl(w.concept)}<span class="voice" style={`color:${character(presenter(w.concept) ?? '').color}`}>🔊 {character(presenter(w.concept) ?? '').name}</span>{/if}
 			{/if}
 		</button>
+		{/if}
 	{/each}
 </div>
 </LoginGate>
 
 <style>
 	.voice { font-size: 0.75rem; }
+	.locked { opacity: 0.55; cursor: default; }
 	h1 {
 		font-size: 1.5rem;
 		margin: 0.5rem 0;

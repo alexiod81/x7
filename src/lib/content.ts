@@ -15,7 +15,9 @@ export type Spread = {
 	lines: Line[];
 };
 export type Volume = { series: string; volume: number; title_it: string | null; pair: string; spreads: Spread[] };
-export type Word = { concept: string; volume: number; ru: string; tr: string | null; it: string };
+/** origin: 'book' = parola scritta nel libro (carta gratuita); 'extra' = parola in più del corso (solo abbonati). */
+export type Word = { concept: string; volume: number; ru: string; tr: string | null; it: string; origin?: 'book' | 'extra' };
+export const isFreeWord = (w: Word) => (w.origin ?? 'book') === 'book';
 
 export const volumes: Volume[] = [v1, v2, v3, v4, v5, v6, v7] as Volume[];
 export const words: Word[] = wordsJson as Word[];
