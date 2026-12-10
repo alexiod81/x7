@@ -3,6 +3,8 @@
 	import { initSettings } from '#lib/settings.svelte';
 	import { account, activeLearner, initAccount } from '#lib/account.svelte';
 	import { character } from '#lib/content';
+	import { page } from '$app/state';
+	import { isPublicPath } from '#lib/site';
 	let { children } = $props();
 	onMount(() => {
 		initSettings();
@@ -10,6 +12,10 @@
 	});
 	const me = $derived(activeLearner());
 </script>
+
+<svelte:head>
+	{#if !isPublicPath(page.url.pathname)}<meta name="robots" content="noindex, nofollow" />{/if}
+</svelte:head>
 
 <header>
 	<a href="/" class="logo" aria-label="Home">X7</a>

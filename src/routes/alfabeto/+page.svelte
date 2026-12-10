@@ -1,90 +1,61 @@
 <script lang="ts">
-	import LoginGate from '../../lib/LoginGate.svelte';
-	import alphabet from '../../../content/ru-it/alphabet.json';
-	import { playWord, wordAudioUrl } from '#lib/content';
-	import { logEvent } from '#lib/account.svelte';
-
-	type Letter = (typeof alphabet)[number];
-	const GROUPS: Record<string, { label: string; color: string }> = {
-		same: { label: 'Uguali all’italiano', color: '#3e8e6e' },
-		false_friend: { label: 'Falsi amici: sembrano lettere nostre, ma suonano diverse', color: '#e07b24' },
-		new: { label: 'Lettere nuove', color: '#1f6f8b' },
-		sign: { label: 'Segni senza suono', color: '#7a5c9e' }
-	};
-	let open = $state<Letter | null>(null);
-	let filter = $state<string>('all');
-	const shown = $derived(filter === 'all' ? alphabet : alphabet.filter((l) => l.group === filter));
-	const letterAudio = (l: Letter) => `/audio/lettere/ru/${l.lower}.mp3`;
-	let hasLetterAudio = $state<Record<string, boolean>>({});
-	function pick(l: Letter) {
-		open = l;
-		void logEvent('letter_open', `letter:${l.lower}`);
-		const a = new Audio(letterAudio(l));
-		a.oncanplay = () => (hasLetterAudio[l.lower] = true);
-		a.play().catch(() => {});
-	}
-	// evidenzia la lettera dentro la parola d'esempio
-	function mark(word: string, lower: string) {
-		const i = word.toLowerCase().indexOf(lower);
-		return i < 0 ? [word, '', ''] : [word.slice(0, i), word.slice(i, i + 1), word.slice(i + 1)];
-	}
+	import { letters, GROUPS, letterAudio } from '#lib/alphabet';
+	import { SITE } from '#lib/site';
+	const title = 'Alfabeto russo per italiani: le 33 lettere con pronuncia, audio ed esempi';
+	const desc = 'L’alfabeto cirillico russo spiegato a chi parla italiano: ogni lettera con nome, pronuncia, simbolo IPA, lettere latine, parole d’esempio illustrate e audio.';
 </script>
 
-<svelte:head><title>X7 · Alfabeto</title></svelte:head>
+<svelte:head>
+	<title>{title}</title>
+	<meta name="description" content={desc} />
+	<link rel="canonical" href={`${SITE}/alfabeto`} />
+	<meta property="og:title" content={title} />
+	<meta property="og:description" content={desc} />
+	<meta property="og:url" content={`${SITE}/alfabeto`} />
+	<meta property="og:locale" content="it_IT" />
+</svelte:head>
 
 <h1>Alfabeto russo</h1>
-<LoginGate what="l’alfabeto" paid>
-	<p class="hint">33 lettere. Tocca una lettera per sentirla e vedere una parola dei libri che la contiene.</p>
-	<div class="filters">
-		<button class:on={filter === 'all'} onclick={() => (filter = 'all')}>Tutte</button>
-		{#each Object.entries(GROUPS) as [k, g] (k)}
-			<button class:on={filter === k} style={`--c:${g.color}`} onclick={() => (filter = k)}>{g.label.split(':')[0]}</button>
-		{/each}
-	</div>
+<p class="hint">Il russo si scrive in cirillico: 33 lettere. Alcune sono uguali alle nostre, alcune sono «falsi amici» che sembrano lettere latine ma suonano diverse, altre sono nuove. Tocca una lettera per sentirla, vedere come si pronuncia e scoprire parole che la contengono.</p>
 
-	{#if open}
-		{@const g = GROUPS[open.group]}
-		<section class="detail" style={`--c:${g.color}`}>
-			<button class="close" onclick={() => (open = null)} aria-label="Chiudi">✕</button>
-			<p class="big" lang="ru">{open.upper} {open.lower}</p>
-			<p class="name">si chiama «{open.name}»</p>
-			<p class="sound">{open.sound_it}</p>
-			<p class="grp">{g.label}</p>
-			{#if open.example}
-				{@const [a, b, c] = mark(open.example_ru ?? '', open.lower)}
-				<button class="ex" onclick={() => playWord(open!.example!)}>
-					<span lang="ru">{a}<strong>{b}</strong>{c}</span>
-					<small>{open.example_it}{#if wordAudioUrl(open.example)} · 🔊{/if}</small>
-				</button>
-			{/if}
-		</section>
-	{/if}
-
+{#each Object.entries(GROUPS) as [k, g] (k)}
+	<h2 style={`color:${g.color}`}>{g.label}</h2>
 	<div class="grid">
-		{#each shown as l (l.upper)}
-			<button class="letter" style={`--c:${GROUPS[l.group].color}`} class:sel={open?.upper === l.upper} onclick={() => pick(l)}>
-				<span lang="ru">{l.upper}{l.lower}</span>
-			</button>
+		{#each letters.filter((l) => l.group === k) as l (l.upper)}
+			<a class="letter" style={`--c:${g.color}`} href={`/alfabeto/${l.slug}`}>
+				<span class="ul" lang="ru">{l.upper}{l.lower}</span>
+				<span class="lat">{l.ours}</span>
+			</a>
 		{/each}
 	</div>
-</LoginGate>
+{/each}
+
+<h2>Tutte le lettere</h2>
+<table>
+	<thead><tr><th>Lettera</th><th>Nome</th><th>Pronuncia</th><th>IPA</th><th>Latino</th><th></th></tr></thead>
+	<tbody>
+		{#each letters as l (l.upper)}
+			<tr>
+				<td><a href={`/alfabeto/${l.slug}`} lang="ru">{l.upper} {l.lower}</a></td>
+				<td>{l.name}</td>
+				<td>{l.sound_it}</td>
+				<td>[{l.ipa}]</td>
+				<td>{l.latin_icao}</td>
+				<td><button onclick={() => void new Audio(letterAudio(l)).play()} aria-label={`Ascolta ${l.upper}`}>🔊</button></td>
+			</tr>
+		{/each}
+	</tbody>
+</table>
 
 <style>
 	h1 { font-size: 1.4rem; margin: 0.4rem 0; }
-	.hint { color: #6b7280; font-size: 0.9rem; }
-	.filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
-	.filters button { border: 2px solid var(--c, #9ca3af); background: white; border-radius: 999px; padding: 0.3rem 0.7rem; font: inherit; font-size: 0.85rem; cursor: pointer; }
-	.filters .on { background: var(--c, #9ca3af); color: white; }
-	.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.2rem, 1fr)); gap: 0.5rem; }
-	.letter { border: none; border-bottom: 5px solid var(--c); background: white; border-radius: 14px; padding: 0.7rem 0; font-size: 1.6rem; cursor: pointer; box-shadow: 0 1px 3px rgb(0 0 0 / 0.06); }
-	.letter.sel { outline: 3px solid var(--c); }
-	.detail { position: relative; background: white; border-top: 6px solid var(--c); border-radius: 18px; padding: 1rem; margin: 0.6rem 0 1rem; text-align: center; box-shadow: 0 2px 8px rgb(0 0 0 / 0.08); }
-	.close { position: absolute; right: 0.6rem; top: 0.4rem; border: none; background: none; font-size: 1.1rem; cursor: pointer; }
-	.big { font-size: 3.2rem; font-weight: 700; margin: 0; color: var(--c); }
-	.name { margin: 0.2rem 0; color: #4b5563; }
-	.sound { font-size: 1.1rem; margin: 0.3rem 0; }
-	.grp { color: var(--c); font-size: 0.85rem; margin: 0.2rem 0 0.6rem; }
-	.ex { border: none; background: #fff3c4; border-radius: 14px; padding: 0.6rem 1rem; font: inherit; font-size: 1.5rem; cursor: pointer; display: inline-flex; flex-direction: column; gap: 0.1rem; }
-	.ex strong { color: var(--c); }
-	.ex small { font-size: 0.85rem; color: #6b7280; }
+	h2 { font-size: 1.05rem; margin: 1.2rem 0 0.5rem; }
+	.hint { color: #4b5563; font-size: 0.95rem; }
+	.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.6rem, 1fr)); gap: 0.5rem; }
+	.letter { display: flex; flex-direction: column; align-items: center; border-bottom: 5px solid var(--c); background: white; border-radius: 14px; padding: 0.5rem 0; text-decoration: none; color: inherit; box-shadow: 0 1px 3px rgb(0 0 0 / 0.06); }
+	.ul { font-size: 1.6rem; }
+	.lat { font-size: 0.75rem; color: #6b7280; text-align: center; padding: 0 0.2rem; }
+	table { width: 100%; border-collapse: collapse; font-size: 0.85rem; background: white; border-radius: 12px; overflow: hidden; }
+	th, td { text-align: left; padding: 0.4rem; border-bottom: 1px solid #f3f4f6; vertical-align: top; }
+	td button { border: none; background: none; cursor: pointer; font-size: 1rem; }
 </style>

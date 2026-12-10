@@ -7,7 +7,12 @@
   "sound_it": "a come in «casa»",
   "example": "C-102",
   "example_ru": "пока́",
-  "example_it": "ciao (saluto finale)"
+  "example_it": "ciao (saluto finale)",
+  "slug": "a",
+  "latin_sci": "a",
+  "latin_icao": "a",
+  "ours": "a",
+  "ipa": "a"
  },
  {
   "upper": "Б",
@@ -17,7 +22,12 @@
   "sound_it": "b",
   "example": "C-126",
   "example_ru": "буты́лка",
-  "example_it": "bottiglia"
+  "example_it": "bottiglia",
+  "slug": "b",
+  "latin_sci": "b",
+  "latin_icao": "b",
+  "ours": "b",
+  "ipa": "b"
  },
  {
   "upper": "В",
@@ -27,7 +37,12 @@
   "sound_it": "v (sembra una B!)",
   "example": "C-118",
   "example_ru": "вода́",
-  "example_it": "acqua"
+  "example_it": "acqua",
+  "slug": "v",
+  "latin_sci": "v",
+  "latin_icao": "v",
+  "ours": "v",
+  "ipa": "v"
  },
  {
   "upper": "Г",
@@ -37,7 +52,12 @@
   "sound_it": "g dura, come in «gatto»",
   "example": "C-111",
   "example_ru": "флами́нго",
-  "example_it": "fenicottero"
+  "example_it": "fenicottero",
+  "slug": "g",
+  "latin_sci": "g",
+  "latin_icao": "g",
+  "ours": "g, gh (davanti a e, i)",
+  "ipa": "ɡ"
  },
  {
   "upper": "Д",
@@ -47,7 +67,12 @@
   "sound_it": "d",
   "example": "C-106",
   "example_ru": "да",
-  "example_it": "sì"
+  "example_it": "sì",
+  "slug": "d",
+  "latin_sci": "d",
+  "latin_icao": "d",
+  "ours": "d",
+  "ipa": "d"
  },
  {
   "upper": "Е",
@@ -57,7 +82,12 @@
   "sound_it": "ie, come in «ieri»",
   "example": "C-101",
   "example_ru": "приве́т",
-  "example_it": "ciao (arrivo)"
+  "example_it": "ciao (arrivo)",
+  "slug": "e",
+  "latin_sci": "e",
+  "latin_icao": "e",
+  "ours": "ie (i se non accentata)",
+  "ipa": "je ~ ʲe"
  },
  {
   "upper": "Ё",
@@ -67,7 +97,12 @@
   "sound_it": "io, come in «iodio»; sempre accentata",
   "example": null,
   "example_ru": null,
-  "example_it": null
+  "example_it": null,
+  "slug": "yo",
+  "latin_sci": "ë",
+  "latin_icao": "e",
+  "ours": "io",
+  "ipa": "jo ~ ʲo"
  },
  {
   "upper": "Ж",
@@ -77,7 +112,12 @@
   "sound_it": "j francese, come in «jour»",
   "example": "C-135",
   "example_ru": "дождь",
-  "example_it": "pioggia"
+  "example_it": "pioggia",
+  "slug": "zh",
+  "latin_sci": "ž",
+  "latin_icao": "zh",
+  "ours": "zh",
+  "ipa": "ʐ"
  },
  {
   "upper": "З",
@@ -87,7 +127,12 @@
   "sound_it": "s dolce, come in «rosa»",
   "example": "C-236",
   "example_ru": "здра́вствуйте",
-  "example_it": "buongiorno (agli adulti)"
+  "example_it": "buongiorno (agli adulti)",
+  "slug": "z",
+  "latin_sci": "z",
+  "latin_icao": "z",
+  "ours": "z",
+  "ipa": "z"
  },
  {
   "upper": "И",
@@ -97,7 +142,12 @@
   "sound_it": "i (sembra una N al contrario!)",
   "example": "C-204",
   "example_ru": "и",
-  "example_it": "e"
+  "example_it": "e",
+  "slug": "i",
+  "latin_sci": "i",
+  "latin_icao": "i",
+  "ours": "i",
+  "ipa": "i"
  },
  {
   "upper": "Й",
@@ -107,7 +157,12 @@
   "sound_it": "i breve, come in «noi»",
   "example": "C-128",
   "example_ru": "ча́йка",
-  "example_it": "gabbiano"
+  "example_it": "gabbiano",
+  "slug": "i-breve",
+  "latin_sci": "j",
+  "latin_icao": "i",
+  "ours": "i",
+  "ipa": "j"
  },
  {
   "upper": "К",
@@ -117,7 +172,12 @@
   "sound_it": "k",
   "example": "C-109",
   "example_ru": "коа́ла",
-  "example_it": "koala"
+  "example_it": "koala",
+  "slug": "k",
+  "latin_sci": "k",
+  "latin_icao": "k",
+  "ours": "k",
+  "ipa": "k"
  },
  {
   "upper": "Л",
@@ -127,7 +187,12 @@
   "sound_it": "l",
   "example": "C-123",
   "example_ru": "ло́дка",
-  "example_it": "barca"
+  "example_it": "barca",
+  "slug": "l",
+  "latin_sci": "l",
+  "latin_icao": "l",
+  "ours": "l",
+  "ipa": "ɫ ~ lʲ"
  },
  {
   "upper": "М",
@@ -137,7 +202,12 @@
   "sound_it": "m",
   "example": "C-110",
   "example_ru": "ма́монт",
-  "example_it": "mammut"
+  "example_it": "mammut",
+  "slug": "m",
+  "latin_sci": "m",
+  "latin_icao": "m",
+  "ours": "m",
+  "ipa": "m"
  },
  {
   "upper": "Н",
@@ -147,7 +217,12 @@
   "sound_it": "n (sembra una H!)",
   "example": "C-107",
   "example_ru": "нет",
-  "example_it": "no"
+  "example_it": "no",
+  "slug": "n",
+  "latin_sci": "n",
+  "latin_icao": "n",
+  "ours": "n",
+  "ipa": "n"
  },
  {
   "upper": "О",
@@ -157,7 +232,12 @@
   "sound_it": "o (se non accentata suona a)",
   "example": "C-220",
   "example_ru": "окно́",
-  "example_it": "finestra"
+  "example_it": "finestra",
+  "slug": "o",
+  "latin_sci": "o",
+  "latin_icao": "o",
+  "ours": "o accentata, a se non accentata",
+  "ipa": "o ~ ɐ"
  },
  {
   "upper": "П",
@@ -167,7 +247,12 @@
   "sound_it": "p",
   "example": "C-101",
   "example_ru": "приве́т",
-  "example_it": "ciao (arrivo)"
+  "example_it": "ciao (arrivo)",
+  "slug": "p",
+  "latin_sci": "p",
+  "latin_icao": "p",
+  "ours": "p",
+  "ipa": "p"
  },
  {
   "upper": "Р",
@@ -177,7 +262,12 @@
   "sound_it": "r (sembra una P!)",
   "example": "C-113",
   "example_ru": "ро́бот",
-  "example_it": "robot"
+  "example_it": "robot",
+  "slug": "r",
+  "latin_sci": "r",
+  "latin_icao": "r",
+  "ours": "r",
+  "ipa": "r"
  },
  {
   "upper": "С",
@@ -187,7 +277,12 @@
   "sound_it": "s (sembra una C!)",
   "example": "C-133",
   "example_ru": "со́лнце",
-  "example_it": "sole"
+  "example_it": "sole",
+  "slug": "s",
+  "latin_sci": "s",
+  "latin_icao": "s",
+  "ours": "s",
+  "ipa": "s"
  },
  {
   "upper": "Т",
@@ -197,7 +292,12 @@
   "sound_it": "t",
   "example": "C-104",
   "example_ru": "там",
-  "example_it": "lì"
+  "example_it": "lì",
+  "slug": "t",
+  "latin_sci": "t",
+  "latin_icao": "t",
+  "ours": "t",
+  "ipa": "t"
  },
  {
   "upper": "У",
@@ -207,7 +307,12 @@
   "sound_it": "u (sembra una Y!)",
   "example": "C-115",
   "example_ru": "ули́тка",
-  "example_it": "lumaca"
+  "example_it": "lumaca",
+  "slug": "u",
+  "latin_sci": "u",
+  "latin_icao": "u",
+  "ours": "u",
+  "ipa": "u"
  },
  {
   "upper": "Ф",
@@ -217,7 +322,12 @@
   "sound_it": "f",
   "example": "C-111",
   "example_ru": "флами́нго",
-  "example_it": "fenicottero"
+  "example_it": "fenicottero",
+  "slug": "f",
+  "latin_sci": "f",
+  "latin_icao": "f",
+  "ours": "f",
+  "ipa": "f"
  },
  {
   "upper": "Х",
@@ -227,7 +337,12 @@
   "sound_it": "h aspirata, come la j spagnola (sembra una X!)",
   "example": "C-218",
   "example_ru": "ку́хня",
-  "example_it": "cucina"
+  "example_it": "cucina",
+  "slug": "kh",
+  "latin_sci": "x",
+  "latin_icao": "kh",
+  "ours": "kh",
+  "ipa": "x"
  },
  {
   "upper": "Ц",
@@ -237,7 +352,12 @@
   "sound_it": "z di «pizza»",
   "example": "C-133",
   "example_ru": "со́лнце",
-  "example_it": "sole"
+  "example_it": "sole",
+  "slug": "ts",
+  "latin_sci": "c",
+  "latin_icao": "ts",
+  "ours": "ts",
+  "ipa": "t͡s"
  },
  {
   "upper": "Ч",
@@ -247,7 +367,12 @@
   "sound_it": "c di «ciao»",
   "example": "C-103",
   "example_ru": "что",
-  "example_it": "cosa?"
+  "example_it": "cosa?",
+  "slug": "ch",
+  "latin_sci": "č",
+  "latin_icao": "ch",
+  "ours": "c, ci (come «ciao»)",
+  "ipa": "t͡ɕ"
  },
  {
   "upper": "Ш",
@@ -257,7 +382,12 @@
   "sound_it": "sc di «scena»",
   "example": "C-136",
   "example_ru": "шторм",
-  "example_it": "tempesta"
+  "example_it": "tempesta",
+  "slug": "sh",
+  "latin_sci": "š",
+  "latin_icao": "sh",
+  "ours": "sh",
+  "ipa": "ʂ"
  },
  {
   "upper": "Щ",
@@ -267,7 +397,12 @@
   "sound_it": "sc lunga e morbida",
   "example": "C-121",
   "example_ru": "пеще́ра",
-  "example_it": "grotta"
+  "example_it": "grotta",
+  "slug": "shch",
+  "latin_sci": "šč",
+  "latin_icao": "shch",
+  "ours": "sc, sci (come «scena», più lunga)",
+  "ipa": "ɕː"
  },
  {
   "upper": "Ъ",
@@ -277,7 +412,12 @@
   "sound_it": "segno duro: non ha suono, separa",
   "example": null,
   "example_ru": null,
-  "example_it": null
+  "example_it": null,
+  "slug": "segno-duro",
+  "latin_sci": "″",
+  "latin_icao": "ie",
+  "ours": "non si scrive (separa)",
+  "ipa": "—"
  },
  {
   "upper": "Ы",
@@ -287,7 +427,12 @@
   "sound_it": "una i cupa, con la lingua indietro",
   "example": "C-126",
   "example_ru": "буты́лка",
-  "example_it": "bottiglia"
+  "example_it": "bottiglia",
+  "slug": "y",
+  "latin_sci": "y",
+  "latin_icao": "y",
+  "ours": "y",
+  "ipa": "ɨ"
  },
  {
   "upper": "Ь",
@@ -297,7 +442,12 @@
   "sound_it": "segno molle: addolcisce la consonante prima",
   "example": "C-108",
   "example_ru": "дельфи́н",
-  "example_it": "delfino"
+  "example_it": "delfino",
+  "slug": "segno-molle",
+  "latin_sci": "′",
+  "latin_icao": "—",
+  "ours": "non si scrive (addolcisce)",
+  "ipa": "ʲ"
  },
  {
   "upper": "Э",
@@ -307,7 +457,12 @@
   "sound_it": "e aperta, come in «bello»",
   "example": "C-105",
   "example_ru": "э́то",
-  "example_it": "questo, è"
+  "example_it": "questo, è",
+  "slug": "e-rovesciata",
+  "latin_sci": "è",
+  "latin_icao": "e",
+  "ours": "e",
+  "ipa": "e ~ ɛ"
  },
  {
   "upper": "Ю",
@@ -317,7 +472,12 @@
   "sound_it": "iu, come in «iuta»",
   "example": "C-129",
   "example_ru": "тюле́нь",
-  "example_it": "foca"
+  "example_it": "foca",
+  "slug": "yu",
+  "latin_sci": "ju",
+  "latin_icao": "iu",
+  "ours": "iu",
+  "ipa": "ju ~ ʲu"
  },
  {
   "upper": "Я",
@@ -327,6 +487,11 @@
   "sound_it": "ia, come in «ieri» (sembra una R al contrario!)",
   "example": "C-122",
   "example_ru": "мая́к",
-  "example_it": "faro"
+  "example_it": "faro",
+  "slug": "ya",
+  "latin_sci": "ja",
+  "latin_icao": "ia",
+  "ours": "ia",
+  "ipa": "ja ~ ʲa"
  }
 ]

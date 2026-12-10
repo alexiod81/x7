@@ -1,2 +1,10 @@
 User-agent: *
+Allow: /$
+Allow: /alfabeto
+Allow: /audio/lettere/
+Allow: /audio/parole/
+Allow: /img/
+Allow: /_app/
 Disallow: /
+
+Sitemap: https://x7.3dtandarts.com/sitemap.xml
