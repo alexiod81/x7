@@ -1,0 +1,151 @@
+"""X7 - genera l'audio di una doppia pagina da un copione con ElevenLabs.
+Uso:  python gen_audio.py copione_v1_ru.txt 1 [--dry]
+  (il numero = quale sezione "# Pagine ..." del copione, 1 = la prima)
+Serve: elevenlabs_key.txt nella stessa cartella; ffmpeg (o: pip install imageio-ffmpeg).
+Solo libreria standard di Python.
+"""
+import json, os, re, subprocess, sys, unicodedata, urllib.parse, urllib.request, random, shutil
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+MODEL = "eleven_multilingual_v2"
+# personaggio -> nome esatto della voce nella libreria ElevenLabs (lingua russa)
+CAST = {
+    "narratore": "Svetlana - Children's Storyteller",
+    "dario": "Alex - Clear Russian Educator",
+    "tomas": "Daniel - Clear, Warm",
+    "milo": "Igor - Calm & Warm Bedtime Storyteller.",
+    "kalyna": "Ekaterina - Soft, Silky and Tender",
+    "fleur": "Marina - Soft, Clear and Warm",
+    "romy": "Viktoriia - Energetic and Inviting",
+    "esmee": "Lunya - Little Fairy",
+    "_donna": "Natalia - Warm, Lively Narrator",
+    "_uomo": "Pavel - Warm Conversational Narrator",
+}
+DONNE = {"mamma", "nonna", "sorella", "ragazza", "maestra", "gatta", "mucca"}
+FX = {"romy": "aecho=0.8:0.6:7:0.3,aecho=0.8:0.5:13:0.2"}  # leggero effetto robot
+
+def key():
+    return open(os.path.join(HERE, "elevenlabs_key.txt"), encoding="utf-8").read().strip()
+
+def api(method, path, body=None, params=None, raw=False):
+    url = "https://api.elevenlabs.io" + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(url, data=data, method=method,
+        headers={"xi-api-key": key(), "Content-Type": "application/json", "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        b = r.read()
+    return b if raw else json.loads(b or b"{}")
+
+def norm(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+
+def voice_ids():
+    cache = os.path.join(HERE, "voci.json")
+    ids = json.load(open(cache, encoding="utf-8")) if os.path.exists(cache) else {}
+    mine = {v["name"]: v["voice_id"] for v in api("GET", "/v1/voices")["voices"]}
+    for role, name in CAST.items():
+        if role in ids: continue
+        if name in mine: ids[role] = mine[name]; continue
+        res = api("GET", "/v1/shared-voices", params={"search": name.split(" - ")[0], "language": "ru", "page_size": 100})
+        simp = lambda x: re.sub(r"[^a-z0-9]", "", norm(x))
+        hit = [v for v in res.get("voices", []) if simp(v["name"]) == simp(name)]
+        if not hit:
+            sys.exit(f"Voce non trovata in libreria: {name!r} (per {role}). Candidati: " +
+                     ", ".join(v["name"] for v in res.get("voices", [])[:15]))
+        v = hit[0]
+        added = api("POST", f"/v1/voices/add/{v['public_owner_id']}/{v['voice_id']}", body={"new_name": name})
+        ids[role] = added.get("voice_id", v["voice_id"])
+        print("aggiunta voce", role, "->", name)
+    json.dump(ids, open(cache, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return ids
+
+def role_of(label):
+    r = norm(label)
+    if r in CAST: return r
+    return "_donna" if r in DONNE else "_uomo"
+
+def ffmpeg():
+    exe = shutil.which("ffmpeg")
+    if exe: return exe
+    try:
+        import imageio_ffmpeg; return imageio_ffmpeg.get_ffmpeg_exe()
+    except ImportError:
+        sys.exit("Manca ffmpeg: esegui  pip install imageio-ffmpeg")
+
+def sections(path):
+    secs, cur = [], None
+    for line in open(path, encoding="utf-8"):
+        line = line.rstrip("\n")
+        if line.startswith("# "):
+            cur = {"title": line[2:], "lines": []}; secs.append(cur)
+        else:
+            m = re.match(r"\[(.+?)\]\s*(.+)", line)
+            if m and cur is not None: cur["lines"].append((m.group(1), m.group(2).strip()))
+    return secs
+
+def group(lines):
+    """righe consecutive con lo stesso testo = coro"""
+    out = []
+    for who, text in lines:
+        if out and out[-1][1] == text and len(out[-1][0]) >= 1 and who not in out[-1][0]:
+            out[-1][0].append(who)
+        else:
+            out.append(([who], text))
+    # regola di alessio (10/12): coro di tutti solo per le esclamazioni di una parola;
+    # nelle frasi piu' lunghe parlano 3 personaggi, a rotazione
+    rot = 0
+    for i, (who, text) in enumerate(out):
+        if len(who) > 3 and len(text.split()) > 1:
+            out[i] = ([who[(rot + k) % len(who)] for k in range(3)], text)
+            rot += 3
+    return out
+
+def main():
+    cop, n = sys.argv[1], int(sys.argv[2]); dry = "--dry" in sys.argv
+    sec = sections(os.path.join(HERE, cop))[n - 1]
+    items = group(sec["lines"])
+    chars = sum(len(t) * len(w) for w, t in items)
+    print(sec["title"], "-", len(items), "battute,", chars, "caratteri")
+    if dry:
+        for w, t in items: print(" ", "+".join(w), ":", t)
+        return
+    ids = voice_ids(); ff = ffmpeg()
+    tag = os.path.splitext(cop)[0] + f"_{n:02d}"
+    work = os.path.join(HERE, "audio", tag); os.makedirs(work, exist_ok=True)
+    parts = []
+    for i, (who, text) in enumerate(items):
+        clips = []
+        for w in who:
+            role = role_of(w)
+            f = os.path.join(work, f"{i:02d}_{norm(w)}.mp3")
+            if not os.path.exists(f):
+                audio = api("POST", f"/v1/text-to-speech/{ids[role]}", raw=True,
+                            params={"output_format": "mp3_44100_128"},
+                            body={"text": text, "model_id": MODEL, "language_code": "ru",
+                                  "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.3}})
+                open(f, "wb").write(audio)
+            if role in FX:
+                g = f.replace(".mp3", "_fx.wav")
+                subprocess.run([ff, "-y", "-loglevel", "error", "-i", f, "-af", FX[role], g], check=True); f = g
+            clips.append(f)
+        line = os.path.join(work, f"{i:02d}.wav")
+        if len(clips) == 1:
+            subprocess.run([ff, "-y", "-loglevel", "error", "-i", clips[0], "-ar", "44100", "-ac", "1", line], check=True)
+        else:  # coro: voci sovrapposte con piccoli sfasamenti
+            args = [ff, "-y", "-loglevel", "error"]
+            for c in clips: args += ["-i", c]
+            fl = ";".join(f"[{k}]adelay={0 if k == 0 else random.randint(20, 140)}|{0 if k == 0 else random.randint(20, 140)}[a{k}]" for k in range(len(clips)))
+            fl += ";" + "".join(f"[a{k}]" for k in range(len(clips))) + f"amix=inputs={len(clips)}:normalize=0,volume={1.6/len(clips)**0.5:.2f}"
+            subprocess.run(args + ["-filter_complex", fl, "-ar", "44100", "-ac", "1", line], check=True)
+        parts.append(line)
+    # unisce le battute con 0,7 s di pausa
+    lst = os.path.join(work, "lista.txt"); sil = os.path.join(work, "pausa.wav")
+    subprocess.run([ff, "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", "0.7", sil], check=True)
+    with open(lst, "w", encoding="utf-8") as fh:
+        for p in parts: fh.write(f"file '{p}'\nfile '{sil}'\n")
+    out = os.path.join(HERE, "audio", tag + ".mp3")
+    subprocess.run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-af", "loudnorm=I=-16", "-b:a", "96k", out], check=True)
+    print("FATTO:", out)
+
+if __name__ == "__main__":
+    main()
