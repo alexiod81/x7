@@ -1,0 +1,565 @@
+{
+ "series": "isola",
+ "volume": 1,
+ "title_en": "A Piece of the Map",
+ "title_tr": "e píis ov dhe mèp",
+ "title_it": "Il pezzo della mappa",
+ "pair": "it-en",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "Hello!",
+    "tr": "helóu!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the lighthouse.",
+     "tr": "dhis iz dhe láit-haus.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, lighthouse! Hello, sea!",
+     "tr": "helóu, láit-haus! helóu, sii!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è quello?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a snail. It's Lup.",
+     "tr": "its e sneil. its Lup.",
+     "it": "È una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, Lup!",
+     "tr": "helóu, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "What's that? It's the sea.",
+    "tr": "uots dhèt? its dhe sii.",
+    "it": "Cos'è quello? È il mare."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the sea: water, waves, fish… What's that? A dolphin! It's Dario.",
+     "tr": "dhis iz dhe sii: uóote, ueivz, fish… uots dhèt? e dólfin! its Dário.",
+     "it": "Questo è il mare: l'acqua, le onde, i pesci… Cos'è quello? Un delfino! È Dario."
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "en": "What's that? It's a bottle.",
+    "tr": "uots dhèt? its e bótel.",
+    "it": "Cos'è quello? È una bottiglia."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "A wave, another wave…",
+     "tr": "e ueiv, enádhe ueiv…",
+     "it": "Un'onda, un'altra onda…"
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that? A starfish? No. It's a bottle! What if there's a map inside?",
+     "tr": "uots dhèt? e stáafish? nou. its e bótel! uot if dhèaz e mèp insáid?",
+     "it": "Cos'è quello? Una stella marina? No. È una bottiglia! E se dentro ci fosse una mappa?"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "en": "What's that? It's a map!",
+    "tr": "uots dhèt? its e mèp!",
+    "it": "Cos'è quello? È una mappa!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "There's the sand, and there's the bottle.",
+     "tr": "dhèaz dhe sènd, ènd dhèaz dhe bótel.",
+     "it": "Ecco la sabbia, ed ecco la bottiglia."
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What is it? Is it a map? Yes… No! It's a piece of a map!",
+     "tr": "uot iz it? iz it e mèp? ies… nou! its e piis ov e mèp!",
+     "it": "Cos'è? È una mappa? Sì… anzi, no! È un pezzo di una mappa!"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "amici",
+    "en": "Hello, friends!",
+    "tr": "helóu, frendz!",
+    "it": "Ciao, amici!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "There are friends on the sand: a koala, a mammoth, a flamingo, a tiger, a robot and an elf.",
+     "tr": "dhèar a frendz on dhe sènd: e kouáale, e mèmeth, e flemíngou, e táighe, e róubot ènd en elf.",
+     "it": "Sulla sabbia ci sono gli amici: una koala, un mammut, una fenicottera, un tigrotto, una robottina e un'elfa."
+    },
+    {
+     "n": 2,
+     "speaker": "amici",
+     "speaker_label": "Gli amici",
+     "en": "Hello, Dario!",
+     "tr": "helóu, Dário!",
+     "it": "Ciao, Dario!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Hi! Look, it's a piece of a map!",
+     "tr": "hai! luk, its e piis ov e mèp!",
+     "it": "Ciao! Guardate, è un pezzo di una mappa!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "en": "What's that? It's a boat.",
+    "tr": "uots dhèt? its e bout.",
+    "it": "Cos'è quello? È una barca."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "A piece of a map? Hmm. Let's see.",
+     "tr": "e piis ov e mèp? hmm. lets sii.",
+     "it": "Un pezzo di mappa? Hmm. Vediamo."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "What's out there? The sea.",
+     "tr": "uots aut dhèa? dhe sii.",
+     "it": "Cosa c'è laggiù? Il mare."
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Look, a boat! Yes! Let's go!",
+     "tr": "luk, e bout! ies! lets góu!",
+     "it": "Guarda, una barca! Sì! Via, si parte!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "en": "What's that? It's a fish.",
+    "tr": "uots dhèt? its e fish.",
+    "it": "Cos'è quello? È un pesce."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "There's a fish, a jellyfish, a starfish…",
+     "tr": "dhèaz e fish, e g'élifish, e stáafish…",
+     "it": "Ci sono un pesce, una medusa, una stella marina…"
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Where's the map?",
+     "tr": "uèaz dhe mèp?",
+     "it": "E la mappa?"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Not here.",
+     "tr": "not hia.",
+     "it": "Qui non c'è."
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "en": "What's that? It's a seal.",
+    "tr": "uots dhèt? its e siil.",
+    "it": "Cos'è quello? È una foca."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "There's a seagull and a seal.",
+     "tr": "dhèaz e síigal ènd e siil.",
+     "it": "Ci sono un gabbiano e una foca."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, seal!",
+     "tr": "helóu, siil!",
+     "it": "Ciao, foca!"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Where's the map?",
+     "tr": "uèaz dhe mèp?",
+     "it": "E la mappa?"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Not here, not here.",
+     "tr": "not hia, not hia.",
+     "it": "Qui non c'è, non c'è."
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "en": "What's that? It's the wind!",
+    "tr": "uots dhèt? its dhe uind!",
+    "it": "Cos'è quello? È il vento!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Shh… listen.",
+     "tr": "sh… lísen.",
+     "it": "Ssh… ascolta."
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è?"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "It's the wind.",
+     "tr": "its dhe uind.",
+     "it": "È il vento."
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Look at the sky… Is it sunny? No. It's raining!",
+     "tr": "luk et dhe skai… iz it sáni? nou. its réining!",
+     "it": "Guarda il cielo… C'è il sole? No. Piove!"
+    },
+    {
+     "n": 5,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "The boat, the boat!",
+     "tr": "dhe bout, dhe bout!",
+     "it": "La barca, la barca!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "A storm!",
+    "tr": "e stoom!",
+    "it": "Tempesta!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a storm! Wind, rain, water, waves!",
+     "tr": "its e stoom! uind, rein, uóote, ueivz!",
+     "it": "È una tempesta! Vento, pioggia, acqua, onde!"
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that? A cave! Come on, let's go!",
+     "tr": "uots dhèt? e keiv! kam on, lets góu!",
+     "it": "Cos'è quello? Una grotta! Forza, andiamo!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "What's that? It's a cave.",
+    "tr": "uots dhèt? its e keiv.",
+    "it": "Cos'è quello? È una grotta."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "This is a cave. What's in here?",
+     "tr": "dhis iz e keiv. uots in hia?",
+     "it": "Questa è una grotta. Cosa c'è qui dentro?"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "A jellyfish?",
+     "tr": "e g'élifish?",
+     "it": "Una medusa?"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "No. Beep-beep… Found it! Yes! It's a piece of the map, and there's the lighthouse!",
+     "tr": "nou. biip-biip… fáund it! ies! its e piis ov dhe mèp, ènd dhèaz dhe láit-haus!",
+     "it": "No. Bip-bip… Trovato! Sì! È un pezzo della mappa, e lì c'è il faro!"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "There's the sun!",
+    "tr": "dhèaz dhe san!",
+    "it": "Ecco il sole!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Look: the sun, the sky, the lighthouse.",
+     "tr": "luk: dhe san, dhe skai, dhe láit-haus.",
+     "it": "Guarda: il sole, il cielo, il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Is it stormy?",
+     "tr": "iz it stóomi?",
+     "it": "C'è ancora la tempesta?"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "No, it isn't.",
+     "tr": "nou, it ízent.",
+     "it": "No, non c'è più."
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Is it raining?",
+     "tr": "iz it réining?",
+     "it": "E piove?"
+    },
+    {
+     "n": 5,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "No, it isn't.",
+     "tr": "nou, it ízent.",
+     "it": "No, neanche."
+    },
+    {
+     "n": 6,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "All gone!",
+     "tr": "ool gon!",
+     "it": "Ecco, è tutto finito!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "There's the board!",
+    "tr": "dhèaz dhe bood!",
+    "it": "Ecco la bacheca!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Here's the piece of the map! It goes there!",
+     "tr": "hiaz dhe piis ov dhe mèp! it gouz dhèa!",
+     "it": "Ecco il pezzo di mappa! Va lì!"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "And there? And there?",
+     "tr": "ènd dhèa? ènd dhèa?",
+     "it": "E lì? E lì?"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Not there. Hmm… let's see!",
+     "tr": "not dhèa. hmm… lets sii!",
+     "it": "Lì non c'è niente. Hmm… vedremo!"
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep! What's that? A present!",
+     "tr": "biip-biip! uots dhèt? e prézent!",
+     "it": "Bip-bip! Cos'è quello? Un regalo!"
+    },
+    {
+     "n": 5,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Goodnight, sea, sky, fish, jellyfish, starfish, seal, seagull! Goodnight, my friend!",
+     "tr": "gudnáit, sii, skai, fish, g'élifish, stáafish, siil, síigal! gudnáit, mai frend!",
+     "it": "Buonanotte, mare, cielo, pesce, medusa, stella marina, foca, gabbiano! Buonanotte, amico mio!"
+    },
+    {
+     "n": 6,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Bye!",
+     "tr": "bai!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+<script lang="ts">
+	import { character } from '#lib/content';
+	import { type WordEn, isFreeWordEn, BASE } from '#lib/en';
+	import { account, logEvent } from '#lib/account.svelte';
+	let { w, small = false }: { w: WordEn; small?: boolean } = $props();
+	let flipped = $state(false);
+	const locked = $derived(!isFreeWordEn(w) && !account.profile?.subscribed);
+	const who = $derived(character(w.presenter));
+	const initial = $derived(w.kind === 'construction' ? '🧩' : w.en.replace(/[^\p{L}]/gu, '').charAt(0).toUpperCase());
+</script>
+
+{#snippet pic()}
+	{#if w.img}
+		<img src={w.img} alt="" loading="lazy" />
+	{:else}
+		<span class="letter" style={`background:${who.color}`}>{initial}</span>
+	{/if}
+{/snippet}
+
+{#if locked}
+	<a class="card locked" class:small href={`${BASE}/parola/${w.concept}`} title="Questa parola si apre con l’abbonamento">
+		{@render pic()}
+		<span class="tr">🔒 con l’abbonamento</span>
+	</a>
+{:else}
+	<div class="card" class:flipped class:small>
+		<button
+			type="button"
+			class="face"
+			onclick={() => {
+				flipped = !flipped;
+				if (flipped) void logEvent('card_flip', `en:${w.concept}`);
+			}}
+		>
+			{@render pic()}
+			{#if flipped}
+				<span class="it">{w.it}</span>
+			{:else}
+				<span class="en" lang="en-GB">{w.en}</span>
+				{#if w.tr}<span class="tr">{w.tr}</span>{/if}
+			{/if}
+		</button>
+		<span class="foot">
+			<a href={`${BASE}/parola/${w.concept}`} class="more" title="Parole collegate">{w.rel?.length ? `🔗 ${w.rel.length}` : '›'}</a>
+		</span>
+	</div>
+{/if}
+
+<style>
+	.card {
+		min-height: 150px; border-radius: 18px; background: white; box-shadow: 0 2px 6px rgb(0 0 0 / 0.08);
+		display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+		padding: 0.6rem; text-decoration: none; color: inherit;
+	}
+	.card.flipped { background: #e0f2f7; }
+	.locked { opacity: 0.6; justify-content: center; gap: 0.4rem; }
+	.locked img, .locked .letter { filter: grayscale(1); }
+	.face {
+		border: none; background: none; font: inherit; color: inherit; cursor: pointer;
+		display: flex; flex-direction: column; align-items: center; gap: 0.25rem; width: 100%; padding: 0;
+	}
+	img { width: 72px; height: 72px; object-fit: contain; }
+	.letter {
+		width: 64px; height: 64px; border-radius: 50%; color: white;
+		display: grid; place-items: center; font-size: 2rem; font-weight: 700; margin: 4px;
+	}
+	.small img { width: 48px; height: 48px; }
+	.small .letter { width: 44px; height: 44px; font-size: 1.4rem; }
+	.en { font-size: 1.25rem; font-weight: 700; text-align: center; }
+	.small .en { font-size: 1rem; }
+	.tr { color: #92400e; font-style: italic; font-size: 0.9rem; text-align: center; }
+	.it { font-size: 1.1rem; text-align: center; }
+	.foot { display: flex; width: 100%; justify-content: flex-end; align-items: center; margin-top: 0.3rem; }
+	.more { font-size: 0.8rem; text-decoration: none; padding: 0.1rem 0.4rem; border-radius: 999px; background: #f3f4f6; }
+</style>

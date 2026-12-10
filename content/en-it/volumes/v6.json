@@ -1,0 +1,669 @@
+{
+ "series": "isola",
+ "volume": 6,
+ "title_en": "Romy's Rocket",
+ "title_tr": "Rómiz rókit",
+ "title_it": "Il razzo di Romy",
+ "pair": "it-en",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "Hello!",
+    "tr": "helóu!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the lighthouse.",
+     "tr": "dhis iz dhe láit-haus.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, lighthouse! Hello, sea!",
+     "tr": "helóu, láit-haus! helóu, sii!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è quello?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a snail. It's Lup.",
+     "tr": "its e sneil. its Lup.",
+     "it": "È una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, Lup!",
+     "tr": "helóu, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "Good morning, friends!",
+    "tr": "gud móoning, frendz!",
+    "it": "Buongiorno, amici!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Good morning, Romy!",
+     "tr": "gud móoning, Rómi!",
+     "it": "Buongiorno, Romy!"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's morning. There's a present.",
+     "tr": "its móoning. dhèaz e prézent.",
+     "it": "È mattina. Lì c'è un pacco."
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "What's inside? A surprise?",
+     "tr": "uots insáid? e sepráiz?",
+     "it": "Cosa c'è dentro? Una sorpresa?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm. Five, three, one. It's a code!",
+     "tr": "hmm. faiv, thrii, uan. its e koud!",
+     "it": "Hmm. Cinque, tre, uno. È un codice!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "There's a padlock.",
+    "tr": "dhèaz e pèdlok.",
+    "it": "C'è un lucchetto."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "A padlock! Where's the code?",
+     "tr": "e pèdlok! uèaz dhe koud?",
+     "it": "Un lucchetto! Dov'è il codice?"
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Here's the code: five, three, one!",
+     "tr": "hiaz dhe koud: faiv, thrii, uan!",
+     "it": "Ecco il codice: cinque, tre, uno!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Click! Hooray! There's a rocket with a button inside!",
+     "tr": "klik! huréi! dhèaz e rókit uidh e báten insáid!",
+     "it": "Clic! Evviva! Dentro c'è un razzo con un pulsante!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "How many friends are there? I'll count!",
+    "tr": "hau méni frendz aa dhèa? ail kaunt!",
+    "it": "Quanti siamo? Conto io!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "One: the dolphin! Two: the koala! Three: the mammoth!",
+     "tr": "uan: dhe dólfin! tuu: dhe kouáale! thrii: dhe mèmeth!",
+     "it": "Uno: il delfino! Due: la koala! Tre: il mammut!"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Four: the flamingo! Five: the tiger! Six: the robot! Seven: the elf!",
+     "tr": "foo: dhe flemíngou! faiv: dhe táighe! siks: dhe róubot! séven: dhi elf!",
+     "it": "Quattro: la fenicottera! Cinque: il tigrotto! Sei: la robottina! Sette: l'elfa!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Seven friends! There are lots of us!",
+     "tr": "séven frendz! dhèar a lots ov as!",
+     "it": "Sette amici! Siamo tanti!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "And the button? There's only one. Who's going to press it?",
+     "tr": "ènd dhe báten? dhèaz óunli uan. huuz góuing tu pres it?",
+     "it": "E il pulsante? È uno solo. Chi lo preme?"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "Let me press it! It's my rocket!",
+    "tr": "let mii pres it! its mai rókit!",
+    "it": "Lo premo io! È il mio razzo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "The rocket is on the grass. Romy presses the button… Fizz… Pop!",
+     "tr": "dhe rókit iz on dhe graas. Rómi présiz dhe báten… fiz… pop!",
+     "it": "Il razzo è sull'erba. Romy preme il pulsante… Pfff… Puf!"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Oh no! The rocket isn't flying!",
+     "tr": "ou nou! dhe rókit ízent fláiing!",
+     "it": "Oh! Il razzo non vola!"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep… There's a problem! I'll fix it.",
+     "tr": "biip-biip… dhèaz e próblem! ail fiks it.",
+     "it": "Bip-bip… C'è un problema! Lo aggiusto io."
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Let's try again tomorrow!",
+     "tr": "lets trai egén temórou!",
+     "it": "Riproviamo domani!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "Look at the clock. It's evening now.",
+    "tr": "luk et dhe klok. its íivning nau.",
+    "it": "Ecco l'orologio. Adesso è sera."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Romy, is the blast-off now?",
+     "tr": "Rómi, iz dhe bláast-of nau?",
+     "it": "Romy, il lancio è adesso?"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "No, tomorrow! Now I'm fixing the rocket.",
+     "tr": "nou, temórou! nau aim fíksing dhe rókit.",
+     "it": "No, domani! Adesso aggiusto il razzo."
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Milo, what time tomorrow?",
+     "tr": "Mílo, uot taim temórou?",
+     "it": "Milo, e domani quando?"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "I don't know… Maybe in the morning?",
+     "tr": "ai dount nou… méibi in dhe móoning?",
+     "it": "Non lo so… Forse di mattina?"
+    },
+    {
+     "n": 5,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Shh… It's night now. There's the moon!",
+     "tr": "sh… its nait nau. dhèaz dhe muun!",
+     "it": "Ssh… Adesso è notte. C'è la luna!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "en": "How many stars are there? Lots!",
+    "tr": "hau méni staaz aa dhèa? lots!",
+    "it": "Quante stelle? Tantissime!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's night. There's the moon, and there are the planets.",
+     "tr": "its nait. dhèaz dhe muun, ènd dhèar a dhe plènits.",
+     "it": "È notte. Ci sono la luna e i pianeti."
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "And where's the Earth?",
+     "tr": "ènd uèaz dhi öth?",
+     "it": "E dov'è la Terra?"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "We're here! This is the Earth!",
+     "tr": "uia hia! dhis iz dhi öth!",
+     "it": "Siamo qui! Questa è la Terra! (batte la zampa per terra)"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "Good morning! Today is blast-off day!",
+    "tr": "gud móoning! tedéi iz bláast-of dei!",
+    "it": "Buongiorno! Oggi c'è il lancio!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's eight o'clock in the morning. Mum and Dad are here.",
+     "tr": "its eit eklók in dhe móoning. mam ènd dèd aa hia.",
+     "it": "Sono le otto di mattina. Ci sono mamma e papà."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "I'm going to press the button!",
+     "tr": "aim góuing tu pres dhe báten!",
+     "it": "Premo io il pulsante!"
+    },
+    {
+     "n": 3,
+     "speaker": "papa",
+     "speaker_label": "Papà",
+     "en": "Tomás, how old are you?",
+     "tr": "Tómas, hau ould aa iu?",
+     "it": "Tomás, quanti anni hai?"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "I'm three.",
+     "tr": "aim thrii.",
+     "it": "Tre."
+    },
+    {
+     "n": 5,
+     "speaker": "papa",
+     "speaker_label": "Papà",
+     "en": "Three? You're very little!",
+     "tr": "thrii? ioo véri lítel!",
+     "it": "Tre? Sei piccolo!"
+    },
+    {
+     "n": 6,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "And I'm four! And it's my rocket!",
+     "tr": "ènd aim foo! ènd its mai rókit!",
+     "it": "E io ne ho quattro! Ed è il mio razzo!"
+    },
+    {
+     "n": 7,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Milo, how old are you?",
+     "tr": "Mílo, hau ould aa iu?",
+     "it": "Milo, e tu quanti ne hai?"
+    },
+    {
+     "n": 8,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm… It's a secret!",
+     "tr": "hmm… its e síikrit!",
+     "it": "Ehm… Segreto!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "One button… and seven friends! Shall we take turns?",
+    "tr": "uan báten… ènd séven frendz! shèl uii teik tönz?",
+    "it": "Il pulsante è uno solo… e gli amici sono sette! Facciamo a turno?"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Tomás, let's do it together! Here's my hand!",
+     "tr": "Tómas, lets duu it tegédhe! hiaz mai hènd!",
+     "it": "Tomás, facciamolo insieme! Ecco la mia mano!"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Hooray! Here's my hand!",
+     "tr": "huréi! hiaz mai hènd!",
+     "it": "Evviva! Ecco la mia mano!"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Me too!",
+     "tr": "mii tuu!",
+     "it": "Anch'io!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Me too! All together!",
+     "tr": "mii tuu! ool tegédhe!",
+     "it": "Anch'io! Tutti insieme!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "fleur",
+    "en": "I'm first!",
+    "tr": "aim föst!",
+    "it": "Io sono la prima!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "And I'm last… Phew!",
+     "tr": "ènd aim laast… fiuu!",
+     "it": "E io l'ultimo… Uff!"
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Ten, nine, eight…",
+     "tr": "ten, nain, eit…",
+     "it": "Dieci, nove, otto…"
+    },
+    {
+     "n": 3,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Seven, six!",
+     "tr": "séven, siks!",
+     "it": "Sette, sei!"
+    },
+    {
+     "n": 4,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Five, four, three!",
+     "tr": "faiv, foo, thrii!",
+     "it": "Cinque, quattro, tre!"
+    },
+    {
+     "n": 5,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Two, one…",
+     "tr": "tuu, uan…",
+     "it": "Due, uno…"
+    },
+    {
+     "n": 6,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Blast off!",
+     "tr": "blaast of!",
+     "it": "Via!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "This is space. There's the Moon, and there are the planets.",
+    "tr": "dhis iz speis. dhèaz dhe muun, ènd dhèar a dhe plènits.",
+    "it": "Questo è lo spazio. Ci sono la Luna e i pianeti."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "That planet is pink, like me!",
+     "tr": "dhèt plènit iz pink, laik mii!",
+     "it": "Quel pianeta è rosa, come me!"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "There's the Earth! There's the sea, a mountain, a forest and a town!",
+     "tr": "dhèaz dhi öth! dhèaz dhe sii, e máuntin, e fórist ènd e taun!",
+     "it": "Ecco la Terra! Ci sono il mare, la montagna, il bosco e la città!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Look! It's like our map!",
+     "tr": "luk! its laik áua mèp!",
+     "it": "Guardate! Sembra la nostra mappa!"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "The rocket is landing.",
+    "tr": "dhe rókit iz lènding.",
+    "it": "Il razzo atterra."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep… Found it! A piece of the map, on the ladder!",
+     "tr": "biip-biip… fáund it! e piis ov dhe mèp, on dhe lède!",
+     "it": "Bip-bip… Trovato! Un pezzo di mappa, sulle scale!"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "There's a musical note on it!",
+     "tr": "dhèaz e miúzikel nout on it!",
+     "it": "Sulla mappa c'è disegnata una nota!"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Music? Hooray!",
+     "tr": "miúzik? huréi!",
+     "it": "Musica? Evviva!"
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Today was the first blast-off. I hope it isn't the last!",
+     "tr": "tedéi uoz dhe föst bláast-of. ai houp it ízent dhe laast!",
+     "it": "Oggi il primo lancio. Speriamo non sia l'ultimo!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "romy",
+    "en": "Goodnight!",
+    "tr": "gudnáit!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "The piece of the map goes there! Hooray!",
+     "tr": "dhe piis ov dhe mèp gouz dhèa! huréi!",
+     "it": "Il pezzo di mappa va lì! Evviva!"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "What's that? A note?",
+     "tr": "uots dhèt? e nout?",
+     "it": "Cosa c'è? Una nota?"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm. Let's see!",
+     "tr": "hmm. lets sii!",
+     "it": "Hmm. Vedremo!"
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Goodnight, rocket, button, padlock and code! Goodnight, clock! Goodnight, Moon, planets, space and Earth! One, two, three, four, five, six, seven, eight, nine, ten: goodnight, friends!",
+     "tr": "gudnáit, rókit, báten, pèdlok ènd koud! gudnáit, klok! gudnáit, muun, plènits, speis ènd öth! uan, tuu, thrii, foo, faiv, siks, séven, eit, nain, ten: gudnáit, frendz!",
+     "it": "Buonanotte, razzo, pulsante, lucchetto e codice! Buonanotte, orologio! Buonanotte, Luna, pianeti, spazio e Terra! Uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci: buonanotte, amici!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Bye!",
+     "tr": "bai!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}

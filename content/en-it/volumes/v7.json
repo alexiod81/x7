@@ -1,0 +1,653 @@
+{
+ "series": "isola",
+ "volume": 7,
+ "title_en": "Esmee's Concert",
+ "title_tr": "Esméz kónset",
+ "title_it": "Il concerto di Esmee",
+ "pair": "it-en",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "Hello!",
+    "tr": "helóu!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the lighthouse.",
+     "tr": "dhis iz dhe láit-haus.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, lighthouse! Hello, sea!",
+     "tr": "helóu, láit-haus! helóu, sii!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è quello?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a snail. It's Lup.",
+     "tr": "its e sneil. its Lup.",
+     "it": "È una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, Lup!",
+     "tr": "helóu, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "It's morning. There are concert tickets on the door!",
+    "tr": "its móoning. dhèar a kónset tíkits on dhe doo!",
+    "it": "È mattina. Sulla porta ci sono i biglietti per un concerto!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "A concert? Like the note on the map!",
+     "tr": "e kónset? laik dhe nout on dhe mèp!",
+     "it": "Un concerto? Come la nota sulla mappa!"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "I love singing! I want to sing!",
+     "tr": "ai lav sínging! ai uont tu sing!",
+     "it": "Mi piace cantare! Voglio cantare!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm. And where's the concert?",
+     "tr": "hmm. ènd uèaz dhe kónset?",
+     "it": "Hmm. E dov'è il concerto?"
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep! At the theatre!",
+     "tr": "biip-biip! et dhe thíete!",
+     "it": "Bip-bip! A teatro!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "Here's the theatre!",
+    "tr": "hiaz dhe thíete!",
+    "it": "Ecco il teatro!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the theatre. There's the stage.",
+     "tr": "dhis iz dhe thíete. dhèaz dhe steig'.",
+     "it": "Questo è il teatro. C'è il palco."
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "The concert is today!",
+     "tr": "dhe kónset iz tedéi!",
+     "it": "Il concerto è oggi!"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "I want to sing! What about you?",
+     "tr": "ai uont tu sing! uot ebáut iu?",
+     "it": "Io voglio cantare! E tu?"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "I want to dance!",
+     "tr": "ai uont tu daans!",
+     "it": "Io voglio ballare!"
+    },
+    {
+     "n": 5,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "And I want to listen!",
+     "tr": "ènd ai uont tu lísen!",
+     "it": "E io voglio ascoltare!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "There's a guitar, a drum, a piano and a violin.",
+    "tr": "dhèaz e ghitáa, e dram, e piènou ènd e vaielín.",
+    "it": "Ci sono una chitarra, un tamburo, un pianoforte e un violino."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Here's a drum! Boom-boom!",
+     "tr": "hiaz e dram! buum-buum!",
+     "it": "Ecco il tamburo! Bum bum!"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "And I love the piano!",
+     "tr": "ènd ai lav dhe piènou!",
+     "it": "E a me piace il pianoforte!"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "A guitar! I want to play too.",
+     "tr": "e ghitáa! ai uont tu plei tuu.",
+     "it": "Una chitarra! Anch'io voglio suonare."
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "And here's a violin! It's pink.",
+     "tr": "ènd hiaz e vaielín! its pink.",
+     "it": "Ed ecco un violino! È rosa."
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "We need a picture for the concert.",
+    "tr": "uii niid e píkc'e foo dhe kónset.",
+    "it": "Per il concerto serve un quadro."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "I like drawing! Here's my pencil and my paints.",
+     "tr": "ai laik dróoing! hiaz mai pénsel ènd mai peints.",
+     "it": "Mi piace disegnare! Ecco la matita e i colori."
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "What's that? A house?",
+     "tr": "uots dhèt? e haus?",
+     "it": "Cos'è? Una casa?"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "No! It's a castle!",
+     "tr": "nou! its e káasel!",
+     "it": "No! È un castello!"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "What a beautiful castle! Like in a fairy tale!",
+     "tr": "uot e biútiful káasel! laik in e fèari teil!",
+     "it": "Che bel castello! Come nelle fiabe!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "Kalyna is reading a fairy tale.",
+    "tr": "Kalína iz ríiding e fèari teil.",
+    "it": "Kalyna legge una fiaba."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Here's the castle, the king and the dragon. And there's a treasure!",
+     "tr": "hiaz dhe káasel, dhe king ènd dhe drègen. ènd dhèaz e trézhe!",
+     "it": "Ecco il castello, il re e il drago. E lì c'è un tesoro!"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "A treasure? Like on our map?",
+     "tr": "e trézhe? laik on áua mèp?",
+     "it": "Un tesoro? Come sulla nostra mappa?"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "I'm the dragon! Grrr!",
+     "tr": "aim dhe drègen! grrr!",
+     "it": "Io sono il drago! Grrr!"
+    },
+    {
+     "n": 4,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "A little dragon!",
+     "tr": "e lítel drègen!",
+     "it": "Un draghetto!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "en": "Oh! Look! It's Lup!",
+    "tr": "ou! luk! its Lup!",
+    "it": "Oh! Guardate! Lup!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Lup has got a piece of the map. There's the theatre and an X!",
+     "tr": "Lup hèz got e piis ov dhe mèp. dhèaz dhe thíete ènd en eks!",
+     "it": "Lup ha un pezzo di mappa. C'è il teatro con una X!"
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Lup, is it you? Are all the pieces from you?",
+     "tr": "Lup, iz it iu? aa ool dhe píisiz from iu?",
+     "it": "Lup, sei tu? Tutti i pezzi li hai portati tu?"
+    },
+    {
+     "n": 3,
+     "speaker": "lup",
+     "speaker_label": "Lup",
+     "en": "Yes! Surprise!",
+     "tr": "ies! sepráiz!",
+     "it": "Sì! Sorpresa!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "The X is here! The treasure is in the theatre!",
+     "tr": "dhi eks iz hia! dhe trézhe iz in dhe thíete!",
+     "it": "La X è qui! Il tesoro è nel teatro!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "It's evening. The theatre is full!",
+    "tr": "its íivning. dhe thíete iz ful!",
+    "it": "È sera. Il teatro è pieno!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Look: Mum, Dad, Grandma, Grandpa!",
+     "tr": "luk: mam, dèd, grènmaa, grènpaa!",
+     "it": "Guardate: mamma, papà, nonna, nonno!"
+    },
+    {
+     "n": 2,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "And the seal and the seagull!",
+     "tr": "ènd dhe siil ènd dhe síigal!",
+     "it": "E anche la foca e il gabbiano!"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Oh… So many people! I'm scared. I don't want to sing…",
+     "tr": "ou… sou méni píipel! aim skèad. ai dount uont tu sing…",
+     "it": "Oh… Quanta gente! Ho paura. Non voglio cantare…"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Esmee, don't be scared! We're together! We're a team!",
+     "tr": "Esmé, dount bii skèad! uia tegédhe! uia e tiim!",
+     "it": "Esmee, non avere paura! Siamo insieme! Siamo una squadra!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "My name's Kalyna. I'm seven. I like reading!",
+    "tr": "mai neimz Kalína. aim séven. ai laik ríiding!",
+    "it": "Mi chiamo Kalyna. Ho sette anni. Mi piace leggere!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "My name's Tomás. I'm three. I like playing the drum!",
+     "tr": "mai neimz Tómas. aim thrii. ai laik pléiing dhe dram!",
+     "it": "Mi chiamo Tomás. Ho tre anni. Mi piace suonare il tamburo!"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "My name's Romy. I'm four. I love the piano!",
+     "tr": "mai neimz Rómi. aim foo. ai lav dhe piènou!",
+     "it": "Mi chiamo Romy. Ho quattro anni. Mi piace il pianoforte!"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "My name's Fleur. I'm six. I like drawing!",
+     "tr": "mai neimz Fliör. aim siks. ai laik dróoing!",
+     "it": "Mi chiamo Fleur. Ho sei anni. Mi piace disegnare!"
+    },
+    {
+     "n": 4,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "My name's Dario. I'm eight. I love the sea!",
+     "tr": "mai neimz Dário. aim eit. ai lav dhe sii!",
+     "it": "Mi chiamo Dario. Ho otto anni. Amo il mare!"
+    },
+    {
+     "n": 5,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "My name's Milo. I'm… it's a secret!",
+     "tr": "mai neimz Mílo. aim… its e síikrit!",
+     "it": "Mi chiamo Milo. Ho… è un segreto!"
+    },
+    {
+     "n": 6,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "My name's Esmee. I'm five. I like singing! Yes, I want to sing!",
+     "tr": "mai neimz Esmé. aim faiv. ai laik sínging! ies, ai uont tu sing!",
+     "it": "Mi chiamo Esmee. Ho cinque anni. Mi piace cantare! Sì, voglio cantare!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "Esmee is singing. Her friends are playing.",
+    "tr": "Esmé iz sínging. hö frendz aa pléiing.",
+    "it": "Esmee canta. Gli amici suonano."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "The sea, the lighthouse, the cake and the balloon…",
+     "tr": "dhe sii, dhe láit-haus, dhe keik ènd dhe belúun…",
+     "it": "Il mare, il faro, la torta e il palloncino…"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "The mountain, the flower, the ball and the rocket…",
+     "tr": "dhe máuntin, dhe fláue, dhe bool ènd dhe rókit…",
+     "it": "La montagna, il fiore, la palla e il razzo…"
+    },
+    {
+     "n": 3,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "We're friends! We're together! La-la-la!",
+     "tr": "uia frendz! uia tegédhe! laa-laa-laa!",
+     "it": "Siamo amici! Siamo insieme! La-la-la!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "mamma",
+    "en": "Bravo! Well done, friends!",
+    "tr": "braavóu! uel dan, frendz!",
+    "it": "Bravi! Bravi, amici!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Thank you! I'm not scared now!",
+     "tr": "thènk iu! aim not skèad nau!",
+     "it": "Grazie! Non ho più paura!"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "Lup shows them: the X is here, on the stage!",
+     "tr": "Lup shouz dhem: dhi eks iz hia, on dhe steig'!",
+     "it": "Lup indica: la X è qui, sul palco!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "There's a chest!",
+     "tr": "dhèaz e c'est!",
+     "it": "Lì c'è un forziere!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "The treasure! Shall we open it?",
+     "tr": "dhe trézhe! shèl uii óupen it?",
+     "it": "Il tesoro! Lo apriamo?"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "In the chest, there's a photo of seven friends and Lup!",
+    "tr": "in dhe c'est, dhèaz e fóutou ov séven frendz ènd Lup!",
+    "it": "Nel forziere c'è una foto. Ci sono i sette amici e Lup!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Is this the treasure?",
+     "tr": "iz dhis dhe trézhe?",
+     "it": "Questo è il tesoro?"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Yes! Our treasure is friendship!",
+     "tr": "ies! áua trézhe iz fréndship!",
+     "it": "Sì! Il tesoro è l'amicizia!"
+    },
+    {
+     "n": 3,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hooray!",
+     "tr": "huréi!",
+     "it": "Evviva!"
+    },
+    {
+     "n": 4,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "Look! A bottle! What if there's a map inside?",
+     "tr": "luk! e bótel! uot if dhèaz e mèp insáid?",
+     "it": "Guardate! Una bottiglia! E se dentro ci fosse una mappa?"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "esmee",
+    "en": "Goodnight!",
+    "tr": "gudnáit!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "The piece of the map goes there! Here's the map! Hooray!",
+     "tr": "dhe piis ov dhe mèp gouz dhèa! hiaz dhe mèp! huréi!",
+     "it": "Il pezzo di mappa va lì! Ecco la mappa! Evviva!"
+    },
+    {
+     "n": 2,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Goodnight, guitar, drum, piano and violin! Goodnight, stage and theatre! Goodnight, picture, pencil and book! Goodnight, king, dragon, chest and photo! Sleep, sleep… goodnight, friends!",
+     "tr": "gudnáit, ghitáa, dram, piènou ènd vaielín! gudnáit, steig' ènd thíete! gudnáit, píkc'e, pénsel ènd buk! gudnáit, king, drègen, c'est ènd fóutou! sliip, sliip… gudnáit, frendz!",
+     "it": "Buonanotte, chitarra, tamburo, pianoforte e violino! Buonanotte, palco e teatro! Buonanotte, quadro, matita e libro! Buonanotte, re, drago, forziere e foto! Sonno, sonno… buonanotte, amici!"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "But I don't want to sleep!",
+     "tr": "bat ai dount uont tu sliip!",
+     "it": "E io non voglio dormire!"
+    },
+    {
+     "n": 4,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Bedtime, Tomás! Here's your bed. Sweet dreams!",
+     "tr": "bédtaim, Tómas! hiaz ioo bed. suiit driimz!",
+     "it": "A dormire, Tomás! Ecco il letto. Sogni d'oro!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Bye!",
+     "tr": "bai!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}

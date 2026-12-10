@@ -1,0 +1,645 @@
+{
+ "series": "isola",
+ "volume": 5,
+ "title_en": "Sports Day",
+ "title_tr": "spoots dei",
+ "title_it": "La coppa per la squadra",
+ "pair": "it-en",
+ "spreads": [
+  {
+   "slug": "04",
+   "pages": [
+    4,
+    5
+   ],
+   "refrain": {
+    "speaker": "tutti",
+    "en": "Hello!",
+    "tr": "helóu!",
+    "it": "Ciao!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the lighthouse.",
+     "tr": "dhis iz dhe láit-haus.",
+     "it": "Questo è il faro."
+    },
+    {
+     "n": 2,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, lighthouse! Hello, sea!",
+     "tr": "helóu, láit-haus! helóu, sii!",
+     "it": "Ciao, faro! Ciao, mare!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "What's that?",
+     "tr": "uots dhèt?",
+     "it": "Cos'è quello?"
+    },
+    {
+     "n": 4,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "It's a snail. It's Lup.",
+     "tr": "its e sneil. its Lup.",
+     "it": "È una lumaca. È Lup."
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Hello, Lup!",
+     "tr": "helóu, Lup!",
+     "it": "Ciao, Lup!"
+    }
+   ]
+  },
+  {
+   "slug": "06",
+   "pages": [
+    6,
+    7
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "Tomás, are you playing?",
+    "tr": "Tómas, aa iu pléiing?",
+    "it": "Tomás, giochi?"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Yes, I'm playing!",
+     "tr": "ies, aim pléiing!",
+     "it": "Sì, gioco!"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "This is the field next to the school. There's a cup. It's yellow and very beautiful.",
+     "tr": "dhis iz dhe fiild nekst tu dhe skuul. dhèaz e kap. its iélou ènd véri biútiful.",
+     "it": "Questo è il campo vicino alla scuola. Lì c'è una coppa. È gialla e bellissima."
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "The cup is for me! Hooray!",
+     "tr": "dhe kap iz foo mii! huréi!",
+     "it": "La coppa è per me! Evviva!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "No, Tomás. The cup is for the team!",
+     "tr": "nou, Tómas. dhe kap iz foo dhe tiim!",
+     "it": "No, Tomás. La coppa è per la squadra!"
+    },
+    {
+     "n": 5,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "It's sports day! Let's play together!",
+     "tr": "its spoots dei! lets plei tegédhe!",
+     "it": "È la festa dello sport! Dai, giochiamo insieme!"
+    }
+   ]
+  },
+  {
+   "slug": "08",
+   "pages": [
+    8,
+    9
+   ],
+   "refrain": {
+    "speaker": "dario",
+    "en": "Who are we? We're a team!",
+    "tr": "huu aa uii? uia e tiim!",
+    "it": "Chi siamo? Siamo una squadra!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "There's a flag and a whistle. Kalyna's mum, dad, brother and sister are here.",
+     "tr": "dhèaz e flèg ènd e uísel. Kalínaz mam, dèd, brádhe ènd síste aa hia.",
+     "it": "Ci sono la bandiera e il fischietto. Ci sono mamma, papà, fratello e sorella di Kalyna."
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Here's the flag! It's pink and light blue.",
+     "tr": "hiaz dhe flèg! its pink ènd lait bluu.",
+     "it": "Ecco la bandiera! È rosa e azzurra."
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "And this is my whistle. Peep-peep!",
+     "tr": "ènd dhis iz mai uísel. piip-piip!",
+     "it": "E questo è il mio fischietto. Fiii!"
+    }
+   ]
+  },
+  {
+   "slug": "10",
+   "pages": [
+    10,
+    11
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "Head, hand, foot!",
+    "tr": "hed, hènd, fut!",
+    "it": "Testa, mano, piede!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "All together!",
+     "tr": "ool tegédhe!",
+     "it": "Dai, tutti insieme!"
+    },
+    {
+     "n": 2,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Here's my hand!",
+     "tr": "hiaz mai hènd!",
+     "it": "Ecco la mia mano!"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Here's my foot!",
+     "tr": "hiaz mai fut!",
+     "it": "Ecco la mia zampa!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "And this is my tummy! It's big!",
+     "tr": "ènd dhis iz mai támi! its big!",
+     "it": "E questa è la mia pancia! È grande!"
+    }
+   ]
+  },
+  {
+   "slug": "12",
+   "pages": [
+    12,
+    13
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "en": "This is my ear!",
+    "tr": "dhis iz mai ia!",
+    "it": "Ecco il mio orecchio!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Here's my mouth!",
+     "tr": "hiaz mai mauth!",
+     "it": "Ecco la mia bocca!"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep! Here's my finger!",
+     "tr": "biip-biip! hiaz mai fínghe!",
+     "it": "Bip-bip! Ecco il mio dito!"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Here's my eye!",
+     "tr": "hiaz mai ai!",
+     "it": "Ecco il mio occhio!"
+    },
+    {
+     "n": 4,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "And my nose? It's very big!",
+     "tr": "ènd mai nouz? its véri big!",
+     "it": "E il mio naso? Grandissimo!"
+    }
+   ]
+  },
+  {
+   "slug": "14",
+   "pages": [
+    14,
+    15
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "en": "I'm running fast!",
+    "tr": "aim ráning faast!",
+    "it": "Sto correndo veloce!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "lup",
+     "speaker_label": "Lup",
+     "en": "And I'm walking slowly…",
+     "tr": "ènd aim uóoking slóuli…",
+     "it": "E io vado piano…"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "I'm heavy!",
+     "tr": "aim hévi!",
+     "it": "Io sono pesante!"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "And I'm light!",
+     "tr": "ènd aim lait!",
+     "it": "E io sono leggera!"
+    }
+   ]
+  },
+  {
+   "slug": "16",
+   "pages": [
+    16,
+    17
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "This is the sand. Who can jump?",
+    "tr": "dhis iz dhe sènd. huu kèn g'amp?",
+    "it": "Questa è la sabbia. Chi sa saltare?"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "I can jump!",
+     "tr": "ai kèn g'amp!",
+     "it": "Io so saltare!"
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "I can jump too — high!",
+     "tr": "ai kèn g'amp tuu — hai!",
+     "it": "Anch'io salto, in alto!"
+    },
+    {
+     "n": 3,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "I can jump too! Bump!",
+     "tr": "ai kèn g'amp tuu! bamp!",
+     "it": "Anch'io salto! Bum!"
+    },
+    {
+     "n": 4,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Beep-beep! Well done, Dario!",
+     "tr": "biip-biip! uel dan, Dário!",
+     "it": "Bip-bip! Dario, bravo!"
+    }
+   ]
+  },
+  {
+   "slug": "18",
+   "pages": [
+    18,
+    19
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "This is the sea: water, waves, fish. Who can swim?",
+    "tr": "dhis iz dhe sii: uóote, ueivz, fish. huu kèn suim?",
+    "it": "Questo è il mare: l'acqua, le onde, un pesce. Chi sa nuotare?"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "I can swim fast!",
+     "tr": "ai kèn suim faast!",
+     "it": "Io nuoto veloce!"
+    },
+    {
+     "n": 2,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "And I can swim… slowly.",
+     "tr": "ènd ai kèn suim… slóuli.",
+     "it": "E io nuoto piano…"
+    },
+    {
+     "n": 3,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Well done, Milo!",
+     "tr": "uel dan, Mílo!",
+     "it": "Milo, bravo!"
+    }
+   ]
+  },
+  {
+   "slug": "20",
+   "pages": [
+    20,
+    21
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "This is the ball. It's red and white.",
+    "tr": "dhis iz dhe bool. its red ènd uait.",
+    "it": "Questa è la palla. È rossa e bianca."
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "I'm throwing the ball! Tomás, can you catch it?",
+     "tr": "aim thróuing dhe bool! Tómas, kèn iu kèc' it?",
+     "it": "Tiro la palla! Tomás, la prendi?"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Yes!… Oh! The ball is too high!",
+     "tr": "ies!… ou! dhe bool iz tuu hai!",
+     "it": "Sì!… Oh! La palla è troppo in alto!"
+    },
+    {
+     "n": 3,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "I can catch it! I'm tall! Here you are, Tomás. Now you catch it!",
+     "tr": "ai kèn kèc' it! aim tool! hiar iu aa, Tómas. nau iu kèc' it!",
+     "it": "La prendo io! Sono alta! Ecco, Tomás, adesso prendi tu!"
+    }
+   ]
+  },
+  {
+   "slug": "22",
+   "pages": [
+    22,
+    23
+   ],
+   "refrain": {
+    "speaker": "narratore",
+    "en": "The ball is going fast… Bang!",
+    "tr": "dhe bool iz góuing faast… bèng!",
+    "it": "La palla va veloce… Bum!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Ouch! It hurts!",
+     "tr": "auc'! it höts!",
+     "it": "Ahi! Fa male!"
+    },
+    {
+     "n": 2,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "Sorry, Tomás!",
+     "tr": "sóri, Tómas!",
+     "it": "Scusa, Tomás!"
+    },
+    {
+     "n": 3,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Tomás, where does it hurt? Your foot?",
+     "tr": "Tómas, uèa daz it höt? ioo fut?",
+     "it": "Tomás, dove ti fa male? Il piede?"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "No, my finger!",
+     "tr": "nou, mai fínghe!",
+     "it": "No, il dito!"
+    }
+   ]
+  },
+  {
+   "slug": "24",
+   "pages": [
+    24,
+    25
+   ],
+   "refrain": {
+    "speaker": "milo",
+    "en": "I'm tired. I'm having a rest!",
+    "tr": "aim táied. aim hèving e rest!",
+    "it": "Sono stanco. Mi riposo!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "kalyna",
+     "speaker_label": "Kalyna",
+     "en": "Let's wash our hands!",
+     "tr": "lets uosh áua hèndz!",
+     "it": "Laviamoci le mani!"
+    },
+    {
+     "n": 2,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "There's bread, cheese, a banana, juice and water.",
+     "tr": "dhèaz bred, c'iiz, e benáane, g'uus ènd uóote.",
+     "it": "Ci sono pane, formaggio, una banana, succo e acqua."
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Tomás, are you eating the banana?",
+     "tr": "Tómas, aa iu íiting dhe benáane?",
+     "it": "Tomás, mangi la banana?"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Yes, I am!",
+     "tr": "ies, ai èm!",
+     "it": "Sì, la mangio!"
+    },
+    {
+     "n": 5,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "Fleur, are you drinking juice?",
+     "tr": "Fliör, aa iu drínking g'uus?",
+     "it": "Fleur, bevi il succo?"
+    },
+    {
+     "n": 6,
+     "speaker": "fleur",
+     "speaker_label": "Fleur",
+     "en": "No, I'm drinking water. The water is cold!",
+     "tr": "nou, aim drínking uóote. dhe uóote iz kould!",
+     "it": "No, bevo l'acqua. L'acqua è fresca!"
+    }
+   ]
+  },
+  {
+   "slug": "26",
+   "pages": [
+    26,
+    27
+   ],
+   "refrain": {
+    "speaker": "kalyna",
+    "en": "Tomás, how are you?",
+    "tr": "Tómas, hau aa iu?",
+    "it": "Tomás, come stai?"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "I'm fine! It doesn't hurt now!",
+     "tr": "aim fain! it dázent höt nau!",
+     "it": "Bene! Non fa più male!"
+    },
+    {
+     "n": 2,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Goal!",
+     "tr": "goul!",
+     "it": "Gol!"
+    },
+    {
+     "n": 3,
+     "speaker": "esmee",
+     "speaker_label": "Esmee",
+     "en": "Peep-peep! We won!",
+     "tr": "piip-piip! uii uan!",
+     "it": "Fiii! Abbiamo vinto!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "The cup isn't for me. It's for the team!",
+     "tr": "dhe kap ízent foo mii. its foo dhe tiim!",
+     "it": "La coppa non è per me. È per la squadra!"
+    },
+    {
+     "n": 5,
+     "speaker": "narratore",
+     "speaker_label": "Narratore",
+     "en": "And in the cup, there's a piece of the map. There's a rocket on it!",
+     "tr": "ènd in dhe kap, dhèaz e piis ov dhe mèp. dhèaz e rókit on it!",
+     "it": "E nella coppa c'è un pezzo di mappa. C'è un razzo!"
+    },
+    {
+     "n": 6,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "A rocket? Hooray!",
+     "tr": "e rókit? huréi!",
+     "it": "Un razzo? Evviva!"
+    }
+   ]
+  },
+  {
+   "slug": "28",
+   "pages": [
+    28,
+    29
+   ],
+   "refrain": {
+    "speaker": "tomas",
+    "en": "Goodnight!",
+    "tr": "gudnáit!",
+    "it": "Buonanotte!"
+   },
+   "lines": [
+    {
+     "n": 1,
+     "speaker": "dario",
+     "speaker_label": "Dario",
+     "en": "The piece of the map goes there! Hooray!",
+     "tr": "dhe piis ov dhe mèp gouz dhèa! huréi!",
+     "it": "Il pezzo di mappa va lì! Evviva!"
+    },
+    {
+     "n": 2,
+     "speaker": "romy",
+     "speaker_label": "Romy",
+     "en": "What's that? A rocket?",
+     "tr": "uots dhèt? e rókit?",
+     "it": "Cosa c'è? Un razzo?"
+    },
+    {
+     "n": 3,
+     "speaker": "milo",
+     "speaker_label": "Milo",
+     "en": "Hmm. Let's see!",
+     "tr": "hmm. lets sii!",
+     "it": "Hmm. Vedremo!"
+    },
+    {
+     "n": 4,
+     "speaker": "tomas",
+     "speaker_label": "Tomás",
+     "en": "Goodnight, cup, ball, flag and whistle! Goodnight, head, hand, foot, tummy and finger! Goodnight, eye, nose, mouth and ear! Goodnight, team!",
+     "tr": "gudnáit, kap, bool, flèg ènd uísel! gudnáit, hed, hènd, fut, támi ènd fínghe! gudnáit, ai, nouz, mauth ènd ia! gudnáit, tiim!",
+     "it": "Buonanotte, coppa, palla, bandiera e fischietto! Buonanotte, testa, mano, piede, pancia e dito! Buonanotte, occhio, naso, bocca e orecchio! Buonanotte, squadra!"
+    },
+    {
+     "n": 5,
+     "speaker": "tutti",
+     "speaker_label": "Tutti",
+     "en": "Bye!",
+     "tr": "bai!",
+     "it": "Ciao!"
+    }
+   ]
+  }
+ ]
+}
