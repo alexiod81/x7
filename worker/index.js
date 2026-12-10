@@ -7,6 +7,8 @@ const SUPABASE_PUBLISHABLE = 'sb_publishable_88lQWS-ByXXo51K8xHwNYQ__5pMgWfz'; /
 import extra from '../content/ru-it/lessico_extra.json';
 import esempi from '../content/ru-it/alfabeto_esempi.json';
 import extraEn from '../content/en-it/lessico_extra.json';
+import percorsoEn from '../content/en-it/percorso_extra.json';
+const PERCORSO = { 'en-it': percorsoEn };
 // parole riservate agli abbonati (testo e audio); quelle d'esempio dell'alfabeto hanno l'audio libero
 const LOCKED = new Set(extra.map((w) => w.concept));
 for (const list of Object.values(esempi)) for (const c of list) LOCKED.delete(c);
@@ -20,6 +22,12 @@ export default {
 		if (url.pathname === '/api/parole-extra') {
 			if (!(await isSubscriber(request))) return new Response('abbonamento richiesto', { status: 403 });
 			const list = url.searchParams.get('pair') === 'en-it' ? extraEn : extra;
+			return new Response(JSON.stringify(list), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'private, no-store' } });
+		}
+		if (url.pathname === '/api/percorso') {
+			const list = PERCORSO[url.searchParams.get('pair') || ''];
+			if (!list) return new Response('not found', { status: 404 });
+			if (!(await isSubscriber(request))) return new Response('abbonamento richiesto', { status: 403 });
 			return new Response(JSON.stringify(list), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'private, no-store' } });
 		}
 		const m = url.pathname.match(/^\/audio\/parole\/ru\/(C-[A-Z0-9]+)\.mp3$/);
