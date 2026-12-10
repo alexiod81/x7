@@ -18,5 +18,125 @@
    "exercises": 16,
    "test": 8
   }
+ },
+ {
+  "unit": 2,
+  "book": 2,
+  "theme": "Festa",
+  "title": "Una festa! Che cosa c'è e che cosa manca?",
+  "cando": [
+   "Dire che cosa ho: У меня́ есть торт. У тебя́ есть пода́рок?",
+   "Dire che cosa manca: У меня́ нет ша́рика. Там нет молока́.",
+   "Presentare la famiglia: Э́то моя́ ма́ма, мой па́па, мой брат.",
+   "Dire che cosa vedo, compro o amo: Я ви́жу торт. Я люблю́ ма́му.",
+   "Fare gli auguri: С днём рожде́ния!",
+   "Ringraziare e offrire: Спаси́бо! Вот пода́рок, э́то для тебя́."
+  ],
+  "grammar": "У меня́ есть / нет + genitivo; l'accusativo",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 3,
+  "book": 3,
+  "theme": "Neve",
+  "title": "In viaggio! Dove vai?",
+  "cando": [
+   "Dire dove vado: Я иду́ в парк. Мы е́дем на мо́ре.",
+   "Distinguere Где? (dove sei) e Куда́? (dove vai): в па́рке / в парк",
+   "Dire con che mezzo viaggio: на по́езде, на авто́бусе, на маши́не",
+   "Comprare un biglietto: Оди́н биле́т, пожа́луйста!",
+   "Chiedere se un posto è vicino o lontano: Э́то далеко́? — Нет, бли́зко.",
+   "Dire che fa freddo: Хо́лодно! Мне хо́лодно."
+  ],
+  "grammar": "Куда́? в / на + accusativo; идти́ e е́хать",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 4,
+  "book": 4,
+  "theme": "Giardino",
+  "title": "Colori, cibo e spesa al mercato",
+  "cando": [
+   "Descrivere colori e cose: Я́блоко зелёное. Ба́бочка си́няя.",
+   "Dire che cosa voglio: Я хочу́ сок. Ты хо́чешь я́блоко?",
+   "Fare la spesa: Да́йте, пожа́луйста, хлеб и сыр.",
+   "Chiedere il prezzo: Ско́лько сто́ит? — Сто рубле́й.",
+   "Contare con i rubli: оди́н рубль, два рубля́, пять рубле́й",
+   "Dire che una cosa è buona: О́чень вку́сно! Прия́тного аппети́та!"
+  ],
+  "grammar": "Gli aggettivi, хочу́ e Ско́лько сто́ит?",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 5,
+  "book": 5,
+  "theme": "Sport",
+  "title": "Giochiamo! Che cosa fai, che cosa hai fatto?",
+  "cando": [
+   "Dire che cosa faccio: Я игра́ю в футбо́л. Я пла́ваю бы́стро.",
+   "Chiedere che cosa fa un altro: Что ты де́лаешь? Ты лю́бишь спорт?",
+   "Raccontare che cosa ho fatto: Вчера́ я игра́л в те́ннис.",
+   "Dire dove mi fa male: У меня́ боли́т нога́.",
+   "Incoraggiare e fare i complimenti: Молоде́ц! Дава́й вме́сте!",
+   "Dire come faccio una cosa: бы́стро, ме́дленно, хорошо́, пло́хо"
+  ],
+  "grammar": "Il presente dei verbi e il passato",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 6,
+  "book": 6,
+  "theme": "Razzo",
+  "title": "Che ore sono? Che cosa farai domani?",
+  "cando": [
+   "Chiedere e dire l'ora: Кото́рый час? — Три часа́.",
+   "Dire a che ora succede una cosa: Пуск в де́вять часо́в.",
+   "Dire i giorni della settimana: в понеде́льник, в суббо́ту",
+   "Dire l'età: Мне семь лет. Ско́лько тебе́ лет?",
+   "Parlare del futuro: За́втра я бу́ду игра́ть.",
+   "Dire le parti del giorno: у́тром, днём, ве́чером, но́чью"
+  ],
+  "grammar": "L'ora, i giorni e il futuro con бу́ду",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ },
+ {
+  "unit": 7,
+  "book": 7,
+  "theme": "Concerto",
+  "title": "Che cosa ti piace? Con chi vai?",
+  "cando": [
+   "Dire che cosa mi piace: Мне нра́вится му́зыка. Мне нра́вятся цветы́.",
+   "Chiedere i gusti: Тебе́ нра́вится танцева́ть?",
+   "Dire con chi faccio una cosa: Я иду́ на конце́рт с ма́мой.",
+   "Dire a chi do una cosa: Я дарю́ ма́ме цветы́.",
+   "Usare i verbi in -ся: Конце́рт начина́ется в шесть. Я не бою́сь.",
+   "Ringraziare alla fine di uno spettacolo: Бра́во! Спаси́бо за конце́рт!"
+  ],
+  "grammar": "Мне нра́вится (dativo) e с + strumentale",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
  }
 ]
