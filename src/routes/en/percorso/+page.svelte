@@ -3,13 +3,20 @@
 	import { volumesEn } from '#lib/en';
 	import type { UnitIndex } from '#lib/percorso';
 	const units = idx as UnitIndex[];
+	import { SITE } from '#lib/site';
+	import { LAUNCH_EN } from '#lib/en';
+	const desc = 'Corso di inglese livello A1 per italiani in sette unità: verbo to be, have got, there is, can, some/any, presente, passato, going to, inviti. Regole spiegate semplici, dialoghi ed esercizi.';
 	const title = (b: number) => volumesEn.find((v) => v.volume === b)?.title_en;
 </script>
 
-<svelte:head><title>Paroloop · English · Percorso A1</title></svelte:head>
+<svelte:head>
+	<title>Percorso A1 di inglese per italiani in 7 unità · Paroloop</title>
+	<meta name="description" content={desc} />
+	<link rel="canonical" href={`${SITE}/en/percorso`} />
+</svelte:head>
 
 <h1>Percorso A1 · inglese</h1>
-<p class="lead">Sette unità, una per libro: la regola spiegata da Lup, dialoghi di tutti i giorni, esercizi e un mini test. Alla fine del percorso, insieme ai libri e alle carte, si arriva al livello A1.</p>
+<p class="lead">Sette unità, una per libro: la regola spiegata da Lup, dialoghi di tutti i giorni, esercizi e un mini test. Alla fine del percorso, insieme ai libri e alle carte, si arriva al livello A1. Le unità complete sono comprese nell’abbonamento, da {LAUNCH_EN}.</p>
 
 <ol class="units">
 	{#each units as u (u.unit)}

@@ -5,6 +5,8 @@ Allow: /robots.txt
 Allow: /icon.svg
 Allow: /manifest.webmanifest
 Allow: /alfabeto
+Allow: /en$
+Allow: /en/percorso$
 Allow: /en/suoni
 Allow: /audio/lettere/
 Allow: /audio/parole/
