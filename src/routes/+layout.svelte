@@ -1,14 +1,29 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { initSettings } from '#lib/settings.svelte';
+	import { account, activeLearner, initAccount } from '#lib/account.svelte';
+	import { character } from '#lib/content';
 	let { children } = $props();
-	onMount(initSettings);
+	onMount(() => {
+		initSettings();
+		void initAccount();
+	});
+	const me = $derived(activeLearner());
 </script>
 
 <header>
 	<a href="/" class="logo" aria-label="Home">X7</a>
 	<nav>
 		<a href="/carte/1">Carte</a>
+		<a href="/profili" class="me">
+			{#if me}
+				<span class="dot" style={`background:${character(me.avatar ?? '').color}`}></span>{me.nickname}
+			{:else if account.session}
+				Profili
+			{:else}
+				Accedi
+			{/if}
+		</a>
 	</nav>
 </header>
 
@@ -30,6 +45,18 @@
 	:global(a) {
 		color: #1f6f8b;
 	}
+	:global(button.primary) {
+		border: none;
+		border-radius: 999px;
+		padding: 0.65rem 1.2rem;
+		background: #1f6f8b;
+		color: white;
+		font-size: 1rem;
+		cursor: pointer;
+	}
+	:global(button.primary:disabled) {
+		opacity: 0.5;
+	}
 	header {
 		display: flex;
 		align-items: center;
@@ -45,6 +72,25 @@
 		color: white;
 		text-decoration: none;
 		font-weight: 600;
+	}
+	nav {
+		display: flex;
+		gap: 1.1rem;
+		align-items: center;
+	}
+	.me {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		background: rgb(255 255 255 / 0.15);
+		padding: 0.25rem 0.7rem;
+		border-radius: 999px;
+	}
+	.dot {
+		width: 0.8rem;
+		height: 0.8rem;
+		border-radius: 50%;
+		border: 2px solid white;
 	}
 	.logo {
 		font-size: 1.4rem;

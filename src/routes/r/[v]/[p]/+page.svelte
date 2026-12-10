@@ -1,8 +1,14 @@
 <script lang="ts">
 	import { character } from '#lib/content';
 	import { settings, saveSettings } from '#lib/settings.svelte';
+	import { account, logEvent } from '#lib/account.svelte';
 	let { data } = $props();
 	const s = $derived(data.spread);
+	// registra la pagina vista quando c'è un profilo attivo
+	$effect(() => {
+		const item = `v${data.vol.volume}/${s.slug}`;
+		if (account.activeId) void logEvent('page_view', item);
+	});
 </script>
 
 <svelte:head><title>X7 · {data.vol.volume} · pp. {s.pages.join('–')}</title></svelte:head>

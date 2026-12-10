@@ -165,7 +165,9 @@ alter table learner enable row level security;
 alter table event enable row level security;
 alter table item_state enable row level security;
 
-create policy own_profile on account_profile for all using (user_id = auth.uid()) with check (user_id = auth.uid());
+create policy own_profile_read on account_profile for select using (user_id = auth.uid());
+-- l'utente crea il proprio profilo ma non può attivarsi l'abbonamento da solo
+create policy own_profile_insert on account_profile for insert with check (user_id = auth.uid() and subscribed = false);
 create policy own_learners on learner for all using (owner = auth.uid()) with check (owner = auth.uid());
 create policy own_events on event for all
   using (exists (select 1 from learner l where l.id = event.learner and l.owner = auth.uid()))
@@ -184,3 +186,20 @@ begin
     execute format('create policy read_all on %I for select using (true)', t);
   end loop;
 end $$;
+
+-- Accesso via API (il progetto non espone automaticamente le nuove tabelle).
+grant usage on schema public to anon, authenticated;
+grant select on language, character, concept, lexeme, lexeme_form, relation, grammar_point, letter,
+  volume, spread, line, line_lexeme, recording to anon, authenticated;
+grant select, insert on account_profile to authenticated;
+grant select, insert, update, delete on learner, event, item_state to authenticated;
+
+-- ========== Dati di base ==========
+insert into language (code, name, script) values
+  ('it','Italiano','latin'), ('ru','Русский','cyrillic'), ('en','English','latin');
+insert into character (id, name, themes) values
+  ('narratore','Narratore','{}'), ('tutti','Tutti','{}'), ('amici','Gli amici','{}'),
+  ('dario','Dario','{mare}'), ('kalyna','Kalyna','{famiglia,casa,feste}'),
+  ('milo','Milo','{freddo,viaggi,animali}'), ('fleur','Fleur','{natura,colori}'),
+  ('tomas','Tomás','{sport,corpo}'), ('romy','Romy','{numeri,spazio,tempo,macchine}'),
+  ('esmee','Esmee','{musica,suoni,emozioni}'), ('lup','Lup','{prime parole,alfabeto}');

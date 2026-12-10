@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { volumes } from '#lib/content';
+	import { logEvent } from '#lib/account.svelte';
 	let { data } = $props();
 	let flipped = $state<Record<string, boolean>>({});
 </script>
@@ -20,7 +21,10 @@
 			type="button"
 			class="card"
 			class:flipped={flipped[w.concept]}
-			onclick={() => (flipped[w.concept] = !flipped[w.concept])}
+			onclick={() => {
+				flipped[w.concept] = !flipped[w.concept];
+				if (flipped[w.concept]) void logEvent('card_flip', w.concept);
+			}}
 		>
 			{#if flipped[w.concept]}
 				<span class="it">{w.it}</span>
