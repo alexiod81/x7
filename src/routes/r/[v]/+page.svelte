@@ -7,12 +7,13 @@
 
 <p class="where">Volume {data.volume}</p>
 <h1>{data.title ?? `Volume ${data.volume}`}</h1>
-<p class="lead">Tocca una doppia pagina per ascoltarla in russo.</p>
+<p class="lead">Tocca una doppia pagina per leggerla e ascoltarla in russo.</p>
 
 <ol class="spreads">
 	{#each data.spreads as s (s.slug)}
 		<li>
 			<a href={`/r/${data.volume}/${s.slug}`}>
+				<img src={`/img/doppie/${data.volume}/${s.slug}.webp`} alt="" loading="lazy" width="720" height="360" />
 				<span class="pp">pp. {s.pages.join('–')}</span>
 				<span class="ru" lang="ru">{s.refrain}</span>
 				{#if s.refrainIt}<span class="it">{s.refrainIt}</span>{/if}
@@ -41,6 +42,7 @@
 		display: grid; grid-template-columns: 5.2rem 1fr; gap: 0 0.6rem; background: white; border-radius: 14px;
 		padding: 0.6rem 0.8rem; text-decoration: none; color: inherit; box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
 	}
+	.spreads img { grid-column: 1 / -1; width: 100%; height: auto; border-radius: 8px; margin-bottom: 0.5rem; }
 	.pp { color: #6b7280; font-size: 0.85rem; grid-row: span 2; align-self: center; }
 	.ru { font-weight: 700; font-size: 1.1rem; }
 	.it { color: #6b7280; font-size: 0.85rem; }

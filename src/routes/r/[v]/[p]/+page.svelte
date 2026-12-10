@@ -38,6 +38,10 @@
 
 <p class="where"><a href={`/r/${data.vol.volume}`}>Volume {data.vol.volume} · {data.vol.title}</a> · pagine {s.pages.join('–')}</p>
 
+<a class="spread" href={`/img/doppie/${data.vol.volume}/${s.slug}.webp`} target="_blank" rel="noopener">
+	<img src={`/img/doppie/${data.vol.volume}/${s.slug}.webp`} alt={`Pagine ${s.pages.join('–')} del libro`} width="720" height="360" />
+</a>
+
 <section class="refrain">
 	<p class="ru" lang="ru">{s.refrain.ru}</p>
 	{#if settings.showTr && s.refrain.tr}<p class="tr">{s.refrain.tr}</p>{/if}
@@ -74,9 +78,9 @@
 </nav>
 
 <nav class="pager">
-	{#if data.prev}<a href={`/r/${data.vol.volume}/${data.prev}`}>← Indietro</a>{:else}<span></span>{/if}
+	{#if data.prev}<a class="nb" href={`/r/${data.vol.volume}/${data.prev}`}><img src={`/img/doppie/${data.vol.volume}/${data.prev}.webp`} alt="" loading="lazy" />← Indietro</a>{:else}<span></span>{/if}
 	<span></span>
-	{#if data.next}<a href={`/r/${data.vol.volume}/${data.next}`}>Avanti →</a>{:else}<span></span>{/if}
+	{#if data.next}<a class="nb" href={`/r/${data.vol.volume}/${data.next}`}><img src={`/img/doppie/${data.vol.volume}/${data.next}.webp`} alt="" loading="lazy" />Avanti →</a>{:else}<span></span>{/if}
 </nav>
 
 <style>
@@ -85,6 +89,9 @@
 		font-size: 0.85rem;
 		margin: 0 0 0.5rem;
 	}
+	.spread img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 2px 8px rgb(0 0 0 / 0.12); margin-bottom: 0.8rem; }
+	.nb { display: inline-flex; flex-direction: column; align-items: center; gap: 0.2rem; }
+	.nb img { width: 120px; height: auto; border-radius: 6px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.15); }
 	.refrain {
 		background: #fff3c4;
 		border-radius: 18px;
