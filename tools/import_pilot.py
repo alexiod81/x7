@@ -9,7 +9,7 @@ comparire nei contenuti: lo script si ferma se lo trova.
 import json, os, re, sys, unicodedata
 
 SECRET = re.compile(r"paroloop", re.I)
-TITLES = {1: "Il mistero dell'Isola"}  # titoli non presenti nei sorgenti
+TITLES = {}  # titoli mancanti nei sorgenti, se servono
 SPEAKER_ID = {"Narratore": "narratore", "Tutti": "tutti", "Gli amici": "amici", "Dario": "dario",
               "Kalyna": "kalyna", "Milo": "milo", "Fleur": "fleur", "Tomás": "tomas", "Romy": "romy",
               "Esmee": "esmee", "Lup": "lup"}
@@ -45,6 +45,14 @@ def main(root, out):
     WORDS = words_ns["WORDS"]
 
     os.makedirs(os.path.join(out, "volumes"), exist_ok=True)
+    all_tr = [run(find(root, x, "translit.py"))["tr"] for x in range(1, 8)]
+
+    def any_tr(s):
+        for f in all_tr:
+            r = safe_tr(f, s)
+            if r:
+                return r
+        return None
     all_words, missing_tr = [], []
     for v in range(1, 8):
         tns = run(find(root, v, "translit.py"))
@@ -52,7 +60,7 @@ def main(root, out):
         lpath = find(root, v, "lines.py")
         first = open(lpath, encoding="utf-8").readline()
         m = re.search(r"Volume \d+ · ([^.]+)\.", first)
-        title = m.group(1).strip() if m else TITLES.get(v)
+        title = re.split(r" — | \(", m.group(1))[0].strip() if m else TITLES.get(v)
         lns = run(lpath)
         L = lns["L"]
         refr, refit = lns.get("REFR"), lns.get("REFIT")
@@ -84,7 +92,7 @@ def main(root, out):
             sys.exit(f"Nome riservato trovato nel volume {v}: correggere i sorgenti")
         open(os.path.join(out, "volumes", f"v{v}.json"), "w", encoding="utf-8").write(txt + "\n")
         for k, (ru, it) in enumerate(WORDS[v], 1):
-            all_words.append({"concept": f"C-{v}{k:02d}", "volume": v, "ru": ru, "tr": safe_tr(tr, ru), "it": it})
+            all_words.append({"concept": f"C-{v}{k:02d}", "volume": v, "ru": ru, "tr": safe_tr(tr, ru) or any_tr(ru), "it": it})
     open(os.path.join(out, "words.json"), "w", encoding="utf-8").write(
         json.dumps(all_words, ensure_ascii=False, indent=1) + "\n")
     print(f"volumi: 7, parole: {len(all_words)}, battute senza trascrizione: {len(missing_tr)}")
