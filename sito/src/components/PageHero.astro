@@ -1,0 +1,20 @@
+---
+interface Props { kicker?: string; title: string; lead: string; img?: string; bg?: string; cta?: [string, string][] }
+const { kicker, title, lead, img, bg = 'var(--ice)', cta = [] } = Astro.props;
+---
+<section class="band" style={`background:${bg}`}>
+  <div class="wrap ph split">
+    <div>
+      {kicker && <p class="pill">{kicker}</p>}
+      <h1 style="margin-top: 14px">{title}</h1>
+      <p class="lead" style="margin-top: 16px">{lead}</p>
+      {cta.length > 0 && <div class="btn-row">{cta.map(([href, label], i) => <a class={i === 0 ? 'btn btn-cta' : 'btn'} href={href}>{label}</a>)}</div>}
+    </div>
+    {img && <div class="art"><img src={`/img/amici/${img}.svg`} alt="" width="320" height="320"></div>}
+  </div>
+</section>
+<style>
+  .ph { padding-top: 56px; padding-bottom: 56px; }
+  .art { display: flex; justify-content: center; flex: 0 1 340px !important; }
+  .art img { max-height: 300px; width: auto; }
+</style>

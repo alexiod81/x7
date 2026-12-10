@@ -1,0 +1,49 @@
+---
+/** Scena dell'isola con i sette amici e Lup (solo decorazione). */
+const a = (n: string) => `/img/amici/${n}.svg`;
+---
+<div class="island" role="img" aria-label="I sette amici di Paroloop sull'isola che salutano in più lingue">
+  <div class="sun"></div>
+  <div class="sea"></div>
+  <div class="beach"></div>
+  <div class="hill"></div>
+  <img src={a('dario_esulta')} alt="" class="c dario" width="230" height="188">
+  <img src={a('milo_esulta')} alt="" class="c milo" width="150" height="195">
+  <img src={a('kalyna_esulta')} alt="" class="c kalyna" width="120" height="136">
+  <img src={a('fleur_esulta')} alt="" class="c fleur" width="78" height="127">
+  <img src={a('tomas_esulta')} alt="" class="c tomas" width="140" height="113">
+  <img src={a('romy_esulta')} alt="" class="c romy" width="100" height="114">
+  <img src={a('esmee_esulta')} alt="" class="c esmee" width="96" height="113">
+  <img src={a('lup')} alt="" class="c lup" width="44" height="31">
+  <div class="bubble"><span class="big">Приве́т!</span><span class="pron">Priviét! · Ciao!</span></div>
+  <ul class="hellos" aria-hidden="true"><li>Hello!</li><li>¡Hola!</li><li>Hallo!</li><li>Bonjour!</li></ul>
+</div>
+<style>
+  .island { position: relative; height: 520px; border: 4px solid var(--ink); border-radius: 36px; overflow: hidden; background: var(--sky); }
+  .sun { position: absolute; right: 48px; top: 40px; width: 84px; height: 84px; border-radius: 50%; background: #FFD54A; border: 4px solid var(--ink); }
+  .sea { position: absolute; inset: auto 0 0 0; height: 150px; background: var(--sea); border-top: 4px solid var(--ink); }
+  .beach { position: absolute; left: -40px; right: 120px; bottom: 40px; height: 200px; background: var(--sand); border: 4px solid var(--ink); border-radius: 50% 50% 0 0 / 70% 70% 0 0; }
+  .hill { position: absolute; left: 120px; bottom: 210px; width: 210px; height: 90px; background: #8FD16A; border: 4px solid var(--ink); border-radius: 50% 50% 0 0 / 100% 100% 0 0; }
+  .c { position: absolute; height: auto; }
+  .dario { right: -24px; bottom: 34px; width: 220px; animation: jump 3.2s ease-in-out infinite; }
+  .milo { left: 150px; bottom: 120px; width: 150px; }
+  .kalyna { left: 20px; bottom: 70px; width: 120px; }
+  .fleur { left: 300px; bottom: 118px; width: 74px; }
+  .tomas { left: 250px; bottom: 40px; width: 140px; }
+  .romy { left: 110px; bottom: 30px; width: 100px; }
+  .esmee { left: 34px; bottom: 205px; width: 90px; }
+  .lup { left: 232px; bottom: 292px; width: 40px; }
+  .bubble { position: absolute; left: 36px; top: 36px; background: #fff; border: 4px solid var(--ink); border-radius: 24px; padding: 10px 22px; text-align: center; display: flex; flex-direction: column; }
+  .big { font-weight: 800; font-size: 2.1rem; line-height: 1.1; }
+  .pron { font-size: .9rem; }
+  .hellos { position: absolute; left: 36px; top: 146px; display: flex; flex-wrap: wrap; gap: 6px; max-width: 300px; list-style: none; margin: 0; padding: 0; }
+  .hellos li { background: #fff; border: 2px solid var(--ink); border-radius: 999px; padding: 2px 10px; font-weight: 800; font-size: .8rem; }
+  @keyframes jump { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-14px) rotate(-3deg); } }
+  @media (max-width: 640px) {
+    .island { height: 400px; }
+    .dario { width: 160px; } .milo { left: 110px; width: 110px; bottom: 110px; } .kalyna { width: 80px; left: 10px; bottom: 60px; }
+    .fleur { left: 220px; width: 56px; bottom: 110px; } .tomas { left: 180px; width: 100px; } .romy { left: 90px; width: 76px; }
+    .esmee { left: 22px; width: 60px; bottom: 150px; } .lup { left: 168px; bottom: 228px; width: 30px; } .hill { left: 80px; bottom: 200px; }
+    .hellos { top: 128px; }
+  }
+</style>

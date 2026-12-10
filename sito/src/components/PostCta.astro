@@ -1,0 +1,19 @@
+---
+import { LINKS } from '../data/site';
+interface Props { cluster: string }
+const { cluster } = Astro.props;
+const adult = cluster === 'adulti-da-zero' || cluster === 'russo-pratico';
+---
+<aside class="card cta">
+  <img src={adult ? '/img/amici/romy_esulta.svg' : '/img/amici/kalyna_esulta.svg'} alt="" width="110" height="125" loading="lazy">
+  <div>
+    <h2>{adult ? 'Prova il russo con le storie' : 'Una storia la sera, una lingua per la vita'}</h2>
+    <p>{adult ? 'Alfabeto, carte con audio e la prima storia: gratis, sul telefono.' : 'Libri illustrati italiano-russo con un QR su ogni pagina per ascoltare i madrelingua.'}</p>
+    <div class="btn-row" style="margin-top: 14px"><a class="btn btn-cta" href={LINKS.prova}>Prova gratis</a><a class="btn" href="/libri">Vedi i libri</a></div>
+  </div>
+</aside>
+<style>
+  .cta { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; background: var(--lemon); margin: 40px 0; }
+  .cta > div { flex: 1 1 300px; }
+  .cta h2 { font-size: 1.6rem; margin: 0 0 6px; }
+</style>

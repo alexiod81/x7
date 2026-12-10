@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import { VOLUMES } from '../../data/site';
+const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 'Il segreto dell’isola di Paroloop', inLanguage: ['ru', 'it'], author: { '@type': 'Organization', name: 'Paroloop' } };
+---
+<Base title="Libri bilingui italiano-russo per bambini: Il segreto dell’isola di Paroloop" description="Sette libri illustrati italiano-russo per bambini dai 2 anni e per adulti principianti: ritornelli, pronuncia scritta, dizionario illustrato e un QR su ogni pagina per ascoltare." jsonld={[series]}>
+  <PageHero kicker="I libri" title="Il segreto dell’isola di Paroloop" lead="Sette amici, un’isola e una mappa da ricomporre, un pezzo per volume. Libri a colori di 32 pagine, con il russo, la pronuncia e l’italiano su ogni doppia pagina." img="dario_parla" bg="var(--ice)" />
+  <section class="wrap section">
+    <div class="books">
+      {VOLUMES.map((v) => {
+        const has = v.n <= 2;
+        return (
+          <article class="card book">
+            <img src={`/img/libri/isola-${v.n}-small.webp`} alt={`Copertina del volume ${v.n}: ${v.it}`} width="400" height="400" loading="lazy">
+            <p class="n">Volume {v.n}</p>
+            <h2>{v.it}</h2>
+            <p><span class="ru">{v.ru}</span> <span class="pron">{v.pron}</span></p>
+            {has ? <a class="btn btn-cta" href={`/libri/${v.slug}`}>Scopri il libro</a> : <p class="soon">In arrivo</p>}
+          </article>
+        );
+      })}
+    </div>
+  </section>
+</Base>
+<style>
+  .books { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+  .book { display: flex; flex-direction: column; gap: 6px; padding: 18px; }
+  .book img { border-radius: 14px; border: 3px solid var(--ink); margin-bottom: 8px; }
+  .book h2 { font-size: 1.5rem; }
+  .n { font-weight: 800; color: var(--muted); font-size: .9rem; }
+  .book .btn { margin-top: auto; align-self: flex-start; }
+  .soon { margin-top: auto; font-weight: 800; color: var(--muted); }
+</style>

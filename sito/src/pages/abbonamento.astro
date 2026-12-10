@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import { LINKS, PRICES } from '../data/site';
+import { faqSchema } from '../data/faq';
+const price = (p: string) => p || 'Prezzo in arrivo';
+const faq: [string, string][] = [
+  ['Posso disdire quando voglio?', 'Sì, dal tuo account, in qualsiasi momento. L’abbonamento resta attivo fino alla fine del periodo già pagato.'],
+  ['Chi gestisce il pagamento?', 'Il pagamento è gestito da Lemon Squeezy, che emette la ricevuta e applica l’IVA del tuo paese. Noi non vediamo i dati della carta.'],
+  ['Un abbonamento vale per tutta la famiglia?', 'Sì: con un abbonamento crei un profilo per ogni figlio e uno per te.']
+];
+---
+<Base title="Prezzi e abbonamento" description="Cosa è gratis e cosa è incluso nell'abbonamento Paroloop: pagine dal QR senza registrazione, carte del libro e alfabeto gratis, tutto il percorso A0→A1 con l'abbonamento." jsonld={[faqSchema(faq)]}>
+  <PageHero kicker="Prezzi" title="Inizia gratis, abbonati quando vuoi" lead="Leggere le pagine dal QR è sempre gratis. L’abbonamento sblocca tutto il percorso, per tutta la famiglia." img="milo_esulta" bg="var(--lemon)" />
+  <section class="wrap section">
+    <div class="plans">
+      <article class="card"><h2>Senza account</h2><p class="price">Gratis</p><ul><li>Ogni pagina dei libri dal QR</li><li>Testo russo, pronuncia e italiano</li><li>Alfabeto russo</li></ul></article>
+      <article class="card"><h2>Account gratuito</h2><p class="price">Gratis</p><ul><li>Tutto quello a sinistra</li><li>Carte delle parole dei tuoi libri</li><li>Un profilo per ogni figlio</li></ul><a class="btn" href={LINKS.prova}>Crea l’account</a></article>
+      <article class="card best"><h2>Abbonamento</h2><p class="price">{price(PRICES.mese)}<small>{PRICES.mese && ' / mese'}</small></p><p class="alt">{PRICES.anno ? `oppure ${PRICES.anno} / anno` : 'Mensile o annuale'}</p><ul><li>Tutte le carte del percorso A0→A1, con disegni e audio</li><li>Giochi e ripasso intelligente</li><li>Profili per tutta la famiglia</li><li>Nuovi volumi e funzioni man mano che escono</li></ul><a class="btn btn-cta" href={LINKS.abbonati}>Abbonati</a></article>
+    </div>
+  </section>
+  <Faq items={faq} />
+</Base>
+<style>
+  .plans { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .plans .card { display: flex; flex-direction: column; gap: 10px; }
+  .plans h2 { font-size: 1.7rem; }
+  .price { font-family: var(--head); font-weight: 800; font-size: 2.2rem; }
+  .price small { font-size: 1rem; font-family: var(--body); }
+  .alt { color: var(--muted); margin-top: -6px; }
+  ul { padding-left: 20px; margin: 0 0 12px; flex: 1; }
+  .best { background: var(--lemon); }
+  .btn { align-self: flex-start; }
+</style>

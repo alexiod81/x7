@@ -1,0 +1,21 @@
+# Blog di paroloop.com: come cresce in automatico
+
+Regola (alessio, 10/12/2026): **ogni articolo esce solo dopo il suo sì**, almeno per i primi 20.
+
+## Il flusso
+1. `blog/calendario.csv`: la coda dei titoli (`stato` = da-fare | in-revisione | pubblicato), il filone, la ricerca Google da intercettare, il personaggio e le pagine interne da collegare.
+2. Lunedì e giovedì alle 7:00 (ora di Amsterdam) un'attività programmata:
+   - prende la prima riga `da-fare`;
+   - cerca 2–4 fonti serie (università, enti pubblici, riviste scientifiche) e le APRE, niente citazioni da memoria;
+   - scrive `sito/src/content/blog/<slug>.md` seguendo il modello degli articoli già usciti: risposta in grassetto nel primo paragrafo, sezioni brevi, 3 FAQ, fonti nel frontmatter, link interni dalla colonna `link_interni`;
+   - parole russe sempre con accento e pronuncia all'italiana (convenzioni di `volume1/translit.py`);
+   - lancia `node tools/controlla_articoli.mjs` e `npm run build` (devono passare);
+   - segna la riga `in-revisione`, apre una pull request «Blog: <titolo>» e avvisa alessio.
+3. alessio legge l'anteprima e unisce la pull request: Cloudflare pubblica in un minuto. Quando l'articolo è uscito la riga diventa `pubblicato`.
+4. Ogni mese: Search Console → migliorare gli articoli tra la posizione 8 e 20, aggiungere al calendario le ricerche nuove.
+
+## Regole di scrittura
+- Italiano semplice, frasi sotto le 25 parole, nessun numero senza fonte.
+- 500–1.300 parole. Titolo ≤ 80 caratteri, descrizione 70–170.
+- Mai dati personali della famiglia di alessio. Niente promesse mediche.
+- Contenuti in russo: segnalarli nella pull request perché li veda Olga.

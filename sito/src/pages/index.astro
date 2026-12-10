@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import Island from '../components/Island.astro';
+import Modes from '../components/Modes.astro';
+import Steps from '../components/Steps.astro';
+import Friends from '../components/Friends.astro';
+import Langs from '../components/Langs.astro';
+import Faq from '../components/Faq.astro';
+import { LINKS, VOLUMES } from '../data/site';
+import { HOME_FAQ, faqSchema } from '../data/faq';
+const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Paroloop', url: 'https://paroloop.com', inLanguage: 'it' };
+---
+<Base title="Paroloop · Imparare le lingue ad ogni età, con storie illustrate" description="Libri illustrati bilingui con un QR su ogni pagina: ascolti i personaggi, ripeti le parole e giochi. Il russo per bambini dai 2 anni e per adulti da zero, in famiglia, con gli amici o da soli." jsonld={[site, faqSchema(HOME_FAQ)]}>
+  <section class="wrap hero split">
+    <div>
+      <p class="pill">Russo disponibile ora · Inglese in arrivo</p>
+      <h1 style="margin-top: 16px">Imparare le lingue <span style="color: var(--accent)">ad ogni età</span>.</h1>
+      <p class="lead" style="margin-top: 20px">Storie illustrate da leggere <b>in famiglia, con gli amici o da soli</b>. Su ogni pagina c’è un QR: inquadri, ascolti la voce dei personaggi, ripeti le parole e giochi con le carte.</p>
+      <div class="btn-row"><a class="btn btn-cta" href={LINKS.prova}>Prova gratis</a><a class="btn" href="/libri">Scopri i libri</a></div>
+      <p style="margin-top: 18px; font-size: .95rem; color: var(--muted)">Libri su Amazon · Audio e carte sul telefono · Revisione di madrelingua</p>
+    </div>
+    <Island />
+  </section>
+
+  <Modes />
+
+  <section class="wrap section">
+    <h2 class="center">Come funziona</h2>
+    <Steps />
+    <p class="center" style="margin-top: 28px"><a class="btn" href="/metodo">Scopri il metodo</a></p>
+  </section>
+
+  <Friends />
+
+  <section class="wrap section split">
+    <div>
+      <h2>Il segreto dell’isola di Paroloop</h2>
+      <p class="lead" style="margin-top: 14px">Sette volumi, un pezzo di mappa alla volta. Libri a colori con dizionario illustrato alla fine e una versione da colorare.</p>
+      <div class="btn-row"><a class="btn btn-cta" href="/libri">Vedi i libri</a><a class="btn" href={`/libri/${VOLUMES[0].slug}`}>Leggi una pagina</a></div>
+    </div>
+    <div class="covers">
+      {VOLUMES.slice(0, 3).map((v, i) => <a href={v.n <= 2 ? `/libri/${v.slug}` : '/libri'} class={`cov c${i}`}><img src={`/img/libri/isola-${v.n}-small.webp`} alt={`Volume ${v.n}: ${v.it}`} width="400" height="400" loading="lazy"></a>)}
+    </div>
+  </section>
+
+  <Langs />
+
+  <Faq items={HOME_FAQ} />
+
+  <section class="wrap" style="padding-bottom: 72px">
+    <div class="card final">
+      <img src="/img/amici/esmee_esulta.svg" alt="" width="140" height="165" loading="lazy">
+      <div><h2>Inizia oggi, è gratis</h2><p class="lead" style="margin-top: 10px">Crea l’account in un minuto: alfabeto russo e carte delle parole del libro, subito sul telefono.</p></div>
+      <a class="btn btn-cta" href={LINKS.prova}>Crea l’account gratis</a>
+    </div>
+  </section>
+</Base>
+<style>
+  .hero { padding-top: 24px; padding-bottom: 56px; }
+  .covers { display: flex; gap: 18px; justify-content: center; }
+  .cov { width: 31%; } .cov img { border: 4px solid var(--ink); border-radius: 12px; display: block; }
+  .c0 { transform: rotate(-4deg); } .c1 { transform: translateY(-14px); } .c2 { transform: rotate(4deg); opacity: .6; }
+  .final { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; background: var(--lemon); border-radius: 36px; padding: 36px; }
+  .final > div { flex: 1 1 360px; }
+</style>

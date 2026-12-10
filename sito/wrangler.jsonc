@@ -1,0 +1,11 @@
+// Cloudflare Workers: sito promozionale paroloop.com, solo file statici generati da Astro in dist/.
+// Separato dal portale (Worker "x7" su app.paroloop.com).
+{
+	"name": "paroloop-sito",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./dist",
+		"not_found_handling": "404-page",
+		"html_handling": "drop-trailing-slash"
+	}
+}

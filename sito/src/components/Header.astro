@@ -1,0 +1,29 @@
+---
+import { LINKS } from '../data/site';
+const path = Astro.url.pathname;
+const nav = [['/libri', 'I libri'], ['/metodo', 'Come funziona'], ['/russo', 'Imparare il russo'], ['/blog', 'Blog'], ['/abbonamento', 'Prezzi']];
+---
+<header class="wrap top">
+  <a href="/" class="logo" aria-label="Paroloop, home">
+    <img src="/img/amici/lup.svg" alt="" width="52" height="37">
+    <span>Paroloop</span>
+  </a>
+  <nav aria-label="Menu principale">
+    {nav.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
+  </nav>
+  <div class="actions">
+    <a href={LINKS.accedi} class="login">Accedi</a>
+    <a href={LINKS.prova} class="btn btn-cta small">Prova gratis</a>
+  </div>
+</header>
+<style>
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 30px; padding-top: 18px; padding-bottom: 18px; }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--head); font-weight: 800; font-size: 1.85rem; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px 22px; font-weight: 700; flex: 1 1 380px; }
+  nav a { text-decoration: none; padding: 4px 0; border-bottom: 3px solid transparent; }
+  nav a[aria-current] { border-color: var(--cta); }
+  .actions { display: flex; gap: 10px; align-items: center; }
+  .login { font-weight: 700; text-decoration: none; padding: 10px 12px; }
+  .small { padding: 9px 20px; font-size: .95rem; box-shadow: 0 4px 0 var(--ink); }
+  @media (max-width: 720px) { nav { order: 3; flex-basis: 100%; gap: 4px 16px; font-size: .95rem; } .logo { font-size: 1.5rem; } .actions { margin-left: auto; } }
+</style>

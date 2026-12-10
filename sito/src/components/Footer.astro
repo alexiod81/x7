@@ -1,0 +1,23 @@
+---
+import { LINKS, SLOGAN } from '../data/site';
+const year = new Date().getFullYear();
+---
+<footer>
+  <div class="wrap cols">
+    <div class="brand"><div class="name">Paroloop</div><p>{SLOGAN}.<br>In famiglia, con gli amici o da soli.</p></div>
+    <div><b>Russo gratis</b><a href={LINKS.alfabeto}>Alfabeto russo</a><a href="/russo">Imparare il russo</a><a href={LINKS.parole}>Carte delle parole</a></div>
+    <div><b>Paroloop</b><a href="/libri">I libri</a><a href="/metodo">Come funziona</a><a href="/famiglie">Per le famiglie</a><a href="/adulti">Per gli adulti</a><a href="/scuole">Per le scuole</a></div>
+    <div><b>Aiuto</b><a href="/abbonamento">Prezzi</a><a href="/blog">Blog</a><a href="/chi-siamo">Chi siamo</a><a href="/contatti">Contatti</a><a href="/privacy">Privacy</a><a href="/termini">Termini</a></div>
+  </div>
+  <p class="wrap small">© {year} Paroloop · Le illustrazioni e i personaggi sono di Paroloop.</p>
+</footer>
+<style>
+  footer { background: var(--ink); color: #E4E0FF; margin-top: 0; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; padding-top: 52px; padding-bottom: 28px; font-size: .95rem; }
+  .cols div { display: flex; flex-direction: column; gap: 6px; }
+  b { color: #fff; margin-bottom: 4px; }
+  a { color: #E4E0FF; text-decoration: none; }
+  a:hover { color: #fff; text-decoration: underline; }
+  .name { font-family: var(--head); font-weight: 800; font-size: 1.9rem; color: #fff; }
+  .small { font-size: .8rem; padding-bottom: 28px; opacity: .8; }
+</style>

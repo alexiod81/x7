@@ -1,0 +1,38 @@
+---
+import { FRIENDS } from '../data/site';
+---
+<section class="band friends">
+  <div class="wrap section">
+    <h2 class="center">Conosci i sette amici (e Lup)</h2>
+    <p class="lead center" style="margin: 12px auto 0; color: #E4E0FF">Ognuno ha la sua voce, il suo oggetto del cuore e il suo colore preferito. E Lup la lumachina si nasconde in ogni pagina dei libri: la trovi?</p>
+    <div class="grid">
+      {FRIENDS.map((f) => (
+        <article class="card friend">
+          <div class="pic" style={`background:${f.tint}`}><img src={`/img/amici/${f.img}.svg`} alt={`${f.name}, ${f.kind}`} loading="lazy"></div>
+          <h3>{f.name}</h3>
+          <p class="kind">{f.kind}</p>
+          <p>{f.detail}</p>
+          <p class="col"><span class="dot" style={`background:${f.color}`}></span>Colore preferito: <span class="ru">{f.ru}</span> <span class="pron">{f.pron}</span> · {f.it}</p>
+        </article>
+      ))}
+      <article class="card friend">
+        <div class="pic" style="background: var(--cream)"><img src="/img/amici/lup.svg" alt="Lup, la lumachina" loading="lazy" style="max-height: 90px"></div>
+        <h3>Lup</h3>
+        <p class="kind">la lumachina</p>
+        <p>Il suo guscio ha i colori di tutti gli amici. Si nasconde in ogni doppia pagina.</p>
+        <p class="col"><span class="ru">ули́тка</span> <span class="pron">ulítka</span> · lumaca</p>
+      </article>
+    </div>
+  </div>
+</section>
+<style>
+  .friends { background: var(--night); color: #fff; }
+  .friend { color: var(--ink); display: flex; flex-direction: column; gap: 6px; padding: 18px; }
+  .pic { height: 150px; border-radius: 16px; display: flex; align-items: flex-end; justify-content: center; }
+  .pic img { max-height: 140px; max-width: 90%; }
+  h3 { margin-top: 8px; }
+  .kind { font-weight: 700; color: var(--muted); font-size: .95rem; }
+  p { font-size: .95rem; }
+  .col { margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .dot { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--ink); }
+</style>

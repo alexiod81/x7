@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /privacy
+Disallow: /termini
+
+Sitemap: https://paroloop.com/sitemap-index.xml

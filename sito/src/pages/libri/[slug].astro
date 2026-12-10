@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import { SITE_VOLUMES, FRIENDS, APP, LINKS, SITE } from '../../data/site';
+import { volumeText, bookWords } from '../../data/content';
+export function getStaticPaths() { return SITE_VOLUMES.map((v) => ({ params: { slug: v.slug }, props: { v } })); }
+const { v } = Astro.props;
+const text = volumeText(v.n);
+const sample = text.spreads.slice(1, 3);
+const words = bookWords(v.n);
+const hero = FRIENDS.find((f) => f.id === v.hero);
+const ISBN: Record<number, string> = { 1: '9798150941243' };
+const book = { '@context': 'https://schema.org', '@type': 'Book', name: `${v.it} (${v.ru})`, bookFormat: 'https://schema.org/Paperback', numberOfPages: 32, inLanguage: ['ru', 'it'], image: `${SITE}/img/libri/isola-${v.n}.webp`, isPartOf: { '@type': 'BookSeries', name: 'Il segreto dell’isola di Paroloop' }, position: v.n, ...(ISBN[v.n] ? { isbn: ISBN[v.n] } : {}), ...(v.amazon ? { offers: { '@type': 'Offer', url: v.amazon, availability: 'https://schema.org/InStock' } } : {}) };
+---
+<Base title={`${v.it}: libro bilingue italiano-russo, volume ${v.n}`} description={`${v.blurb} ${words.length} parole russe nuove, con pronuncia, dizionario illustrato e QR su ogni pagina.`} image={`/img/libri/isola-${v.n}.webp`} jsonld={[book]} type="book">
+  <section class="wrap section split top">
+    <img class="cover" src={`/img/libri/isola-${v.n}.webp`} alt={`Copertina del volume ${v.n}: ${v.it}`} width="800" height="800">
+    <div>
+      <p class="pill">Volume {v.n} · Il segreto dell’isola di Paroloop</p>
+      <h1 style="margin-top: 14px">{v.it}</h1>
+      <p style="margin-top: 8px; font-size: 1.3rem"><span class="ru">{v.ru}</span> · <span class="pron">{v.pron}</span></p>
+      <p class="lead" style="margin-top: 16px">{v.blurb}</p>
+      <ul class="facts"><li>32 pagine a colori, 21,6 × 21,6 cm</li><li>{words.length} parole nuove, tutte con disegno nel dizionario finale</li><li>Un QR su ogni doppia pagina per ascoltarla</li><li>Dai 2 anni, e per adulti principianti</li></ul>
+      <div class="btn-row">
+        {v.published && v.amazon ? <a class="btn btn-cta" href={v.amazon} rel="nofollow sponsored">Compra su Amazon</a> : <span class="btn" aria-disabled="true">Presto su Amazon</span>}
+        <a class="btn" href={`${APP}/r/${v.n}/04`}>Leggi la prima pagina</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="background: var(--ice)">
+    <div class="wrap section">
+      <h2 class="center">Sfoglia due pagine</h2>
+      <p class="lead center" style="margin-top: 10px">Così è scritta ogni doppia pagina: il russo con l’accento, la pronuncia per chi parla italiano e la traduzione.</p>
+      <div class="spreads">
+        {sample.map((s) => (
+          <article class="card spread">
+            <p class="pp">Pagine {s.pages.join('–')}</p>
+            <p class="refrain"><span class="ru">{s.refrain.ru}</span> <span class="pron">{s.refrain.tr}</span> <span class="it">{s.refrain.it}</span></p>
+            <ul>{s.lines.map((l) => <li><b>{l.speaker_label}:</b> <span class="ru">{l.ru}</span><br><span class="pron">{l.tr}</span><br><span class="it">{l.it}</span></li>)}</ul>
+            <a href={`${APP}/r/${v.n}/${s.slug}`}><b>Apri e ascolta questa pagina →</b></a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2 class="center">Le {words.length} parole del libro</h2>
+    <p class="lead center" style="margin-top: 10px">Con un account gratuito diventano carte con disegno e audio da ripassare.</p>
+    <ul class="words">
+      {words.map((w) => <li><img src={`${APP}${w.img}`} alt="" width="64" height="64" loading="lazy"><span class="ru">{w.ru}</span><span class="pron">{w.tr}</span><span class="it">{w.it}</span></li>)}
+    </ul>
+    <p class="center" style="margin-top: 28px"><a class="btn btn-cta" href={LINKS.prova}>Crea l’account gratis</a></p>
+  </section>
+
+  {hero && (
+    <section class="wrap" style="padding-bottom: 72px">
+      <div class="card hero" style={`background:${hero.tint}`}>
+        <img src={`/img/amici/${hero.pose}.svg`} alt="" width="160" height="160" loading="lazy">
+        <div><h2>Il protagonista: {hero.name}</h2><p style="margin-top: 8px">{hero.name}, {hero.kind}. {hero.detail}</p></div>
+      </div>
+    </section>
+  )}
+</Base>
+<style>
+  .top { align-items: flex-start; }
+  .cover { flex: 0 1 460px !important; border: 4px solid var(--ink); border-radius: 18px; }
+  .facts { margin: 18px 0 0; padding-left: 20px; }
+  span.btn[aria-disabled] { opacity: .65; cursor: default; }
+  .spreads { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); margin-top: 32px; }
+  .spread { display: flex; flex-direction: column; gap: 12px; }
+  .pp { font-weight: 800; color: var(--muted); font-size: .9rem; }
+  .refrain { font-size: 1.4rem; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+  .refrain .it, .spread .it { color: var(--muted); font-size: .95rem; }
+  .spread ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+  .words { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .words li { background: #fff; border: 3px solid var(--ink); border-radius: 18px; padding: 12px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .words .it { font-size: .85rem; color: var(--muted); }
+  .hero { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; border-radius: 36px; }
+  .hero > div { flex: 1 1 300px; }
+</style>

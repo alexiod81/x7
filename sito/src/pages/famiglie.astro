@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import { LINKS } from '../data/site';
+import { faqSchema } from '../data/faq';
+const faq: [string, string][] = [
+  ['Mio figlio sente già il russo da un genitore: serve lo stesso?', 'Sì: i libri danno al bambino parole e frasi in più da usare con il genitore madrelingua, e all’altro genitore un modo per partecipare anche senza sapere il russo.'],
+  ['Quanti minuti al giorno?', 'Bastano una storia la sera e 5 minuti di carte o ripasso. La costanza conta più della durata.'],
+  ['Posso avere un profilo per ogni figlio?', 'Sì. Con un solo account crei un profilo per ogni bambino, con il suo nome o soprannome e la sua età. I bambini non hanno account propri.']
+];
+---
+<Base title="Russo per bambini in famiglia: libri bilingui e audio" description="Libri illustrati italiano-russo per bambini dai 2 anni: ritornelli da ripetere, pronuncia scritta per i genitori, QR per ascoltare madrelingua e un profilo per ogni figlio. Ideale per famiglie bilingui." jsonld={[faqSchema(faq)]}>
+  <PageHero kicker="In famiglia" title="La storia della buonanotte, in un’altra lingua" lead="Per le famiglie bilingui che vogliono tenere viva la lingua di mamma o papà, e per chi vuole regalare ai figli una seconda lingua fin da piccoli." img="kalyna_esulta" bg="var(--pink)" cta={[[LINKS.prova, 'Prova gratis'], ['/libri', 'Vedi i libri']]} />
+  <section class="wrap section">
+    <div class="grid">
+      <article class="card"><h3>Anche se non sai il russo</h3><p style="margin-top: 8px">La pronuncia scritta all’italiana e l’audio dal QR ti permettono di leggere con i tuoi figli dalla prima sera.</p></article>
+      <article class="card"><h3>Dai 2 ai 6 anni, e oltre</h3><p style="margin-top: 8px">I piccoli ripetono il ritornello, i più grandi leggono i fumetti dei personaggi. Il percorso cresce con loro.</p></article>
+      <article class="card"><h3>Un profilo per ogni figlio</h3><p style="margin-top: 8px">Carte, giochi e ripasso tengono il segno per ciascun bambino. Tu vedi a che punto è.</p></article>
+    </div>
+  </section>
+  <Faq items={faq} />
+</Base>
