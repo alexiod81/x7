@@ -5,7 +5,7 @@ Regola (alessio, 10/12/2026): **ogni articolo esce solo dopo il suo sì**, almen
 ## Il flusso
 Ritmo (alessio, 10/12/2026): **ogni settimana un articolo sul russo e uno generale**. Il lunedì esce un articolo `tipo` = russo (porta clienti subito), il giovedì uno `tipo` = generale (costruisce autorità).
 
-Inglese (alessio, 10/12/2026: il sito è pronto da subito anche per l'italiano-inglese, così la SEO parte ora): righe `tipo` = inglese, filone `inglese-pratico`, link a `/inglese`. Ogni articolo inglese dice che libri e abbonamento arrivano a febbraio 2027. La pronuncia inglese si scrive all'italiana con l'accento segnato, come nei libri (helóu, e píis ov dhe mèp). Inglese britannico. Il giorno di uscita dipende dalla scelta di alessio (proposta: mercoledì).
+Inglese (alessio, 10/12/2026: il sito è pronto da subito anche per l'italiano-inglese, così la SEO parte ora): righe `tipo` = inglese, filone `inglese-pratico`, link a `/inglese`. Ogni articolo inglese dice che libri e abbonamento arrivano a febbraio 2027. La pronuncia inglese si scrive all'italiana con l'accento segnato, come nei libri (helóu, e píis ov dhe mèp). Inglese britannico. Esce il mercoledì (scelta di alessio, 10/12/2026): lunedì russo, mercoledì inglese, giovedì generale.
 
 1. `blog/calendario.csv`: la coda dei titoli (`stato` = da-fare | in-revisione | pubblicato; `tipo` = russo | generale | inglese), il filone, la ricerca Google da intercettare, il personaggio e le pagine interne da collegare.
 2. Lunedì e giovedì alle 7:00 (ora di Amsterdam) un'attività programmata:
