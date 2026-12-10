@@ -1,0 +1,22 @@
+[
+ {
+  "unit": 1,
+  "book": 1,
+  "theme": "Mare",
+  "title": "Ciao! Chi sei? Dov'è?",
+  "cando": [
+   "Salutare e presentarmi: Приве́т! / Здра́вствуйте! Меня́ зову́т…",
+   "Chiedere il nome a un amico o con il Lei: Как тебя́ зову́т? / Как вас зову́т? — О́чень прия́тно!",
+   "Dire da dove vengo e dove abito: Я из Ита́лии. Я живу́ в Ри́ме.",
+   "Dire che lingue parlo: Я говорю́ по-италья́нски и немно́го по-ру́сски.",
+   "Chiedere e dire dove si trova una cosa: Где буты́лка? — На пля́же.",
+   "Parlare di più cose con il plurale: ры́бы, ча́йки, друзья́"
+  ],
+  "grammar": "Где? в / на + prepositivo e il plurale",
+  "n": {
+   "dialogues": 3,
+   "exercises": 16,
+   "test": 8
+  }
+ }
+]

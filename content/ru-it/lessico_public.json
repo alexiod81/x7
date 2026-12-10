@@ -740,6 +740,10 @@
 "t": "sim"
 },
 {
+"c": "C-E287",
+"t": "sim"
+},
+{
 "c": "C-E651",
 "t": "sound"
 }
@@ -773,7 +777,13 @@
 "book_vol": 2,
 "cat": "parole",
 "presenter": "lup",
-"img": "/img/parole/C-204.webp"
+"img": "/img/parole/C-204.webp",
+"rel": [
+{
+"c": "C-E180",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-205",
@@ -3427,7 +3437,13 @@
 "cat": "parole",
 "presenter": "lup",
 "kind": "function_word",
-"book_vol": 1
+"book_vol": 1,
+"rel": [
+{
+"c": "C-E184",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-E122",
@@ -3847,6 +3863,41 @@
 "cat": "viaggi",
 "presenter": "dario",
 "img": "/img/parole/C-E174.svg"
+},
+{
+"concept": "C-E180",
+"volume": 1,
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup"
+},
+{
+"concept": "C-E181",
+"volume": 1,
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup"
+},
+{
+"concept": "C-E182",
+"volume": 1,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup"
+},
+{
+"concept": "C-E183",
+"volume": 1,
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup"
+},
+{
+"concept": "C-E184",
+"volume": 1,
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup"
 },
 {
 "concept": "C-E201",
@@ -4479,6 +4530,62 @@
 "presenter": "lup"
 },
 {
+"concept": "C-E280",
+"volume": 2,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E281",
+"volume": 2,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E282",
+"volume": 2,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E283",
+"volume": 2,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E284",
+"volume": 2,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E285",
+"volume": 2,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E286",
+"volume": 2,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E287",
+"volume": 2,
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup"
+},
+{
 "concept": "C-E301",
 "volume": 3,
 "origin": "extra",
@@ -5089,6 +5196,64 @@
 "img": "/img/parole/C-E375.svg"
 },
 {
+"concept": "C-E380",
+"volume": 3,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "milo"
+},
+{
+"concept": "C-E381",
+"volume": 3,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "milo"
+},
+{
+"concept": "C-E382",
+"volume": 3,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "milo"
+},
+{
+"concept": "C-E383",
+"volume": 3,
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo"
+},
+{
+"concept": "C-E384",
+"volume": 3,
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo",
+"img": "/img/parole/C-E384.svg"
+},
+{
+"concept": "C-E385",
+"volume": 3,
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo",
+"img": "/img/parole/C-E385.svg"
+},
+{
+"concept": "C-E386",
+"volume": 3,
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo"
+},
+{
+"concept": "C-E387",
+"volume": 3,
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo"
+},
+{
 "concept": "C-E401",
 "volume": 4,
 "origin": "extra",
@@ -5692,6 +5857,20 @@
 "book_vol": 2
 },
 {
+"concept": "C-E480",
+"volume": 4,
+"origin": "extra",
+"cat": "parole",
+"presenter": "fleur"
+},
+{
+"concept": "C-E481",
+"volume": 4,
+"origin": "extra",
+"cat": "parole",
+"presenter": "fleur"
+},
+{
 "concept": "C-E501",
 "volume": 5,
 "origin": "extra",
@@ -6169,6 +6348,27 @@
 "origin": "extra",
 "cat": "tempo",
 "presenter": "lup"
+},
+{
+"concept": "C-E580",
+"volume": 5,
+"origin": "extra",
+"cat": "parole",
+"presenter": "tomas"
+},
+{
+"concept": "C-E581",
+"volume": 5,
+"origin": "extra",
+"cat": "parole",
+"presenter": "tomas"
+},
+{
+"concept": "C-E582",
+"volume": 5,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "tomas"
 },
 {
 "concept": "C-E601",
@@ -6746,6 +6946,27 @@
 "img": "/img/parole/C-E673.svg"
 },
 {
+"concept": "C-E680",
+"volume": 6,
+"origin": "extra",
+"cat": "parole",
+"presenter": "romy"
+},
+{
+"concept": "C-E681",
+"volume": 6,
+"origin": "extra",
+"cat": "azioni",
+"presenter": "romy"
+},
+{
+"concept": "C-E682",
+"volume": 6,
+"origin": "extra",
+"cat": "parole",
+"presenter": "romy"
+},
+{
 "concept": "C-E701",
 "volume": 7,
 "origin": "extra",
@@ -7249,6 +7470,22 @@
 "cat": "saluti",
 "presenter": "esmee",
 "img": "/img/parole/C-E762.svg"
+},
+{
+"concept": "C-E780",
+"volume": 7,
+"origin": "extra",
+"cat": "scuola",
+"presenter": "esmee",
+"img": "/img/parole/C-E780.svg"
+},
+{
+"concept": "C-E781",
+"volume": 7,
+"origin": "extra",
+"cat": "scuola",
+"presenter": "esmee",
+"img": "/img/parole/C-E781.svg"
 }
 ]
 }

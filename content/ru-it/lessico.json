@@ -740,6 +740,10 @@
 "t": "sim"
 },
 {
+"c": "C-E287",
+"t": "sim"
+},
+{
 "c": "C-E651",
 "t": "sound"
 }
@@ -773,7 +777,13 @@
 "book_vol": 2,
 "cat": "parole",
 "presenter": "lup",
-"img": "/img/parole/C-204.webp"
+"img": "/img/parole/C-204.webp",
+"rel": [
+{
+"c": "C-E180",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-205",
@@ -1432,6 +1442,10 @@
 {
 "c": "C-302",
 "t": "pair"
+},
+{
+"c": "C-E181",
+"t": "sim"
 }
 ]
 },
@@ -2523,7 +2537,13 @@
 "book_vol": 4,
 "cat": "natura",
 "presenter": "lup",
-"img": "/img/parole/C-430.webp"
+"img": "/img/parole/C-430.webp",
+"rel": [
+{
+"c": "C-E384",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-431",
@@ -2699,6 +2719,10 @@
 "presenter": "lup",
 "img": "/img/parole/C-442.webp",
 "rel": [
+{
+"c": "C-E384",
+"t": "ant"
+},
 {
 "c": "C-624",
 "t": "sound"
@@ -3917,7 +3941,13 @@
 "book_vol": 6,
 "cat": "tempo",
 "presenter": "lup",
-"img": "/img/parole/C-629.webp"
+"img": "/img/parole/C-629.webp",
+"rel": [
+{
+"c": "C-E680",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-630",
@@ -4213,7 +4243,13 @@
 "book_vol": 7,
 "cat": "parole",
 "presenter": "lup",
-"img": "/img/parole/C-704.webp"
+"img": "/img/parole/C-704.webp",
+"rel": [
+{
+"c": "C-E682",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-705",
@@ -4285,7 +4321,13 @@
 "book_vol": 7,
 "cat": "azioni",
 "presenter": "lup",
-"img": "/img/parole/C-708.webp"
+"img": "/img/parole/C-708.webp",
+"rel": [
+{
+"c": "C-E286",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-709",
@@ -4659,7 +4701,13 @@
 "book_vol": 7,
 "cat": "parole",
 "presenter": "lup",
-"img": "/img/parole/C-732.webp"
+"img": "/img/parole/C-732.webp",
+"rel": [
+{
+"c": "C-E480",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-733",
@@ -4817,6 +4865,10 @@
 {
 "c": "C-202",
 "t": "sim"
+},
+{
+"c": "C-E287",
+"t": "sound"
 }
 ]
 },
@@ -4835,6 +4887,10 @@
 "rel": [
 {
 "c": "C-E105",
+"t": "sound"
+},
+{
+"c": "C-E384",
 "t": "sound"
 }
 ]
@@ -4944,6 +5000,10 @@
 "rel": [
 {
 "c": "C-E116",
+"t": "sim"
+},
+{
+"c": "C-E383",
 "t": "sim"
 }
 ]
@@ -5080,7 +5140,13 @@
 "cat": "parole",
 "presenter": "lup",
 "kind": "function_word",
-"book_vol": 1
+"book_vol": 1,
+"rel": [
+{
+"c": "C-E184",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-E122",
@@ -5149,6 +5215,10 @@
 },
 {
 "c": "C-525",
+"t": "sound"
+},
+{
+"c": "C-E181",
 "t": "sound"
 }
 ]
@@ -5457,7 +5527,13 @@
 "kind": "action",
 "forms": "я говорю́, ты говори́шь",
 "forms_tr": "ia gavariú, ty gavarísh",
-"img": "/img/parole/C-E144.svg"
+"img": "/img/parole/C-E144.svg",
+"rel": [
+{
+"c": "C-E280",
+"t": "pair"
+}
+]
 },
 {
 "concept": "C-E145",
@@ -5530,6 +5606,10 @@
 {
 "c": "C-E149",
 "t": "ant"
+},
+{
+"c": "C-E281",
+"t": "pair"
 }
 ]
 },
@@ -5550,6 +5630,10 @@
 {
 "c": "C-E148",
 "t": "ant"
+},
+{
+"c": "C-E282",
+"t": "pair"
 }
 ]
 },
@@ -5850,7 +5934,17 @@
 "cat": "parole",
 "presenter": "lup",
 "kind": "function_word",
-"img": "/img/parole/C-E168.svg"
+"img": "/img/parole/C-E168.svg",
+"rel": [
+{
+"c": "C-E480",
+"t": "sim"
+},
+{
+"c": "C-E384",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E169",
@@ -5947,6 +6041,89 @@
 "forms": "корабли́",
 "forms_tr": "karablí",
 "img": "/img/parole/C-E174.svg"
+},
+{
+"concept": "C-E180",
+"volume": 1,
+"ru": "а",
+"tr": "a",
+"it": "e, invece (contrasto)",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "function_word",
+"rel": [
+{
+"c": "C-204",
+"t": "sim"
+}
+]
+},
+{
+"concept": "C-E181",
+"volume": 1,
+"ru": "тут",
+"tr": "tut",
+"it": "qui (parlato)",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "function_word",
+"rel": [
+{
+"c": "C-303",
+"t": "sim"
+},
+{
+"c": "C-E124",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E182",
+"volume": 1,
+"ru": "называ́ться",
+"tr": "nazyvátsa",
+"it": "chiamarsi (cose)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "lup",
+"kind": "action",
+"forms": "называ́ется, называ́ются",
+"forms_tr": "nazyváitsa, nazyváiutsa"
+},
+{
+"concept": "C-E183",
+"volume": 1,
+"ru": "иностра́нный",
+"tr": "inastránnyi",
+"it": "straniero",
+"origin": "extra",
+"cat": "qualita",
+"presenter": "lup",
+"kind": "quality",
+"forms": "иностра́нная, иностра́нное, иностра́нные",
+"forms_tr": "inastránnaia, inastránnaie, inastránnyie"
+},
+{
+"concept": "C-E184",
+"volume": 1,
+"ru": "весь",
+"tr": "vies",
+"it": "tutto, intero",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "function_word",
+"forms": "вся, всё, все",
+"forms_tr": "fsia, fsio, fsie",
+"rel": [
+{
+"c": "C-E121",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-E201",
@@ -6104,6 +6281,10 @@
 {
 "c": "C-E206",
 "t": "pair"
+},
+{
+"c": "C-E285",
+"t": "sound"
 }
 ]
 },
@@ -6822,7 +7003,13 @@
 "kind": "action",
 "forms": "я де́лаю, ты де́лаешь",
 "forms_tr": "ia diélaiu, ty diélaish",
-"img": "/img/parole/C-E249.svg"
+"img": "/img/parole/C-E249.svg",
+"rel": [
+{
+"c": "C-E283",
+"t": "pair"
+}
+]
 },
 {
 "concept": "C-E250",
@@ -6970,7 +7157,13 @@
 "kind": "action",
 "forms": "я жду, ты ждёшь",
 "forms_tr": "ia zhdu, ty zhdiosh",
-"img": "/img/parole/C-E257.svg"
+"img": "/img/parole/C-E257.svg",
+"rel": [
+{
+"c": "C-E285",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E258",
@@ -7324,6 +7517,174 @@
 "presenter": "lup",
 "kind": "function_word",
 "book_vol": 4
+},
+{
+"concept": "C-E280",
+"volume": 2,
+"ru": "сказа́ть",
+"tr": "skazát",
+"it": "dire (una volta, detto)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna",
+"kind": "action",
+"forms": "скажу́, ска́жешь; сказа́л",
+"forms_tr": "skazhú, skázhesh; skazál",
+"rel": [
+{
+"c": "C-E144",
+"t": "pair"
+}
+]
+},
+{
+"concept": "C-E281",
+"volume": 2,
+"ru": "спроси́ть",
+"tr": "sprasít",
+"it": "chiedere (una volta, chiesto)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna",
+"kind": "action",
+"forms": "спрошу́, спро́сишь; спроси́л",
+"forms_tr": "sprashú, sprósish; sprasíl",
+"rel": [
+{
+"c": "C-E148",
+"t": "pair"
+},
+{
+"c": "C-E753",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E282",
+"volume": 2,
+"ru": "отве́тить",
+"tr": "atviétit",
+"it": "rispondere (una volta, risposto)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna",
+"kind": "action",
+"forms": "отве́чу, отве́тишь; отве́тил",
+"forms_tr": "atviéciu, atviétish; atviétil",
+"rel": [
+{
+"c": "C-E149",
+"t": "pair"
+}
+]
+},
+{
+"concept": "C-E283",
+"volume": 2,
+"ru": "сде́лать",
+"tr": "zdiélat",
+"it": "fare (una volta, fatto)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna",
+"kind": "action",
+"forms": "сде́лаю, сде́лаешь; сде́лал",
+"forms_tr": "zdiélaiu, zdiélaish; zdiélal",
+"rel": [
+{
+"c": "C-E249",
+"t": "pair"
+}
+]
+},
+{
+"concept": "C-E284",
+"volume": 2,
+"ru": "взять",
+"tr": "vziat",
+"it": "prendere (una volta, preso)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna",
+"kind": "action",
+"forms": "возьму́, возьмёшь; взял",
+"forms_tr": "vazmú, vazmiósh; vzial",
+"rel": [
+{
+"c": "C-E468",
+"t": "pair"
+}
+]
+},
+{
+"concept": "C-E285",
+"volume": 2,
+"ru": "дать",
+"tr": "dat",
+"it": "dare (una volta, dato)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna",
+"kind": "action",
+"forms": "дам, дашь; дал",
+"forms_tr": "dam, dash; dal",
+"rel": [
+{
+"c": "C-E749",
+"t": "pair"
+},
+{
+"c": "C-E207",
+"t": "sound"
+},
+{
+"c": "C-E257",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E286",
+"volume": 2,
+"ru": "слы́шать",
+"tr": "slýshat",
+"it": "sentire (con le orecchie)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "kalyna",
+"kind": "action",
+"forms": "слы́шу, слы́шишь",
+"forms_tr": "slýshu, slýshish",
+"rel": [
+{
+"c": "C-708",
+"t": "sim"
+}
+]
+},
+{
+"concept": "C-E287",
+"volume": 2,
+"ru": "свой",
+"tr": "svoi",
+"it": "proprio, suo (di chi parla)",
+"origin": "extra",
+"cat": "parole",
+"presenter": "lup",
+"kind": "function_word",
+"forms": "своя́, своё, свои́",
+"forms_tr": "svaiá, svaió, svaí",
+"rel": [
+{
+"c": "C-202",
+"t": "sim"
+},
+{
+"c": "C-E103",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E301",
@@ -8032,6 +8393,10 @@
 {
 "c": "C-E345",
 "t": "ant"
+},
+{
+"c": "C-E380",
+"t": "pair"
 }
 ]
 },
@@ -8052,6 +8417,10 @@
 {
 "c": "C-E344",
 "t": "ant"
+},
+{
+"c": "C-E381",
+"t": "pair"
 },
 {
 "c": "C-E342",
@@ -8574,6 +8943,150 @@
 "forms": "за́йцы",
 "forms_tr": "záitsy",
 "img": "/img/parole/C-E375.svg"
+},
+{
+"concept": "C-E380",
+"volume": 3,
+"ru": "прийти́",
+"tr": "priití",
+"it": "arrivare (a piedi, una volta)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "milo",
+"kind": "action",
+"forms": "приду́, придёшь; пришёл",
+"forms_tr": "pridú, pridiósh; prishól",
+"rel": [
+{
+"c": "C-E344",
+"t": "pair"
+}
+]
+},
+{
+"concept": "C-E381",
+"volume": 3,
+"ru": "уйти́",
+"tr": "uití",
+"it": "andare via (una volta)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "milo",
+"kind": "action",
+"forms": "уйду́, уйдёшь; ушёл",
+"forms_tr": "uidú, uidiósh; ushól",
+"rel": [
+{
+"c": "C-E345",
+"t": "pair"
+}
+]
+},
+{
+"concept": "C-E382",
+"volume": 3,
+"ru": "приезжа́ть",
+"tr": "priizzhát",
+"it": "arrivare (con un mezzo)",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "milo",
+"kind": "action",
+"forms": "приезжа́ю, приезжа́ешь",
+"forms_tr": "priizzháiu, priizzháish"
+},
+{
+"concept": "C-E383",
+"volume": 3,
+"ru": "заче́м",
+"tr": "zaciém",
+"it": "a che scopo? perché?",
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo",
+"kind": "function_word",
+"rel": [
+{
+"c": "C-E111",
+"t": "sim"
+}
+]
+},
+{
+"concept": "C-E384",
+"volume": 3,
+"ru": "над",
+"tr": "nat",
+"it": "sopra",
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo",
+"kind": "function_word",
+"img": "/img/parole/C-E384.svg",
+"rel": [
+{
+"c": "C-442",
+"t": "ant"
+},
+{
+"c": "C-430",
+"t": "sound"
+},
+{
+"c": "C-E104",
+"t": "sound"
+},
+{
+"c": "C-E168",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E385",
+"volume": 3,
+"ru": "пе́ред",
+"tr": "piérit",
+"it": "davanti a",
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo",
+"kind": "function_word",
+"img": "/img/parole/C-E385.svg",
+"rel": [
+{
+"c": "C-E386",
+"t": "ant"
+}
+]
+},
+{
+"concept": "C-E386",
+"volume": 3,
+"ru": "за",
+"tr": "za",
+"it": "dietro, oltre",
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo",
+"kind": "function_word",
+"rel": [
+{
+"c": "C-E385",
+"t": "ant"
+}
+]
+},
+{
+"concept": "C-E387",
+"volume": 3,
+"ru": "ме́жду",
+"tr": "miézhdu",
+"it": "tra, fra",
+"origin": "extra",
+"cat": "parole",
+"presenter": "milo",
+"kind": "function_word"
 },
 {
 "concept": "C-E401",
@@ -9688,6 +10201,10 @@
 "img": "/img/parole/C-E468.svg",
 "rel": [
 {
+"c": "C-E284",
+"t": "pair"
+},
+{
 "c": "C-211",
 "t": "sound"
 }
@@ -9809,6 +10326,40 @@
 "presenter": "lup",
 "kind": "function_word",
 "book_vol": 2
+},
+{
+"concept": "C-E480",
+"volume": 4,
+"ru": "ну́жно",
+"tr": "núzhna",
+"it": "bisogna, serve",
+"origin": "extra",
+"cat": "parole",
+"presenter": "fleur",
+"kind": "function_word",
+"rel": [
+{
+"c": "C-E168",
+"t": "sim"
+},
+{
+"c": "C-732",
+"t": "sound"
+}
+]
+},
+{
+"concept": "C-E481",
+"volume": 4,
+"ru": "до́лжен",
+"tr": "dólzhen",
+"it": "deve, dovere",
+"origin": "extra",
+"cat": "parole",
+"presenter": "fleur",
+"kind": "function_word",
+"forms": "должна́, должно́, должны́",
+"forms_tr": "dalzhná, dalzhnó, dalzhný"
 },
 {
 "concept": "C-E501",
@@ -10673,7 +11224,13 @@
 "kind": "action",
 "forms": "я начина́ю, ты начина́ешь",
 "forms_tr": "ia nacináiu, ty nacináish",
-"img": "/img/parole/C-E551.svg"
+"img": "/img/parole/C-E551.svg",
+"rel": [
+{
+"c": "C-E681",
+"t": "ant"
+}
+]
 },
 {
 "concept": "C-E552",
@@ -10812,6 +11369,41 @@
 "cat": "tempo",
 "presenter": "lup",
 "kind": "function_word"
+},
+{
+"concept": "C-E580",
+"volume": 5,
+"ru": "е́сли",
+"tr": "iésli",
+"it": "se",
+"origin": "extra",
+"cat": "parole",
+"presenter": "tomas",
+"kind": "function_word"
+},
+{
+"concept": "C-E581",
+"volume": 5,
+"ru": "что́бы",
+"tr": "shtóby",
+"it": "perché, affinché",
+"origin": "extra",
+"cat": "parole",
+"presenter": "tomas",
+"kind": "function_word"
+},
+{
+"concept": "C-E582",
+"volume": 5,
+"ru": "интересова́ться",
+"tr": "intirisavátsa",
+"it": "interessarsi",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "tomas",
+"kind": "action",
+"forms": "интересу́юсь, интересу́ешься",
+"forms_tr": "intirisúius, intirisúishsia"
 },
 {
 "concept": "C-E601",
@@ -11874,6 +12466,59 @@
 "img": "/img/parole/C-E673.svg"
 },
 {
+"concept": "C-E680",
+"volume": 6,
+"ru": "тепе́рь",
+"tr": "tipiér",
+"it": "ora, adesso (ormai)",
+"origin": "extra",
+"cat": "parole",
+"presenter": "romy",
+"kind": "function_word",
+"rel": [
+{
+"c": "C-629",
+"t": "sim"
+}
+]
+},
+{
+"concept": "C-E681",
+"volume": 6,
+"ru": "зака́нчивать",
+"tr": "zakáncivat",
+"it": "finire",
+"origin": "extra",
+"cat": "azioni",
+"presenter": "romy",
+"kind": "action",
+"forms": "зака́нчиваю, зака́нчиваешь",
+"forms_tr": "zakáncivaiu, zakáncivaish",
+"rel": [
+{
+"c": "C-E551",
+"t": "ant"
+}
+]
+},
+{
+"concept": "C-E682",
+"volume": 6,
+"ru": "та́кже",
+"tr": "tágzhe",
+"it": "anche, inoltre",
+"origin": "extra",
+"cat": "parole",
+"presenter": "romy",
+"kind": "function_word",
+"rel": [
+{
+"c": "C-704",
+"t": "sim"
+}
+]
+},
+{
 "concept": "C-E701",
 "volume": 7,
 "ru": "нра́виться",
@@ -12668,7 +13313,13 @@
 "kind": "action",
 "forms": "я даю́, ты даёшь",
 "forms_tr": "ia daiú, ty daiósh",
-"img": "/img/parole/C-E749.svg"
+"img": "/img/parole/C-E749.svg",
+"rel": [
+{
+"c": "C-E285",
+"t": "pair"
+}
+]
 },
 {
 "concept": "C-E750",
@@ -12730,7 +13381,13 @@
 "kind": "action",
 "forms": "я прошу́, ты про́сишь",
 "forms_tr": "ia prashú, ty prósish",
-"img": "/img/parole/C-E753.svg"
+"img": "/img/parole/C-E753.svg",
+"rel": [
+{
+"c": "C-E281",
+"t": "sound"
+}
+]
 },
 {
 "concept": "C-E754",
@@ -12858,6 +13515,44 @@
 "presenter": "esmee",
 "kind": "phrase",
 "img": "/img/parole/C-E762.svg"
+},
+{
+"concept": "C-E780",
+"volume": 7,
+"ru": "газе́та",
+"tr": "gaziéta",
+"it": "giornale",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "esmee",
+"kind": "object",
+"gender": "f",
+"img": "/img/parole/C-E780.svg",
+"rel": [
+{
+"c": "C-E781",
+"t": "sim"
+}
+]
+},
+{
+"concept": "C-E781",
+"volume": 7,
+"ru": "журна́л",
+"tr": "zhurnál",
+"it": "rivista",
+"origin": "extra",
+"cat": "scuola",
+"presenter": "esmee",
+"kind": "object",
+"gender": "m",
+"img": "/img/parole/C-E781.svg",
+"rel": [
+{
+"c": "C-E780",
+"t": "sim"
+}
+]
 }
 ]
 }

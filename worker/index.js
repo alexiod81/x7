@@ -8,7 +8,8 @@ import extra from '../content/ru-it/lessico_extra.json';
 import esempi from '../content/ru-it/alfabeto_esempi.json';
 import extraEn from '../content/en-it/lessico_extra.json';
 import percorsoEn from '../content/en-it/percorso_extra.json';
-const PERCORSO = { 'en-it': percorsoEn };
+import percorsoRu from '../content/ru-it/percorso_extra.json';
+const PERCORSO = { 'en-it': percorsoEn, 'ru-it': percorsoRu };
 // parole riservate agli abbonati (testo e audio); quelle d'esempio dell'alfabeto hanno l'audio libero
 const LOCKED = new Set(extra.map((w) => w.concept));
 for (const list of Object.values(esempi)) for (const c of list) LOCKED.delete(c);

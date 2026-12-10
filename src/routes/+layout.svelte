@@ -49,6 +49,7 @@
 		<a href="/parole" aria-current={page.url.pathname.startsWith('/parol') || page.url.pathname.startsWith('/carte') ? 'page' : undefined}>Carte</a>
 		<a href="/ripasso" aria-current={page.url.pathname.startsWith('/ripasso') ? 'page' : undefined}>Ripasso</a>
 		<a href="/giochi" aria-current={page.url.pathname.startsWith('/giochi') ? 'page' : undefined}>Giochi</a>
+		<a href="/percorso" aria-current={page.url.pathname.startsWith('/percorso') ? 'page' : undefined}>Percorso A1</a>
 		<a href="/alfabeto" aria-current={page.url.pathname.startsWith('/alfabeto') ? 'page' : undefined}>Alfabeto</a>
 	</nav>
 	{/if}

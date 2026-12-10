@@ -73,6 +73,11 @@ C-E171	1	Mare	spiaggia	пляж	pliash	beach	biic'	object	m	пля́жи	pliázh
 C-E172	1	Mare	isola	о́стров	óstraf	island	áilend	object	m	острова́	astravá		dario	False	2	A1
 C-E173	1	Mare	riva, costa	бе́рег	biérik	shore	shoo	object	m	берега́	birigá		dario	False	2	A1
 C-E174	1	Mare	nave	кора́бль	karábl	ship	ship	object	m	корабли́	karablí		dario	False	2	A1
+C-E180	1	Mare	e, invece (contrasto)	а	a	and, but (contrast)		function_word				rel:и	lup	False	11	A1
+C-E181	1	Mare	qui (parlato)	тут	tut	here (colloquial)		function_word				rel:здесь	lup	False	11	A1
+C-E182	1	Mare	chiamarsi (cose)	называ́ться	nazyvátsa	to be called (things)		action		называ́ется, называ́ются	nazyváitsa, nazyváiutsa		lup	False	11	A1
+C-E183	1	Mare	straniero	иностра́нный	inastránnyi	foreign		quality		иностра́нная, иностра́нное, иностра́нные	inastránnaia, inastránnaie, inastránnyie		lup	False	11	A1
+C-E184	1	Mare	tutto, intero	весь	vies	all, whole		function_word		вся, всё, все	fsia, fsio, fsie	rel:все	lup	False	11	A1
 C-E201	2	Festa	figlio	сын	syn	son	san	object	m	сыновья́	synaviá	pair:дочь	kalyna	False	2	A1
 C-E202	2	Festa	figlia	дочь	doc'	daughter	dóote	object	f	до́чери	dóciri	pair:сын	kalyna	False	2	A1
 C-E203	2	Festa	marito	муж	mush	husband	házbend	object	m	мужья́	muzhiá	pair:жена́	kalyna	False	2	A1
@@ -148,7 +153,15 @@ C-E272	2	Festa	di giorno, di pomeriggio	днём	dniom	in the afternoon	in dhe a
 C-E273	2	Festa	di sera	ве́чером	viéciram	in the evening	in dhe íivning	function_word				rel:ве́чер	lup	False	3	A1
 C-E274	2	Festa	di notte	но́чью	nóciu	at night	èt nait	function_word				rel:ночь	lup	False	3	A1
 C-E275	2	Festa	di solito	обы́чно	abýc'na	usually	iúuzhueli	function_word					lup	False	3	A1
-C-E276	2	Festa	presso, da (у меня = io ho)	у	u	at, by (у меня есть = I have)	èt, bai	function_word					lup	True	3	A1
+C-E276	2	Festa	presso, da (у меня = io ho)	у	u	at (at Grandma's)	èt (èt grènmaz)	function_word					lup	True	3	A1
+C-E280	2	Festa	dire (una volta, detto)	сказа́ть	skazát	to say (once)		action		скажу́, ска́жешь; сказа́л	skazhú, skázhesh; skazál	pair:говори́ть	kalyna	False	11	A1
+C-E281	2	Festa	chiedere (una volta, chiesto)	спроси́ть	sprasít	to ask (once)		action		спрошу́, спро́сишь; спроси́л	sprashú, sprósish; sprasíl	pair:спра́шивать	kalyna	False	11	A1
+C-E282	2	Festa	rispondere (una volta, risposto)	отве́тить	atviétit	to answer (once)		action		отве́чу, отве́тишь; отве́тил	atviéciu, atviétish; atviétil	pair:отвеча́ть	kalyna	False	11	A1
+C-E283	2	Festa	fare (una volta, fatto)	сде́лать	zdiélat	to do, make (once)		action		сде́лаю, сде́лаешь; сде́лал	zdiélaiu, zdiélaish; zdiélal	pair:де́лать	kalyna	False	11	A1
+C-E284	2	Festa	prendere (una volta, preso)	взять	vziat	to take (once)		action		возьму́, возьмёшь; взял	vazmú, vazmiósh; vzial	pair:брать	kalyna	False	11	A1
+C-E285	2	Festa	dare (una volta, dato)	дать	dat	to give (once)		action		дам, дашь; дал	dam, dash; dal	pair:дава́ть	kalyna	False	11	A1
+C-E286	2	Festa	sentire (con le orecchie)	слы́шать	slýshat	to hear		action		слы́шу, слы́шишь	slýshu, slýshish	rel:слу́шать	kalyna	False	11	A1
+C-E287	2	Festa	proprio, suo (di chi parla)	свой	svoi	one's own		function_word		своя́, своё, свои́	svaiá, svaió, svaí	rel:мой	lup	False	11	A1
 C-E301	3	Neve	stazione	вокза́л	vagzál	railway station	réiluei stéishen	object	m	вокза́лы	vagzály	rel:по́езд	milo	False	4	A1
 C-E302	3	Neve	aeroporto	аэропо́рт	aerapórt	airport	èapoot	object	m	аэропо́рты	aerapórty	rel:самолёт	milo	False	4	A1
 C-E303	3	Neve	fermata	остано́вка	astanófka	stop (bus)	stop	object	f	остано́вки	astanófki	rel:авто́бус	milo	False	4	A1
@@ -224,6 +237,14 @@ C-E372	3	Neve	orso	медве́дь	midviét	bear	bèa	object	m	медве́ди
 C-E373	3	Neve	lupo	волк	volk	wolf	uulf	object	m	во́лки	vólki		milo	False	5	A1
 C-E374	3	Neve	volpe	лиса́	lisá	fox	foks	object	f	ли́сы	lísy		milo	False	5	A1
 C-E375	3	Neve	lepre	за́яц	záits	hare	hèa	object	m	за́йцы	záitsy		milo	False	5	A1
+C-E380	3	Neve	arrivare (a piedi, una volta)	прийти́	priití	to arrive on foot (once)		action		приду́, придёшь; пришёл	pridú, pridiósh; prishól	pair:приходи́ть	milo	False	11	A1
+C-E381	3	Neve	andare via (una volta)	уйти́	uití	to leave (once)		action		уйду́, уйдёшь; ушёл	uidú, uidiósh; ushól	pair:уходи́ть	milo	False	11	A1
+C-E382	3	Neve	arrivare (con un mezzo)	приезжа́ть	priizzhát	to arrive (by transport)		action		приезжа́ю, приезжа́ешь	priizzháiu, priizzháish	pair:прие́хать	milo	False	11	A1
+C-E383	3	Neve	a che scopo? perché?	заче́м	zaciém	what for?		function_word				rel:почему́	milo	False	11	A1
+C-E384	3	Neve	sopra	над	nat	above, over		function_word				ant:под	milo	False	11	A1
+C-E385	3	Neve	davanti a	пе́ред	piérit	in front of		function_word				ant:за	milo	False	11	A1
+C-E386	3	Neve	dietro, oltre	за	za	behind		function_word				ant:пе́ред	milo	False	11	A1
+C-E387	3	Neve	tra, fra	ме́жду	miézhdu	between		function_word					milo	False	11	A1
 C-E401	4	Giardino	comprare	покупа́ть	pakupát	to buy	tu bai	action		я покупа́ю, ты покупа́ешь; pf купи́ть	ia pakupáiu, ty pakupáish; pf kupít		fleur	False	5	A1
 C-E402	4	Giardino	comprare (una volta, comprato)	купи́ть	kupít	to buy (perfective)	tu bai	action		я куплю́, ты ку́пишь	ia kupliú, ty kúpish	pair:покупа́ть	fleur	False	5	A1
 C-E403	4	Giardino	costare	сто́ить	stóit	to cost	tu kost	action		он сто́ит, они́ сто́ят	on stóit, aní stóit		fleur	False	5	A1
@@ -299,6 +320,8 @@ C-E472	4	Giardino	fresco	све́жий	sviézhii	fresh	fresh	quality		све́�
 C-E473	4	Giardino	aspro	ки́слый	kíslyi	sour	sáue	quality		ки́слая, ки́слое	kíslaia, kíslaie	ant:сла́дкий	fleur	False	6	A1
 C-E474	4	Giardino	senza	без	bies	without	uidháut	function_word				ant:с	lup	False	6	A1
 C-E475	4	Giardino	per (destinato a)	для	dlia	for	foo	function_word					lup	True	6	A1
+C-E480	4	Giardino	bisogna, serve	ну́жно	núzhna	it is necessary, need		function_word				rel:на́до	fleur	False	11	A1
+C-E481	4	Giardino	deve, dovere	до́лжен	dólzhen	must, have to		function_word		должна́, должно́, должны́	dalzhná, dalzhnó, dalzhný		fleur	False	11	A1
 C-E501	5	Sport	medico	врач	vrac'	doctor	dókte	object	m	врачи́	vrací		tomas	False	7	A1
 C-E502	5	Sport	medicina	лека́рство	likárstva	medicine	médsin	object	n	лека́рства	likárstva		tomas	False	7	A1
 C-E503	5	Sport	fa male (a me)	боли́т	balít	it hurts	it höts	phrase		у меня́ боли́т…	u miniá balít…	rel:бо́льно	tomas	False	7	A1
@@ -359,6 +382,9 @@ C-E557	5	Sport	stadio	стадио́н	stadión	stadium	stéidiem	object	m	ст�
 C-E558	5	Sport	sci	лы́жи	lýzhi	skis	skiiz	object	pl				tomas	False	8	A1
 C-E559	5	Sport	ieri	вчера́	fcirá	yesterday	iéstedei	function_word				ant:за́втра	lup	False	8	A1
 C-E560	5	Sport	prima, una volta	ра́ньше	ránshe	before, earlier	bifóo, öölie	function_word					lup	False	8	A1
+C-E580	5	Sport	se	е́сли	iésli	if		function_word					tomas	False	11	A1
+C-E581	5	Sport	perché, affinché	что́бы	shtóby	so that, in order to		function_word					tomas	False	11	A1
+C-E582	5	Sport	interessarsi	интересова́ться	intirisavátsa	to be interested in		action		интересу́юсь, интересу́ешься	intirisúius, intirisúishsia		tomas	False	11	A1
 C-E601	6	Razzo	undici	оди́ннадцать	adínnattsat	eleven	iléven	function_word					romy	False	8	A1
 C-E602	6	Razzo	dodici	двена́дцать	dvináttsat	twelve	tuelv	function_word					romy	False	8	A1
 C-E603	6	Razzo	tredici	трина́дцать	trináttsat	thirteen	thöötíin	function_word					romy	False	8	A1
@@ -426,12 +452,15 @@ C-E664	6	Razzo	presto, tra poco	ско́ро	skóra	soon	suun	function_word					
 C-E665	6	Razzo	a lungo	до́лго	dólga	for a long time	foo e long taim	function_word					romy	False	9	A1
 C-E666	6	Razzo	tra (tempo)	че́рез	ciéris	in (time), across	in, ekrós	function_word					romy	False	9	A1
 C-E667	6	Razzo	fa	наза́д	nazát	ago	egóu	function_word					romy	False	9	A1
-C-E668	6	Razzo	sempre	всегда́	fsigdá	always	óoluеiz	function_word				ant:никогда́	romy	False	9	A1
+C-E668	6	Razzo	sempre	всегда́	fsigdá	always	óolueiz	function_word				ant:никогда́	romy	False	9	A1
 C-E669	6	Razzo	a volte	иногда́	inagdá	sometimes	sámtaimz	function_word					romy	False	9	A1
 C-E670	6	Razzo	mai	никогда́	nikagdá	never	néve	function_word				ant:всегда́	romy	False	9	A1
 C-E671	6	Razzo	spesso	ча́сто	ciásta	often	ófen	function_word				ant:ре́дко	romy	False	9	A1
 C-E672	6	Razzo	raramente	ре́дко	riétka	rarely	rèeli	function_word				ant:ча́сто	romy	False	9	A1
 C-E673	6	Razzo	essere in ritardo	опа́здывать	apázdyvat	to be late	tu bii leit	action		я опа́здываю, ты опа́здываешь	ia apázdyvaiu, ty apázdyvaish		romy	False	9	A1
+C-E680	6	Razzo	ora, adesso (ormai)	тепе́рь	tipiér	now (from now on)		function_word				rel:сейча́с	romy	False	11	A1
+C-E681	6	Razzo	finire	зака́нчивать	zakáncivat	to finish		action		зака́нчиваю, зака́нчиваешь	zakáncivaiu, zakáncivaish	ant:начина́ть	romy	False	11	A1
+C-E682	6	Razzo	anche, inoltre	та́кже	tágzhe	also, as well		function_word				rel:то́же	romy	False	11	A1
 C-E701	7	Concerto	piacere	нра́виться	nrávitsa	to like (it pleases me)	tu laik	action		мне нра́вится, мне нра́вятся	mnie nrávitsa, mnie nrávitsa	rel:люби́ть	esmee	False	9	A1
 C-E702	7	Concerto	studiare (a scuola, all'università)	учи́ться	ucítsa	to study (at school)	tu stádi	action		я учу́сь, ты у́чишься	ia uciús, ty úcishsia		esmee	False	9	A1
 C-E703	7	Concerto	studiare (una materia)	изуча́ть	izuciát	to study (a subject)	tu stádi	action		я изуча́ю, ты изуча́ешь	ia izuciáiu, ty izuciáish		esmee	False	9	A1
@@ -494,3 +523,5 @@ C-E759	7	Concerto	ripeta, per favore	Повтори́те, пожа́луйст�
 C-E760	7	Concerto	parli più piano	Говори́те ме́дленнее.	Gavarítie miédlinniie.	Could you speak more slowly, please?	kud iu spiik moo slóuli, pliiz?	phrase					esmee	False	10	A1
 C-E761	7	Concerto	come si dice in russo…?	Как по-ру́сски…?	Kak pa-rússki…?	How do you say … in Russian?	hau du iu sei … in ráshen?	phrase					esmee	False	10	A1
 C-E762	7	Concerto	cosa vuol dire?	Что э́то зна́чит?	Shto éta znácit?	What does it mean?	uot daz it miin?	phrase					esmee	False	10	A1
+C-E780	7	Concerto	giornale	газе́та	gaziéta	newspaper		object	f			rel:журна́л	esmee	False	11	A1
+C-E781	7	Concerto	rivista	журна́л	zhurnál	magazine		object	m			rel:газе́та	esmee	False	11	A1

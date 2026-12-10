@@ -1825,6 +1825,31 @@
 "presenter": "dario"
 },
 {
+"concept": "C-E180",
+"ru": "а",
+"presenter": "lup"
+},
+{
+"concept": "C-E181",
+"ru": "тут",
+"presenter": "lup"
+},
+{
+"concept": "C-E182",
+"ru": "называ́ться",
+"presenter": "lup"
+},
+{
+"concept": "C-E183",
+"ru": "иностра́нный",
+"presenter": "lup"
+},
+{
+"concept": "C-E184",
+"ru": "весь",
+"presenter": "lup"
+},
+{
 "concept": "C-E201",
 "ru": "сын",
 "presenter": "kalyna"
@@ -2205,6 +2230,46 @@
 "presenter": "lup"
 },
 {
+"concept": "C-E280",
+"ru": "сказа́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E281",
+"ru": "спроси́ть",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E282",
+"ru": "отве́тить",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E283",
+"ru": "сде́лать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E284",
+"ru": "взять",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E285",
+"ru": "дать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E286",
+"ru": "слы́шать",
+"presenter": "kalyna"
+},
+{
+"concept": "C-E287",
+"ru": "свой",
+"presenter": "lup"
+},
+{
 "concept": "C-E301",
 "ru": "вокза́л",
 "presenter": "milo"
@@ -2577,6 +2642,46 @@
 {
 "concept": "C-E375",
 "ru": "за́яц",
+"presenter": "milo"
+},
+{
+"concept": "C-E380",
+"ru": "прийти́",
+"presenter": "milo"
+},
+{
+"concept": "C-E381",
+"ru": "уйти́",
+"presenter": "milo"
+},
+{
+"concept": "C-E382",
+"ru": "приезжа́ть",
+"presenter": "milo"
+},
+{
+"concept": "C-E383",
+"ru": "заче́м",
+"presenter": "milo"
+},
+{
+"concept": "C-E384",
+"ru": "над",
+"presenter": "milo"
+},
+{
+"concept": "C-E385",
+"ru": "пе́ред",
+"presenter": "milo"
+},
+{
+"concept": "C-E386",
+"ru": "за",
+"presenter": "milo"
+},
+{
+"concept": "C-E387",
+"ru": "ме́жду",
 "presenter": "milo"
 },
 {
@@ -2955,6 +3060,16 @@
 "presenter": "lup"
 },
 {
+"concept": "C-E480",
+"ru": "ну́жно",
+"presenter": "fleur"
+},
+{
+"concept": "C-E481",
+"ru": "до́лжен",
+"presenter": "fleur"
+},
+{
 "concept": "C-E501",
 "ru": "врач",
 "presenter": "tomas"
@@ -3253,6 +3368,21 @@
 "concept": "C-E560",
 "ru": "ра́ньше",
 "presenter": "lup"
+},
+{
+"concept": "C-E580",
+"ru": "е́сли",
+"presenter": "tomas"
+},
+{
+"concept": "C-E581",
+"ru": "что́бы",
+"presenter": "tomas"
+},
+{
+"concept": "C-E582",
+"ru": "интересова́ться",
+"presenter": "tomas"
 },
 {
 "concept": "C-E601",
@@ -3620,6 +3750,21 @@
 "presenter": "romy"
 },
 {
+"concept": "C-E680",
+"ru": "тепе́рь",
+"presenter": "romy"
+},
+{
+"concept": "C-E681",
+"ru": "зака́нчивать",
+"presenter": "romy"
+},
+{
+"concept": "C-E682",
+"ru": "та́кже",
+"presenter": "romy"
+},
+{
 "concept": "C-E701",
 "ru": "нра́виться",
 "presenter": "esmee"
@@ -3927,6 +4072,16 @@
 {
 "concept": "C-E762",
 "ru": "Что э́то зна́чит?",
+"presenter": "esmee"
+},
+{
+"concept": "C-E780",
+"ru": "газе́та",
+"presenter": "esmee"
+},
+{
+"concept": "C-E781",
+"ru": "журна́л",
 "presenter": "esmee"
 }
 ]
