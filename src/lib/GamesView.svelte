@@ -3,13 +3,16 @@
 	 *  Ogni parola della lingua studiata si può ascoltare (🔊); dopo la risposta la parola giusta si sente da sola. */
 	import { account, logEvent } from '#lib/account.svelte';
 	import GameIcon from './GameIcon.svelte';
+	import LetterCatch from './LetterCatch.svelte';
+	import CopyWord, { type CopyItem } from './CopyWord.svelte';
 
-	type Level = { n: number; icon: string; title: string; desc: string };
+	type Level = { n: number; icon: string; title: string; desc: string; kind?: string };
 	let {
-		levels, makeRound, isRight, lang, letter, langName, play: say
+		levels, makeRound, isRight, lang, letter, langName, play: say, copyWords, abc = ''
 	}: {
 		levels: Level[]; makeRound: (n: number) => Q[]; isRight: (q: Q, v: string) => boolean;
 		lang: string; letter: string; langName: string; play: (concept: string) => void;
+		copyWords?: () => CopyItem[]; abc?: string;
 	} = $props();
 
 	let level = $state<number | null>(null);
@@ -28,6 +31,7 @@
 	}
 	function start(n: number) {
 		level = n;
+		if (levels.find((l) => l.n === n)?.kind) return;
 		round = makeRound(n);
 		i = score = 0;
 		picked = null;
@@ -65,6 +69,16 @@
 			</li>
 		{/each}
 	</ul>
+{:else if cur?.kind}
+	<p class="bar">
+		<button class="link" onclick={() => (level = null)}>← Giochi</button>
+		<span class="name"><GameIcon name={cur.icon} {letter} size={28} /> {cur.title}</span>
+	</p>
+	{#if cur.kind === 'lettere'}
+		<LetterCatch onexit={() => (level = null)} />
+	{:else if cur.kind === 'penna' && copyWords}
+		<CopyWord words={copyWords} {abc} {lang} play={say} onexit={() => (level = null)} recordKey={`x7.record.penna.${lang}`} />
+	{/if}
 {:else if !q}
 	<section class="end">
 		{#if cur}<GameIcon name={cur.icon} {letter} size={80} />{/if}

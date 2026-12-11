@@ -36,7 +36,7 @@
 		<rect x="24" y="10" width="9" height="7" rx="1.5" fill="#3e8e6e" transform="rotate(-12 28 13)" />
 		<path d="M28 20v8" stroke="#3e8e6e" stroke-width="2.5" stroke-linecap="round" />
 		<path d="M24.5 25l3.5 4 3.5-4" stroke="#3e8e6e" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-	{:else}
+	{:else if name === 'bottiglia'}
 		<circle cx="32" cy="32" r="31" fill="#f4e8fa" />
 		<path d="M0 46q8-4 16 0t16 0 16 0 16 0V64H0z" fill="#4aa3d8" clip-path="url(#gi-tondo)" />
 		<g transform="rotate(-35 32 32)">
@@ -47,5 +47,24 @@
 			<path d="M28 30h12M28 33h8" stroke="#b04fc9" stroke-width="1.6" stroke-linecap="round" />
 		</g>
 		<path d="M13 7l1.6 3.6 3.6 1.6-3.6 1.6L13 17.4l-1.6-3.6-3.6-1.6 3.6-1.6z" fill="#f5b700" />
+	{:else if name === 'retino'}
+		<circle cx="32" cy="32" r="31" fill="#fff4d6" />
+		<path d="M8 14l16 14" stroke="#8a5a2b" stroke-width="4.5" stroke-linecap="round" />
+		<path d="M24 22q8 30 20 32q10-6 10-30z" fill="#ffffff" fill-opacity="0.85" stroke="#d99a00" stroke-width="1.5" />
+		<path d="M28 30q8 6 24 0M30 39q7 5 21 0M34 47q5 3 14 0M34 23q2 18 9 30M44 24q1 18 0 29" stroke="#f1c75b" stroke-width="1.2" fill="none" />
+		<ellipse cx="39" cy="23" rx="15" ry="5" fill="none" stroke="#c2410c" stroke-width="3.5" />
+		<text x="40" y="44" font-size="17" font-weight="800" text-anchor="middle" fill="#c2410c" font-family="system-ui, sans-serif">{letter}</text>
+		<path d="M12 40l1.4 3.2 3.2 1.4-3.2 1.4L12 49.2l-1.4-3.2-3.2-1.4 3.2-1.4z" fill="#e07b24" />
+	{:else if name === 'penna'}
+		<circle cx="32" cy="32" r="31" fill="#fde8ec" />
+		<path d="M8 50q10-6 18 0t18 0" stroke="#d6336c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-dasharray="1 0" />
+		<g transform="rotate(40 32 32)">
+			<rect x="27" y="6" width="10" height="34" rx="2" fill="#f5b700" />
+			<rect x="27" y="6" width="10" height="6" rx="2" fill="#f08ca0" />
+			<rect x="27" y="11" width="10" height="3" fill="#9ca3af" />
+			<path d="M27 40h10l-5 10z" fill="#f3d9a4" />
+			<path d="M30.5 47h3l-1.5 3z" fill="#374151" />
+		</g>
+		<path d="M48 8l-6 11h5l-4 10 10-13h-5l4-8z" fill="#1F6FB2" />
 	{/if}
 </svg>

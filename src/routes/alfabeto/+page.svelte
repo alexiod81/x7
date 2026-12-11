@@ -21,6 +21,7 @@
 <h1>Alfabeto russo</h1>
 <p class="speedrow"><Speed /></p>
 <p class="hint">Il russo si scrive in cirillico: 33 lettere. Alcune sono uguali alle nostre, alcune sono «falsi amici» che sembrano lettere latine ma suonano diverse, altre sono nuove. Tocca una lettera per sentirla, vedere come si pronuncia e scoprire parole che la contengono.</p>
+<p><a class="play" href="/alfabeto/gioco">🎯 Gioca ad Acchiappa-lettere</a></p>
 
 {#each Object.entries(GROUPS) as [k, g] (k)}
 	<h2 style={`color:${g.color}`}>{g.label}</h2>

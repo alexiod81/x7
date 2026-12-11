@@ -19,8 +19,12 @@ export const LEVELS_EN = [
 	{ n: 1, icon: 'lente', title: 'La lente magica', desc: 'Ascolta e leggi la parola inglese, poi scegli che cosa vuol dire.' },
 	{ n: 2, icon: 'lettera', title: 'La lettera scappata', desc: 'Una lettera è scappata dalla parola: riportala al suo posto.' },
 	{ n: 3, icon: 'ponte', title: 'Il ponte delle frasi', desc: 'Manca un’asse nel ponte: completa la frase del libro con la parola giusta.' },
-	{ n: 4, icon: 'bottiglia', title: 'Messaggio in bottiglia', desc: 'Leggi l’italiano e scrivi la parola in inglese per spedire il messaggio.' }
+	{ n: 4, icon: 'bottiglia', title: 'Messaggio in bottiglia', desc: 'Leggi l’italiano e scrivi la parola in inglese per spedire il messaggio.' },
+	{ n: 6, icon: 'penna', kind: 'penna', title: 'La penna lampo', desc: 'Guarda la parola e ricopiala in inglese prima che finisca il tempo. 10 parole, 3 vite.' }
 ];
+export const ABC_EN = 'abcdefghijklmnopqrstuvwxyz';
+export const copyWordsEn = () =>
+	bookWordsEn().filter((w) => w.img && w.en && !w.en.includes(' ')).map((w) => ({ concept: w.concept, item: key(w), t: w.en, tr: w.tr, it: w.it, img: w.img }));
 
 const ABC = 'abcdefghijklmnopqrstuvwxyz';
 const bookVols = () => (PUBLISHED_EN.length ? PUBLISHED_EN : [1, 2]);
