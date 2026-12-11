@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	/** Pagina di ascolto per alessio (non indicizzata): prova regia v4 russo e voci inglesi candidate. */
+	/** Pagina di ascolto per alessio (non indicizzata): voci inglesi candidate (la prova della regia russa è chiusa: alessio 11/12 «perfetta»). */
 	type Voce = { role: string; n: number; name: string; description?: string; file: string; kind?: string };
 	const ROLES: Record<string, string> = {
 		narratore: 'Narratore', dario: 'Dario', milo: 'Milo', kalyna: 'Kalyna', fleur: 'Fleur', tomas: 'Tomás',
@@ -23,16 +23,6 @@
 <svelte:head><title>Paroloop · Prova voci</title></svelte:head>
 
 <h1>Prova voci</h1>
-
-<h2>🇷🇺 Russo: lettura con «regia» (Eleven v4) o vecchia</h2>
-<p class="small">Volume 1, stesse pagine: ascolta e dimmi quale preferisci.</p>
-{#each [['04', 'Pagine 4–5'], ['08', 'Pagine 8–9']] as [p, t] (p)}
-	<div class="pair">
-		<strong>{t}</strong>
-		<div class="v">Vecchia <audio controls preload="none" src={`/audio/prova/v1_${p}_vecchia.mp3`}></audio></div>
-		<div class="v">Con regia <audio controls preload="none" src={`/audio/prova/v1_${p}_v4.mp3`}></audio></div>
-	</div>
-{/each}
 
 <h2>🇬🇧 Inglese: 3 voci britanniche per personaggio</h2>
 <p class="small">Frase di prova: «What's that? It's a piece of the map!». Scegli un numero per ogni personaggio (es. Dario 2).</p>
