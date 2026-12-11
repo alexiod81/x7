@@ -20,10 +20,25 @@ CAST = {
     "fleur": "Marina - Soft, Clear and Warm",
     "romy": "Viktoriia - Energetic and Inviting",
     "esmee": "Lunya - Little Fairy",
+    "lup": "X7 Lup",
+    "mamma": "Mariia - Measured, Calm and Engaging",
+    "papa": "Anton - Deep & Warm",
+    "nonna": "Babushka Valya - Grandma Storyteller",
+    "nonno": "Ivan - New Year Storyteller",
+    "sorella": "Klara - Lively & Expressive",
+    "fratello": "Oleg - Calm, Natural and Clear",
+    "controllore": "Pavel - Warm Conversational Narrator",
+    "gatta": "X7 Gatta",
+    "gatto": "X7 Gatto",
+    "cane": "X7 Cane",
+    "mucca": "X7 Mucca",
+    "cavallo": "X7 Cavallo",
+    "uccello": "X7 Uccello",
     "_donna": "Natalia - Warm, Lively Narrator",
     "_uomo": "Pavel - Warm Conversational Narrator",
 }
 DONNE = {"mamma", "nonna", "sorella", "ragazza", "maestra", "gatta", "mucca"}
+CORO_MAX = 3  # voci massime nei cori dopo il primo
 # voci troppo veloci per bambini e principianti (alessio 11/12/2026): speed ElevenLabs 0,7–1,2
 SPEED = {}  # es. {"tomas": 0.85}; alessio 11/12: Tomás va bene col pulsante velocità del portale
 # Romy: leggero effetto robot; atempo 1,1 = un po' più svelta (alessio 11/12/2026: era troppo lenta e bassa)
@@ -98,13 +113,6 @@ def group(lines):
             out[-1][0].append(who)
         else:
             out.append(([who], text))
-    # regola di alessio (10/12): coro di tutti solo per le esclamazioni di una parola;
-    # nelle frasi piu' lunghe parlano 3 personaggi, a rotazione
-    rot = 0
-    for i, (who, text) in enumerate(out):
-        if len(who) > 3 and len(text.split()) > 1:
-            out[i] = ([who[(rot + k) % len(who)] for k in range(3)], text)
-            rot += 3
     return out
 
 TAG = re.compile(r"^\[[^\]]+\]\s*")
@@ -116,6 +124,13 @@ def main():
     sec = sections(os.path.join(HERE, cop))[n - 1]
     lines = sec["lines"] if v4 else [(w, TAG.sub("", t)) for w, t in sec["lines"]]
     items = group(lines)
+    # il primo coro della sezione resta completo; i successivi solo CORO_MAX voci, a rotazione
+    k = 0
+    for idx, (who, text) in enumerate(items):
+        if len(who) > CORO_MAX:
+            if k > 0:
+                items[idx] = ([who[(k * CORO_MAX + j) % len(who)] for j in range(CORO_MAX)], text)
+            k += 1
     chars = sum(len(t) * len(w) for w, t in items)
     print(sec["title"], "-", len(items), "battute,", chars, "caratteri")
     if dry:
