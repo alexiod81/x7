@@ -1,9 +1,12 @@
 <script lang="ts">
 	import { SOUND_GROUPS, sounds } from '#lib/suoni';
 	import { SITE } from '#lib/site';
+	import Pronuncia from '../../../../lib/Pronuncia.svelte';
 	let { data } = $props();
 	const s = $derived(data.s);
 	const g = $derived(SOUND_GROUPS[s.group]);
+	let pick = $state(0);
+	const pw = $derived(s.ex[Math.min(pick, s.ex.length - 1)]);
 	const words = $derived(s.ex.map((e) => e.en).join(', '));
 	const title = $derived(`Il suono /${s.ipa}/ dell’inglese: come si pronuncia (${words})`);
 	const desc = $derived(
@@ -53,6 +56,15 @@
 		{/each}
 	</ul>
 
+	{#if pw}
+		<h2>Allenati: di’ la parola</h2>
+		<p class="note">Il suono si allena dentro una parola: scegli quale dire e guarda il voto del suono /{s.ipa}/.</p>
+		<p class="pick">
+			{#each s.ex as e, k (e.en)}<button type="button" class:on={k === pick} onclick={() => (pick = k)} lang="en-GB">{e.en}</button>{/each}
+		</p>
+		<Pronuncia text={pw.en} pair="en-it" focus={{ ipa: s.ipa, name: `/${s.ipa}/` }} />
+	{/if}
+
 	{#if s.pairs.length}
 		<h2>Non confonderlo: coppie di parole</h2>
 		<p class="note">Cambia un solo suono e cambia il significato. Gli italiani spesso le dicono uguali.</p>
@@ -74,6 +86,9 @@
 
 <style>
 	.crumb { font-size: 0.9rem; margin: 0.3rem 0; }
+	.pick { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+	.pick button { border: 2px solid #e5e7eb; background: white; border-radius: 999px; padding: 0.3rem 0.8rem; font: inherit; cursor: pointer; }
+	.pick button.on { border-color: var(--c); font-weight: 700; }
 	h1 { font-size: 1.35rem; margin: 0.4rem 0 0.8rem; }
 	h2 { font-size: 1.1rem; margin: 1.4rem 0 0.6rem; }
 	.big { display: flex; flex-direction: column; align-items: center; width: fit-content; margin: 0 auto 1rem; border-bottom: 8px solid var(--c); background: white; border-radius: 22px; padding: 0.6rem 2.5rem; box-shadow: 0 2px 8px rgb(0 0 0 / 0.08); }

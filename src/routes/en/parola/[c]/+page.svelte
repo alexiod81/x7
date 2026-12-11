@@ -4,6 +4,7 @@
 	import { account, hasCourse } from '#lib/account.svelte';
 	import LoginGate from '../../../../lib/LoginGate.svelte';
 	import WordCardEn from '../../../../lib/WordCardEn.svelte';
+	import Pronuncia from '../../../../lib/Pronuncia.svelte';
 	let { data } = $props();
 	const w = $derived(getWordEn(data.w.concept) ?? data.w);
 	const locked = $derived(!isFreeWordEn(w) && (!hasCourse('en') || !hasTextEn(w)));
@@ -37,6 +38,7 @@
 			{#if w.kind === 'construction'}<p class="info">🧩 Costruzione della frase</p>{/if}
 			{#if w.book_vol}<p class="info">📖 Nel libro <a href={`${BASE}/carte/${w.book_vol}`}>{w.book_vol}</a></p>{/if}
 		</section>
+		{#if w.kind !== 'construction'}<Pronuncia text={w.en} pair="en-it" item={w.concept} />{/if}
 	{/if}
 
 	{#each groups as g (g.t)}

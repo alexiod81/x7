@@ -4,9 +4,12 @@
 	import { GROUPS, letterAudio, mark } from '#lib/alphabet';
 	import { wordAudioUrl, character } from '#lib/content';
 	import { SITE } from '#lib/site';
+	import Pronuncia from '../../../lib/Pronuncia.svelte';
 	let { data } = $props();
 	const l = $derived(data.l);
 	const g = $derived(GROUPS[l.group]);
+	let pick = $state(0);
+	const pw = $derived(data.ex[Math.min(pick, data.ex.length - 1)]);
 	const title = $derived(`Lettera ${l.upper} ${l.lower} dell’alfabeto russo: pronuncia, traslitterazione ed esempi con audio`);
 	const desc = $derived(
 		`Come si pronuncia la lettera russa ${l.upper} (${l.lower}), «${l.name}»: ${l.sound_it}. In caratteri latini ${l.latin_icao}, IPA [${l.ipa}]. Parole d’esempio con immagini e audio.`
@@ -67,6 +70,15 @@
 		</ul>
 	{/if}
 
+	{#if pw && l.ipa}
+		<h2>Allenati: di’ la parola</h2>
+		<p class="note">Il suono si allena dentro una parola: scegli quale dire e guarda il voto della lettera <span lang="ru">{l.upper}</span>.</p>
+		<p class="pick">
+			{#each data.ex as w, k (w.concept)}<button type="button" class:on={k === pick} onclick={() => (pick = k)} lang="ru">{w.ru}</button>{/each}
+		</p>
+		<Pronuncia text={pw.ru} pair="ru-it" item={pw.concept} focus={{ letter: l.lower, name: l.upper }} onplay={wordAudioUrl(pw.concept) ? () => play(wordAudioUrl(pw.concept)!) : undefined} />
+	{/if}
+
 	<p class="cta">Queste parole vengono dai libri illustrati per bambini con cui si impara il russo partendo dall’italiano. Nel portale trovi tutte le <a href="/parole">carte parola</a> con immagine e voce.</p>
 
 	<nav class="pn">
@@ -78,6 +90,9 @@
 
 <style>
 	.crumb { font-size: 0.9rem; margin: 0.3rem 0; }
+	.pick { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+	.pick button { border: 2px solid #e5e7eb; background: white; border-radius: 999px; padding: 0.3rem 0.8rem; font: inherit; cursor: pointer; }
+	.pick button.on { border-color: var(--c); font-weight: 700; }
 	h1 { font-size: 1.35rem; margin: 0.4rem 0 0.8rem; }
 	h2 { font-size: 1.1rem; margin: 1.4rem 0 0.6rem; }
 	.big { display: flex; flex-direction: column; align-items: center; margin: 0 auto 1rem; border: none; border-bottom: 8px solid var(--c); background: white; border-radius: 22px; padding: 0.8rem 2.5rem; font-size: 4rem; cursor: pointer; box-shadow: 0 2px 8px rgb(0 0 0 / 0.08); }
