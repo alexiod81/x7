@@ -10,8 +10,11 @@ import esempi from '../content/ru-it/alfabeto_esempi.json';
 import extraEn from '../content/en-it/lessico_extra.json';
 import percorsoEn from '../content/en-it/percorso_extra.json';
 import percorsoRu from '../content/ru-it/percorso_extra.json';
+import basiEn from '../content/en-it/basi_extra.json';
+import basiRu from '../content/ru-it/basi_extra.json';
 import { pronuncia } from './pronuncia.js';
 const PERCORSO = { 'en-it': percorsoEn, 'ru-it': percorsoRu };
+const BASI = { 'en-it': basiEn, 'ru-it': basiRu };
 // parole riservate agli abbonati (testo e audio); quelle d'esempio dell'alfabeto hanno l'audio libero
 const LOCKED = new Set(extra.map((w) => w.concept));
 for (const list of Object.values(esempi)) for (const c of list) LOCKED.delete(c);
@@ -32,8 +35,9 @@ export default {
 			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
 			return pronuncia(request, env, url);
 		}
-		if (url.pathname === '/api/percorso') {
-			const list = PERCORSO[url.searchParams.get('pair') || ''];
+		if (url.pathname === '/api/percorso' || url.pathname === '/api/basi') {
+			// percorso A1 e «Le basi di Lup»: solo abbonati del corso
+			const list = (url.pathname === '/api/basi' ? BASI : PERCORSO)[url.searchParams.get('pair') || ''];
 			if (!list) return new Response('not found', { status: 404 });
 			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
 			return new Response(JSON.stringify(list), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'private, no-store' } });

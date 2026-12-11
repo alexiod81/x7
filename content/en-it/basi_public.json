@@ -1,0 +1,130 @@
+[
+ {
+  "slug": "suoni",
+  "icon": "👂",
+  "title": "Leggere e pronunciare l'inglese",
+  "units": [
+   1
+  ],
+  "href": "/en/suoni",
+  "n": 1
+ },
+ {
+  "slug": "articoli",
+  "icon": "🍎",
+  "title": "Niente maschile e femminile: a, an, the",
+  "units": [
+   1
+  ],
+  "n": 2,
+  "ready": true,
+  "idea": "In inglese le cose non sono maschili o femminili: «un, una» si dice sempre a (e), «il, la, i, le» si dice sempre the (dhe)."
+ },
+ {
+  "slug": "pronomi",
+  "icon": "🙋",
+  "title": "I, you, he, she, it…",
+  "units": [
+   1,
+   2
+  ],
+  "n": 3,
+  "ready": true,
+  "idea": "Per dire chi: I (ai) = io, you (iu) = tu… In inglese si dicono sempre: senza il «chi» la frase non sta in piedi."
+ },
+ {
+  "slug": "essere",
+  "icon": "🟰",
+  "title": "To be: sono, sei, è",
+  "units": [
+   1
+  ],
+  "n": 4
+ },
+ {
+  "slug": "possessivi",
+  "icon": "🎒",
+  "title": "My, your… e la 's",
+  "units": [
+   2
+  ],
+  "n": 5
+ },
+ {
+  "slug": "avere",
+  "icon": "🎁",
+  "title": "Have got: avere",
+  "units": [
+   2
+  ],
+  "n": 6
+ },
+ {
+  "slug": "numeri",
+  "icon": "🔢",
+  "title": "I numeri da 0 a 20 (e oltre)",
+  "units": [
+   4,
+   6
+  ],
+  "n": 7,
+  "ready": true,
+  "idea": "Con i numeri da 0 a 20 e due piccole regole (-teen e -ty) puoi contare fino a 100 e oltre."
+ },
+ {
+  "slug": "plurale",
+  "icon": "🐟",
+  "title": "Una cosa, tante cose",
+  "units": [
+   1,
+   4
+  ],
+  "n": 8
+ },
+ {
+  "slug": "there-is",
+  "icon": "📍",
+  "title": "There is, there are: c'è, ci sono",
+  "units": [
+   3
+  ],
+  "n": 9
+ },
+ {
+  "slug": "domande",
+  "icon": "❓",
+  "title": "Fare domande con do e does",
+  "units": [
+   5
+  ],
+  "n": 10
+ },
+ {
+  "slug": "negazione",
+  "icon": "🙅",
+  "title": "Dire di no: not, don't, doesn't",
+  "units": [
+   2,
+   5
+  ],
+  "n": 11
+ },
+ {
+  "slug": "presente",
+  "icon": "⏱️",
+  "title": "Di solito o adesso? play e playing",
+  "units": [
+   5
+  ],
+  "n": 12
+ },
+ {
+  "slug": "ordine",
+  "icon": "🧩",
+  "title": "L'ordine delle parole",
+  "units": [
+   4
+  ],
+  "n": 13
+ }
+]

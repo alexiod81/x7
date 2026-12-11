@@ -1,0 +1,34 @@
+/** «Le basi di Lup»: schede brevi sulle basi della lingua (genere, pronomi, numeri…), stesse per ogni corso.
+ *  L'indice è pubblico (content/<coppia>/basi_public.json); le schede complete le dà il Worker agli abbonati (/api/basi?pair=…).
+ *  Sorgenti e costruzione: tools/build_basi.py. */
+import type { Exercise } from './percorso';
+import ru from '../../content/ru-it/basi_public.json';
+import en from '../../content/en-it/basi_public.json';
+
+/** parola o frase con pronuncia e traduzione; g = genere (m/f/n) per i colori; c = codice della carta parola (audio) */
+export type BEx = { t: string; tr: string; it: string; g?: 'm' | 'f' | 'n'; c?: string };
+export type BCell = string | BEx;
+export type BasiIndex = { n: number; slug: string; icon: string; title: string; units: number[]; href?: string; ready?: boolean; idea?: string };
+export type Scheda = BasiIndex & {
+	idea: string;
+	pages: { h: string; text: string; table?: { head: string[]; rows: BCell[][] }; ex: BEx[] }[];
+	trick: string;
+	exercises: Exercise[];
+};
+
+export const BASI: Record<string, BasiIndex[]> = { 'ru-it': ru as BasiIndex[], 'en-it': en as BasiIndex[] };
+export const basiBase = (pair: string) => (pair === 'en-it' ? '/en/basi' : '/basi');
+export const basiHref = (pair: string, b: BasiIndex) => b.href ?? `${basiBase(pair)}/${b.slug}`;
+/** Le basi che servono per un'unità del percorso (solo quelle già pronte o con una pagina). */
+export const basiForUnit = (pair: string, unit: number) => BASI[pair].filter((b) => (b.ready || b.href) && b.units.includes(unit));
+export const doneKey = (pair: string, slug: string) => `paroloop.basi.${pair}.${slug}`;
+
+const cache = new Map<string, Scheda[]>();
+export async function loadBasi(pair: string, token: string): Promise<Scheda[] | null> {
+	if (cache.has(pair)) return cache.get(pair)!;
+	const r = await fetch(`/api/basi?pair=${pair}`, { headers: { Authorization: `Bearer ${token}` } });
+	if (!r.ok) return null;
+	const list = (await r.json()) as Scheda[];
+	cache.set(pair, list);
+	return list;
+}

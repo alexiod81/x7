@@ -66,6 +66,7 @@
 		<a href="/en/ripasso" aria-current={page.url.pathname.startsWith('/en/ripasso') ? 'page' : undefined}>Ripasso</a>
 		<a href="/en/giochi" aria-current={page.url.pathname.startsWith('/en/giochi') ? 'page' : undefined}>Giochi</a>
 		<a href="/en/percorso" aria-current={page.url.pathname.startsWith('/en/percorso') ? 'page' : undefined}>Percorso A1</a>
+		<a href="/en/basi" aria-current={page.url.pathname.startsWith('/en/basi') ? 'page' : undefined}>Basi</a>
 		<a href="/en/suoni" aria-current={page.url.pathname.startsWith('/en/suoni') ? 'page' : undefined}>Suoni</a>
 		<a href="/en/parla" aria-current={page.url.pathname.startsWith('/en/parla') ? 'page' : undefined}>Parla</a>
 	</nav>
@@ -77,6 +78,7 @@
 		<a href="/giochi" aria-current={page.url.pathname.startsWith('/giochi') ? 'page' : undefined}>Giochi</a>
 		<a href="/parla" aria-current={page.url.pathname.startsWith('/parla') ? 'page' : undefined}>Parla</a>
 		<a href="/percorso" aria-current={page.url.pathname.startsWith('/percorso') ? 'page' : undefined}>Percorso A1</a>
+		<a href="/basi" aria-current={page.url.pathname.startsWith('/basi') ? 'page' : undefined}>Basi</a>
 		<a href="/alfabeto" aria-current={page.url.pathname.startsWith('/alfabeto') ? 'page' : undefined}>Alfabeto</a>
 	</nav>
 	{/if}
