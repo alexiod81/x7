@@ -4,6 +4,7 @@
 	import { account, logEvent } from '#lib/account.svelte';
 	import GameIcon from './GameIcon.svelte';
 	import LetterCatch from './LetterCatch.svelte';
+	import CardListen from './CardListen.svelte';
 	import CopyWord, { type CopyItem } from './CopyWord.svelte';
 
 	type Level = { n: number; icon: string; title: string; desc: string; kind?: string };
@@ -76,6 +77,8 @@
 	</p>
 	{#if cur.kind === 'lettere'}
 		<LetterCatch onexit={() => (level = null)} />
+	{:else if cur.kind === 'carte' && copyWords}
+		<CardListen words={copyWords} {lang} play={say} onexit={() => (level = null)} />
 	{:else if cur.kind === 'penna' && copyWords}
 		<CopyWord words={copyWords} {abc} {lang} play={say} onexit={() => (level = null)} recordKey={`x7.record.penna.${lang}`} />
 	{/if}

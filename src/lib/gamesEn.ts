@@ -20,6 +20,7 @@ export const LEVELS_EN = [
 	{ n: 2, icon: 'lettera', title: 'La lettera scappata', desc: 'Una lettera è scappata dalla parola: riportala al suo posto.' },
 	{ n: 3, icon: 'ponte', title: 'Il ponte delle frasi', desc: 'Manca un’asse nel ponte: completa la frase del libro con la parola giusta.' },
 	{ n: 4, icon: 'bottiglia', title: 'Messaggio in bottiglia', desc: 'Leggi l’italiano e scrivi la parola in inglese per spedire il messaggio.' },
+	{ n: 7, icon: 'orecchio', kind: 'carte', title: 'L’orecchio fino', desc: 'Senti una parola inglese e tocca la carta giusta tra tre.' },
 	{ n: 6, icon: 'penna', kind: 'penna', title: 'La penna lampo', desc: 'Guarda la parola e ricopiala in inglese prima che finisca il tempo. 10 parole, 3 vite.' }
 ];
 export const ABC_EN = 'abcdefghijklmnopqrstuvwxyz';

@@ -66,5 +66,13 @@
 			<path d="M30.5 47h3l-1.5 3z" fill="#374151" />
 		</g>
 		<path d="M48 8l-6 11h5l-4 10 10-13h-5l4-8z" fill="#1F6FB2" />
+	{:else if name === 'orecchio'}
+		<circle cx="32" cy="32" r="31" fill="#e6f4f1" />
+		<rect x="30" y="30" width="16" height="22" rx="3" fill="#fff" stroke="#9ca3af" stroke-width="1.5" transform="rotate(12 38 41)" />
+		<rect x="36" y="28" width="16" height="22" rx="3" fill="#fff" stroke="#2f8f7f" stroke-width="2" transform="rotate(22 44 39)" />
+		<path d="M43 36l3 3 6-7" stroke="#2f8f7f" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(22 44 39)" />
+		<path d="M14 30c0-9 6-15 13-15s12 5 12 12c0 6-5 8-7 11s-1 8-6 9c-4 1-6-2-6-4" fill="#f6c9a8" stroke="#a0522d" stroke-width="2.5" stroke-linecap="round" />
+		<path d="M21 29c0-4 3-7 6-7s6 3 5 6c-1 2-3 3-4 5" fill="none" stroke="#a0522d" stroke-width="2" stroke-linecap="round" />
+		<path d="M44 12q5 5 0 10M49 8q9 9 0 18" stroke="#2f8f7f" stroke-width="2.5" fill="none" stroke-linecap="round" />
 	{/if}
 </svg>

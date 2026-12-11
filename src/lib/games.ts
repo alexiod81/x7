@@ -1,4 +1,4 @@
-import { publishedVolumes, publishedWords, type Word } from '#lib/content';
+import { publishedVolumes, publishedWords, wordAudioUrl, type Word } from '#lib/content';
 import { plain, shuffle } from '#lib/review.svelte';
 
 export type Question = {
@@ -19,12 +19,13 @@ export const LEVELS = [
 	{ n: 3, icon: 'ponte', title: 'Il ponte delle frasi', desc: 'Manca un’asse nel ponte: completa la frase del libro con la parola giusta.' },
 	{ n: 4, icon: 'bottiglia', title: 'Messaggio in bottiglia', desc: 'Leggi l’italiano e scrivi la parola in russo per spedire il messaggio.' },
 	{ n: 5, icon: 'retino', kind: 'lettere', title: 'Acchiappa-lettere', desc: 'Una lettera alla volta: trovala e toccala prima che scada il tempo. 20 lettere, 3 vite.' },
+	{ n: 7, icon: 'orecchio', kind: 'carte', title: 'L’orecchio fino', desc: 'Senti una parola russa e tocca la carta giusta tra tre.' },
 	{ n: 6, icon: 'penna', kind: 'penna', title: 'La penna lampo', desc: 'Guarda la parola e ricopiala in russo prima che finisca il tempo. 10 parole, 3 vite.' }
 ];
 export const ABC_RU = 'абвгдеёжзийклмнопрстуфхцчшщъыьэюя';
 /** parole da ricopiare: quelle dei libri, con il disegno */
 export const copyWords = () =>
-	single.filter((w) => w.img && w.ru).map((w) => ({ concept: w.concept, item: w.concept, t: w.ru, tr: w.tr, it: w.it, img: w.img }));
+	single.filter((w) => w.img && w.ru && wordAudioUrl(w.concept)).map((w) => ({ concept: w.concept, item: w.concept, t: w.ru, tr: w.tr, it: w.it, img: w.img }));
 
 const CYR = 'абвгдежзиклмнопрстуфхцчшщыэюя';
 const single = publishedWords.filter((w) => !w.ru.includes(' '));
