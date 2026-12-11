@@ -111,7 +111,7 @@
 				<p>{p.text}</p>
 				{#if p.table}
 					<div class="tw">
-						<table>
+						<table class:wide={p.table.head.length > 3}>
 							<thead><tr>{#each p.table.head as h, i (i)}<th>{h}</th>{/each}</tr></thead>
 							<tbody>
 								{#each p.table.rows as r, i (i)}
@@ -189,6 +189,12 @@
 	th, td { padding: 0.4rem 0.6rem; border-bottom: 1px solid #f3f4f6; text-align: left; vertical-align: top; }
 	th { color: #6b7280; font-weight: 600; }
 	td.s { color: #4b5563; }
+	/* tabelle con 4-5 colonne: più strette sul telefono */
+	table.wide { font-size: 0.85rem; }
+	table.wide th, table.wide td { padding: 0.35rem 0.3rem; }
+	table.wide .w { padding-left: 0.3rem; border-left-width: 3px; }
+	table.wide .w .t { font-size: 0.95rem; gap: 0.1rem; }
+	table.wide .play { font-size: 0.8rem; padding: 0; }
 	.w { display: flex; flex-direction: column; border-left: 5px solid transparent; padding-left: 0.5rem; }
 	.w .t { display: flex; align-items: center; gap: 0.4rem; font-weight: 700; font-size: 1.1rem; }
 	.w i { color: #92400e; }
