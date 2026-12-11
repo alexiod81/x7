@@ -22,6 +22,8 @@ CAST = {
     "_uomo": "Pavel - Warm Conversational Narrator",
 }
 DONNE = {"mamma", "nonna", "sorella", "ragazza", "maestra", "gatta", "mucca"}
+# voci troppo veloci per bambini e principianti (alessio 11/12/2026): speed ElevenLabs 0,7–1,2
+SPEED = {"tomas": 0.85}
 FX = {"romy": "aecho=0.8:0.6:7:0.3,aecho=0.8:0.5:13:0.2"}  # leggero effetto robot
 
 def key():
@@ -117,12 +119,13 @@ def main():
         clips = []
         for w in who:
             role = role_of(w)
-            f = os.path.join(work, f"{i:02d}_{norm(w)}.mp3")
+            sp = SPEED.get(role, 1.0)
+            f = os.path.join(work, f"{i:02d}_{norm(w)}" + (f"_s{int(sp*100)}" if sp != 1.0 else "") + ".mp3")
             if not os.path.exists(f):
                 audio = api("POST", f"/v1/text-to-speech/{ids[role]}", raw=True,
                             params={"output_format": "mp3_44100_128"},
                             body={"text": text, "model_id": MODEL, "language_code": "ru",
-                                  "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.3}})
+                                  "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.3, "speed": sp}})
                 open(f, "wb").write(audio)
             if role in FX:
                 g = f.replace(".mp3", "_fx.wav")
