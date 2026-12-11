@@ -120,7 +120,7 @@
 							<thead><tr>{#each u.grammar.table.head as h, i (i)}<th>{h}</th>{/each}</tr></thead>
 							<tbody>
 								{#each u.grammar.table.rows as r, i (i)}
-									<tr>{#each r as c, j (j)}<td {...(j > 0 ? { lang } : {})}>{c}</td>{/each}</tr>
+									<tr>{#each r as c, j (j)}{#if typeof c === 'string'}<td>{c}</td>{:else}<td class="cw"><span {lang}>{c.t}</span>{#if settings.showTr && c.tr}<i>{c.tr}</i>{/if}{#if c.it}<small>{c.it}</small>{/if}</td>{/if}{/each}</tr>
 								{/each}
 							</tbody>
 						</table>
@@ -236,6 +236,10 @@
 	table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 	th, td { padding: 0.4rem 0.6rem; border-bottom: 1px solid #f3f4f6; text-align: left; }
 	th { color: #6b7280; font-weight: 600; }
+	.cw span, .cw i, .cw small { display: block; }
+	.cw span { font-weight: 700; font-size: 1.05rem; }
+	.cw i { color: #92400e; }
+	.cw small { color: #4b5563; }
 	.exl { background: #f9fafb; border-radius: 12px; padding: 0.5rem 0.8rem; margin: 0.3rem 0; display: flex; flex-direction: column; }
 	.exl span { font-weight: 700; font-size: 1.05rem; }
 	.exl i, .tr { color: #92400e; font-style: italic; }
