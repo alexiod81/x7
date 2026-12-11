@@ -25,7 +25,7 @@ CAST = {
 }
 DONNE = {"mamma", "nonna", "sorella", "ragazza", "maestra", "gatta", "mucca"}
 # voci troppo veloci per bambini e principianti (alessio 11/12/2026): speed ElevenLabs 0,7–1,2
-SPEED = {"tomas": 0.85}
+SPEED = {}  # es. {"tomas": 0.85}; alessio 11/12: Tomás va bene col pulsante velocità del portale
 # Romy: leggero effetto robot; atempo 1,1 = un po' più svelta (alessio 11/12/2026: era troppo lenta e bassa)
 FX = {"romy": "atempo=1.1,aecho=0.8:0.6:7:0.3,aecho=0.8:0.5:13:0.2"}
 # ogni battuta portata allo stesso volume (l'eco di Romy la abbassava di circa 10 dB)
