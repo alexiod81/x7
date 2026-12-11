@@ -4,6 +4,8 @@
 	import { account, activeLearner, initAccount } from '#lib/account.svelte';
 	import { character } from '#lib/content';
 	import { page } from '$app/state';
+	import { afterNavigate } from '$app/navigation';
+	import { logVisit } from '#lib/visite';
 	import { isPublicPath } from '#lib/site';
 	let { children } = $props();
 	import '@fontsource/nunito/400.css';
@@ -14,6 +16,7 @@
 		initSettings();
 		void initAccount();
 	});
+	afterNavigate(() => void logVisit(page.url.pathname));
 	const me = $derived(activeLearner());
 	// pagine italiano → inglese: menu proprio (le altre sezioni sono per ora solo russo)
 	const en = $derived(page.url.pathname === '/en' || page.url.pathname.startsWith('/en/'));

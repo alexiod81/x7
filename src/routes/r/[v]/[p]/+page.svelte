@@ -4,6 +4,7 @@
 	import { account, logEvent } from '#lib/account.svelte';
 	import audioIndex from '../../../../../content/ru-it/audio.json';
 	import Speed from '../../../../lib/Speed.svelte';
+	import Invito from '../../../../lib/Invito.svelte';
 	import { applySpeed } from '#lib/settings.svelte';
 	let { data } = $props();
 	const s = $derived(data.spread);
@@ -74,6 +75,8 @@
 		</li>
 	{/each}
 </ol>
+
+<Invito volume={data.vol.volume} />
 
 <nav class="more">
 	<a href={`/carte/${data.vol.volume}`}>🃏 Carte parola</a>
