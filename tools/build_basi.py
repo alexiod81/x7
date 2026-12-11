@@ -29,7 +29,7 @@ def fill(x):
     if w: x["c"] = w["concept"]
     if not x.get("tr"):
         if lang == "ru": x["tr"] = tr_ru(x["t"])
-        elif w and w.get("tr"): x["tr"] = w["tr"]
+        elif w and w.get("tr") and " / " not in w["tr"]: x["tr"] = w["tr"]
         else: missing.append(x["t"])
     return x
 

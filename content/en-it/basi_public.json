@@ -39,7 +39,9 @@
   "units": [
    1
   ],
-  "n": 4
+  "n": 4,
+  "ready": true,
+  "idea": "In inglese «essere» al presente ha tre forme: am, is, are. Parlando si usano quasi sempre corte: I'm, he's, they're. E al contrario del russo, il verbo c'è sempre."
  },
  {
   "slug": "possessivi",
@@ -48,7 +50,9 @@
   "units": [
    2
   ],
-  "n": 5
+  "n": 5,
+  "ready": true,
+  "idea": "In inglese «mio, tuo, suo» non cambiano con la cosa: my ball, my apple, my books. Per dire «di Milo» si dice Milo's."
  },
  {
   "slug": "avere",
@@ -57,7 +61,20 @@
   "units": [
    2
   ],
-  "n": 6
+  "n": 6,
+  "ready": true,
+  "idea": "Per dire «ho» l'inglese britannico dice I've got (aiv got). Per «non ho»: I haven't got. Ma fame, sete e anni non si «hanno»: si «è»."
+ },
+ {
+  "slug": "qui-li",
+  "icon": "👉",
+  "title": "Qui o lì? Questo o quello?",
+  "units": [
+   3
+  ],
+  "n": 7,
+  "ready": true,
+  "idea": "Le parole per dire dove e quale, a coppie di contrari: here e there, this e that, near e far. Impara le due insieme!"
  },
  {
   "slug": "numeri",
@@ -67,9 +84,21 @@
    4,
    6
   ],
-  "n": 7,
+  "n": 8,
   "ready": true,
   "idea": "Con i numeri da 0 a 20 e due piccole regole (-teen e -ty) puoi contare fino a 100 e oltre."
+ },
+ {
+  "slug": "tanto-poco",
+  "icon": "⚖️",
+  "title": "Tanto o poco? Adesso o dopo?",
+  "units": [
+   4,
+   6
+  ],
+  "n": 9,
+  "ready": true,
+  "idea": "Quanto e quando, a coppie di contrari: a lot e a little, everything e nothing, now e later, always e never."
  },
  {
   "slug": "plurale",
@@ -79,7 +108,9 @@
    1,
    4
   ],
-  "n": 8
+  "n": 10,
+  "ready": true,
+  "idea": "Per dire «tante cose» quasi sempre basta aggiungere -s: cat → cats. Poche parole, molto usate, cambiano in modo speciale."
  },
  {
   "slug": "there-is",
@@ -88,7 +119,9 @@
   "units": [
    3
   ],
-  "n": 9
+  "n": 11,
+  "ready": true,
+  "idea": "Per dire che una cosa c'è: There's (dhèaz) per una cosa, There are (dhèar aa) per tante."
  },
  {
   "slug": "domande",
@@ -97,7 +130,9 @@
   "units": [
    5
   ],
-  "n": 10
+  "n": 12,
+  "ready": true,
+  "idea": "Con be e can basta mettere il verbo avanti. Con tutti gli altri verbi l'inglese aggiunge do all'inizio (does per lui e lei)."
  },
  {
   "slug": "negazione",
@@ -107,7 +142,9 @@
    2,
    5
   ],
-  "n": 11
+  "n": 13,
+  "ready": true,
+  "idea": "Con be e can si aggiunge not (isn't, can't). Con gli altri verbi si mette don't davanti al verbo (doesn't per lui e lei). E basta un solo «no» per frase."
  },
  {
   "slug": "presente",
@@ -116,7 +153,9 @@
   "units": [
    5
   ],
-  "n": 12
+  "n": 14,
+  "ready": true,
+  "idea": "L'inglese ha due presenti: I play (di solito, sempre) e I'm playing (adesso, in questo momento)."
  },
  {
   "slug": "ordine",
@@ -125,6 +164,8 @@
   "units": [
    4
   ],
-  "n": 13
+  "n": 15,
+  "ready": true,
+  "idea": "In inglese l'ordine delle parole è fisso: chi fa + verbo + cosa. E le parole che descrivono vanno prima della cosa: a red ball."
  }
 ]

@@ -16,7 +16,9 @@
   "units": [
    1
   ],
-  "n": 2
+  "n": 2,
+  "ready": true,
+  "idea": "Al presente il russo non dice «è» o «sono» e non ha «il», «la», «un», «una». «Il faro è sull'isola» diventa «faro – sull'isola». Meno parole da imparare!"
  },
  {
   "slug": "genere",
@@ -53,7 +55,9 @@
    2,
    3
   ],
-  "n": 5
+  "n": 5,
+  "ready": true,
+  "idea": "я (io) cambia forma secondo la frase, come in italiano «io» diventa «me», «mi», «a me». Con tre forme dici tantissime cose: меня́, мне, у меня́."
  },
  {
   "slug": "possessivi",
@@ -62,7 +66,21 @@
   "units": [
    2
   ],
-  "n": 6
+  "n": 6,
+  "ready": true,
+  "idea": "мой (mio) cambia come la cosa che possiedi: maschile, femminile, neutro o tante cose. Guarda i colori: sono gli stessi della cosa."
+ },
+ {
+  "slug": "qui-li",
+  "icon": "👉",
+  "title": "Qui o lì? Questo o quello?",
+  "units": [
+   1,
+   3
+  ],
+  "n": 7,
+  "ready": true,
+  "idea": "Tante parole per dire dove e quale vanno in coppia: qui e lì, questo e quello, vicino e lontano. Impara le due parole insieme!"
  },
  {
   "slug": "numeri",
@@ -73,9 +91,21 @@
    4,
    6
   ],
-  "n": 7,
+  "n": 8,
   "ready": true,
   "idea": "Con i numeri da 0 a 20 e tre piccole regole puoi contare fino a 100 e oltre."
+ },
+ {
+  "slug": "tanto-poco",
+  "icon": "⚖️",
+  "title": "Tanto o poco? Adesso o dopo?",
+  "units": [
+   4,
+   6
+  ],
+  "n": 9,
+  "ready": true,
+  "idea": "Quanto e quando, a coppie di contrari: molto e poco, tutto e niente, adesso e dopo, sempre e mai."
  },
  {
   "slug": "domande",
@@ -85,7 +115,9 @@
    1,
    3
   ],
-  "n": 8
+  "n": 10,
+  "ready": true,
+  "idea": "Per le domande sì/no basta la voce. Per tutte le altre bastano poche parole: кто, что, где, куда́, когда́, ско́лько, как, почему́."
  },
  {
   "slug": "negazione",
@@ -94,7 +126,9 @@
   "units": [
    2
   ],
-  "n": 9
+  "n": 11,
+  "ready": true,
+  "idea": "нет (niet) vuol dire «no» e anche «non c'è». не (nie) vuol dire «non» e va subito prima della parola che neghi."
  },
  {
   "slug": "verbi",
@@ -103,7 +137,9 @@
   "units": [
    5
   ],
-  "n": 10
+  "n": 12,
+  "ready": true,
+  "idea": "Come in italiano (gioco, giochi, gioca) il verbo russo cambia la fine secondo chi fa l'azione. Ci sono due famiglie: una con -ешь e una con -ишь."
  },
  {
   "slug": "plurale",
@@ -112,7 +148,9 @@
   "units": [
    1
   ],
-  "n": 11
+  "n": 13,
+  "ready": true,
+  "idea": "Per dire «tante cose» le parole maschili e femminili finiscono quasi sempre in -ы o -и, quelle neutre in -а o -я."
  },
  {
   "slug": "aggettivi",
@@ -121,7 +159,9 @@
   "units": [
    4
   ],
-  "n": 12
+  "n": 14,
+  "ready": true,
+  "idea": "Le parole che descrivono (grande, rosso…) copiano il colore della cosa: -ый per il maschile, -ая per il femminile, -ое per il neutro, -ые per tante cose."
  },
  {
   "slug": "casi",
@@ -134,6 +174,8 @@
    6,
    7
   ],
-  "n": 13
+  "n": 15,
+  "ready": true,
+  "idea": "In russo la parola cambia la fine (il suo «vestito») secondo la domanda a cui risponde. Al posto di «di», «a», «con» spesso c'è solo una fine diversa. Al livello A1 bastano sei domande."
  }
 ]
