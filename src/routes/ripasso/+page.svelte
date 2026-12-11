@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Speed from '../../lib/Speed.svelte';
 	import { onMount } from 'svelte';
 	import { words, courseWords, playWord, wordAudioUrl, type Word } from '#lib/content';
 	import { account, logEvent } from '#lib/account.svelte';
@@ -54,6 +55,7 @@
 <svelte:head><title>Paroloop · Ripasso</title></svelte:head>
 
 <h1>Ripasso di {MINUTES} minuti</h1>
+<p class="speedrow"><Speed /></p>
 <LoginGate what="il ripasso" paid>
 <p class="hint">
 	Prima le parole dei libri, poi tutte le altre del percorso A0→A1. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
@@ -115,4 +117,5 @@
 	.yes { background: #3e8e6e; }
 	.end { text-align: center; margin-top: 2rem; }
 	.big { font-size: 2rem; }
+	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>

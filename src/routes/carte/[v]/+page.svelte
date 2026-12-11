@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Speed from '../../../lib/Speed.svelte';
 	import { publishedVolumes as volumes } from '#lib/content';
 	import WordCard from '../../../lib/WordCard.svelte';
 	import LoginGate from '../../../lib/LoginGate.svelte';
@@ -8,6 +9,7 @@
 <svelte:head><title>Paroloop · Carte parola · volume {data.volume}</title></svelte:head>
 
 <h1>Carte parola</h1>
+<p class="speedrow"><Speed /></p>
 <LoginGate what="le carte parola">
 <nav class="vols">
 	{#each volumes as v (v.volume)}
@@ -56,4 +58,5 @@
 		grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
 		gap: 0.7rem;
 	}
+	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>

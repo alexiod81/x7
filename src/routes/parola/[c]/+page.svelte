@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Speed from '../../../lib/Speed.svelte';
 	import { getWord, isFreeWord, hasText, playWord, wordAudioUrl, character, REL_LABEL, type Rel } from '#lib/content';
 	import { account } from '#lib/account.svelte';
 	import { SUB_FROM, shopReady } from '#lib/abbonamento';
@@ -18,6 +19,7 @@
 <svelte:head><title>Paroloop · Carta parola</title></svelte:head>
 
 <p class="crumb"><a href="/parole">Carte parola</a> › <a href={`/parole/${data.cat.id}`}>{data.cat.emoji} {data.cat.name}</a></p>
+<p class="speedrow"><Speed /></p>
 <LoginGate what="le carte parola">
 	{#if locked}
 		<section class="big locked">
@@ -61,4 +63,5 @@
 	h2 { font-size: 1.05rem; margin: 1.2rem 0 0.5rem; }
 	.hint { color: #6b7280; font-size: 0.9rem; }
 	.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.6rem; }
+	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>

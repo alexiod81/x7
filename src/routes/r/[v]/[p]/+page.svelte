@@ -3,6 +3,8 @@
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { account, logEvent } from '#lib/account.svelte';
 	import audioIndex from '../../../../../content/ru-it/audio.json';
+	import Speed from '../../../../lib/Speed.svelte';
+	import { applySpeed } from '#lib/settings.svelte';
 	let { data } = $props();
 	const s = $derived(data.spread);
 	// audio della doppia pagina (letta tutta in russo, una voce per personaggio)
@@ -17,6 +19,7 @@
 		playing = false;
 		blocked = false;
 		const p = player;
+		if (p) applySpeed(p);
 		if (p && src) p.play().catch(() => (blocked = true));
 	});
 	function toggle() {
@@ -52,6 +55,7 @@
 	<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
 	<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> Italiano</label>
 	{#if src}
+		<Speed onchange={() => player && applySpeed(player)} />
 		<audio bind:this={player} {src} preload="none" onplay={() => (playing = true)} onpause={() => (playing = false)} onended={() => (playing = false)}></audio>
 		<button type="button" class="play" class:pulse={blocked && !playing} onclick={toggle}>{playing ? '❚❚ Pausa' : '▶ Ascolta la pagina'}</button>
 	{:else}

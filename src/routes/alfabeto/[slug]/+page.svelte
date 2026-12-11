@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { applySpeed } from '#lib/settings.svelte';
+	import Speed from '../../../lib/Speed.svelte';
 	import { GROUPS, letterAudio, mark } from '#lib/alphabet';
 	import { wordAudioUrl, character } from '#lib/content';
 	import { SITE } from '#lib/site';
@@ -10,7 +12,9 @@
 		`Come si pronuncia la lettera russa ${l.upper} (${l.lower}), «${l.name}»: ${l.sound_it}. In caratteri latini ${l.latin_icao}, IPA [${l.ipa}]. Parole d’esempio con immagini e audio.`
 	);
 	function play(src: string) {
-		void new Audio(src).play();
+		const a = new Audio(src);
+		applySpeed(a);
+		void a.play();
 	}
 </script>
 
@@ -28,6 +32,7 @@
 
 <article style={`--c:${g.color}`}>
 	<h1>La lettera <span lang="ru">{l.upper} {l.lower}</span> dell’alfabeto russo</h1>
+<p class="speedrow"><Speed /></p>
 	<button class="big" onclick={() => play(letterAudio(l))} aria-label={`Ascolta la lettera ${l.upper}`}>
 		<span lang="ru">{l.upper}{l.lower}</span>
 		<small>🔊 ascolta</small>
@@ -92,4 +97,5 @@
 	.cta { color: #4b5563; font-size: 0.9rem; margin-top: 1.2rem; }
 	.pn { display: flex; justify-content: space-between; margin: 1.2rem 0 2rem; }
 	.pn a { background: white; border-radius: 999px; padding: 0.4rem 0.9rem; text-decoration: none; box-shadow: 0 1px 3px rgb(0 0 0 / 0.08); }
+	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>

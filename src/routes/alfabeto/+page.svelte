@@ -1,4 +1,7 @@
 <script lang="ts">
+	import { applySpeed } from '#lib/settings.svelte';
+	const playAt = (u: string) => { const a = new Audio(u); applySpeed(a); void a.play(); };
+	import Speed from '../../lib/Speed.svelte';
 	import { letters, GROUPS, letterAudio } from '#lib/alphabet';
 	import { SITE } from '#lib/site';
 	const title = 'Alfabeto russo per italiani: le 33 lettere con pronuncia, audio ed esempi';
@@ -16,6 +19,7 @@
 </svelte:head>
 
 <h1>Alfabeto russo</h1>
+<p class="speedrow"><Speed /></p>
 <p class="hint">Il russo si scrive in cirillico: 33 lettere. Alcune sono uguali alle nostre, alcune sono «falsi amici» che sembrano lettere latine ma suonano diverse, altre sono nuove. Tocca una lettera per sentirla, vedere come si pronuncia e scoprire parole che la contengono.</p>
 
 {#each Object.entries(GROUPS) as [k, g] (k)}
@@ -41,7 +45,7 @@
 				<td>{l.sound_it}</td>
 				<td>[{l.ipa}]</td>
 				<td>{l.latin_icao}</td>
-				<td><button onclick={() => void new Audio(letterAudio(l)).play()} aria-label={`Ascolta ${l.upper}`}>🔊</button></td>
+				<td><button onclick={() => playAt(letterAudio(l))} aria-label={`Ascolta ${l.upper}`}>🔊</button></td>
 			</tr>
 		{/each}
 	</tbody>
@@ -58,4 +62,5 @@
 	table { width: 100%; border-collapse: collapse; font-size: 0.85rem; background: white; border-radius: 12px; overflow: hidden; }
 	th, td { text-align: left; padding: 0.4rem; border-bottom: 1px solid #f3f4f6; vertical-align: top; }
 	td button { border: none; background: none; cursor: pointer; font-size: 1rem; }
+	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>

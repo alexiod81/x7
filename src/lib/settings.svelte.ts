@@ -1,18 +1,31 @@
 /** Preferenze di lettura, salvate solo su questo dispositivo. */
 const KEY = 'x7.settings';
 
-type Settings = { showTr: boolean; showIt: boolean };
+/** speed = velocità dell'audio (1 normale, 0.85 lenta, 0.7 molto lenta): rallenta senza cambiare la voce. */
+type Settings = { showTr: boolean; showIt: boolean; speed: number };
+const DEF: Settings = { showTr: true, showIt: true, speed: 0.85 };
+export const SPEEDS = [
+	{ v: 1, label: 'Normale' },
+	{ v: 0.85, label: 'Lenta' },
+	{ v: 0.7, label: 'Molto lenta' }
+];
+/** Applica la velocità scelta a un elemento audio (il tono della voce resta uguale). */
+export function applySpeed(a: HTMLAudioElement) {
+	a.defaultPlaybackRate = settings.speed;
+	a.playbackRate = settings.speed;
+	a.preservesPitch = true;
+}
 
 function load(): Settings {
-	if (typeof localStorage === 'undefined') return { showTr: true, showIt: true };
+	if (typeof localStorage === 'undefined') return { ...DEF };
 	try {
-		return { showTr: true, showIt: true, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') };
+		return { ...DEF, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') };
 	} catch {
-		return { showTr: true, showIt: true };
+		return { ...DEF };
 	}
 }
 
-export const settings = $state<Settings>({ showTr: true, showIt: true });
+export const settings = $state<Settings>({ ...DEF });
 
 export function initSettings() {
 	Object.assign(settings, load());

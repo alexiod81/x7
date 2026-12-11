@@ -8,6 +8,7 @@ import v7 from '../../content/ru-it/volumes/v7.json';
 import lessico from '../../content/ru-it/lessico_public.json';
 import published from '../../content/ru-it/published.json';
 import { account } from '#lib/account.svelte';
+import { applySpeed } from '#lib/settings.svelte';
 
 export type Line = { n: number; speaker: string; speaker_label: string; ru: string; tr: string | null; it: string };
 export type Spread = {
@@ -92,6 +93,7 @@ export async function playWord(concept: string) {
 		src = URL.createObjectURL(await r.blob());
 	}
 	wordPlayer = new Audio(src);
+	applySpeed(wordPlayer);
 	void wordPlayer.play();
 }
 

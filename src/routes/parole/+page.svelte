@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Speed from '../../lib/Speed.svelte';
 	import { categories, words, isFreeWord, publishedVolumes } from '#lib/content';
 	import { account } from '#lib/account.svelte';
 	import { SUB_FROM, shopReady } from '#lib/abbonamento';
@@ -8,6 +9,7 @@
 <svelte:head><title>Paroloop · Carte parola</title></svelte:head>
 
 <h1>Carte parola</h1>
+<p class="speedrow"><Speed /></p>
 <p class="hint">Tutte le {words.length} parole del percorso A0→A1, con immagine e voce.
 	{#if !account.profile?.subscribed}Le parole scritte nei libri sono gratis con l’account, le altre si aprono con l’abbonamento{#if !shopReady()} (disponibile da {SUB_FROM}){/if}.{/if}</p>
 
@@ -44,4 +46,5 @@
 	.emoji { font-size: 1.8rem; }
 	.name { font-weight: 700; }
 	.n { color: #6b7280; font-size: 0.8rem; }
+	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Speed from '../../lib/Speed.svelte';
 	import { account, logEvent } from '#lib/account.svelte';
 	import LoginGate from '../../lib/LoginGate.svelte';
 	import { LEVELS, makeRound, isRight, type Question } from '#lib/games';
@@ -35,6 +36,7 @@
 <svelte:head><title>Paroloop · Giochi</title></svelte:head>
 
 <h1>Giochi</h1>
+<p class="speedrow"><Speed /></p>
 <LoginGate what="i giochi" paid>
 
 {#if !account.ready}
@@ -121,4 +123,5 @@
 	.ok { color: #3e8e6e; font-weight: 700; }
 	.ko { color: #e07b24; font-weight: 700; }
 	.next { margin-top: 1rem; width: 100%; }
+	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>
