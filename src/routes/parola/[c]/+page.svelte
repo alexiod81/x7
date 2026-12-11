@@ -7,6 +7,7 @@
 	import { subFrom, shopReady } from '#lib/abbonamento';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import WordCard from '../../../lib/WordCard.svelte';
+	import Pronuncia from '../../../lib/Pronuncia.svelte';
 	let { data } = $props();
 	const w = $derived(getWord(data.w.concept) ?? data.w);
 	const locked = $derived(!isFreeWord(w) && !(hasCourse('ru') && hasText(w)));
@@ -57,6 +58,7 @@
 			{/if}
 			{#if w.book_vol && !ex}<p class="info">📖 Nel libro {w.book_vol}</p>{/if}
 		</section>
+		<Pronuncia text={w.ru} pair="ru-it" item={w.concept} onplay={wordAudioUrl(w.concept) ? () => playWord(w.concept) : undefined} />
 		{#if ex}
 			<section class="frase" id="frase" style={`--c:${character(ex.who).color}`}>
 				<h2>📖 Nel libro</h2>
