@@ -24,7 +24,10 @@ CAST = {
 DONNE = {"mamma", "nonna", "sorella", "ragazza", "maestra", "gatta", "mucca"}
 # voci troppo veloci per bambini e principianti (alessio 11/12/2026): speed ElevenLabs 0,7–1,2
 SPEED = {"tomas": 0.85}
-FX = {"romy": "aecho=0.8:0.6:7:0.3,aecho=0.8:0.5:13:0.2"}  # leggero effetto robot
+# Romy: leggero effetto robot; atempo 1,1 = un po' più svelta (alessio 11/12/2026: era troppo lenta e bassa)
+FX = {"romy": "atempo=1.1,aecho=0.8:0.6:7:0.3,aecho=0.8:0.5:13:0.2"}
+# ogni battuta portata allo stesso volume (l'eco di Romy la abbassava di circa 10 dB)
+LOUD = "loudnorm=I=-16:TP=-1.5:LRA=11"
 
 def key():
     return open(os.path.join(HERE, "elevenlabs_key.txt"), encoding="utf-8").read().strip()
@@ -133,12 +136,12 @@ def main():
             clips.append(f)
         line = os.path.join(work, f"{i:02d}.wav")
         if len(clips) == 1:
-            subprocess.run([ff, "-y", "-loglevel", "error", "-i", clips[0], "-ar", "44100", "-ac", "1", line], check=True)
+            subprocess.run([ff, "-y", "-loglevel", "error", "-i", clips[0], "-af", LOUD, "-ar", "44100", "-ac", "1", line], check=True)
         else:  # coro: voci sovrapposte con piccoli sfasamenti
             args = [ff, "-y", "-loglevel", "error"]
             for c in clips: args += ["-i", c]
             fl = ";".join(f"[{k}]adelay={0 if k == 0 else random.randint(20, 140)}|{0 if k == 0 else random.randint(20, 140)}[a{k}]" for k in range(len(clips)))
-            fl += ";" + "".join(f"[a{k}]" for k in range(len(clips))) + f"amix=inputs={len(clips)}:normalize=0,volume={1.6/len(clips)**0.5:.2f}"
+            fl += ";" + "".join(f"[a{k}]" for k in range(len(clips))) + f"amix=inputs={len(clips)}:normalize=0,volume={1.6/len(clips)**0.5:.2f},{LOUD}"
             subprocess.run(args + ["-filter_complex", fl, "-ar", "44100", "-ac", "1", line], check=True)
         parts.append(line)
     # unisce le battute con 0,7 s di pausa

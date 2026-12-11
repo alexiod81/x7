@@ -1,9 +1,9 @@
 /** Preferenze di lettura, salvate solo su questo dispositivo. */
 const KEY = 'x7.settings';
 
-/** speed = velocità dell'audio (1 normale, 0.85 lenta, 0.7 molto lenta): rallenta senza cambiare la voce. */
-type Settings = { showTr: boolean; showIt: boolean; speed: number };
-const DEF: Settings = { showTr: true, showIt: true, speed: 0.85 };
+/** speed = velocità dell'audio (1 normale = predefinita, 0.85 lenta, 0.7 molto lenta): rallenta senza cambiare la voce. */
+type Settings = { showTr: boolean; showIt: boolean; speed: number; speedChosen?: boolean };
+const DEF: Settings = { showTr: true, showIt: true, speed: 1 };
 export const SPEEDS = [
 	{ v: 1, label: 'Normale' },
 	{ v: 0.85, label: 'Lenta' },
@@ -19,7 +19,10 @@ export function applySpeed(a: HTMLAudioElement) {
 function load(): Settings {
 	if (typeof localStorage === 'undefined') return { ...DEF };
 	try {
-		return { ...DEF, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') };
+		const saved = JSON.parse(localStorage.getItem(KEY) ?? '{}');
+		// la velocità salvata vale solo se scelta col pulsante 🐢 (prima la predefinita era «lenta»)
+		if (!saved.speedChosen) delete saved.speed;
+		return { ...DEF, ...saved };
 	} catch {
 		return { ...DEF };
 	}

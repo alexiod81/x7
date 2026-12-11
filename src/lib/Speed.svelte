@@ -6,6 +6,7 @@
 	function next() {
 		const i = SPEEDS.findIndex((s) => s.v === settings.speed);
 		settings.speed = SPEEDS[(i + 1) % SPEEDS.length].v;
+		settings.speedChosen = true;
 		saveSettings();
 		onchange?.();
 	}
