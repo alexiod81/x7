@@ -22,10 +22,12 @@
 <div class="now">
 	<a href={`${BASE}/suoni`}><strong>I suoni dell’inglese</strong><small>Gratis: ogni suono spiegato a chi parla italiano, con esempi.</small></a>
 	<a href={`${BASE}/percorso`}><strong>Percorso A1 in 7 unità</strong><small>La grammatica spiegata da Lup, dialoghi, esercizi e test.</small></a>
+	<a href={`${BASE}/ripasso`}><strong>Ripasso di 5 minuti</strong><small>Le carte che servono oggi, prima quelle dei libri.</small></a>
+	<a href={`${BASE}/giochi`}><strong>Giochi</strong><small>Significato, lettera mancante, frase del libro, scrivi la parola.</small></a>
 </div>
 
 <h2>I sette libri · <span lang="en-GB">The Secret of Paroloop Island</span></h2>
-<p class="lead">Ogni pagina si legge qui con la pronuncia e la traduzione. Su Amazon da {LAUNCH_EN}; l’audio arriverà insieme ai libri.</p>
+<p class="lead">Ogni pagina si legge qui con la pronuncia e la traduzione; i volumi 1–2 hanno già l’audio. Su Amazon da {LAUNCH_EN}.</p>
 
 <ul class="vols">
 	{#each volumesEn as v (v.volume)}

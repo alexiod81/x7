@@ -63,6 +63,8 @@
 	<nav>
 		<a href="/en" aria-current={page.url.pathname === '/en' || page.url.pathname.startsWith('/en/r') ? 'page' : undefined}>Libri</a>
 		<a href="/en/parole" aria-current={page.url.pathname.startsWith('/en/parol') || page.url.pathname.startsWith('/en/carte') ? 'page' : undefined}>Carte</a>
+		<a href="/en/ripasso" aria-current={page.url.pathname.startsWith('/en/ripasso') ? 'page' : undefined}>Ripasso</a>
+		<a href="/en/giochi" aria-current={page.url.pathname.startsWith('/en/giochi') ? 'page' : undefined}>Giochi</a>
 		<a href="/en/percorso" aria-current={page.url.pathname.startsWith('/en/percorso') ? 'page' : undefined}>Percorso A1</a>
 		<a href="/en/suoni" aria-current={page.url.pathname.startsWith('/en/suoni') ? 'page' : undefined}>Suoni</a>
 		<a href="/en/parla" aria-current={page.url.pathname.startsWith('/en/parla') ? 'page' : undefined}>Parla</a>
