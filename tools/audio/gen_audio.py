@@ -134,6 +134,16 @@ def main():
             if v4 and sp != 1.0:  # v4 non ha il comando velocità: si rallenta dopo, senza cambiare il tono
                 fx = (f"atempo={sp}," + fx).rstrip(","); sp = 1.0
             f = os.path.join(work, f"{i:02d}_{norm(w)}" + (f"_s{int(sp*100)}" if sp != 1.0 else "") + ".mp3")
+            if not os.path.exists(f) and v4:
+                # con i tempi di ogni carattere: servono per ritagliare le singole frasi (carte parola)
+                r = api("POST", f"/v1/text-to-speech/{ids[role]}/with-timestamps",
+                        params={"output_format": "mp3_44100_128"},
+                        body={"text": text, "model_id": MODEL, "language_code": "ru",
+                              "voice_settings": {"stability": 0.4, "similarity_boost": 0.75}})
+                import base64
+                open(f, "wb").write(base64.b64decode(r["audio_base64"]))
+                json.dump({"text": text, "role": role, "alignment": r.get("alignment")},
+                          open(f[:-4] + ".json", "w", encoding="utf-8"), ensure_ascii=False)
             if not os.path.exists(f):
                 audio = api("POST", f"/v1/text-to-speech/{ids[role]}", raw=True,
                             params={"output_format": "mp3_44100_128"},
