@@ -17,7 +17,7 @@
 		void initAccount();
 	});
 	/** Pagine comuni a tutti i corsi: il menu resta quello dell’ultimo corso aperto. */
-	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri'];
+	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci'];
 	let last = $state<Course>('ru');
 	onMount(() => {
 		if (localStorage.getItem('x7.course') === 'en') last = 'en';
