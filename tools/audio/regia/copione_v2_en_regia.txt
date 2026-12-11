@@ -1,0 +1,163 @@
+# Pagine 4–5 · Rituale di apertura
+[Dario] [cheerful] Hello!
+[Kalyna] [cheerful] Hello!
+[Milo] [cheerful] Hello!
+[Fleur] [cheerful] Hello!
+[Tomás] [cheerful] Hello!
+[Romy] [cheerful] Hello!
+[Esmee] [cheerful] Hello!
+[Narratore] [warm storyteller] This is the lighthouse.
+[Dario] [cheerful] Hello, lighthouse! Hello, sea!
+[Kalyna] [cheerful] Hello, lighthouse! Hello, sea!
+[Milo] [cheerful] Hello, lighthouse! Hello, sea!
+[Fleur] [cheerful] Hello, lighthouse! Hello, sea!
+[Tomás] [cheerful] Hello, lighthouse! Hello, sea!
+[Romy] [cheerful] Hello, lighthouse! Hello, sea!
+[Esmee] [cheerful] Hello, lighthouse! Hello, sea!
+[Dario] [curious] What's that?
+[Narratore] [warm storyteller] It's a snail. It's Lup.
+[Dario] [cheerful] Hello, Lup!
+[Kalyna] [cheerful] Hello, Lup!
+[Milo] [cheerful] Hello, Lup!
+[Fleur] [cheerful] Hello, Lup!
+[Tomás] [cheerful] Hello, Lup!
+[Romy] [cheerful] Hello, Lup!
+[Esmee] [cheerful] Hello, Lup!
+
+# Pagine 6–7
+[Romy] [friendly] What's that? It's a present.
+[Romy] [curious] A present! What's inside?
+[Milo] [thoughtful] Hmm. Let's see.
+[Narratore] [warm storyteller] On the card, there's a cake with candles.
+[Dario] [excited] It's for Kalyna! It's her birthday!
+
+# Pagine 8–9
+[Dario] [thoughtful, then excited] What if… we have a surprise party?
+[Esmee] [whispering] Shh… listen. It's a surprise.
+[Tomás] [excited] Cake, balloons, a present! Let's go!
+[Dario] [excited] Hooray!
+[Milo] [excited] Hooray!
+[Fleur] [excited] Hooray!
+[Tomás] [excited] Hooray!
+[Romy] [excited] Hooray!
+[Esmee] [excited] Hooray!
+
+# Pagine 10–11
+[Tomás] [friendly] What's that? It's a house.
+[Narratore] [warm storyteller] This is a house. It's got a door and a window.
+[Milo] [curious] Who's there?
+[Narratore] [playful] Knock, knock! We knock on the door.
+
+# Pagine 12–13
+[Tomás] [friendly] Who's that? It's Kalyna's mum.
+[Milo] [cheerful] Good morning!
+[Fleur] [cheerful] Good morning!
+[Tomás] [cheerful] Good morning!
+[Romy] [cheerful] Good morning!
+[Esmee] [cheerful] Good morning!
+[Narratore] [warm storyteller] There's a window. And there's Kalyna.
+[Kalyna] [sad] I'm sad.
+[Mamma] [whispering excitedly] Hello! Shh… Please don't tell Kalyna! It's a surprise!
+[Milo] [dreamy] Yes, yes…
+[Fleur] [dreamy] Yes, yes…
+[Tomás] [dreamy] Yes, yes…
+[Romy] [dreamy] Yes, yes…
+[Esmee] [dreamy] Yes, yes…
+
+# Pagine 14–15
+[Milo] [friendly] Who's that? It's Kalyna's grandma.
+[Narratore] [warm storyteller] This is the kitchen. There's a table.
+[Nonna] [cheerful] Hello! This is my kitchen. And here's the cake with the candles!
+[Milo] [grateful] Thank you, Grandma!
+[Fleur] [excited] Cake! Hooray!
+
+# Pagine 16–17
+[Fleur] [friendly] Who's that? It's Kalyna's grandpa.
+[Narratore] [warm storyteller] This is a room. There's a chair, and there are balloons.
+[Nonno] [curious] Would you like a balloon?
+[Fleur] [excited] Yes, please! Thank you, Grandpa!
+[Nonno] [excited] You're welcome!
+[Tomás] [excited] A balloon! Hooray!
+
+# Pagine 18–19
+[Esmee] [friendly] Who are they? Kalyna's brother and sister.
+[Narratore] [warm storyteller] Her brother is a boy. Her sister is a girl.
+[Sorella] [excited] There's a toy. It's a present!
+[Fratello] [excited] The toy is a surprise!
+[Esmee] [whispering] Shh… listen. It's Kalyna!
+
+# Pagine 20–21
+[Romy] [excited] Who are they? Two cats!
+[Narratore] [warm storyteller] This is the dog.
+[Cane] [playful] Woof, woof!
+[Gatta] [playful] Miaow!
+[Narratore] [suspenseful, then surprised] The cat touches a balloon and… Bang! The balloon pops!
+[Tomás] [upset] Oh no! My balloon!
+[Gatto] [apologetic] Miaow… Sorry!
+[Romy] [excited] Beep-beep, found it! Here's a balloon!
+
+# Pagine 22–23
+[Dario] [friendly] Who's that? It's Kalyna's dad.
+[Papà] [cheerful] Hello! This is my family. My boy, my girl!
+[Narratore] [warm storyteller] There's the cake, the balloons and the present.
+[Dario] [whispering excitedly] Shh! It's a surprise!
+[Milo] [whispering] Shh!
+[Fleur] [whispering] Shh!
+[Tomás] [whispering] Shh!
+[Romy] [whispering] Shh!
+[Esmee] [whispering] Shh!
+[Mamma] [whispering] Shh!
+[Nonna] [whispering] Shh!
+[Nonno] [whispering] Shh!
+[Fratello] [whispering] Shh!
+[Sorella] [whispering] Shh!
+
+# Pagine 24–25
+[Kalyna] [sad] I'm sad.
+[Narratore] [warm storyteller] This is a room. There's Kalyna.
+[Kalyna] [sad, quietly] I'm sad… It's my birthday, but where's my present? There isn't one.
+[Mamma] [calling out, cheerful] Kalyna, come to the door, please!
+
+# Pagine 26–27
+[Dario] [excited] Surprise!
+[Milo] [excited] Surprise!
+[Fleur] [excited] Surprise!
+[Tomás] [excited] Surprise!
+[Romy] [excited] Surprise!
+[Esmee] [excited] Surprise!
+[Mamma] [excited] Surprise!
+[Papà] [excited] Surprise!
+[Nonna] [excited] Surprise!
+[Nonno] [excited] Surprise!
+[Fratello] [excited] Surprise!
+[Sorella] [excited] Surprise!
+[Dario] [excited] Happy birthday, Kalyna!
+[Milo] [excited] Happy birthday, Kalyna!
+[Fleur] [excited] Happy birthday, Kalyna!
+[Tomás] [excited] Happy birthday, Kalyna!
+[Romy] [excited] Happy birthday, Kalyna!
+[Esmee] [excited] Happy birthday, Kalyna!
+[Mamma] [excited] Happy birthday, Kalyna!
+[Papà] [excited] Happy birthday, Kalyna!
+[Nonna] [excited] Happy birthday, Kalyna!
+[Nonno] [excited] Happy birthday, Kalyna!
+[Fratello] [excited] Happy birthday, Kalyna!
+[Sorella] [excited] Happy birthday, Kalyna!
+[Kalyna] [surprised, then overjoyed] Oh! Hooray! I'm so happy!
+[Dario] [excited] I'm happy!
+[Milo] [excited] I'm happy too!
+[Narratore] [excited] Here are her family and her friends. And here's the cake with the candles!
+[Kalyna] [grateful] Thank you, Mum! Thank you, Dad! Thank you, friends! This is my family!
+[Dario] [warm, curious] Kalyna, how old are you?
+[Kalyna] [proud, excited] I'm seven!
+
+# Pagine 28–29 · Rituale di chiusura
+[Kalyna] [softly, sleepy] Goodnight!
+[Tomás] [curious] What's that?
+[Romy] [excited] A toy… and a piece of the map!
+[Dario] [excited] A piece of the map? Hooray!
+[Kalyna] [softly, sleepy] Goodnight, Mum, Dad, Grandma, Grandpa, brother, sister! Goodnight, cats and dog! Goodnight, house, kitchen, room, window, table and chair!
+[Dario] [cheerful] Bye!
+[Kalyna] [cheerful] Bye!
+[Tomás] [cheerful] Bye!
+[Romy] [cheerful] Bye!

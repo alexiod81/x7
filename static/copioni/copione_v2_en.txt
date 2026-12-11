@@ -1,0 +1,163 @@
+# Pagine 4–5 · Rituale di apertura
+[Dario] Hello!
+[Kalyna] Hello!
+[Milo] Hello!
+[Fleur] Hello!
+[Tomás] Hello!
+[Romy] Hello!
+[Esmee] Hello!
+[Narratore] This is the lighthouse.
+[Dario] Hello, lighthouse! Hello, sea!
+[Kalyna] Hello, lighthouse! Hello, sea!
+[Milo] Hello, lighthouse! Hello, sea!
+[Fleur] Hello, lighthouse! Hello, sea!
+[Tomás] Hello, lighthouse! Hello, sea!
+[Romy] Hello, lighthouse! Hello, sea!
+[Esmee] Hello, lighthouse! Hello, sea!
+[Dario] What's that?
+[Narratore] It's a snail. It's Lup.
+[Dario] Hello, Lup!
+[Kalyna] Hello, Lup!
+[Milo] Hello, Lup!
+[Fleur] Hello, Lup!
+[Tomás] Hello, Lup!
+[Romy] Hello, Lup!
+[Esmee] Hello, Lup!
+
+# Pagine 6–7
+[Romy] What's that? It's a present.
+[Romy] A present! What's inside?
+[Milo] Hmm. Let's see.
+[Narratore] On the card, there's a cake with candles.
+[Dario] It's for Kalyna! It's her birthday!
+
+# Pagine 8–9
+[Dario] What if… we have a surprise party?
+[Esmee] Shh… listen. It's a surprise.
+[Tomás] Cake, balloons, a present! Let's go!
+[Dario] Hooray!
+[Milo] Hooray!
+[Fleur] Hooray!
+[Tomás] Hooray!
+[Romy] Hooray!
+[Esmee] Hooray!
+
+# Pagine 10–11
+[Tomás] What's that? It's a house.
+[Narratore] This is a house. It's got a door and a window.
+[Milo] Who's there?
+[Narratore] Knock, knock! We knock on the door.
+
+# Pagine 12–13
+[Tomás] Who's that? It's Kalyna's mum.
+[Milo] Good morning!
+[Fleur] Good morning!
+[Tomás] Good morning!
+[Romy] Good morning!
+[Esmee] Good morning!
+[Narratore] There's a window. And there's Kalyna.
+[Kalyna] I'm sad.
+[Mamma] Hello! Shh… Please don't tell Kalyna! It's a surprise!
+[Milo] Yes, yes…
+[Fleur] Yes, yes…
+[Tomás] Yes, yes…
+[Romy] Yes, yes…
+[Esmee] Yes, yes…
+
+# Pagine 14–15
+[Milo] Who's that? It's Kalyna's grandma.
+[Narratore] This is the kitchen. There's a table.
+[Nonna] Hello! This is my kitchen. And here's the cake with the candles!
+[Milo] Thank you, Grandma!
+[Fleur] Cake! Hooray!
+
+# Pagine 16–17
+[Fleur] Who's that? It's Kalyna's grandpa.
+[Narratore] This is a room. There's a chair, and there are balloons.
+[Nonno] Would you like a balloon?
+[Fleur] Yes, please! Thank you, Grandpa!
+[Nonno] You're welcome!
+[Tomás] A balloon! Hooray!
+
+# Pagine 18–19
+[Esmee] Who are they? Kalyna's brother and sister.
+[Narratore] Her brother is a boy. Her sister is a girl.
+[Sorella] There's a toy. It's a present!
+[Fratello] The toy is a surprise!
+[Esmee] Shh… listen. It's Kalyna!
+
+# Pagine 20–21
+[Romy] Who are they? Two cats!
+[Narratore] This is the dog.
+[Cane] Woof, woof!
+[Gatta] Miaow!
+[Narratore] The cat touches a balloon and… Bang! The balloon pops!
+[Tomás] Oh no! My balloon!
+[Gatto] Miaow… Sorry!
+[Romy] Beep-beep, found it! Here's a balloon!
+
+# Pagine 22–23
+[Dario] Who's that? It's Kalyna's dad.
+[Papà] Hello! This is my family. My boy, my girl!
+[Narratore] There's the cake, the balloons and the present.
+[Dario] Shh! It's a surprise!
+[Milo] Shh!
+[Fleur] Shh!
+[Tomás] Shh!
+[Romy] Shh!
+[Esmee] Shh!
+[Mamma] Shh!
+[Nonna] Shh!
+[Nonno] Shh!
+[Fratello] Shh!
+[Sorella] Shh!
+
+# Pagine 24–25
+[Kalyna] I'm sad.
+[Narratore] This is a room. There's Kalyna.
+[Kalyna] I'm sad… It's my birthday, but where's my present? There isn't one.
+[Mamma] Kalyna, come to the door, please!
+
+# Pagine 26–27
+[Dario] Surprise!
+[Milo] Surprise!
+[Fleur] Surprise!
+[Tomás] Surprise!
+[Romy] Surprise!
+[Esmee] Surprise!
+[Mamma] Surprise!
+[Papà] Surprise!
+[Nonna] Surprise!
+[Nonno] Surprise!
+[Fratello] Surprise!
+[Sorella] Surprise!
+[Dario] Happy birthday, Kalyna!
+[Milo] Happy birthday, Kalyna!
+[Fleur] Happy birthday, Kalyna!
+[Tomás] Happy birthday, Kalyna!
+[Romy] Happy birthday, Kalyna!
+[Esmee] Happy birthday, Kalyna!
+[Mamma] Happy birthday, Kalyna!
+[Papà] Happy birthday, Kalyna!
+[Nonna] Happy birthday, Kalyna!
+[Nonno] Happy birthday, Kalyna!
+[Fratello] Happy birthday, Kalyna!
+[Sorella] Happy birthday, Kalyna!
+[Kalyna] Oh! Hooray! I'm so happy!
+[Dario] I'm happy!
+[Milo] I'm happy too!
+[Narratore] Here are her family and her friends. And here's the cake with the candles!
+[Kalyna] Thank you, Mum! Thank you, Dad! Thank you, friends! This is my family!
+[Dario] Kalyna, how old are you?
+[Kalyna] I'm seven!
+
+# Pagine 28–29 · Rituale di chiusura
+[Kalyna] Goodnight!
+[Tomás] What's that?
+[Romy] A toy… and a piece of the map!
+[Dario] A piece of the map? Hooray!
+[Kalyna] Goodnight, Mum, Dad, Grandma, Grandpa, brother, sister! Goodnight, cats and dog! Goodnight, house, kitchen, room, window, table and chair!
+[Dario] Bye!
+[Kalyna] Bye!
+[Tomás] Bye!
+[Romy] Bye!

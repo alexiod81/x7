@@ -81,6 +81,18 @@ def voice_ids():
     json.dump(ids, open(cache, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return ids
 
+ANIMALI = {"cane", "gatto", "gatta", "mucca", "cavallo", "uccello"}
+
+def en_ids(ru_ids):
+    """voci inglesi: personaggi e 2 adulti da voci_en.json; animali = stesse voci X7 del russo; altri adulti -> _donna/_uomo"""
+    en = json.load(open(os.path.join(HERE, "voci_en.json"), encoding="utf-8"))["voice_id"]
+    out = dict(en)
+    for role in CAST:
+        if role in out: continue
+        if role in ANIMALI and role in ru_ids: out[role] = ru_ids[role]
+        else: out[role] = en["_donna"] if role in DONNE else en["_uomo"]
+    return out
+
 def role_of(label):
     r = norm(label)
     if r in CAST: return r
@@ -120,6 +132,8 @@ TAG = re.compile(r"^\[[^\]]+\]\s*")
 def main():
     global MODEL
     cop, n = sys.argv[1], int(sys.argv[2]); dry = "--dry" in sys.argv; v4 = "--v4" in sys.argv
+    en = "--en" in sys.argv  # inglese: voci scelte da alessio in voci_en.json (11/12/2026)
+    lang = "en" if en else "ru"
     if v4: MODEL = "eleven_v4"
     sec = sections(os.path.join(HERE, cop))[n - 1]
     lines = sec["lines"] if v4 else [(w, TAG.sub("", t)) for w, t in sec["lines"]]
@@ -137,6 +151,8 @@ def main():
         for w, t in items: print(" ", "+".join(w), ":", t)
         return
     ids = voice_ids(); ff = ffmpeg()
+    if en:
+        ids = en_ids(ids)
     tag = os.path.splitext(cop)[0] + f"_{n:02d}" + ("_v4" if v4 else "")
     work = os.path.join(HERE, "audio", tag); os.makedirs(work, exist_ok=True)
     parts = []
@@ -146,6 +162,7 @@ def main():
             role = role_of(w)
             sp = SPEED.get(role, 1.0)
             fx = FX.get(role, "")
+            if en: fx = fx.replace("atempo=1.1,", "")  # l'accelerazione serviva solo alla voce russa di Romy
             if v4 and sp != 1.0:  # v4 non ha il comando velocità: si rallenta dopo, senza cambiare il tono
                 fx = (f"atempo={sp}," + fx).rstrip(","); sp = 1.0
             f = os.path.join(work, f"{i:02d}_{norm(w)}" + (f"_s{int(sp*100)}" if sp != 1.0 else "") + ".mp3")
@@ -153,7 +170,7 @@ def main():
                 # con i tempi di ogni carattere: servono per ritagliare le singole frasi (carte parola)
                 r = api("POST", f"/v1/text-to-speech/{ids[role]}/with-timestamps",
                         params={"output_format": "mp3_44100_128"},
-                        body={"text": text, "model_id": MODEL, "language_code": "ru",
+                        body={"text": text, "model_id": MODEL, "language_code": lang,
                               "voice_settings": {"stability": 0.4, "similarity_boost": 0.75}})
                 import base64
                 open(f, "wb").write(base64.b64decode(r["audio_base64"]))
@@ -162,7 +179,7 @@ def main():
             if not os.path.exists(f):
                 audio = api("POST", f"/v1/text-to-speech/{ids[role]}", raw=True,
                             params={"output_format": "mp3_44100_128"},
-                            body={"text": text, "model_id": MODEL, "language_code": "ru",
+                            body={"text": text, "model_id": MODEL, "language_code": lang,
                                   "voice_settings": ({"stability": 0.4, "similarity_boost": 0.75} if v4 else
                                                      {"stability": 0.5, "similarity_boost": 0.75, "style": 0.3, "speed": sp})})
                 open(f, "wb").write(audio)

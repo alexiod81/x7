@@ -3,10 +3,36 @@
 	import { BASE } from '#lib/en';
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { account, logEvent } from '#lib/account.svelte';
+	import { applySpeed } from '#lib/settings.svelte';
+	import audioIndex from '../../../../../../content/en-it/audio.json';
+	import Speed from '../../../../../lib/Speed.svelte';
 	let { data } = $props();
 	const s = $derived(data.spread);
 	const v = $derived(data.vol.volume);
 	const thumb = (slug: string) => `/img/doppie/en/${v}/${slug}.webp`;
+	// audio della doppia pagina (letta tutta in inglese, una voce per personaggio, con la regia)
+	const key = $derived(`v${data.vol.volume}/${data.spread.slug}`);
+	const src = $derived((audioIndex.en as string[]).includes(key) ? `/audio/en/${key}.mp3` : null);
+	let player: HTMLAudioElement | undefined = $state();
+	let playing = $state(false);
+	let blocked = $state(false);
+	// dal QR si arriva qui: proviamo a far partire subito la lettura (il browser può chiedere un tocco)
+	$effect(() => {
+		void key;
+		playing = false;
+		blocked = false;
+		const p = player;
+		if (p) applySpeed(p);
+		if (p && src) p.play().catch(() => (blocked = true));
+	});
+	function toggle() {
+		if (!player) return;
+		if (playing) player.pause();
+		else {
+			void player.play();
+			if (account.activeId) void logEvent('page_listen', `en:${key}`);
+		}
+	}
 	// registra la pagina vista quando c'è un profilo attivo
 	$effect(() => {
 		const item = `en:v${v}/${s.slug}`;
@@ -31,7 +57,13 @@
 <div class="toggles">
 	<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
 	<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> Italiano</label>
-	<button type="button" class="play" disabled title="L’audio in inglese è in preparazione">▶ Audio in arrivo</button>
+	{#if src}
+		<Speed onchange={() => player && applySpeed(player)} />
+		<audio bind:this={player} {src} preload="none" onplay={() => (playing = true)} onpause={() => (playing = false)} onended={() => (playing = false)}></audio>
+		<button type="button" class="play" class:pulse={blocked && !playing} onclick={toggle}>{playing ? '❚❚ Pausa' : '▶ Ascolta la pagina'}</button>
+	{:else}
+		<button type="button" class="play" disabled title="L’audio in inglese è in preparazione">▶ Audio in arrivo</button>
+	{/if}
 </div>
 
 <ol class="lines">
@@ -73,6 +105,9 @@
 		box-shadow: 0 4px 0 var(--ink);
 	}
 	.play:disabled { opacity: 0.45; }
+	.play:not(:disabled) { cursor: pointer; }
+	.pulse { animation: pulse 1.2s ease-in-out infinite; }
+	@keyframes pulse { 50% { transform: scale(1.08); } }
 	.more { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; margin-top: 1.2rem; }
 	.more a { background: white; border-radius: 999px; padding: 0.5rem 0.9rem; text-decoration: none; box-shadow: 0 1px 3px rgb(0 0 0 / 0.08); }
 	.lines { list-style: none; padding: 0; display: grid; gap: 0.7rem; }
