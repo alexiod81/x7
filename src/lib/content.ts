@@ -78,7 +78,8 @@ export function wordAudioUrl(concept: string): string | null {
 	return (wordAudio.ru as string[]).includes(concept) ? `/audio/parole/ru/${concept}.mp3` : null;
 }
 let wordPlayer: HTMLAudioElement | null = null;
-export async function playWord(concept: string) {
+/** Fa sentire la parola; la promessa finisce quando l'audio è finito (per mettere in fila «Это» + parola). */
+export async function playWord(concept: string): Promise<void> {
 	const url = wordAudioUrl(concept);
 	if (!url) return;
 	wordPlayer?.pause();
@@ -92,9 +93,13 @@ export async function playWord(concept: string) {
 		if (!r.ok) return;
 		src = URL.createObjectURL(await r.blob());
 	}
-	wordPlayer = new Audio(src);
-	applySpeed(wordPlayer);
-	void wordPlayer.play();
+	const p = new Audio(src);
+	wordPlayer = p;
+	applySpeed(p);
+	await new Promise<void>((res) => {
+		p.onended = p.onerror = p.onpause = () => res();
+		p.play().catch(() => res());
+	});
 }
 
 /** Completa i segnaposto con le parole riservate (solo abbonati). Ritorna true se caricate. */

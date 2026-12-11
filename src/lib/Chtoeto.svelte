@@ -1,5 +1,6 @@
 <script lang="ts" module>
-	export type Item = { concept: string; word: string; tr: string | null; it: string; img: string };
+	/** say = la frase da dire («Это кошка», «It's a cat»), sayTr = la sua pronuncia all'italiana */
+	export type Item = { concept: string; word: string; tr: string | null; it: string; img: string; say: string; sayTr: string | null };
 </script>
 
 <script lang="ts">
@@ -9,7 +10,7 @@
 	import { shuffle } from '#lib/review.svelte';
 	import type { Pair, Result } from '#lib/pronuncia';
 
-	let { items, pair, play, ask }: { items: Item[]; pair: Pair; play?: (c: string) => void; ask: string } = $props();
+	let { items, pair, play, ask, hint }: { items: Item[]; pair: Pair; play?: (c: string) => void; ask: string; hint: string } = $props();
 
 	const ROUND = 10;
 	let deck = $state<Item[]>([]);
@@ -54,14 +55,15 @@
 		<h2 {lang}>{ask}</h2>
 		<img src={cur.img} alt="" />
 		{#if shown}
-			<p class="word" {lang}>{cur.word}</p>
-			{#if cur.tr}<p class="tr">{cur.tr}</p>{/if}
+			<p class="word" {lang}>{cur.say}.</p>
+			{#if cur.sayTr}<p class="tr">{cur.sayTr}</p>{/if}
 			<p class="it">{cur.it}</p>
 		{:else}
+			<p class="hintline" {lang}>{hint}</p>
 			<button type="button" class="hint" onclick={() => (shown = true)}>Non lo so: fammi vedere la parola</button>
 		{/if}
 	</section>
-	<Pronuncia text={cur.word} {pair} item={cur.concept} reveal={shown} label="🎤 Dillo ad alta voce" onresult={result} onplay={play ? () => play(cur.concept) : undefined} />
+	<Pronuncia text={cur.say} {pair} item={cur.concept} reveal={shown} label="🎤 Dillo ad alta voce" onresult={result} onplay={play ? () => play(cur.concept) : undefined} />
 	<p class="nav"><button type="button" class="primary" onclick={next}>{shown ? 'Avanti →' : 'Salta →'}</button></p>
 {/if}
 
@@ -73,6 +75,7 @@
 	.word { font-size: 2rem; font-weight: 800; margin: 0.2rem 0 0; }
 	.tr { color: #92400e; font-style: italic; margin: 0.1rem 0; }
 	.it { color: #1F6FB2; margin: 0.2rem 0; }
+	.hintline { color: #6b7280; font-size: 1.1rem; margin: 0.2rem 0; }
 	.hint { background: none; border: none; color: #6b7280; text-decoration: underline; cursor: pointer; font: inherit; font-size: 0.85rem; }
 	.nav { text-align: right; margin-top: 0.8rem; }
 	.end { text-align: center; margin-top: 2rem; }
