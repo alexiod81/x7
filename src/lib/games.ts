@@ -4,6 +4,8 @@ import { plain, shuffle } from '#lib/review.svelte';
 export type Question = {
 	level: number;
 	item: string;
+	concept: string; // parola da ascoltare (🔊)
+	optConcepts?: Record<string, string>; // opzioni in russo → parola, per ascoltarle
 	prompt: string; // testo mostrato (con ___ dove manca qualcosa)
 	promptLang: 'ru' | 'it';
 	hint?: string; // italiano o trascrizione di aiuto
@@ -12,10 +14,10 @@ export type Question = {
 };
 
 export const LEVELS = [
-	{ n: 1, title: 'Che cosa vuol dire?', desc: 'Leggi la parola russa e scegli il significato.' },
-	{ n: 2, title: 'Lettera mancante', desc: 'Scegli la lettera che manca nella parola.' },
-	{ n: 3, title: 'Parola mancante', desc: 'Completa la frase del libro con la parola giusta.' },
-	{ n: 4, title: 'Scrivi la parola', desc: 'Leggi l’italiano e scrivi la parola in russo.' }
+	{ n: 1, icon: 'lente', title: 'La lente magica', desc: 'Ascolta e leggi la parola russa, poi scegli che cosa vuol dire.' },
+	{ n: 2, icon: 'lettera', title: 'La lettera scappata', desc: 'Una lettera è scappata dalla parola: riportala al suo posto.' },
+	{ n: 3, icon: 'ponte', title: 'Il ponte delle frasi', desc: 'Manca un’asse nel ponte: completa la frase del libro con la parola giusta.' },
+	{ n: 4, icon: 'bottiglia', title: 'Messaggio in bottiglia', desc: 'Leggi l’italiano e scrivi la parola in russo per spedire il messaggio.' }
 ];
 
 const CYR = 'абвгдежзиклмнопрстуфхцчшщыэюя';
@@ -27,7 +29,7 @@ function others<T>(pool: T[], not: T, n: number) {
 
 function q1(w: Word): Question {
 	const opts = shuffle([w.it, ...others([...new Set(publishedWords.map((x) => x.it))], w.it, 2)]);
-	return { level: 1, item: w.concept, prompt: w.ru, promptLang: 'ru', hint: w.tr ?? undefined, options: opts, answer: w.it };
+	return { level: 1, item: w.concept, concept: w.concept, prompt: w.ru, promptLang: 'ru', hint: w.tr ?? undefined, options: opts, answer: w.it };
 }
 
 function q2(w: Word): Question | null {
@@ -39,7 +41,7 @@ function q2(w: Word): Question | null {
 	const letter = chars[i].toLowerCase();
 	const shown = chars.map((c, k) => (k === i ? '_' : c)).join('').replace('_́', '_');
 	const wrong = others([...CYR], letter, 2);
-	return { level: 2, item: w.concept, prompt: shown, promptLang: 'ru', hint: w.it, options: shuffle([letter, ...wrong]), answer: letter };
+	return { level: 2, item: w.concept, concept: w.concept, prompt: shown, promptLang: 'ru', hint: w.it, options: shuffle([letter, ...wrong]), answer: letter };
 }
 
 type Sent = { ru: string; it: string };
@@ -54,11 +56,12 @@ function q3(w: Word): Question | null {
 	const s = hits[Math.floor(Math.random() * hits.length)];
 	const prompt = s.ru.replace(re, '$1___');
 	const opts = shuffle([w.ru, ...others(single.map((x) => x.ru), w.ru, 2)]);
-	return { level: 3, item: w.concept, prompt, promptLang: 'ru', hint: s.it, options: opts, answer: w.ru };
+	const optConcepts = Object.fromEntries(opts.map((o) => [o, o === w.ru ? w.concept : (single.find((x) => x.ru === o)?.concept ?? '')]));
+	return { level: 3, item: w.concept, concept: w.concept, optConcepts, prompt, promptLang: 'ru', hint: s.it, options: opts, answer: w.ru };
 }
 
 function q4(w: Word): Question {
-	return { level: 4, item: w.concept, prompt: w.it, promptLang: 'it', hint: w.tr ? `aiuto: ${w.tr}` : undefined, answer: w.ru };
+	return { level: 4, item: w.concept, concept: w.concept, prompt: w.it, promptLang: 'it', hint: w.tr ? `aiuto: ${w.tr}` : undefined, answer: w.ru };
 }
 
 export function makeRound(level: number, n = 10): Question[] {

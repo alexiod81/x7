@@ -6,6 +6,8 @@ import { plain, shuffle } from '#lib/review.svelte';
 export type QuestionEn = {
 	level: number;
 	item: string; // en:C-xxx (i progressi dell'inglese restano separati dal russo)
+	concept: string; // parola da ascoltare (🔊)
+	optConcepts?: Record<string, string>;
 	prompt: string;
 	promptLang: 'en-GB' | 'it';
 	hint?: string;
@@ -14,10 +16,10 @@ export type QuestionEn = {
 };
 
 export const LEVELS_EN = [
-	{ n: 1, title: 'Che cosa vuol dire?', desc: 'Leggi la parola inglese e scegli il significato.' },
-	{ n: 2, title: 'Lettera mancante', desc: 'Scegli la lettera che manca nella parola.' },
-	{ n: 3, title: 'Parola mancante', desc: 'Completa la frase del libro con la parola giusta.' },
-	{ n: 4, title: 'Scrivi la parola', desc: 'Leggi l’italiano e scrivi la parola in inglese.' }
+	{ n: 1, icon: 'lente', title: 'La lente magica', desc: 'Ascolta e leggi la parola inglese, poi scegli che cosa vuol dire.' },
+	{ n: 2, icon: 'lettera', title: 'La lettera scappata', desc: 'Una lettera è scappata dalla parola: riportala al suo posto.' },
+	{ n: 3, icon: 'ponte', title: 'Il ponte delle frasi', desc: 'Manca un’asse nel ponte: completa la frase del libro con la parola giusta.' },
+	{ n: 4, icon: 'bottiglia', title: 'Messaggio in bottiglia', desc: 'Leggi l’italiano e scrivi la parola in inglese per spedire il messaggio.' }
 ];
 
 const ABC = 'abcdefghijklmnopqrstuvwxyz';
@@ -33,7 +35,7 @@ const key = (w: WordEn) => `en:${w.concept}`;
 
 function q1(w: WordEn, pool: WordEn[]): QuestionEn {
 	const opts = shuffle([w.it, ...others([...new Set(pool.map((x) => x.it))], w.it, 2)]);
-	return { level: 1, item: key(w), prompt: w.en, promptLang: 'en-GB', hint: w.tr ?? undefined, options: opts, answer: w.it };
+	return { level: 1, item: key(w), concept: w.concept, prompt: w.en, promptLang: 'en-GB', hint: w.tr ?? undefined, options: opts, answer: w.it };
 }
 
 function q2(w: WordEn): QuestionEn | null {
@@ -43,7 +45,7 @@ function q2(w: WordEn): QuestionEn | null {
 	const i = pos[Math.floor(Math.random() * pos.length)];
 	const letter = chars[i].toLowerCase();
 	const shown = chars.map((c, k) => (k === i ? '_' : c)).join('');
-	return { level: 2, item: key(w), prompt: shown, promptLang: 'en-GB', hint: w.it, options: shuffle([letter, ...others([...ABC], letter, 2)]), answer: letter };
+	return { level: 2, item: key(w), concept: w.concept, prompt: shown, promptLang: 'en-GB', hint: w.it, options: shuffle([letter, ...others([...ABC], letter, 2)]), answer: letter };
 }
 
 type Sent = { en: string; it: string };
@@ -59,11 +61,12 @@ function q3(w: WordEn, single: WordEn[], sents: Sent[]): QuestionEn | null {
 	const s = hits[Math.floor(Math.random() * hits.length)];
 	const prompt = s.en.replace(re, '$1___');
 	const opts = shuffle([w.en, ...others(single.map((x) => x.en), w.en, 2)]);
-	return { level: 3, item: key(w), prompt, promptLang: 'en-GB', hint: s.it, options: opts, answer: w.en };
+	const optConcepts = Object.fromEntries(opts.map((o) => [o, o === w.en ? w.concept : (single.find((x) => x.en === o)?.concept ?? '')]));
+	return { level: 3, item: key(w), concept: w.concept, optConcepts, prompt, promptLang: 'en-GB', hint: s.it, options: opts, answer: w.en };
 }
 
 function q4(w: WordEn): QuestionEn {
-	return { level: 4, item: key(w), prompt: w.it, promptLang: 'it', hint: w.tr ? `aiuto: ${w.tr}` : undefined, answer: w.en };
+	return { level: 4, item: key(w), concept: w.concept, prompt: w.it, promptLang: 'it', hint: w.tr ? `aiuto: ${w.tr}` : undefined, answer: w.en };
 }
 
 export function makeRoundEn(level: number, n = 10): QuestionEn[] {

@@ -9,6 +9,7 @@ import v7 from '../../content/en-it/volumes/v7.json';
 import lessico from '../../content/en-it/lessico_public.json';
 import published from '../../content/en-it/published.json';
 import { enState } from './enstate.svelte';
+import { settings } from './settings.svelte';
 import type { Category, Rel } from './content';
 
 export type LineEn = { n: number; speaker: string; speaker_label: string; en: string; tr: string | null; it: string };
@@ -63,4 +64,18 @@ export function loadExtraEn(token: string): Promise<boolean> {
 		return true;
 	})();
 	return loading;
+}
+
+/** Ascolto di una parola inglese. Le registrazioni delle carte arrivano a gennaio 2027:
+ *  fino ad allora legge la voce britannica del dispositivo (sintesi del browser), alla velocità scelta con 🐢. */
+export function playWordEn(concept: string) {
+	const w = getWordEn(concept);
+	if (!w?.en || typeof speechSynthesis === 'undefined') return;
+	speechSynthesis.cancel();
+	const u = new SpeechSynthesisUtterance(w.en.replace(/\s*\(.*?\)\s*/g, ' ').trim());
+	u.lang = 'en-GB';
+	const v = speechSynthesis.getVoices().find((x) => x.lang === 'en-GB') ?? speechSynthesis.getVoices().find((x) => x.lang.startsWith('en'));
+	if (v) u.voice = v;
+	u.rate = 0.9 * settings.speed;
+	speechSynthesis.speak(u);
 }
