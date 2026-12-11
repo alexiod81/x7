@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { account } from '#lib/account.svelte';
+	import { account, hasCourse } from '#lib/account.svelte';
 	import { loadPercorso, type Unit } from '#lib/percorso';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import UnitView from '../../../lib/percorso/UnitView.svelte';
@@ -8,7 +8,7 @@
 	let failed = $state(false);
 	$effect(() => {
 		const token = account.session?.access_token;
-		if (!account.profile?.subscribed || !token) return;
+		if (!hasCourse('ru') || !token) return;
 		void loadPercorso('ru-it', token).then((list) => {
 			unit = list?.find((x) => x.unit === data.idx.unit) ?? null;
 			failed = !unit;

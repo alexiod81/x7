@@ -1,12 +1,10 @@
 <script lang="ts">
-	import { publishedVolumes as volumes, volumes as allVolumes, PUBLISHED } from '#lib/content';
-	/** alessio 11/12/2026: russo in pausa dopo i volumi 1–2 (si va avanti con l’inglese), i volumi 3–7 escono senza data. */
-	const upcoming = allVolumes.filter((v) => !PUBLISHED.includes(v.volume));
 	import { SITE } from '#lib/site';
+	import { account, hasCourse, COURSES } from '#lib/account.svelte';
 	const title = 'Imparare le lingue a ogni età partendo dall’italiano: libri illustrati, audio e carte parola';
 	const desc = 'Libri illustrati con QR, audio letti da voci native, carte parola, ripasso e giochi per imparare il russo partendo dall’italiano. Inglese: suoni e percorso A1 già online, libri da febbraio 2027. Presto anche spagnolo, tedesco, olandese e francese.';
 	const LANGS = [
-		{ flag: '🇷🇺', name: 'Italiano → Russo', state: 'Disponibile', on: true },
+		{ flag: '🇷🇺', name: 'Italiano → Russo', state: 'Disponibile', on: true, href: '/russo' },
 		{ flag: '🇬🇧', name: 'Italiano → Inglese', state: 'Libri da febbraio 2027', on: false, href: '/en' },
 		{ flag: '🇪🇸', name: 'Italiano → Spagnolo', state: 'Prossimamente', on: false },
 		{ flag: '🇩🇪', name: 'Italiano → Tedesco', state: 'Prossimamente', on: false },
@@ -51,35 +49,26 @@
 </ul>
 <p class="lead">🇬🇧 Già online, gratis: <a href="/en/suoni">i suoni dell’inglese</a> spiegati a chi parla italiano, e il <a href="/en/percorso">percorso A1 di inglese</a> in sette unità.</p>
 
-<h2>Italiano → Russo: i libri</h2>
-<p class="lead">Scegli un volume: ascolta le pagine e gioca con le carte parola. Per iniziare da zero c’è l’<a href="/alfabeto">alfabeto russo</a> con pronuncia e audio, gratis per tutti.</p>
-<ul class="vols">
-	{#each volumes as v (v.volume)}
-		<li>
-			<span class="num">{v.volume}</span>
-			<div>
-				<strong>{v.title_it ?? `Volume ${v.volume}`}</strong>
-				<div class="links">
-					<a href={`/r/${v.volume}`}>Leggi e ascolta</a>
-					<a href={`/carte/${v.volume}`}>Carte parola</a>
-				</div>
-			</div>
-		</li>
+<h2>Scegli il corso</h2>
+<div class="courses">
+	{#each COURSES as c (c.id)}
+		<a href={c.home} class="course">
+			<span class="flag">{c.flag}</span>
+			<strong>Corso di {c.name}</strong>
+			<small>{c.id === 'ru' ? 'Libri 1–2 con audio, alfabeto, carte, percorso A1' : 'Suoni, percorso A1, carte · libri da febbraio 2027'}</small>
+			{#if account.session && hasCourse(c.id)}<span class="sub">✅ il tuo abbonamento</span>{/if}
+		</a>
 	{/each}
-	{#each upcoming as v (v.volume)}
-		<li class="soon">
-			<span class="num">{v.volume}</span>
-			<div>
-				<strong>{v.title_it ?? `Volume ${v.volume}`}</strong>
-				<div class="when">In arrivo</div>
-			</div>
-		</li>
-	{/each}
-</ul>
+</div>
+<p class="lead">Ogni corso è separato: dentro un corso vedi solo le cose di quella lingua. Chi ha più abbonamenti passa da un corso all’altro con il selettore in alto.</p>
 
 <style>
-	.soon { opacity: 0.6; }
-	.when { color: var(--muted); font-size: 0.85rem; }
+	.courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8rem; }
+	.course { display: flex; flex-direction: column; gap: 0.2rem; background: white; border: 3px solid var(--ink); border-radius: 18px; padding: 0.9rem 1rem; text-decoration: none; color: var(--ink); box-shadow: 0 4px 0 var(--ink); }
+	.course .flag { font-size: 2rem; }
+	.course strong { font-size: 1.2rem; }
+	.course small { color: #6b7280; }
+	.course .sub { color: #3e8e6e; font-weight: 800; font-size: 0.9rem; }
 	.friends { display: flex; justify-content: center; gap: 0.2rem; margin-top: 0.4rem; }
 	.friends img { width: 13%; max-width: 72px; height: auto; }
 	.hero h1 { font-size: 1.6rem; line-height: 1.25; margin: 0.6rem 0; }
@@ -97,38 +86,5 @@
 	.on .st { color: #3e8e6e; font-weight: 700; }
 	.lead {
 		color: #4b5563;
-	}
-	.vols {
-		list-style: none;
-		padding: 0;
-		display: grid;
-		gap: 0.75rem;
-	}
-	.vols li {
-		display: flex;
-		gap: 0.9rem;
-		align-items: center;
-		background: white;
-		border-radius: 16px;
-		padding: 0.9rem 1rem;
-		box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
-	}
-	.num {
-		flex: none;
-		width: 2.6rem;
-		height: 2.6rem;
-		border-radius: 50%;
-		background: #1F6FB2;
-		color: white;
-		display: grid;
-		place-items: center;
-		font-weight: 800;
-		font-size: 1.2rem;
-	}
-	.links {
-		display: flex;
-		gap: 1rem;
-		margin-top: 0.3rem;
-		font-size: 0.95rem;
 	}
 </style>

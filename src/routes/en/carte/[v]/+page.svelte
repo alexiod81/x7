@@ -2,7 +2,7 @@
 	import { volumesEn, BASE, PUBLISHED_EN, LAUNCH_EN, SUBSCRIPTION_EN } from '#lib/en';
 	import WordCardEn from '../../../../lib/WordCardEn.svelte';
 	import LoginGate from '../../../../lib/LoginGate.svelte';
-	import { account } from '#lib/account.svelte';
+	import { account, hasCourse } from '#lib/account.svelte';
 	let { data } = $props();
 </script>
 
@@ -16,7 +16,7 @@
 		{/each}
 	</nav>
 	<p class="hint">Volume {data.volume} · <span lang="en-GB">{data.title}</span>. Tocca una carta per girarla, 🔗 per le parole collegate.
-		{#if !account.profile?.subscribed}
+		{#if !hasCourse('en')}
 			{#if PUBLISHED_EN.includes(data.volume)}Le parole del libro sono gratis con l’account; le altre si aprono con l’abbonamento.{:else}I libri in inglese e l’abbonamento arrivano a {LAUNCH_EN}: da allora le parole del libro saranno gratis con l’account, le altre con l’abbonamento.{/if}
 		{/if}
 	</p>

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import Speed from '../../lib/Speed.svelte';
 	import { categories, words, isFreeWord, publishedVolumes } from '#lib/content';
-	import { account } from '#lib/account.svelte';
-	import { SUB_FROM, shopReady } from '#lib/abbonamento';
+	import { account, hasCourse } from '#lib/account.svelte';
+	import { subFrom, shopReady } from '#lib/abbonamento';
 	const count = (id: string) => words.filter((w) => w.cat === id);
 </script>
 
@@ -11,7 +11,7 @@
 <h1>Carte parola</h1>
 <p class="speedrow"><Speed /></p>
 <p class="hint">Tutte le {words.length} parole del percorso A0→A1, con immagine e voce.
-	{#if !account.profile?.subscribed}Le parole scritte nei libri sono gratis con l’account, le altre si aprono con l’abbonamento{#if !shopReady()} (disponibile da {SUB_FROM}){/if}.{/if}</p>
+	{#if !hasCourse('ru')}Le parole scritte nei libri sono gratis con l’account, le altre si aprono con l’abbonamento{#if !shopReady('ru')} (disponibile da {subFrom('ru')}){/if}.{/if}</p>
 
 <h2>Per libro</h2>
 <nav class="books">
@@ -27,7 +27,7 @@
 		<a href={`/parole/${c.id}`} class="cat">
 			<span class="emoji">{c.emoji}</span>
 			<span class="name">{c.name}</span>
-			<span class="n">{ws.length} parole{#if !account.profile?.subscribed && ws.some(isFreeWord)}{' · '}{ws.filter(isFreeWord).length} gratis{/if}</span>
+			<span class="n">{ws.length} parole{#if !hasCourse('ru') && ws.some(isFreeWord)}{' · '}{ws.filter(isFreeWord).length} gratis{/if}</span>
 		</a>
 	{/each}
 </div>

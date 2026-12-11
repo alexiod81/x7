@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { categoriesEn, wordsEn, isFreeWordEn, volumesEn, BASE, SUBSCRIPTION_EN } from '#lib/en';
-	import { account } from '#lib/account.svelte';
+	import { account, hasCourse } from '#lib/account.svelte';
 	const count = (id: string) => wordsEn.filter((w) => w.cat === id);
 </script>
 
@@ -8,7 +8,7 @@
 
 <h1>Carte parola · inglese</h1>
 <p class="hint">Tutte le {wordsEn.length} carte del percorso A0→A1 di inglese (inglese britannico), con immagine, pronuncia per italiani e parole collegate.
-	{#if !account.profile?.subscribed}Le parole scritte nei libri pubblicati sono gratis con l’account, le altre si aprono con l’abbonamento (online da {SUBSCRIPTION_EN}).{/if}</p>
+	{#if !hasCourse('en')}Le parole scritte nei libri pubblicati sono gratis con l’account, le altre si aprono con l’abbonamento (online da {SUBSCRIPTION_EN}).{/if}</p>
 
 <h2>Per libro</h2>
 <nav class="books">
@@ -25,7 +25,7 @@
 			<a href={`${BASE}/parole/${c.id}`} class="cat">
 				<span class="emoji">{c.emoji}</span>
 				<span class="name">{c.name}</span>
-				<span class="n">{ws.length} carte{#if !account.profile?.subscribed && ws.some(isFreeWordEn)}{' · '}{ws.filter(isFreeWordEn).length} gratis{/if}</span>
+				<span class="n">{ws.length} carte{#if !hasCourse('en') && ws.some(isFreeWordEn)}{' · '}{ws.filter(isFreeWordEn).length} gratis{/if}</span>
 			</a>
 		{/if}
 	{/each}

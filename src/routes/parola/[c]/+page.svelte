@@ -3,13 +3,13 @@
 	import { applySpeed } from '#lib/settings.svelte';
 	import { volumes } from '#lib/content';
 	import { getWord, isFreeWord, hasText, playWord, wordAudioUrl, character, REL_LABEL, type Rel } from '#lib/content';
-	import { account } from '#lib/account.svelte';
-	import { SUB_FROM, shopReady } from '#lib/abbonamento';
+	import { account, hasCourse } from '#lib/account.svelte';
+	import { subFrom, shopReady } from '#lib/abbonamento';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import WordCard from '../../../lib/WordCard.svelte';
 	let { data } = $props();
 	const w = $derived(getWord(data.w.concept) ?? data.w);
-	const locked = $derived(!isFreeWord(w) && !(account.profile?.subscribed && hasText(w)));
+	const locked = $derived(!isFreeWord(w) && !(hasCourse('ru') && hasText(w)));
 	const groups = $derived(
 		(['ant', 'pair', 'sim', 'sound'] as Rel['t'][])
 			.map((t) => ({ t, ws: (w.rel ?? []).filter((r) => r.t === t).map((r) => getWord(r.c)!).filter(Boolean) }))
@@ -42,7 +42,7 @@
 	{#if locked}
 		<section class="big locked">
 			{#if w.img}<img src={w.img} alt="" />{/if}
-			<p>🔒 Questa parola non è scritta nel libro: si apre con l’abbonamento{#if !shopReady()}, disponibile da {SUB_FROM}{/if}.</p>
+			<p>🔒 Questa parola non è scritta nel libro: si apre con l’abbonamento{#if !shopReady('ru')}, disponibile da {subFrom('ru')}{/if}.</p>
 		</section>
 	{:else}
 		<section class="big">

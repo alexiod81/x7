@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { character } from '#lib/content';
 	import { type WordEn, isFreeWordEn, hasTextEn, BASE, SUBSCRIPTION_EN } from '#lib/en';
-	import { account, logEvent } from '#lib/account.svelte';
+	import { account, logEvent, hasCourse } from '#lib/account.svelte';
 	let { w, small = false }: { w: WordEn; small?: boolean } = $props();
 	let flipped = $state(false);
-	const locked = $derived(!isFreeWordEn(w) && (!account.profile?.subscribed || !hasTextEn(w)));
+	const locked = $derived(!isFreeWordEn(w) && (!hasCourse('en') || !hasTextEn(w)));
 	const who = $derived(character(w.presenter));
 	const initial = $derived(w.kind === 'construction' ? '🧩' : !w.en ? '?' : w.en.replace(/[^\p{L}]/gu, '').charAt(0).toUpperCase());
 </script>
@@ -20,7 +20,7 @@
 {#if locked}
 	<a class="card locked" class:small href={`${BASE}/parola/${w.concept}`} title={`Questa parola si apre con l’abbonamento (da ${SUBSCRIPTION_EN})`}>
 		{@render pic()}
-		<span class="tr">{account.profile?.subscribed ? '…' : '🔒 con l’abbonamento'}</span>
+		<span class="tr">{hasCourse('en') ? '…' : '🔒 con l’abbonamento'}</span>
 	</a>
 {:else}
 	<div class="card" class:flipped class:small>

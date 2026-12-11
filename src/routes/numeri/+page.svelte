@@ -6,7 +6,7 @@
 	type Row = Record<string, string | number>;
 	type Stats = {
 		days: number; visits: number; visitors: number; qr_scans: number; qr_visitors: number;
-		accounts: number; accounts_new: number; learners: number; subscribers: number;
+		accounts: number; accounts_new: number; learners: number; subscribers: number; subs_ru?: number; subs_en?: number;
 		by_day: Row[]; top_pages: Row[]; qr_pages: Row[]; events: Row[];
 	};
 	let days = $state(30);
@@ -41,7 +41,7 @@
 			<div><b>{stats.qr_visitors}</b><span>lettori arrivati dal QR</span><small>{stats.qr_scans} scansioni</small></div>
 			<div><b>{stats.visitors}</b><span>visitatori in tutto</span><small>{stats.visits} pagine viste</small></div>
 			<div><b>{stats.accounts_new}</b><span>account nuovi</span><small>{stats.accounts} in tutto · {stats.learners} profili</small></div>
-			<div><b>{stats.subscribers}</b><span>abbonati</span><small>{pct(stats.subscribers, stats.accounts)} degli account</small></div>
+			<div><b>{stats.subscribers}</b><span>abbonati</span><small>{pct(stats.subscribers, stats.accounts)} degli account · 🇷🇺 {stats.subs_ru ?? 0} · 🇬🇧 {stats.subs_en ?? 0}</small></div>
 		</div>
 
 		<h2>Giorno per giorno</h2>

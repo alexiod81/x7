@@ -1,68 +1,79 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { account, loadAccount } from '#lib/account.svelte';
-	import { PLANS, shopReady, checkoutUrl, SUB_FROM } from '#lib/abbonamento';
+	import { account, loadAccount, hasCourse, COURSES, type Course } from '#lib/account.svelte';
+	import { PLANS, shopReady, checkoutUrl, subFrom } from '#lib/abbonamento';
 	import LoginGate from '../../lib/LoginGate.svelte';
-	let waiting = $state(false);
-	// ritorno dal pagamento (?ok=1): il webhook arriva in pochi secondi, ricarichiamo lo stato
+	let waiting = $state<Course | null>(null);
+	// ritorno dal pagamento (?ok=1&c=en): il webhook arriva in pochi secondi, ricarichiamo lo stato
 	onMount(() => {
-		if (!new URLSearchParams(location.search).has('ok')) return;
-		waiting = true;
+		const q = new URLSearchParams(location.search);
+		if (!q.has('ok')) return;
+		const c: Course = q.get('c') === 'en' ? 'en' : (location.hash === '#en' ? 'en' : 'ru');
+		waiting = c;
 		let n = 0;
 		const t = setInterval(async () => {
 			await loadAccount();
-			if (account.profile?.subscribed || ++n > 15) {
-				waiting = false;
+			if (hasCourse(c) || ++n > 15) {
+				waiting = null;
 				clearInterval(t);
 			}
 		}, 2000);
 		return () => clearInterval(t);
 	});
 	const fmt = (d?: string | null) => (d ? new Date(d).toLocaleDateString('it-IT') : '');
+	const subOf = (c: Course) => account.subs.find((s) => s.course === c && account.courses.includes(c));
+	const WHAT: Record<Course, string> = {
+		ru: 'tutte le carte del russo A0→A1, il Percorso A1 in 7 unità, il ripasso, i giochi e l’audio di ogni parola',
+		en: 'tutte le carte dell’inglese A0→A1, il Percorso A1 in 7 unità, il ripasso e i giochi'
+	};
 </script>
 
 <svelte:head><title>Paroloop · Abbonamento</title></svelte:head>
 
-<h1>Abbonamento</h1>
+<h1>Abbonamenti</h1>
+<p class="small">Un abbonamento per ogni lingua, valido per tutti i profili della famiglia. Gratis restano l’ascolto delle pagine dei libri, le carte delle parole scritte nei libri e l’alfabeto.</p>
 <LoginGate what="l’abbonamento">
-	{#if account.profile?.subscribed}
-		<section class="box ok">
-			<p class="big">✅ Abbonamento attivo</p>
-			{#if account.profile.sub_status === 'cancelled' && account.profile.sub_ends_at}
-				<p>Disdetto: resta attivo fino al {fmt(account.profile.sub_ends_at)}.</p>
-			{:else if account.profile.sub_renews_at}
-				<p>Prossimo rinnovo: {fmt(account.profile.sub_renews_at)}.</p>
-			{/if}
-			{#if account.profile.sub_portal_url}
-				<p><a href={account.profile.sub_portal_url} rel="noopener">Gestisci o disdici l’abbonamento</a></p>
-			{/if}
-		</section>
-	{:else if waiting}
-		<section class="box"><p>Pagamento ricevuto, sto attivando l’abbonamento…</p></section>
-	{:else}
-		<section class="box">
-			<p>Con l’abbonamento si aprono tutte le 786 carte del percorso A0→A1, il ripasso, i giochi e l’alfabeto, per tutti i profili della famiglia.</p>
-			<p class="small">Gratis restano l’ascolto delle pagine del libro e le carte delle parole scritte nei libri.</p>
-			{#if shopReady()}
-				<div class="plans">
-					{#each PLANS.filter((p) => p.url) as p (p.id)}
-						<a class="btn" href={checkoutUrl(p.url)}>{p.name}{#if p.price} · {p.price}{/if}</a>
-					{/each}
-				</div>
-				<p class="small">Pagamento sicuro tramite Lemon Squeezy. Puoi disdire quando vuoi.</p>
+	{#each COURSES as c (c.id)}
+		{@const sub = subOf(c.id)}
+		<section class="box" class:ok={hasCourse(c.id)} id={c.id}>
+			<h2>{c.flag} Corso di {c.name}</h2>
+			{#if hasCourse(c.id)}
+				<p class="big">✅ Abbonamento attivo</p>
+				{#if sub?.status === 'cancelled' && sub.ends_at}
+					<p>Disdetto: resta attivo fino al {fmt(sub.ends_at)}.</p>
+				{:else if sub?.renews_at}
+					<p>Prossimo rinnovo: {fmt(sub.renews_at)}.</p>
+				{/if}
+				{#if sub?.portal_url}
+					<p><a href={sub.portal_url} rel="noopener">Gestisci o disdici l’abbonamento</a></p>
+				{/if}
+				<p><a class="btn" href={c.home}>Vai al corso di {c.name} →</a></p>
+			{:else if waiting === c.id}
+				<p>Pagamento ricevuto, sto attivando l’abbonamento…</p>
 			{:else}
-				<p class="when">L’abbonamento online sarà disponibile da {SUB_FROM}.</p>
+				<p>Si aprono {WHAT[c.id]}.</p>
+				{#if shopReady(c.id)}
+					<div class="plans">
+						{#each PLANS.filter((p) => p.url && p.course === c.id) as p (p.id)}
+							<a class="btn" href={checkoutUrl(p.url, c.id)}>{p.name}{#if p.price} · {p.price}{/if}</a>
+						{/each}
+					</div>
+					<p class="small">Pagamento sicuro tramite Lemon Squeezy. Puoi disdire quando vuoi.</p>
+				{:else}
+					<p class="when">Online da {subFrom(c.id)}.</p>
+				{/if}
 			{/if}
 		</section>
-	{/if}
+	{/each}
 </LoginGate>
 
 <style>
 	h1 { font-size: 1.5rem; margin: 0.5rem 0; }
-	.box { background: white; border-radius: 18px; padding: 1rem 1.2rem; box-shadow: 0 2px 6px rgb(0 0 0 / 0.08); }
+	h2 { font-size: 1.15rem; margin: 0 0 0.4rem; }
+	.box { background: white; border-radius: 18px; padding: 1rem 1.2rem; box-shadow: 0 2px 6px rgb(0 0 0 / 0.08); margin-bottom: 1rem; scroll-margin-top: 5rem; }
 	.ok { background: #ecfdf5; }
-	.big { font-size: 1.2rem; font-weight: 700; }
-	.when { font-weight: 800; margin-top: 0.8rem; }
+	.big { font-size: 1.1rem; font-weight: 700; }
+	.when { font-weight: 800; margin-top: 0.6rem; }
 	.small { color: #6b7280; font-size: 0.9rem; }
 	.plans { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 0.4rem; }
 </style>

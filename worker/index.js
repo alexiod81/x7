@@ -21,19 +21,19 @@ export default {
 		const url = new URL(request.url);
 		if (url.pathname === '/api/lemon' && request.method === 'POST') return lemon(request, env);
 		if (url.pathname === '/api/parole-extra') {
-			if (!(await isSubscriber(request))) return new Response('abbonamento richiesto', { status: 403 });
+			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
 			const list = url.searchParams.get('pair') === 'en-it' ? extraEn : extra;
 			return new Response(JSON.stringify(list), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'private, no-store' } });
 		}
 		if (url.pathname === '/api/percorso') {
 			const list = PERCORSO[url.searchParams.get('pair') || ''];
 			if (!list) return new Response('not found', { status: 404 });
-			if (!(await isSubscriber(request))) return new Response('abbonamento richiesto', { status: 403 });
+			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
 			return new Response(JSON.stringify(list), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'private, no-store' } });
 		}
 		const m = url.pathname.match(/^\/audio\/parole\/ru\/(C-[A-Z0-9]+)\.mp3$/);
 		if (m && LOCKED.has(m[1])) {
-			if (!(await isSubscriber(request))) return new Response('abbonamento richiesto', { status: 403 });
+			if (!(await isSubscriber(request, 'ru'))) return new Response('abbonamento richiesto', { status: 403 });
 			const r = await env.ASSETS.fetch(request);
 			const h = new Headers(r.headers);
 			h.set('Cache-Control', 'private, no-store');
@@ -44,26 +44,35 @@ export default {
 	}
 };
 
-// Abbonato? Chiede a Supabase il profilo con la sessione dell'utente (le regole RLS fanno vedere solo il suo).
-const subCache = new Map(); // token -> { ok, until }
-async function isSubscriber(request) {
+// Un abbonamento per ogni lingua (alessio 11/12/2026): pair=en-it -> corso 'en', il resto 'ru'.
+const courseOfPair = (url) => (url.searchParams.get('pair') === 'en-it' ? 'en' : 'ru');
+
+// Abbonato a quel corso? Chiede a Supabase con la sessione dell'utente (le regole RLS fanno vedere solo le sue righe).
+// account_profile.subscribed = accesso completo dato a mano (prove, alessio); subscription = abbonamenti pagati, uno per corso.
+const subCache = new Map(); // token|corso -> { ok, until }
+async function isSubscriber(request, course) {
 	const auth = request.headers.get('Authorization') || '';
 	const token = auth.startsWith('Bearer ') ? auth.slice(7) : '';
 	if (!token) return false;
-	const hit = subCache.get(token);
+	const key = `${token}|${course}`;
+	const hit = subCache.get(key);
 	if (hit && hit.until > Date.now()) return hit.ok;
-	let rows = [];
+	const headers = { apikey: SUPABASE_PUBLISHABLE, Authorization: `Bearer ${token}` };
+	let ok = false;
 	try {
-		const r = await fetch(`${SUPABASE_URL}/rest/v1/account_profile?select=subscribed`, {
-			headers: { apikey: SUPABASE_PUBLISHABLE, Authorization: `Bearer ${token}` }
-		});
-		if (r.ok) rows = await r.json();
+		const [p, s] = await Promise.all([
+			fetch(`${SUPABASE_URL}/rest/v1/account_profile?select=subscribed`, { headers }),
+			fetch(`${SUPABASE_URL}/rest/v1/subscription?select=status,ends_at&course=eq.${course}`, { headers })
+		]);
+		const prof = p.ok ? await p.json() : [];
+		const subs = s.ok ? await s.json() : [];
+		const now = Date.now();
+		ok = (prof.length > 0 && prof[0].subscribed === true) || subs.some((x) => ACTIVE.has(x.status) && (!x.ends_at || Date.parse(x.ends_at) > now));
 	} catch {
 		return false;
 	}
-	const ok = rows.length > 0 && rows[0].subscribed === true;
 	if (subCache.size > 500) subCache.clear();
-	subCache.set(token, { ok, until: Date.now() + 5 * 60 * 1000 });
+	subCache.set(key, { ok, until: Date.now() + 5 * 60 * 1000 });
 	return ok;
 }
 
@@ -93,28 +102,36 @@ async function lemon(request, env) {
 	const a = ev.data?.attributes || {};
 	if (!userId || !/^[0-9a-f-]{36}$/i.test(userId)) return new Response('no user_id', { status: 200 });
 
-	const now = Date.now();
-	const endsOk = !a.ends_at || Date.parse(a.ends_at) > now;
+	const course = ev.meta?.custom_data?.course === 'en' ? 'en' : 'ru';
+	const subId = String(ev.data?.id ?? '');
+	if (!subId) return new Response('no subscription id', { status: 200 });
 	const row = {
-		subscribed: ACTIVE.has(a.status) && endsOk,
-		sub_status: a.status || null,
-		sub_renews_at: a.renews_at || null,
-		sub_ends_at: a.ends_at || null,
-		sub_portal_url: a.urls?.customer_portal || null,
-		sub_id: String(ev.data?.id ?? '')
+		sub_id: subId,
+		user_id: userId,
+		course,
+		status: a.status || null,
+		renews_at: a.renews_at || null,
+		ends_at: a.ends_at || null,
+		portal_url: a.urls?.customer_portal || null,
+		updated_at: new Date().toISOString()
 	};
 	const headers = {
 		apikey: env.SUPABASE_SECRET_KEY,
 		Authorization: `Bearer ${env.SUPABASE_SECRET_KEY}`,
-		'Content-Type': 'application/json',
-		Prefer: 'return=representation'
+		'Content-Type': 'application/json'
 	};
-	const base = `${SUPABASE_URL}/rest/v1/account_profile`;
-	let r = await fetch(`${base}?user_id=eq.${userId}`, { method: 'PATCH', headers, body: JSON.stringify(row) });
-	if (r.ok && (await r.json()).length === 0) {
-		// l'utente ha pagato prima di creare il profilo: lo creiamo noi
-		r = await fetch(base, { method: 'POST', headers, body: JSON.stringify({ user_id: userId, kind: 'family', ...row }) });
-	}
+	// un abbonamento = una riga (chiave sub_id): crea o aggiorna
+	const r = await fetch(`${SUPABASE_URL}/rest/v1/subscription?on_conflict=sub_id`, {
+		method: 'POST',
+		headers: { ...headers, Prefer: 'resolution=merge-duplicates,return=minimal' },
+		body: JSON.stringify(row)
+	});
 	if (!r.ok) return new Response(`supabase ${r.status}: ${await r.text()}`, { status: 500 }); // Lemon Squeezy riprova
+	// l'utente ha pagato prima di creare il profilo: lo creiamo noi (se c'è già, resta com'è)
+	await fetch(`${SUPABASE_URL}/rest/v1/account_profile?on_conflict=user_id`, {
+		method: 'POST',
+		headers: { ...headers, Prefer: 'resolution=ignore-duplicates,return=minimal' },
+		body: JSON.stringify({ user_id: userId, kind: 'family' })
+	});
 	return new Response('ok');
 }

@@ -1,3 +1,4 @@
+-- (eseguire DOPO db/003_corsi.sql)
 -- Paroloop · statistiche per alessio (pagina /numeri)
 -- 1) visite anonime: chiunque può solo AGGIUNGERE righe, nessuno può leggerle tranne la funzione admin_stats
 create table if not exists visit (
@@ -36,7 +37,14 @@ begin
     'accounts', (select count(*) from auth.users),
     'accounts_new', (select count(*) from auth.users where created_at >= since),
     'learners', (select count(*) from learner),
-    'subscribers', (select count(*) from account_profile where subscribed),
+    -- abbonati paganti per corso (db/003_corsi.sql); manual = accesso completo dato a mano
+    'subscribers', (select count(distinct user_id) from subscription
+        where status in ('on_trial','active','past_due','cancelled') and (ends_at is null or ends_at > now())),
+    'subs_ru', (select count(distinct user_id) from subscription where course = 'ru'
+        and status in ('on_trial','active','past_due','cancelled') and (ends_at is null or ends_at > now())),
+    'subs_en', (select count(distinct user_id) from subscription where course = 'en'
+        and status in ('on_trial','active','past_due','cancelled') and (ends_at is null or ends_at > now())),
+    'manual', (select count(*) from account_profile where subscribed),
     'by_day', (select coalesce(json_agg(d order by d.day), '[]') from (
         select date_trunc('day', at)::date as day, count(*) as visits, count(*) filter (where via = 'qr') as qr,
                count(distinct visitor) as visitors

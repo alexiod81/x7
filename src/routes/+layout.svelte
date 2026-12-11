@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { initSettings } from '#lib/settings.svelte';
-	import { account, activeLearner, initAccount } from '#lib/account.svelte';
+	import { account, activeLearner, initAccount, COURSES, courseOf, hasCourse, type Course } from '#lib/account.svelte';
 	import { character } from '#lib/content';
 	import { page } from '$app/state';
 	import { afterNavigate } from '$app/navigation';
@@ -16,10 +16,24 @@
 		initSettings();
 		void initAccount();
 	});
-	afterNavigate(() => void logVisit(page.url.pathname));
+	/** Pagine comuni a tutti i corsi: il menu resta quello dell’ultimo corso aperto. */
+	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri'];
+	let last = $state<Course>('ru');
+	onMount(() => {
+		if (localStorage.getItem('x7.course') === 'en') last = 'en';
+	});
+	afterNavigate(() => {
+		const p = page.url.pathname;
+		if (!NEUTRAL.includes(p)) {
+			last = courseOf(p);
+			localStorage.setItem('x7.course', last);
+		}
+		void logVisit(p);
+	});
 	const me = $derived(activeLearner());
-	// pagine italiano → inglese: menu proprio (le altre sezioni sono per ora solo russo)
-	const en = $derived(page.url.pathname === '/en' || page.url.pathname.startsWith('/en/'));
+	// un corso per lingua (alessio 11/12/2026): dentro un corso si vedono solo le cose di quella lingua
+	const course = $derived<Course>(NEUTRAL.includes(page.url.pathname) ? last : courseOf(page.url.pathname));
+	const en = $derived(course === 'en');
 </script>
 
 <svelte:head>
@@ -40,15 +54,21 @@
 			Accedi
 		{/if}
 	</a>
+	<div class="switch" role="group" aria-label="Corso">
+		{#each COURSES as c (c.id)}
+			<a href={c.home} aria-current={course === c.id ? 'true' : undefined} title={`Corso di ${c.name}${account.session && hasCourse(c.id) ? ' (abbonato)' : ''}`}>{c.flag} {c.name}</a>
+		{/each}
+	</div>
 	{#if en}
 	<nav>
-		<a href="/en" aria-current={page.url.pathname === '/en' || page.url.pathname.startsWith('/en/r') ? 'page' : undefined}>🇬🇧 Libri</a>
+		<a href="/en" aria-current={page.url.pathname === '/en' || page.url.pathname.startsWith('/en/r') ? 'page' : undefined}>Libri</a>
 		<a href="/en/parole" aria-current={page.url.pathname.startsWith('/en/parol') || page.url.pathname.startsWith('/en/carte') ? 'page' : undefined}>Carte</a>
 		<a href="/en/percorso" aria-current={page.url.pathname.startsWith('/en/percorso') ? 'page' : undefined}>Percorso A1</a>
 		<a href="/en/suoni" aria-current={page.url.pathname.startsWith('/en/suoni') ? 'page' : undefined}>Suoni</a>
 	</nav>
 	{:else}
 	<nav>
+		<a href="/russo" aria-current={page.url.pathname === '/russo' || page.url.pathname.startsWith('/r/') ? 'page' : undefined}>Libri</a>
 		<a href="/parole" aria-current={page.url.pathname.startsWith('/parol') || page.url.pathname.startsWith('/carte') ? 'page' : undefined}>Carte</a>
 		<a href="/ripasso" aria-current={page.url.pathname.startsWith('/ripasso') ? 'page' : undefined}>Ripasso</a>
 		<a href="/giochi" aria-current={page.url.pathname.startsWith('/giochi') ? 'page' : undefined}>Giochi</a>
@@ -63,7 +83,8 @@
 </main>
 
 <footer>
-	<a href="https://paroloop.com">paroloop.com</a> · <a href="/alfabeto">Alfabeto russo</a> · <a href="/en/suoni">Suoni dell’inglese</a> · <a href="/abbonamento">Abbonamento</a>
+	<a href="https://paroloop.com">paroloop.com</a> · <a href="/">Tutti i corsi</a> ·
+	{#if en}<a href="/en/suoni">Suoni dell’inglese</a>{:else}<a href="/alfabeto">Alfabeto russo</a>{/if} · <a href={`/abbonamento#${course}`}>Abbonamento</a>
 </footer>
 
 <style>
@@ -124,6 +145,10 @@
 		border-radius: 999px;
 		box-shadow: 0 3px 0 var(--ink);
 	}
+	.switch { display: flex; border: 3px solid var(--ink); border-radius: 999px; overflow: hidden; background: white; }
+	.switch a { padding: 0.15rem 0.7rem; font-size: 0.95rem; white-space: nowrap; }
+	.switch a + a { border-left: 3px solid var(--ink); }
+	.switch a[aria-current] { background: var(--ink); color: white; }
 	.dot { width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 2px solid var(--ink); }
 	@media (max-width: 720px) {
 		nav { order: 3; flex-basis: 100%; }

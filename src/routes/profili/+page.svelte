@@ -7,7 +7,9 @@
 		sendMagicLink,
 		setActive,
 		signOut,
-		type Learner
+		type Learner,
+		COURSES,
+		hasCourse
 	} from '#lib/account.svelte';
 	import { character, characters } from '#lib/content';
 
@@ -110,7 +112,7 @@
 	<h1>Chi sta imparando?</h1>
 	<p class="hint">
 		{account.profile.kind === 'family' ? 'Famiglia' : account.profile.kind === 'school' ? 'Scuola' : 'Adulto'}
-		· {account.profile.subscribed ? 'abbonamento attivo' : 'accesso con il libro'} · <a href="/abbonamento">abbonamento</a>
+		· {COURSES.filter((c) => hasCourse(c.id)).map((c) => `${c.flag} ${c.name}`).join(' + ') || 'accesso con il libro'} · <a href="/abbonamento">abbonamenti</a>
 	</p>
 
 	<div class="learners">

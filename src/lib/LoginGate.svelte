@@ -1,8 +1,11 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { account } from '#lib/account.svelte';
-	import { SUB_FROM, shopReady } from '#lib/abbonamento';
-	let { children, what = 'questa parte del portale', paid = false }: { children: Snippet; what?: string; paid?: boolean } = $props();
+	import { account, hasCourse, courseOf, COURSES, type Course } from '#lib/account.svelte';
+	import { subFrom, shopReady } from '#lib/abbonamento';
+	import { page } from '$app/state';
+	let { children, what = 'questa parte del portale', paid = false, course }: { children: Snippet; what?: string; paid?: boolean; course?: Course } = $props();
+	const c = $derived(course ?? courseOf(page.url.pathname));
+	const cname = $derived(COURSES.find((x) => x.id === c)!.name.toLowerCase());
 	function remember() {
 		localStorage.setItem('x7.next', location.pathname);
 	}
@@ -17,11 +20,11 @@
 		<p><a class="btn" href="/profili" onclick={remember}>Accedi</a></p>
 		<p class="small">L’ascolto delle pagine del libro resta libero, senza accesso. Le carte parola sono gratuite con l’account.</p>
 	</section>
-{:else if paid && !account.profile?.subscribed}
+{:else if paid && !hasCourse(c)}
 	<section class="gate">
 		<p class="big">🔒</p>
-		<p>Per usare {what} serve l’abbonamento.{#if !shopReady()} L’abbonamento online sarà disponibile da {SUB_FROM}.{/if}</p>
-		<p><a class="btn" href="/abbonamento">Scopri l’abbonamento</a></p>
+		<p>Per usare {what} serve l’abbonamento al corso di {cname}.{#if !shopReady(c)} L’abbonamento online sarà disponibile da {subFrom(c)}.{/if}</p>
+		<p><a class="btn" href={`/abbonamento#${c}`}>Scopri l’abbonamento</a></p>
 		<p class="small">Gratis restano l’ascolto delle pagine del libro e le carte parola.</p>
 	</section>
 {:else}

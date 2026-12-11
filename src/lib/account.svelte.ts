@@ -17,6 +17,17 @@ export type AccountProfile = {
 	sub_portal_url?: string | null;
 };
 
+/** Corsi (una lingua = un abbonamento). alessio 11/12/2026: chi ne ha più di uno passa da un corso all'altro, senza miscugli. */
+export type Course = 'ru' | 'en';
+export const COURSES: { id: Course; flag: string; name: string; home: string }[] = [
+	{ id: 'ru', flag: '🇷🇺', name: 'Russo', home: '/russo' },
+	{ id: 'en', flag: '🇬🇧', name: 'Inglese', home: '/en' }
+];
+/** Il corso di una pagina: tutto ciò che sta sotto /en è inglese, il resto russo. */
+export const courseOf = (path: string): Course => (path === '/en' || path.startsWith('/en/') ? 'en' : 'ru');
+export type Subscription = { sub_id: string; course: Course; status: string; renews_at: string | null; ends_at: string | null; portal_url: string | null };
+const ACTIVE_SUB = new Set(['on_trial', 'active', 'past_due', 'cancelled']);
+
 const ACTIVE_KEY = 'x7.activeLearner';
 
 export const account = $state<{
@@ -25,7 +36,14 @@ export const account = $state<{
 	profile: AccountProfile | null;
 	learners: Learner[];
 	activeId: string | null;
-}>({ ready: false, session: null, profile: null, learners: [], activeId: null });
+	subs: Subscription[];
+	courses: Course[];
+}>({ ready: false, session: null, profile: null, learners: [], activeId: null, subs: [], courses: [] });
+
+/** Abbonato a quel corso? (subscribed = accesso completo dato a mano, per prove e per alessio) */
+export function hasCourse(c: Course): boolean {
+	return !!account.profile?.subscribed || account.courses.includes(c);
+}
 
 export function activeLearner(): Learner | null {
 	return account.learners.find((l) => l.id === account.activeId) ?? null;
@@ -50,15 +68,21 @@ export async function loadAccount() {
 	if (!supabase || !account.session) {
 		account.profile = null;
 		account.learners = [];
+		account.subs = [];
+		account.courses = [];
 		return;
 	}
-	const [{ data: prof }, { data: learners }] = await Promise.all([
+	const [{ data: prof }, { data: learners }, { data: subs }] = await Promise.all([
 		supabase.from('account_profile').select('*').maybeSingle(),
-		supabase.from('learner').select('id, nickname, age_band, mode, avatar').order('created_at')
+		supabase.from('learner').select('id, nickname, age_band, mode, avatar').order('created_at'),
+		supabase.from('subscription').select('sub_id, course, status, renews_at, ends_at, portal_url')
 	]);
 	const profile = (prof as AccountProfile) ?? null;
-	// abbonati: prima carichiamo le parole riservate, poi mostriamo il profilo (così le carte si sbloccano già complete)
-	if (profile?.subscribed && account.session) {
+	account.subs = (subs as Subscription[] | null) ?? [];
+	const now = Date.now();
+	account.courses = [...new Set(account.subs.filter((x) => ACTIVE_SUB.has(x.status) && (!x.ends_at || Date.parse(x.ends_at) > now)).map((x) => x.course))];
+	// abbonati al russo: prima carichiamo le parole riservate, poi mostriamo il profilo (così le carte si sbloccano già complete)
+	if ((profile?.subscribed || account.courses.includes('ru')) && account.session) {
 		const { loadExtra } = await import('#lib/content');
 		await loadExtra(account.session.access_token);
 	}

@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { type Word, isFreeWord, hasText, playWord, wordAudioUrl, character } from '#lib/content';
-	import { account, logEvent } from '#lib/account.svelte';
+	import { account, logEvent, hasCourse } from '#lib/account.svelte';
 	import esempi from '../../content/ru-it/esempi_ids.json';
 	const HAS_EX = new Set(esempi as string[]);
 	let { w, small = false }: { w: Word; small?: boolean } = $props();
 	let flipped = $state(false);
-	const locked = $derived(!isFreeWord(w) && !(account.profile?.subscribed && hasText(w)));
+	const locked = $derived(!isFreeWord(w) && !(hasCourse('ru') && hasText(w)));
 	const who = $derived(character(w.presenter));
 </script>
 
