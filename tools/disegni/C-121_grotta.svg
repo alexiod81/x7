@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+ <g stroke="#2b2540" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+  <!-- montagna rocciosa -->
+  <path d="M20 270 L70 140 L120 110 L165 50 L215 75 L250 40 L300 95 L340 120 L380 270 Z" fill="#a89f8c"/>
+  <!-- neve/luce sulla cima -->
+  <path d="M165 50 L215 75 L250 40 L262 54 L235 80 L212 92 L180 70 Z" fill="#cfc7b4" stroke-width="5"/>
+  <!-- crepe della roccia -->
+  <path d="M95 175 L120 190 M300 150 L325 170 M110 230 L130 222" fill="none" stroke-width="5"/>
+  <!-- bocca della grotta -->
+  <path d="M130 270 C130 170 170 140 200 140 C230 140 270 170 270 270 Z" fill="#3a3157"/>
+  <!-- buio interno -->
+  <path d="M158 270 C160 200 182 178 200 178 C218 178 240 200 242 270 Z" fill="#1d1830" stroke="none"/>
+  <!-- stalattiti -->
+  <path d="M168 168 L176 196 L184 160 M205 147 L212 182 L220 150 M232 160 L238 186 L245 172" fill="#a89f8c" stroke-width="5"/>
+  <!-- erba -->
+  <path d="M10 272 L390 272 L390 290 L10 290 Z" fill="#6fae4a"/>
+  <path d="M40 272 L48 255 L56 272 M330 272 L338 252 L346 272 M95 272 L101 258 L107 272" fill="#6fae4a" stroke-width="5"/>
+  <!-- sassi -->
+  <ellipse cx="300" cy="262" rx="22" ry="13" fill="#8c8473"/>
+  <ellipse cx="108" cy="264" rx="15" ry="9" fill="#8c8473"/>
+ </g>
+</svg>
