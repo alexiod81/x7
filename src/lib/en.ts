@@ -70,9 +70,13 @@ export function loadExtraEn(token: string): Promise<boolean> {
  *  fino ad allora legge la voce britannica del dispositivo (sintesi del browser), alla velocità scelta con 🐢. */
 export function playWordEn(concept: string) {
 	const w = getWordEn(concept);
-	if (!w?.en || typeof speechSynthesis === 'undefined') return;
+	if (w?.en) speakEn(w.en.replace(/\s*\(.*?\)\s*/g, ' ').trim());
+}
+/** Legge un testo inglese con la voce britannica del dispositivo, alla velocità scelta con 🐢. */
+export function speakEn(text: string) {
+	if (typeof speechSynthesis === 'undefined') return;
 	speechSynthesis.cancel();
-	const u = new SpeechSynthesisUtterance(w.en.replace(/\s*\(.*?\)\s*/g, ' ').trim());
+	const u = new SpeechSynthesisUtterance(text);
 	u.lang = 'en-GB';
 	const v = speechSynthesis.getVoices().find((x) => x.lang === 'en-GB') ?? speechSynthesis.getVoices().find((x) => x.lang.startsWith('en'));
 	if (v) u.voice = v;

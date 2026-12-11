@@ -5,6 +5,7 @@
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { logEvent } from '#lib/account.svelte';
 	import Exercise from './Exercise.svelte';
+	import { basiForUnit, basiHref, basiBase } from '#lib/basi';
 	let { u, pair, lang }: { u: Unit; pair: string; lang: string } = $props();
 
 	// L'unità è divisa in tappe (una alla volta), con l'indirizzo #tappa così «indietro» del telefono funziona.
@@ -75,6 +76,7 @@
 		}
 	}
 	const name = (who: string) => character(who).name;
+	const basi = $derived(basiForUnit(pair, u.unit));
 </script>
 
 <nav class="steps" id="unit-steps" aria-label="Tappe dell’unità">
@@ -95,6 +97,16 @@
 			{/each}
 		</ul>
 	</section>
+	{#if basi.length}
+		<section class="basi">
+			<h2>🧰 Prima di iniziare ti servono queste basi</h2>
+			<p class="hint">Schede brevi di Lup che spiegano da zero le cose usate in questa unità.</p>
+			<ul>
+				{#each basi as b (b.slug)}<li><a href={basiHref(pair, b)}>{b.icon} {b.title}</a></li>{/each}
+			</ul>
+			<p class="hint"><a href={basiBase(pair)}>Tutte le basi</a></p>
+		</section>
+	{/if}
 	<section class="plan">
 		<h2>Come funziona</h2>
 		<ol>
@@ -229,6 +241,9 @@
 	.hint, .pager { color: #6b7280; font-size: 0.85rem; margin: 0.2rem 0 0.5rem; }
 	.cando { background: #fff3c4; border-radius: 16px; padding: 0.8rem 1rem; }
 	.cando ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
+	.basi { background: #ecfccb; border-radius: 16px; padding: 0.8rem 1rem; margin-top: 0.8rem; }
+	.basi ul { list-style: none; padding: 0; margin: 0.3rem 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+	.basi li a { display: inline-block; background: white; border: 2px solid var(--ink, #1f2937); border-radius: 999px; padding: 0.25rem 0.7rem; text-decoration: none; color: inherit; font-weight: 700; font-size: 0.9rem; }
 	.plan ol { padding-left: 1.2rem; display: grid; gap: 0.3rem; }
 	.card { background: white; border: 2px solid var(--ink, #1f2937); border-radius: 16px; padding: 0.8rem 1rem; }
 	.card p { margin: 0 0 0.6rem; }

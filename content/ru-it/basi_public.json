@@ -1,0 +1,139 @@
+[
+ {
+  "slug": "leggere",
+  "icon": "🔤",
+  "title": "Leggere il russo e l'accento",
+  "units": [
+   1
+  ],
+  "href": "/alfabeto",
+  "n": 1
+ },
+ {
+  "slug": "senza-essere",
+  "icon": "🫥",
+  "title": "Niente «è», niente «il» e «un»",
+  "units": [
+   1
+  ],
+  "n": 2
+ },
+ {
+  "slug": "genere",
+  "icon": "🎨",
+  "title": "Maschile, femminile o neutro?",
+  "units": [
+   1,
+   2,
+   4
+  ],
+  "n": 3,
+  "ready": true,
+  "idea": "In russo ogni parola è maschile, femminile o neutra, e quasi sempre te lo dice l'ultima lettera. Sul portale i colori te lo ricordano: blu maschile, rosso femminile, verde neutro."
+ },
+ {
+  "slug": "pronomi",
+  "icon": "🙋",
+  "title": "Io, tu, lui… e il «Lei»",
+  "units": [
+   1,
+   2,
+   5
+  ],
+  "n": 4,
+  "ready": true,
+  "idea": "Per dire chi fa una cosa: я (ia) = io, ты (ty) = tu, он (on) = lui… In russo si dicono quasi sempre, anche quando in italiano li togli."
+ },
+ {
+  "slug": "me-a-me",
+  "icon": "🪞",
+  "title": "Me, a me, da me",
+  "units": [
+   1,
+   2,
+   3
+  ],
+  "n": 5
+ },
+ {
+  "slug": "possessivi",
+  "icon": "🎒",
+  "title": "Mio, tuo, suo…",
+  "units": [
+   2
+  ],
+  "n": 6
+ },
+ {
+  "slug": "numeri",
+  "icon": "🔢",
+  "title": "I numeri da 0 a 20 (e oltre)",
+  "units": [
+   3,
+   4,
+   6
+  ],
+  "n": 7,
+  "ready": true,
+  "idea": "Con i numeri da 0 a 20 e tre piccole regole puoi contare fino a 100 e oltre."
+ },
+ {
+  "slug": "domande",
+  "icon": "❓",
+  "title": "Fare domande",
+  "units": [
+   1,
+   3
+  ],
+  "n": 8
+ },
+ {
+  "slug": "negazione",
+  "icon": "🙅",
+  "title": "Dire di no: не e нет",
+  "units": [
+   2
+  ],
+  "n": 9
+ },
+ {
+  "slug": "verbi",
+  "icon": "🏃",
+  "title": "Il verbo cambia con chi lo fa",
+  "units": [
+   5
+  ],
+  "n": 10
+ },
+ {
+  "slug": "plurale",
+  "icon": "🐟",
+  "title": "Una cosa, tante cose",
+  "units": [
+   1
+  ],
+  "n": 11
+ },
+ {
+  "slug": "aggettivi",
+  "icon": "🌈",
+  "title": "Com'è? Le parole che descrivono",
+  "units": [
+   4
+  ],
+  "n": 12
+ },
+ {
+  "slug": "casi",
+  "icon": "👕",
+  "title": "La parola cambia vestito",
+  "units": [
+   1,
+   2,
+   3,
+   6,
+   7
+  ],
+  "n": 13
+ }
+]
