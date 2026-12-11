@@ -1,4 +1,19 @@
+# Paroloop: tutto il sito è aperto ai motori di ricerca e agli assistenti AI.
+# Guida per gli assistenti AI: https://paroloop.com/llms.txt
 User-agent: *
+Allow: /
+Disallow: /privacy
+Disallow: /termini
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /privacy
 Disallow: /termini
