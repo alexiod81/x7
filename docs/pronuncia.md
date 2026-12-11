@@ -28,10 +28,10 @@ Il microfono si attiva solo dopo il consenso di un adulto (per dispositivo, si r
 ## Impostare Azure (una volta, lo fa alessio)
 
 1. portal.azure.com → cerca **Speech** → **Speech service** → Crea (non Foundry).
-2. Gruppo di risorse `paroloop`, Region **West Europe**, nome `paroloop-voce`, Pricing tier **Free F0**.
+2. Gruppo di risorse `paroloop`, Region **Sweden Central** (West Europe non accetta nuovi clienti; in alternativa North Europe), nome `paroloop-voce`, Pricing tier **Free F0**.
 3. Risorsa → **Keys and Endpoint**: KEY 1 e Location.
 4. Cloudflare → Workers & Pages → x7 → Settings → Variables and Secrets, tipo **Secret**:
-   `AZURE_SPEECH_KEY` = KEY 1, `AZURE_SPEECH_REGION` = `westeurope`.
+   `AZURE_SPEECH_KEY` = KEY 1, `AZURE_SPEECH_REGION` = la Location della risorsa, es. `swedencentral`.
 
 F0: 5 ore di audio al mese per il riconoscimento (≈ 6.000 prove da 3 secondi). Oltre il limite Azure risponde 429 e il sito dice «riprova tra poco».
 Senza i segreti il Worker risponde 503 e il sito dice «non ancora attivo».

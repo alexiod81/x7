@@ -11,7 +11,7 @@
 //
 // Segreti nel pannello Cloudflare (Workers > x7 > Settings > Variables and Secrets), MAI nel codice:
 //   AZURE_SPEECH_KEY     = KEY 1 della risorsa Speech (piano Free F0)
-//   AZURE_SPEECH_REGION  = regione della risorsa, es. westeurope
+//   AZURE_SPEECH_REGION  = regione della risorsa, es. swedencentral (o northeurope)
 
 const LANGS = { 'ru-it': 'ru-RU', 'en-it': 'en-GB' };
 const MAX_BYTES = 16000 * 2 * 15 + 44; // 15 secondi di WAV 16 kHz mono 16 bit
