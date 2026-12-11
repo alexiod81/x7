@@ -32,7 +32,7 @@
    "Fare gli auguri: С днём рожде́ния!",
    "Ringraziare e offrire: Спаси́бо! Вот пода́рок, э́то для тебя́."
   ],
-  "grammar": "У меня́ есть / нет + genitivo; l'accusativo",
+  "grammar": "Avere e non avere: «ho» e «non ho»",
   "n": {
    "dialogues": 3,
    "exercises": 16,
@@ -52,7 +52,7 @@
    "Chiedere se un posto è vicino o lontano: Э́то далеко́? — Нет, бли́зко.",
    "Dire che fa freddo: Хо́лодно! Мне хо́лодно."
   ],
-  "grammar": "Куда́? в / на + accusativo; идти́ e е́хать",
+  "grammar": "Dove sei? Dove vai? A piedi o in treno",
   "n": {
    "dialogues": 3,
    "exercises": 16,
@@ -72,7 +72,7 @@
    "Contare con i rubli: оди́н рубль, два рубля́, пять рубле́й",
    "Dire che una cosa è buona: О́чень вку́сно! Прия́тного аппети́та!"
   ],
-  "grammar": "Gli aggettivi, хочу́ e Ско́лько сто́ит?",
+  "grammar": "Com'è? Voglio… Quanto costa?",
   "n": {
    "dialogues": 3,
    "exercises": 16,
@@ -92,7 +92,7 @@
    "Incoraggiare e fare i complimenti: Молоде́ц! Дава́й вме́сте!",
    "Dire come faccio una cosa: бы́стро, ме́дленно, хорошо́, пло́хо"
   ],
-  "grammar": "Il presente dei verbi e il passato",
+  "grammar": "Che cosa fai? Che cosa hai fatto?",
   "n": {
    "dialogues": 3,
    "exercises": 16,
@@ -112,7 +112,7 @@
    "Parlare del futuro: За́втра я бу́ду игра́ть.",
    "Dire le parti del giorno: у́тром, днём, ве́чером, но́чью"
   ],
-  "grammar": "L'ora, i giorni e il futuro con бу́ду",
+  "grammar": "Che ore sono? Che giorno è? Domani…",
   "n": {
    "dialogues": 3,
    "exercises": 16,
@@ -132,7 +132,7 @@
    "Usare i verbi in -ся: Конце́рт начина́ется в шесть. Я не бою́сь.",
    "Ringraziare alla fine di uno spettacolo: Бра́во! Спаси́бо за конце́рт!"
   ],
-  "grammar": "Мне нра́вится (dativo) e с + strumentale",
+  "grammar": "Mi piace! Con chi vai?",
   "n": {
    "dialogues": 3,
    "exercises": 16,
