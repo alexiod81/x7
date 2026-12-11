@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { publishedVolumes as volumes, volumes as allVolumes, PUBLISHED } from '#lib/content';
-	/** Date previste (alessio 10/12/2026): collana russa completa entro gennaio 2027, collana inglese febbraio 2027. */
-	const RU_COMPLETE = 'gennaio 2027';
+	/** alessio 11/12/2026: russo in pausa dopo i volumi 1–2 (si va avanti con l’inglese), i volumi 3–7 escono senza data. */
 	const upcoming = allVolumes.filter((v) => !PUBLISHED.includes(v.volume));
 	import { SITE } from '#lib/site';
 	const title = 'Imparare le lingue a ogni età partendo dall’italiano: libri illustrati, audio e carte parola';
@@ -72,7 +71,7 @@
 			<span class="num">{v.volume}</span>
 			<div>
 				<strong>{v.title_it ?? `Volume ${v.volume}`}</strong>
-				<div class="when">In arrivo entro {RU_COMPLETE}</div>
+				<div class="when">In arrivo</div>
 			</div>
 		</li>
 	{/each}

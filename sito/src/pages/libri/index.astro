@@ -8,7 +8,7 @@ const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 
   <PageHero kicker="I libri" title="Il segreto dell’isola di Paroloop" lead="Sette amici, un’isola e una mappa da ricomporre, un pezzo per volume. Libri a colori di 32 pagine, in due collane: italiano-russo e italiano-inglese, con la pronuncia e l’italiano su ogni doppia pagina." img="dario_parla" bg="var(--ice)" />
   <section class="wrap section" id="russo">
     <h2>Italiano-russo</h2>
-    <p class="sub">Volumi 1 e 2 disponibili, la collana completa entro {RU_SERIES_DONE}.</p>
+    <p class="sub">Volumi 1 e 2 disponibili, gli altri in arrivo.</p>
     <div class="books">
       {VOLUMES.map((v) => {
         const has = v.n <= 2;
@@ -18,7 +18,7 @@ const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 
             <p class="n">Volume {v.n}</p>
             <h3>{v.it}</h3>
             <p><span class="ru">{v.ru}</span> <span class="pron">{v.pron}</span></p>
-            {has ? <a class="btn btn-cta" href={`/libri/${v.slug}`}>Scopri il libro</a> : <p class="soon">In uscita entro {RU_SERIES_DONE}</p>}
+            {has ? <a class="btn btn-cta" href={`/libri/${v.slug}`}>Scopri il libro</a> : <p class="soon">In arrivo</p>}
           </article>
         );
       })}

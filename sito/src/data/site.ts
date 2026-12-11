@@ -59,7 +59,7 @@ export const EN_VOLUMES: EnVolume[] = [
 
 export const SITE_VOLUMES = VOLUMES.filter((v) => v.n <= 2);
 
-/** Date annunciate da alessio (10/12/2026): collana IT→RU completa su Amazon entro gennaio 2027, collana IT→EN a febbraio 2027. */
+/** alessio 11/12/2026: dopo i volumi 1–2 il russo è in pausa (priorità all’inglese): RU_SERIES_DONE non più mostrato. IT→EN a febbraio 2027. */
 export const RU_SERIES_DONE = 'gennaio 2027';
 export const EN_LAUNCH = 'febbraio 2027';
 
