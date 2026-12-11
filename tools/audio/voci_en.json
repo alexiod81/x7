@@ -1,0 +1,29 @@
+{
+ "nota": "Voci inglesi scelte da alessio l'11/12/2026 dalla prova static/audio/prova/en",
+ "voice_id": {
+  "narratore": "1hlpeD1ydbI2ow0Tt3EW",
+  "dario": "ynTHHllfDmGsZ3G8QJt9",
+  "milo": "auq43ws1oslv0tO4BDa7",
+  "kalyna": "wJqPPQ618aTW29mptyoc",
+  "fleur": "rCmVtv8cYU60uhlsOo1M",
+  "romy": "ZtcPZrt9K4w8e1OB9M6w",
+  "esmee": "ZF6FPAbjXT4488VcRRnw",
+  "_donna": "vxO9F6g9yqYJ4RsWvMbc",
+  "_uomo": "kLhAstPcnnPxqzk6gS5i",
+  "tomas": "2mltbVQP21Fq8XgIfRQJ",
+  "lup": "chcMmmtY1cmQh2ye1oXi"
+ },
+ "nome": {
+  "narratore": "Verity X - Calm British Narration",
+  "dario": "Daniel - Warm, Clear & Dynamic Guide",
+  "milo": "Adam Stone - Smooth and Relaxed",
+  "kalyna": "Ana Rita - Smooth, Expressive and Bright",
+  "fleur": "Ana - Emotional, Warm and Expressive",
+  "romy": "Mia Moore - Studio Presenter",
+  "esmee": "Amelia - Enthusiastic and Expressive",
+  "_donna": "Laura - British Female. ",
+  "_uomo": "Rowan - Gentle, Soft-Spoken & Warm",
+  "tomas": "Axell - Energetic YouTube Personality",
+  "lup": "Timmy "
+ }
+}
