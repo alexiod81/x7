@@ -1,5 +1,7 @@
 <script lang="ts">
 	import Speed from '../../../lib/Speed.svelte';
+	import { applySpeed } from '#lib/settings.svelte';
+	import { volumes } from '#lib/content';
 	import { getWord, isFreeWord, hasText, playWord, wordAudioUrl, character, REL_LABEL, type Rel } from '#lib/content';
 	import { account } from '#lib/account.svelte';
 	import { SUB_FROM, shopReady } from '#lib/abbonamento';
@@ -13,6 +15,22 @@
 			.map((t) => ({ t, ws: (w.rel ?? []).filter((r) => r.t === t).map((r) => getWord(r.c)!).filter(Boolean) }))
 			.filter((g) => g.ws.length)
 	);
+	const ex = $derived(data.ex);
+	const exVol = $derived(ex ? volumes.find((v) => v.volume === ex.v) : null);
+	function playEx() {
+		if (!ex?.audio) return;
+		const a = new Audio(ex.audio);
+		applySpeed(a);
+		void a.play();
+	}
+	// la parola evidenziata nella frase (anche se è in un'altra forma: si cerca la radice)
+	const parts = $derived.by(() => {
+		if (!ex) return [];
+		const strip = (s: string) => s.normalize('NFD').replace(/\u0301/g, '').normalize('NFC').toLowerCase();
+		const head = strip(w.ru.replace(/\(.*?\)/g, '').trim()).split(/[\s!?.,—]+/).filter(Boolean)[0] ?? '';
+		const stem = head.length >= 4 ? head.replace(/(ть|ти|чь)$/, '').replace(/[аеиоуыэюяйь]+$/, '') : head;
+		return ex.ru.split(/(\s+)/).map((t) => ({ t, hit: !!stem && strip(t).replace(/[^\p{L}-]/gu, '').startsWith(stem) }));
+	});
 	const GENDER: Record<string, string> = { m: 'maschile', f: 'femminile', n: 'neutro', pl: 'plurale' };
 </script>
 
@@ -37,8 +55,21 @@
 			{#if wordAudioUrl(w.concept)}
 				<button type="button" class="primary" onclick={() => playWord(w.concept)}>🔊 Ascolta ({character(w.presenter).name})</button>
 			{/if}
-			{#if w.book_vol}<p class="info">📖 Nel libro {w.book_vol}</p>{/if}
+			{#if w.book_vol && !ex}<p class="info">📖 Nel libro {w.book_vol}</p>{/if}
 		</section>
+		{#if ex}
+			<section class="frase" id="frase" style={`--c:${character(ex.who).color}`}>
+				<h2>📖 Nel libro</h2>
+				<p class="who">{character(ex.who).name}</p>
+				<p class="fru" lang="ru">{#each parts as p, i (i)}{#if p.hit}<mark>{p.t}</mark>{:else}{p.t}{/if}{/each}</p>
+				{#if ex.tr}<p class="tr">{ex.tr}</p>{/if}
+				<p class="fit">{ex.it}</p>
+				<p class="azioni">
+					{#if ex.audio}<button type="button" class="primary" onclick={playEx}>🔊 Ascolta la frase</button>{/if}
+					<a href={`/r/${ex.v}/${ex.slug}`}>Leggi la pagina{exVol?.title_it ? ` · ${exVol.title_it}` : ''}, pp. {ex.slug}</a>
+				</p>
+			</section>
+		{/if}
 	{/if}
 
 	{#each groups as g (g.t)}
@@ -63,5 +94,12 @@
 	h2 { font-size: 1.05rem; margin: 1.2rem 0 0.5rem; }
 	.hint { color: #6b7280; font-size: 0.9rem; }
 	.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.6rem; }
+	.frase { background: white; border-left: 6px solid var(--c); border-radius: 16px; padding: 0.8rem 1rem; margin-top: 1rem; box-shadow: 0 2px 8px rgb(0 0 0 / 0.08); }
+	.frase h2 { margin: 0 0 0.3rem; }
+	.frase .who { font-size: 0.75rem; font-weight: 700; color: var(--c); text-transform: uppercase; margin: 0; }
+	.fru { font-size: 1.3rem; font-weight: 700; margin: 0.2rem 0; }
+	.fru mark { background: #fde68a; border-radius: 4px; padding: 0 2px; }
+	.fit { color: #4b5563; margin: 0.2rem 0 0.5rem; }
+	.azioni { display: flex; gap: 0.8rem; align-items: center; flex-wrap: wrap; margin: 0; font-size: 0.9rem; }
 	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>
