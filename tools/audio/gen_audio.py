@@ -1,5 +1,7 @@
 """X7 - genera l'audio di una doppia pagina da un copione con ElevenLabs.
-Uso:  python gen_audio.py copione_v1_ru.txt 1 [--dry]
+Uso:  python gen_audio.py copione_v1_ru.txt 1 [--dry] [--v4]
+  --v4 = modello Eleven v4 con la «regia»: nel copione _regia ogni battuta inizia con
+         un'indicazione tra parentesi, es. [Dario] [excited] Там ка́рта!  (senza --v4 le indicazioni vengono tolte)
   (il numero = quale sezione "# Pagine ..." del copione, 1 = la prima)
 Serve: elevenlabs_key.txt nella stessa cartella; ffmpeg (o: pip install imageio-ffmpeg).
 Solo libreria standard di Python.
@@ -105,17 +107,22 @@ def group(lines):
             rot += 3
     return out
 
+TAG = re.compile(r"^\[[^\]]+\]\s*")
+
 def main():
-    cop, n = sys.argv[1], int(sys.argv[2]); dry = "--dry" in sys.argv
+    global MODEL
+    cop, n = sys.argv[1], int(sys.argv[2]); dry = "--dry" in sys.argv; v4 = "--v4" in sys.argv
+    if v4: MODEL = "eleven_v4"
     sec = sections(os.path.join(HERE, cop))[n - 1]
-    items = group(sec["lines"])
+    lines = sec["lines"] if v4 else [(w, TAG.sub("", t)) for w, t in sec["lines"]]
+    items = group(lines)
     chars = sum(len(t) * len(w) for w, t in items)
     print(sec["title"], "-", len(items), "battute,", chars, "caratteri")
     if dry:
         for w, t in items: print(" ", "+".join(w), ":", t)
         return
     ids = voice_ids(); ff = ffmpeg()
-    tag = os.path.splitext(cop)[0] + f"_{n:02d}"
+    tag = os.path.splitext(cop)[0] + f"_{n:02d}" + ("_v4" if v4 else "")
     work = os.path.join(HERE, "audio", tag); os.makedirs(work, exist_ok=True)
     parts = []
     for i, (who, text) in enumerate(items):
@@ -123,16 +130,20 @@ def main():
         for w in who:
             role = role_of(w)
             sp = SPEED.get(role, 1.0)
+            fx = FX.get(role, "")
+            if v4 and sp != 1.0:  # v4 non ha il comando velocità: si rallenta dopo, senza cambiare il tono
+                fx = (f"atempo={sp}," + fx).rstrip(","); sp = 1.0
             f = os.path.join(work, f"{i:02d}_{norm(w)}" + (f"_s{int(sp*100)}" if sp != 1.0 else "") + ".mp3")
             if not os.path.exists(f):
                 audio = api("POST", f"/v1/text-to-speech/{ids[role]}", raw=True,
                             params={"output_format": "mp3_44100_128"},
                             body={"text": text, "model_id": MODEL, "language_code": "ru",
-                                  "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.3, "speed": sp}})
+                                  "voice_settings": ({"stability": 0.4, "similarity_boost": 0.75} if v4 else
+                                                     {"stability": 0.5, "similarity_boost": 0.75, "style": 0.3, "speed": sp})})
                 open(f, "wb").write(audio)
-            if role in FX:
+            if fx:
                 g = f.replace(".mp3", "_fx.wav")
-                subprocess.run([ff, "-y", "-loglevel", "error", "-i", f, "-af", FX[role], g], check=True); f = g
+                subprocess.run([ff, "-y", "-loglevel", "error", "-i", f, "-af", fx, g], check=True); f = g
             clips.append(f)
         line = os.path.join(work, f"{i:02d}.wav")
         if len(clips) == 1:

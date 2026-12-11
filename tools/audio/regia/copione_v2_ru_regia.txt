@@ -1,0 +1,171 @@
+# Pagine 4–5 · Rituale di apertura
+[Dario] [cheerful] Приве́т!
+[Kalyna] [cheerful] Приве́т!
+[Milo] [cheerful] Приве́т!
+[Fleur] [cheerful] Приве́т!
+[Tomás] [cheerful] Приве́т!
+[Romy] [cheerful] Приве́т!
+[Esmee] [cheerful] Приве́т!
+[Narratore] [warm storyteller] Э́то мая́к.
+[Dario] [cheerful] Приве́т, мая́к! Приве́т, мо́ре!
+[Kalyna] [cheerful] Приве́т, мая́к! Приве́т, мо́ре!
+[Milo] [cheerful] Приве́т, мая́к! Приве́т, мо́ре!
+[Fleur] [cheerful] Приве́т, мая́к! Приве́т, мо́ре!
+[Tomás] [cheerful] Приве́т, мая́к! Приве́т, мо́ре!
+[Romy] [cheerful] Приве́т, мая́к! Приве́т, мо́ре!
+[Esmee] [cheerful] Приве́т, мая́к! Приве́т, мо́ре!
+[Dario] [curious] Что там?
+[Narratore] [warm storyteller] Там ули́тка. Э́то Луп.
+[Dario] [cheerful] Приве́т, Луп!
+[Kalyna] [cheerful] Приве́т, Луп!
+[Milo] [cheerful] Приве́т, Луп!
+[Fleur] [cheerful] Приве́т, Луп!
+[Tomás] [cheerful] Приве́т, Луп!
+[Romy] [cheerful] Приве́т, Луп!
+[Esmee] [cheerful] Приве́т, Луп!
+
+# Pagine 6–7
+[Romy] [friendly] Что там? Там пода́рок.
+[Romy] [excited, curious] Пода́рок! Что там?
+[Milo] [thoughtful] Хм. Посмо́трим.
+[Narratore] [warm storyteller] Там торт и све́чки.
+[Dario] [excited] Пода́рок для Кали́ны! День рожде́ния!
+
+# Pagine 8–9
+[Dario] [curious] А что, е́сли… сюрпри́з?
+[Esmee] [whispering] Тсс… слу́шай. Э́то сюрпри́з.
+[Tomás] [excited] Торт, ша́рики, пода́рок! Вперёд!
+[Dario] [excited] Ура́!
+[Milo] [excited] Ура́!
+[Fleur] [excited] Ура́!
+[Tomás] [excited] Ура́!
+[Romy] [excited] Ура́!
+[Esmee] [excited] Ура́!
+
+# Pagine 10–11
+[Tomás] [friendly] Что там? Там дом.
+[Narratore] [warm storyteller] Э́то дом. Там дверь и окно́.
+[Milo] [curious] Кто там?
+[Narratore] [warm storyteller] Тук-тук! Стучи́м в дверь.
+
+# Pagine 12–13
+[Tomás] [friendly] Кто э́то? Э́то ма́ма.
+[Kalyna] [cheerful] Здра́вствуйте!
+[Milo] [cheerful] Здра́вствуйте!
+[Fleur] [cheerful] Здра́вствуйте!
+[Tomás] [cheerful] Здра́вствуйте!
+[Romy] [cheerful] Здра́вствуйте!
+[Esmee] [cheerful] Здра́вствуйте!
+[Mamma] [cheerful] Здра́вствуйте!
+[Narratore] [warm storyteller] Там окно́. Там Кали́на.
+[Kalyna] [sad] Мне гру́стно.
+[Mamma] [whispering excitedly] Приве́т! Тсс… Пожа́луйста, сюрпри́з для Кали́ны!
+[Kalyna] [dreamy] Да, да…
+[Milo] [dreamy] Да, да…
+[Fleur] [dreamy] Да, да…
+[Tomás] [dreamy] Да, да…
+[Romy] [dreamy] Да, да…
+[Esmee] [dreamy] Да, да…
+[Mamma] [dreamy] Да, да…
+
+# Pagine 14–15
+[Milo] [friendly] Кто э́то? Э́то ба́бушка.
+[Narratore] [warm storyteller] Э́то ку́хня. Там стол.
+[Nonna] [cheerful] Приве́т! Э́то моя́ ку́хня. Э́то торт и све́чки!
+[Milo] [grateful] Спаси́бо, ба́бушка!
+[Fleur] [excited] Торт! Ура́!
+
+# Pagine 16–17
+[Fleur] [friendly] Кто э́то? Э́то де́душка.
+[Narratore] [warm storyteller] Э́то ко́мната. Там стул и ша́рики.
+[Nonno] [curious] Хоти́те ша́рик?
+[Fleur] [excited] Да! Спаси́бо, де́душка!
+[Nonno] [excited] Пожа́луйста!
+[Tomás] [excited] Ша́рик! Ура́!
+
+# Pagine 18–19
+[Esmee] [friendly] Кто э́то? Э́то брат и сестра́.
+[Narratore] [warm storyteller] Брат — ма́льчик. Сестра́ — де́вочка.
+[Sorella] [excited] Там игру́шка. Э́то пода́рок!
+[Fratello] [excited] Игру́шка — сюрпри́з!
+[Esmee] [whispering] Тсс… слу́шай. Кали́на!
+
+# Pagine 20–21
+[Romy] [friendly] Кто э́то? Э́то кот и ко́шка.
+[Narratore] [warm storyteller] Э́то соба́ка.
+[Cane] [playful] Гав-гав!
+[Gatta] [playful] Мя́у!
+[Narratore] [suspenseful, then surprised] Кот тро́гает ша́рик и… Бум! Ша́рик ло́пнул!
+[Tomás] [upset] Ой! Мой ша́рик!
+[Gatto] [apologetic] Мя́у… Извини́!
+[Romy] [excited] Бип-бип, нашла́! Э́то ша́рик!
+
+# Pagine 22–23
+[Dario] [friendly] Кто э́то? Э́то па́па.
+[Papà] [cheerful] Приве́т! Э́то моя́ семья́. Мой ма́льчик, моя́ де́вочка!
+[Narratore] [warm storyteller] Там торт, ша́рики и пода́рок.
+[Dario] [whispering excitedly] Тсс! Э́то сюрпри́з!
+[Dario] [whispering] Тсс!
+[Milo] [whispering] Тсс!
+[Fleur] [whispering] Тсс!
+[Tomás] [whispering] Тсс!
+[Romy] [whispering] Тсс!
+[Esmee] [whispering] Тсс!
+[Mamma] [whispering] Тсс!
+[Papà] [whispering] Тсс!
+[Nonna] [whispering] Тсс!
+[Nonno] [whispering] Тсс!
+[Fratello] [whispering] Тсс!
+[Sorella] [whispering] Тсс!
+
+# Pagine 24–25
+[Kalyna] [sad] Мне гру́стно.
+[Narratore] [warm storyteller] Э́то ко́мната. Там Кали́на.
+[Kalyna] [sad, quietly] Мне гру́стно… Мой день рожде́ния, а пода́рок? Нет.
+[Mamma] [friendly] Кали́на, пожа́луйста! Там дверь.
+
+# Pagine 26–27
+[Dario] [excited] Сюрпри́з!
+[Kalyna] [excited] Сюрпри́з!
+[Milo] [excited] Сюрпри́з!
+[Fleur] [excited] Сюрпри́з!
+[Tomás] [excited] Сюрпри́з!
+[Romy] [excited] Сюрпри́з!
+[Esmee] [excited] Сюрпри́з!
+[Mamma] [excited] Сюрпри́з!
+[Papà] [excited] Сюрпри́з!
+[Nonna] [excited] Сюрпри́з!
+[Nonno] [excited] Сюрпри́з!
+[Fratello] [excited] Сюрпри́з!
+[Sorella] [excited] Сюрпри́з!
+[Dario] [excited] С днём рожде́ния, Кали́на!
+[Milo] [excited] С днём рожде́ния, Кали́на!
+[Fleur] [excited] С днём рожде́ния, Кали́на!
+[Tomás] [excited] С днём рожде́ния, Кали́на!
+[Romy] [excited] С днём рожде́ния, Кали́на!
+[Esmee] [excited] С днём рожде́ния, Кали́на!
+[Mamma] [excited] С днём рожде́ния, Кали́на!
+[Papà] [excited] С днём рожде́ния, Кали́на!
+[Nonna] [excited] С днём рожде́ния, Кали́на!
+[Nonno] [excited] С днём рожде́ния, Кали́на!
+[Fratello] [excited] С днём рожде́ния, Кали́на!
+[Sorella] [excited] С днём рожде́ния, Кали́на!
+[Kalyna] [excited] Ой! Ура́! Я ра́да!
+[Dario] [excited] Я рад!
+[Milo] [excited] И я рад!
+[Narratore] [excited] Там семья́ и друзья́. Там торт и све́чки!
+[Kalyna] [grateful] Спаси́бо, ма́ма! Спаси́бо, па́па! Спаси́бо, друзья́! Э́то моя́ семья́!
+[Dario] [curious] Кали́на, ско́лько тебе́ лет?
+[Kalyna] [excited] Мне семь!
+
+# Pagine 28–29 · Rituale di chiusura
+[Kalyna] [softly, sleepy] Споко́йной но́чи!
+[Tomás] [curious] Что там?
+[Romy] [excited] Там игру́шка… и кусо́к ка́рты!
+[Dario] [excited] Кусо́к ка́рты? Ура́!
+[Kalyna] [softly, sleepy] Споко́йной но́чи, ма́ма, па́па, ба́бушка, де́душка, брат, сестра́! Споко́йной но́чи, кот, ко́шка, соба́ка! Споко́йной но́чи, дом, ку́хня, ко́мната, окно́, стол и стул!
+[Dario] [cheerful] Пока́!
+[Kalyna] [cheerful] Пока́!
+[Tomás] [cheerful] Пока́!
+[Romy] [cheerful] Пока́!
+
