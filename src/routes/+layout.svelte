@@ -1,11 +1,12 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { initSettings } from '#lib/settings.svelte';
-	import { account, activeLearner, initAccount, TRACKS, trackOf, uiOf, hasCourse, type Track, type Lang } from '#lib/account.svelte';
+	import { account, activeLearner, initAccount, trackOf, uiOf, hasCourse, learnerPair, pairsInOrder, defaultPair, type Track, type Lang } from '#lib/account.svelte';
+	import { getPair, pairOfPath, flagOf, LANGS } from '#lib/pairs';
 	import { ui, initUi, setUi, t, tr3 } from '#lib/i18n.svelte';
 	import { character } from '#lib/content';
 	import { page } from '$app/state';
-	import { afterNavigate } from '$app/navigation';
+	import { afterNavigate, goto } from '$app/navigation';
 	import { logVisit } from '#lib/visite';
 	import { isPublicPath } from '#lib/site';
 	let { children } = $props();
@@ -18,88 +19,91 @@
 		initUi();
 		void initAccount();
 	});
-	/** Pagine comuni a tutti i corsi: il menu resta quello dell’ultimo corso aperto, la lingua segue il profilo. */
+	/** Pagine comuni a tutti i corsi: il menu resta quello del corso scelto, la lingua segue il profilo. */
 	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci'];
-	const isNeutral = (p: string) => NEUTRAL.includes(p) || p === '/ponte' || p.startsWith('/ponte/');
-	let last = $state<Track>('ru');
+	const isNeutral = (p: string) => NEUTRAL.includes(p) || p === '/ponte' || p.startsWith('/ponte/') || !pairOfPath(p);
+	let saved = $state<string | null>(null);
+	let last = $state<Track | null>(null);
 	onMount(() => {
-		const saved = localStorage.getItem('x7.course');
-		if (saved === 'en' || saved === 'itru' || saved === 'iten') last = saved;
+		saved = localStorage.getItem('x7.pair');
 	});
 	afterNavigate(() => {
 		const p = page.url.pathname;
-		if (!isNeutral(p)) {
-			last = trackOf(p);
-			localStorage.setItem('x7.course', last);
+		const pp = pairOfPath(p);
+		if (pp) {
+			last = pp.id;
+			localStorage.setItem('x7.pair', pp.id);
 		}
+		open = false;
 		void logVisit(p);
 	});
 	const me = $derived(activeLearner());
 	const neutral = $derived(isNeutral(page.url.pathname));
-	// un corso per direzione: dentro un corso si vedono solo le cose di quella lingua
-	const track = $derived<Track>(neutral ? last : trackOf(page.url.pathname));
-	// lingua dei menu: fissa dentro un corso; sulle pagine comuni scelta fatta in fondo, poi lingua di casa del profilo
+	// fuori da un corso: corso del profilo attivo, poi l'ultimo usato, poi la lingua del browser
+	const track = $derived<Track>(neutral ? (learnerPair(me) ?? last ?? defaultPair(saved)) : trackOf(page.url.pathname));
+	const cur = $derived(getPair(track)!);
+	// cambiando profilo si passa al suo corso (solo se si è dentro un altro corso)
+	let prevId: string | null = null;
+	$effect(() => {
+		const id = account.activeId;
+		const mine = learnerPair(me);
+		if (prevId && id && id !== prevId && mine && !neutral && mine !== track) void goto(getPair(mine)!.home);
+		prevId = id;
+	});
+	// lingua dei menu: dentro un corso è la lingua che si parla; sulle pagine comuni scelta in fondo, poi lingua di casa del profilo
 	$effect(() => {
 		const l: Lang = neutral ? (ui.pref ?? me?.home_lang ?? 'it') : uiOf(track);
 		ui.lang = l;
 		document.documentElement.lang = l;
 	});
-	const SWITCH: Record<Lang, Track[]> = { it: ['ru', 'en'], ru: ['itru', 'ru'], en: ['iten', 'en'] };
-	const shown = $derived(TRACKS.filter((x) => SWITCH[ui.lang].includes(x.id)).sort((a, b) => SWITCH[ui.lang].indexOf(a.id) - SWITCH[ui.lang].indexOf(b.id)));
-	const SHORT: Record<Track, Record<Lang, string>> = {
-		ru: { it: 'Russo', ru: 'Русский', en: 'Russian' },
-		en: { it: 'Inglese', ru: 'Английский', en: 'English' },
-		itru: { it: 'Italiano', ru: 'Итальянский', en: 'Italian' },
-		iten: { it: 'Italiano', ru: 'Итальянский', en: 'Italian' }
+	let open = $state(false);
+	// senza profilo: prima i corsi di chi parla la lingua dei menu
+	const ordered = $derived(pairsInOrder().map((o, i) => ({ o, k: (o.group === 'me' ? 0 : o.group === 'family' ? 1 : getPair(o.id)!.from === ui.lang ? 2 : 3) * 10 + i })).sort((a, b) => a.k - b.k).map((z) => z.o));
+	const GROUP = {
+		me: { it: 'Il tuo corso', ru: 'Твой курс', en: 'Your course' },
+		family: { it: 'In famiglia', ru: 'В семье', en: 'In your family' },
+		other: { it: 'Altri corsi', ru: 'Другие курсы', en: 'Other courses' }
+	};
+	const ALL = { it: 'Scegli il corso', ru: 'Выберите курс', en: 'Choose a course' };
+	const langName = (l: Lang, inLang: Lang) => LANGS.find((x) => x.id === l)!.name[inLang];
+	/** «Parlo italiano · imparo russo» nella lingua dei menu */
+	const pairText = (id: Track) => {
+		const pr = getPair(id)!;
+		const L = ui.lang;
+		const speak = { it: 'Parlo', ru: 'Говорю на', en: 'I speak' }[L];
+		const learn = { it: 'imparo', ru: 'учу', en: 'learning' }[L];
+		const from = L === 'ru' ? langName(pr.from, L).replace(/ий$/, 'ом') : langName(pr.from, L);
+		return `${speak} ${from} · ${learn} ${langName(pr.to, L)}`;
 	};
 	const path = $derived(page.url.pathname);
 	type Item = { href: string; key: Parameters<typeof t>[0]; on: (p: string) => boolean; label?: { it: string; ru: string; en: string } };
-	const NAV: Record<Track, Item[]> = {
-		ru: [
-			{ href: '/russo', key: 'nav.books', on: (p) => p === '/russo' || p.startsWith('/r/') },
-			{ href: '/parole', key: 'nav.cards', on: (p) => p.startsWith('/parol') || p.startsWith('/carte') },
-			{ href: '/ripasso', key: 'nav.review', on: (p) => p.startsWith('/ripasso') },
-			{ href: '/giochi', key: 'nav.games', on: (p) => p.startsWith('/giochi') },
-			{ href: '/parla', key: 'nav.books', label: { it: 'Parla', ru: 'Говорить', en: 'Speak' }, on: (p) => p.startsWith('/parla') },
-			{ href: '/percorso', key: 'nav.path', on: (p) => p.startsWith('/percorso') },
-			{ href: '/basi', key: 'nav.basics', on: (p) => p.startsWith('/basi') },
-			{ href: '/alfabeto', key: 'nav.books', label: { it: 'Alfabeto', ru: 'Алфавит', en: 'Alphabet' }, on: (p) => p.startsWith('/alfabeto') },
-			{ href: '/chiedi', key: 'nav.books', label: { it: 'Chiedi a Lup', ru: 'Спроси Лупа', en: 'Ask Lup' }, on: (p) => p.startsWith('/chiedi') },
-			{ href: '/ponte/ru', key: 'nav.bridge', on: (p) => p.startsWith('/ponte') }
-		],
-		en: [
-			{ href: '/en', key: 'nav.books', on: (p) => p === '/en' || p.startsWith('/en/r') },
-			{ href: '/en/parole', key: 'nav.cards', on: (p) => p.startsWith('/en/parol') || p.startsWith('/en/carte') },
-			{ href: '/en/ripasso', key: 'nav.review', on: (p) => p.startsWith('/en/ripasso') },
-			{ href: '/en/giochi', key: 'nav.games', on: (p) => p.startsWith('/en/giochi') },
-			{ href: '/en/percorso', key: 'nav.path', on: (p) => p.startsWith('/en/percorso') },
-			{ href: '/en/basi', key: 'nav.basics', on: (p) => p.startsWith('/en/basi') },
-			{ href: '/en/suoni', key: 'nav.sounds', on: (p) => p.startsWith('/en/suoni') },
-			{ href: '/en/parla', key: 'nav.books', label: { it: 'Parla', ru: 'Говорить', en: 'Speak' }, on: (p) => p.startsWith('/en/parla') },
-			{ href: '/en/chiedi', key: 'nav.books', label: { it: 'Chiedi a Lup', ru: 'Спроси Лупа', en: 'Ask Lup' }, on: (p) => p.startsWith('/en/chiedi') },
-			{ href: '/ponte/en', key: 'nav.bridge', on: (p) => p.startsWith('/ponte') }
-		],
-		itru: [],
-		iten: []
-	};
-	for (const l of ['ru', 'en'] as const) {
-		const b = `/italiano/${l}`;
-		NAV[l === 'ru' ? 'itru' : 'iten'] = [
+	const L = (it: string, ru: string, en: string) => ({ it, ru, en });
+	/** Menu di ogni corso. Le sezioni sono le stesse; il russo per italiani ha in più parla, alfabeto e Lup. */
+	function navOf(id: Track): Item[] {
+		const b = `/${id}`;
+		const pr = getPair(id)!;
+		const it: Item[] = [
 			{ href: b, key: 'nav.books', on: (p) => p === b || p.startsWith(`${b}/r/`) },
 			{ href: `${b}/parole`, key: 'nav.cards', on: (p) => p.startsWith(`${b}/parol`) || p.startsWith(`${b}/carte`) },
 			{ href: `${b}/ripasso`, key: 'nav.review', on: (p) => p.startsWith(`${b}/ripasso`) },
 			{ href: `${b}/giochi`, key: 'nav.games', on: (p) => p.startsWith(`${b}/giochi`) },
 			{ href: `${b}/percorso`, key: 'nav.path', on: (p) => p.startsWith(`${b}/percorso`) },
-			{ href: `${b}/basi`, key: 'nav.basics', on: (p) => p.startsWith(`${b}/basi`) },
-			{ href: `${b}/suoni`, key: 'nav.sounds', on: (p) => p.startsWith(`${b}/suoni`) },
-			{ href: `/ponte/${l}`, key: 'nav.bridge', on: (p) => p.startsWith('/ponte') }
+			{ href: `${b}/basi`, key: 'nav.basics', on: (p) => p.startsWith(`${b}/basi`) }
 		];
+		if (id === 'it-ru') it.push({ href: `${b}/alfabeto`, key: 'nav.books', label: L('Alfabeto', 'Алфавит', 'Alphabet'), on: (p) => p.startsWith(`${b}/alfabeto`) });
+		else it.push({ href: `${b}/suoni`, key: 'nav.sounds', on: (p) => p.startsWith(`${b}/suoni`) });
+		if (pr.from === 'it') {
+			it.push({ href: `${b}/parla`, key: 'nav.books', label: L('Parla', 'Говорить', 'Speak'), on: (p) => p.startsWith(`${b}/parla`) });
+			it.push({ href: `${b}/chiedi`, key: 'nav.books', label: L('Chiedi a Lup', 'Спроси Лупа', 'Ask Lup'), on: (p) => p.startsWith(`${b}/chiedi`) });
+		}
+		it.push({ href: `/ponte/${pr.sub}`, key: 'nav.bridge', on: (p) => p.startsWith('/ponte') });
+		return it;
 	}
-	const sub = (x: Track) => (x === 'ru' || x === 'itru' ? 'ru' : 'en');
+	const nav = $derived(navOf(track));
 	const footLink = $derived(
-		track === 'en' ? { href: '/en/suoni', text: { it: 'Suoni dell’inglese', ru: 'Звуки английского', en: 'Sounds of English' }[ui.lang] }
-		: track === 'ru' ? { href: '/alfabeto', text: { it: 'Alfabeto russo', ru: 'Русский алфавит', en: 'Russian alphabet' }[ui.lang] }
-		: { href: `/italiano/${track === 'itru' ? 'ru' : 'en'}/suoni`, text: t('foot.sounds_it') }
+		track === 'it-en' ? { href: '/it-en/suoni', text: { it: 'Suoni dell’inglese', ru: 'Звуки английского', en: 'Sounds of English' }[ui.lang] }
+		: track === 'it-ru' ? { href: '/it-ru/alfabeto', text: { it: 'Alfabeto russo', ru: 'Русский алфавит', en: 'Russian alphabet' }[ui.lang] }
+		: { href: `/${track}/suoni`, text: t('foot.sounds_it') }
 	);
 </script>
 
@@ -121,13 +125,24 @@
 			{t('head.login')}
 		{/if}
 	</a>
-	<div class="switch" role="group" aria-label={t('head.course')}>
-		{#each shown as c (c.id)}
-			<a href={c.home} aria-current={track === c.id ? 'true' : undefined} title={`${c.name[ui.lang]}${account.session && hasCourse(c.id) ? ' ✅' : ''}`}>{c.flag} {SHORT[c.id][ui.lang]}</a>
-		{/each}
+	<div class="switch">
+		<button type="button" class="pairbtn" aria-expanded={open} aria-label={`${t('head.course')}: ${pairText(track)}`} onclick={() => (open = !open)}>
+			{flagOf(cur.from)} → {flagOf(cur.to)} <span class="caret">▾</span>
+		</button>
+		{#if open}
+			<div class="pairs">
+				{#each ordered as o, i (o.id)}
+					{#if i === 0 || ordered[i - 1].group !== o.group}<p class="grp">{tr3(o.group === 'other' && i === 0 ? ALL : GROUP[o.group])}</p>{/if}
+					<a href={getPair(o.id)!.home} aria-current={track === o.id ? 'true' : undefined}>
+						<span class="fl">{flagOf(getPair(o.id)!.from)} → {flagOf(getPair(o.id)!.to)}</span>
+						{pairText(o.id)}{account.session && hasCourse(o.id) ? ' ✅' : ''}
+					</a>
+				{/each}
+			</div>
+		{/if}
 	</div>
 	<nav>
-		{#each NAV[track] as n (n.href)}
+		{#each nav as n (n.href)}
 			<a href={n.href} aria-current={n.on(path) ? 'page' : undefined}>{n.label ? tr3(n.label) : t(n.key)}</a>
 		{/each}
 	</nav>
@@ -139,7 +154,7 @@
 
 <footer>
 	<a href="https://paroloop.com">paroloop.com</a> · <a href="/">{t('foot.all')}</a> ·
-	<a href={footLink.href}>{footLink.text}</a> · <a href={`/abbonamento#${sub(track)}`}>{t('foot.sub')}</a>
+	<a href={footLink.href}>{footLink.text}</a> · <a href={`/abbonamento#${cur.sub}`}>{t('foot.sub')}</a>
 	{#if neutral}
 		<p class="langsel">
 			{t('foot.lang')}:
@@ -208,10 +223,15 @@
 		border-radius: 999px;
 		box-shadow: 0 3px 0 var(--ink);
 	}
-	.switch { display: flex; border: 3px solid var(--ink); border-radius: 999px; overflow: hidden; background: white; }
-	.switch a { padding: 0.15rem 0.7rem; font-size: 0.95rem; white-space: nowrap; }
-	.switch a + a { border-left: 3px solid var(--ink); }
-	.switch a[aria-current] { background: var(--ink); color: white; }
+	.switch { position: relative; }
+	.pairbtn { border: 3px solid var(--ink); border-radius: 999px; background: white; font: inherit; font-weight: 800; font-size: 1.05rem; padding: 0.15rem 0.8rem; cursor: pointer; color: var(--ink); }
+	.caret { font-size: 0.8rem; }
+	.pairs { position: absolute; left: 0; top: calc(100% + 6px); background: white; border: 3px solid var(--ink); border-radius: 14px; box-shadow: 0 4px 0 var(--ink); padding: 0.4rem; min-width: 280px; z-index: 20; }
+	.pairs .grp { margin: 0.4rem 0.5rem 0.15rem; font-size: 0.75rem; text-transform: uppercase; color: var(--muted); font-weight: 800; }
+	.pairs a { display: block; padding: 0.4rem 0.6rem; border-radius: 10px; font-weight: 700; white-space: nowrap; }
+	.pairs a:hover { background: var(--cream); }
+	.pairs a[aria-current] { background: var(--ink); color: white; }
+	.pairs .fl { display: inline-block; min-width: 4.2rem; }
 	.dot { width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 2px solid var(--ink); }
 	@media (max-width: 720px) {
 		nav { order: 3; flex-basis: 100%; }

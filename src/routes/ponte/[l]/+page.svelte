@@ -18,7 +18,7 @@
 
 	$effect(() => {
 		const token = account.session?.access_token;
-		if (token && hasCourse(l === 'ru' ? 'itru' : 'iten') && !itState[l]) void loadExtra(l, token);
+		if (token && hasCourse(l) && !itState[l]) void loadExtra(l, token);
 	});
 	const pool = $derived.by(() => {
 		void itState[l];

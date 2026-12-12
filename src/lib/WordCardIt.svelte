@@ -6,7 +6,7 @@
 	import { t } from '#lib/i18n.svelte';
 	let { w, l, small = false }: { w: WordIt; l: L; small?: boolean } = $props();
 	let flipped = $state(false);
-	const sub = $derived(hasCourse(l === 'ru' ? 'itru' : 'iten'));
+	const sub = $derived(hasCourse(l));
 	const locked = $derived(!isFree(l, w) && (!sub || !hasText(w)));
 	const who = $derived(character(w.presenter));
 	const initial = $derived(!w.it ? '?' : w.it.replace(/^(il|lo|la|i|gli|le|l')\s*/i, '').replace(/[^\p{L}]/gu, '').charAt(0).toUpperCase());

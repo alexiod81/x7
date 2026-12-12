@@ -21,8 +21,11 @@ export type Scheda = BasiIndex & {
 export const BASI: Record<string, BasiIndex[]> = {
 	'ru-it': ru as BasiIndex[], 'en-it': en as BasiIndex[], 'it-ru': itru as BasiIndex[], 'it-en': iten as BasiIndex[]
 };
-/** Radice delle pagine di ogni corso: ru-it = italiano→russo (/), en-it = italiano→inglese (/en), it-ru e it-en = italiano per russi e inglesi. */
-export const courseBase = (pair: string) => (pair === 'en-it' ? '/en' : pair === 'it-ru' ? '/italiano/ru' : pair === 'it-en' ? '/italiano/en' : '');
+/** Radice delle pagine di ogni corso: ru-it = italiano→russo (/), en-it = italiano→inglese (/it-en), it-ru e it-en = italiano per russi e inglesi. */
+/** Le cartelle dei contenuti si chiamano «lingua studiata-lingua di base» (ru-it = russo per italiani);
+ * gli indirizzi invece «parlo-imparo» (/it-ru = parlo italiano, imparo russo): qui si passa dall'uno all'altro. */
+const URL_OF: Record<string, string> = { 'ru-it': '/it-ru', 'en-it': '/it-en', 'it-ru': '/ru-it', 'it-en': '/en-it' };
+export const courseBase = (pair: string) => URL_OF[pair] ?? '/it-ru';
 export const basiBase = (pair: string) => `${courseBase(pair)}/basi`;
 export const percorsoBase = (pair: string) => `${courseBase(pair)}/percorso`;
 export const basiHref = (pair: string, b: BasiIndex) => b.href ?? `${basiBase(pair)}/${b.slug}`;

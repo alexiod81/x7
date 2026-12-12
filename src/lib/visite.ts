@@ -14,7 +14,7 @@ export async function logVisit(path: string) {
 		visitor = crypto.randomUUID();
 		localStorage.setItem('x7.vid', visitor);
 	}
-	const book = /^\/(en\/)?r\//.test(path);
+	const book = /^\/[a-z]{2}-[a-z]{2}\/r\//.test(path);
 	const via = first && book && !document.referrer ? 'qr' : 'web';
 	await supabase.from('visit').insert({ path: path.slice(0, 80), via, visitor });
 }

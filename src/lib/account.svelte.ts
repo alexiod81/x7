@@ -24,31 +24,34 @@ export type AccountProfile = {
 	sub_portal_url?: string | null;
 };
 
-/** Abbonamento = una COPPIA di lingue (alessio 12/12/2026: Famiglia, vale nei due sensi).
- *  'ru' = italiano–russo, 'en' = italiano–inglese (nomi rimasti dal modello «un abbonamento per lingua»). */
-export type Course = 'ru' | 'en';
-/** Corso = direzione: italiano→russo, italiano→inglese, russo→italiano, inglese→italiano. */
-export type Track = 'ru' | 'en' | 'itru' | 'iten';
-export const pairOf = (t: Track): Course => (t === 'en' || t === 'iten' ? 'en' : 'ru');
-/** Lingua dei menu e delle spiegazioni dentro un corso. */
-export const uiOf = (t: Track): Lang => (t === 'itru' ? 'ru' : t === 'iten' ? 'en' : 'it');
-export const TRACKS: { id: Track; flag: string; ui: Lang; home: string; name: Record<Lang, string> }[] = [
-	{ id: 'ru', flag: '🇷🇺', ui: 'it', home: '/russo', name: { it: 'Russo', ru: 'Русский (для итальянцев)', en: 'Russian (for Italians)' } },
-	{ id: 'en', flag: '🇬🇧', ui: 'it', home: '/en', name: { it: 'Inglese', ru: 'Английский (для итальянцев)', en: 'English (for Italians)' } },
-	{ id: 'itru', flag: '🇮🇹', ui: 'ru', home: '/italiano/ru', name: { it: 'Italiano per russi', ru: 'Итальянский', en: 'Italian (for Russian speakers)' } },
-	{ id: 'iten', flag: '🇮🇹', ui: 'en', home: '/italiano/en', name: { it: 'Italiano per inglesi', ru: 'Итальянский (для англоговорящих)', en: 'Italian' } }
-];
+import { PAIRS, getPair, pairFor, pairOfPath, type PairId, type SubKey } from '#lib/pairs';
+/** Abbonamento = una COPPIA di lingue senza verso (alessio 12/12/2026: Famiglia, vale nei due sensi).
+ *  'ru' = italiano–russo, 'en' = italiano–inglese (colonna subscription.course). */
+export type Course = SubKey;
+/** Corso = coppia con il verso «parlo → imparo»: it-ru, ru-it, it-en, en-it (src/lib/pairs.ts). */
+export type Track = PairId;
+/** La chiave d'abbonamento di un corso (accetta anche la chiave stessa). */
+export const pairOf = (t: Track | Course): Course => (t === 'ru' || t === 'en' ? t : getPair(t)!.sub);
+/** Lingua dei menu e delle spiegazioni dentro un corso: la lingua che si parla. */
+export const uiOf = (t: Track): Lang => getPair(t)!.from;
+const NAME: Record<PairId, Record<Lang, string>> = {
+	'it-ru': { it: 'Russo', ru: 'Русский (для итальянцев)', en: 'Russian (for Italian speakers)' },
+	'ru-it': { it: 'Italiano per chi parla russo', ru: 'Итальянский', en: 'Italian (for Russian speakers)' },
+	'it-en': { it: 'Inglese', ru: 'Английский (для итальянцев)', en: 'English (for Italian speakers)' },
+	'en-it': { it: 'Italiano per chi parla inglese', ru: 'Итальянский (для англоговорящих)', en: 'Italian' }
+};
+const FLAG = { it: '🇮🇹', ru: '🇷🇺', en: '🇬🇧' } as const;
+export const TRACKS: { id: Track; flag: string; ui: Lang; home: string; name: Record<Lang, string> }[] = PAIRS.map((p) => ({
+	id: p.id, flag: `${FLAG[p.from]}→${FLAG[p.to]}`, ui: p.from, home: p.home, name: NAME[p.id]
+}));
 /** Coppie in vendita (pagina abbonamento): ognuna con i suoi due corsi. */
 export const COURSES: { id: Course; flag: string; name: string; home: string; tracks: Track[] }[] = [
-	{ id: 'ru', flag: '🇷🇺🇮🇹', name: 'Russo', home: '/russo', tracks: ['ru', 'itru'] },
-	{ id: 'en', flag: '🇬🇧🇮🇹', name: 'Inglese', home: '/en', tracks: ['en', 'iten'] }
+	{ id: 'ru', flag: '🇷🇺🇮🇹', name: 'Russo', home: '/it-ru', tracks: ['it-ru', 'ru-it'] },
+	{ id: 'en', flag: '🇬🇧🇮🇹', name: 'Inglese', home: '/it-en', tracks: ['it-en', 'en-it'] }
 ];
-/** Il corso di una pagina dall'indirizzo: /en → inglese, /italiano/ru e /italiano/en → italiano, il resto russo. */
+/** Il corso di una pagina dall'indirizzo (/ru-it/… → ru-it); pagine comuni → it-ru (vecchio comportamento). */
 export function trackOf(path: string): Track {
-	if (path === '/en' || path.startsWith('/en/')) return 'en';
-	if (path === '/italiano/ru' || path.startsWith('/italiano/ru/')) return 'itru';
-	if (path === '/italiano/en' || path.startsWith('/italiano/en/')) return 'iten';
-	return 'ru';
+	return pairOfPath(path)?.id ?? 'it-ru';
 }
 /** La coppia (abbonamento) di una pagina. */
 export const courseOf = (path: string): Course => pairOf(trackOf(path));
@@ -73,7 +76,7 @@ export const account = $state<{
 /** Abbonato a quella coppia (o al corso di quella coppia)? subscribed = accesso completo dato a mano, per prove e per alessio.
  *  L'abbonamento Famiglia vale nei due sensi: italiano→russo e russo→italiano. */
 export function hasCourse(c: Course | Track): boolean {
-	const p = pairOf(c as Track);
+	const p = pairOf(c);
 	return !!account.profile?.subscribed || account.courses.includes(p);
 }
 /** Id dell'account titolare della famiglia (i profili sono suoi). */
@@ -209,4 +212,28 @@ export async function familyLeave(who: string | null = null) {
 export async function logEvent(type: string, item: string, result: Record<string, unknown> | null = null) {
 	if (!supabase || !account.activeId) return;
 	await supabase.from('event').insert({ learner: account.activeId, type, item, result });
+}
+
+/** Il corso di un profilo: lingua di casa → lingua che impara (null se la coppia non esiste ancora). */
+export function learnerPair(l: Learner | null | undefined): Track | null {
+	if (!l?.home_lang || !l.target_lang) return null;
+	return pairFor(l.home_lang, l.target_lang)?.id ?? null;
+}
+/** Ordine del selettore: prima il corso del profilo attivo, poi quelli degli altri profili della famiglia, poi gli altri. */
+export function pairsInOrder(): { id: Track; group: 'me' | 'family' | 'other' }[] {
+	const mine = learnerPair(activeLearner());
+	const fam = account.learners.map(learnerPair).filter((x): x is Track => !!x && x !== mine);
+	const out: { id: Track; group: 'me' | 'family' | 'other' }[] = [];
+	if (mine) out.push({ id: mine, group: 'me' });
+	for (const f of fam) if (!out.some((o) => o.id === f)) out.push({ id: f, group: 'family' });
+	for (const p of PAIRS) if (!out.some((o) => o.id === p.id)) out.push({ id: p.id, group: 'other' });
+	return out;
+}
+/** Corso di partenza quando non si è dentro un corso: profilo attivo, poi ultimo usato, poi lingua del browser. */
+export function defaultPair(last: string | null): Track {
+	const mine = learnerPair(activeLearner());
+	if (mine) return mine;
+	if (last && getPair(last)) return last as Track;
+	const nav = typeof navigator !== 'undefined' ? navigator.language.slice(0, 2) : 'it';
+	return nav === 'ru' ? 'ru-it' : nav === 'en' ? 'en-it' : 'it-ru';
 }
