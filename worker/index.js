@@ -80,6 +80,7 @@ export default {
 			h.set('Cache-Control', 'private, no-store');
 			return new Response(r.body, { status: r.status, headers: h });
 		}
+		if (url.pathname === '/api/admin/invito' && request.method === 'POST') return adminInvite(request, env);
 		if (url.pathname.startsWith('/api/')) return new Response('not found', { status: 404 });
 		return env.ASSETS.fetch(request);
 	}
@@ -123,15 +124,18 @@ async function isSubscriber(request, course) {
 	const headers = { apikey: SUPABASE_PUBLISHABLE, Authorization: `Bearer ${token}` };
 	let ok = false;
 	try {
-		const [p, s] = await Promise.all([
+		const [p, s, a] = await Promise.all([
 			fetch(`${SUPABASE_URL}/rest/v1/account_profile?select=subscribed`, { headers }),
-			fetch(`${SUPABASE_URL}/rest/v1/subscription?select=status,ends_at&course=eq.${course}`, { headers })
+			fetch(`${SUPABASE_URL}/rest/v1/subscription?select=status,ends_at&course=eq.${course}`, { headers }),
+			// stato dell'account (db/008): sospeso = niente contenuti, prova attiva = accesso completo
+			fetch(`${SUPABASE_URL}/rest/v1/rpc/my_access`, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: '{}' })
 		]);
 		const prof = p.ok ? await p.json() : [];
 		const subs = s.ok ? await s.json() : [];
+		const acc = a.ok ? await a.json() : null;
 		const now = Date.now();
 		// con la famiglia (db/006) RLS fa vedere anche le righe del titolare: basta che una sia valida
-		ok = prof.some((x) => x.subscribed === true) || subs.some((x) => ACTIVE.has(x.status) && (!x.ends_at || Date.parse(x.ends_at) > now));
+		ok = !acc?.suspended && (acc?.trial === true || prof.some((x) => x.subscribed === true) || subs.some((x) => ACTIVE.has(x.status) && (!x.ends_at || Date.parse(x.ends_at) > now)));
 	} catch {
 		return false;
 	}
@@ -152,6 +156,70 @@ async function userOf(request) {
 	} catch {
 		return null;
 	}
+}
+
+// ---------- Pannello admin (db/008) ----------
+// Solo per gli account nella tabella app_admin: lo verifica Supabase con la sessione di chi chiama (rpc is_admin).
+async function isAdmin(request) {
+	const auth = request.headers.get('Authorization') || '';
+	if (!auth.startsWith('Bearer ')) return false;
+	try {
+		const r = await fetch(`${SUPABASE_URL}/rest/v1/rpc/is_admin`, {
+			method: 'POST',
+			headers: { apikey: SUPABASE_PUBLISHABLE, Authorization: auth, 'Content-Type': 'application/json' },
+			body: '{}'
+		});
+		return r.ok && (await r.json()) === true;
+	} catch {
+		return false;
+	}
+}
+
+const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
+
+// Crea un account di prova: invito Supabase (email «Sei invitato») + riga account_access con trial = true.
+// Serve la chiave segreta SUPABASE_SECRET_KEY, che resta nel Worker: il browser non la vede mai.
+async function adminInvite(request, env) {
+	if (!(await isAdmin(request))) return json({ error: 'Solo per gli amministratori.' }, 403);
+	if (!env.SUPABASE_SECRET_KEY) return json({ error: 'Manca la chiave segreta SUPABASE_SECRET_KEY nel Worker x7 (Cloudflare → Workers → x7 → Settings → Variables and Secrets).' }, 503);
+	let body;
+	try {
+		body = await request.json();
+	} catch {
+		return json({ error: 'Richiesta non valida.' }, 400);
+	}
+	const email = String(body?.email || '').trim().toLowerCase();
+	if (email.length > 200 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json({ error: 'Email non valida.' }, 400);
+	const note = typeof body?.note === 'string' ? body.note.slice(0, 500) : null;
+	const headers = { apikey: env.SUPABASE_SECRET_KEY, Authorization: `Bearer ${env.SUPABASE_SECRET_KEY}`, 'Content-Type': 'application/json' };
+	const origin = new URL(request.url).origin;
+	const inv = await fetch(`${SUPABASE_URL}/auth/v1/invite?redirect_to=${encodeURIComponent(origin + '/profili')}`, {
+		method: 'POST',
+		headers,
+		body: JSON.stringify({ email, data: { trial: true } })
+	});
+	const out = await inv.json().catch(() => ({}));
+	if (!inv.ok) {
+		const msg = String(out?.msg || out?.message || out?.error_description || out?.error || inv.status);
+		if (inv.status === 422 || /already/i.test(msg)) return json({ error: 'Esiste già un account con questa email: trovalo nell\'elenco e usa «Metti in prova».' }, 409);
+		return json({ error: 'Supabase non ha creato l\'invito: ' + msg }, 502);
+	}
+	const userId = out?.id || out?.user?.id;
+	if (!userId) return json({ error: 'Invito inviato, ma Supabase non ha restituito l\'account.' }, 502);
+	const row = { user_id: userId, trial: true, note, created_at: new Date().toISOString(), updated_at: new Date().toISOString() };
+	const up = await fetch(`${SUPABASE_URL}/rest/v1/account_access?on_conflict=user_id`, {
+		method: 'POST',
+		headers: { ...headers, Prefer: 'resolution=merge-duplicates,return=minimal' },
+		body: JSON.stringify(row)
+	});
+	if (!up.ok) return json({ error: 'Invito inviato, ma non sono riuscito a segnarlo come prova (manca db/008?).', id: userId }, 502);
+	// segna nella lista d'attesa che la prova è stata data (se c'era)
+	await fetch(`${SUPABASE_URL}/rest/v1/waitlist?email=eq.${encodeURIComponent(email)}`, {
+		method: 'PATCH',
+		headers: { ...headers, Prefer: 'return=minimal' },
+		body: JSON.stringify({ note: `prova data il ${new Date().toISOString().slice(0, 10)}`, updated_at: new Date().toISOString() })
+	}).catch(() => {});
+	return json({ ok: true, id: userId });
 }
 
 async function hmacHex(secret, body) {
