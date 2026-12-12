@@ -124,6 +124,10 @@ const D = {
 	'ex.answer': { it: '✗ La risposta giusta è «{a}».', ru: '✗ Правильный ответ: «{a}».', en: '✗ The right answer is «{a}».' },
 	'ex.order': { it: 'Metti in ordine le parole', ru: 'Поставьте слова по порядку', en: 'Put the words in order' },
 	'ex.order_it': { it: 'Metti in ordine: «{t}»', ru: 'Составьте фразу: «{t}»', en: 'Put in order: «{t}»' },
+	'ex.listen': { it: 'Ascolta e scegli che cosa vuol dire', ru: 'Послушайте и выберите, что это значит', en: 'Listen and choose what it means' },
+	'ex.play': { it: 'Ascolta', ru: 'Слушать', en: 'Listen' },
+	'ex.write': { it: 'Scrivi la parola che manca: «{t}»', ru: 'Напишите пропущенное слово: «{t}»', en: 'Write the missing word: «{t}»' },
+	'ex.check': { it: 'Controlla', ru: 'Проверить', en: 'Check' },
 	'ex.say': { it: '✗ Si dice: «{a}»', ru: '✗ Правильно: «{a}»', en: '✗ It’s: «{a}»' },
 	// basi
 	'b.idea': { it: 'L’idea', ru: 'Идея', en: 'The idea' },
