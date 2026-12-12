@@ -19,6 +19,7 @@ Inglese (alessio, 10/12/2026: il sito è pronto da subito anche per l'italiano-i
 4. Ogni mese: Search Console → migliorare gli articoli tra la posizione 8 e 20, aggiungere al calendario le ricerche nuove.
 
 ## Regole di scrittura
+- Identità (alessio, 12/12/2026): **Paroloop è il marchio delle lingue imparate in famiglia**. Ogni articolo parla al genitore (anche quando il tema è pratico, come i colori o i numeri), propone qualcosa da fare insieme ai figli e chiude con un link a `/famiglie`. Il filone `inglese-famiglia` ha la precedenza nella coda inglese.
 - Italiano semplice, frasi sotto le 25 parole, nessun numero senza fonte.
 - 500–1.300 parole. Titolo ≤ 80 caratteri, descrizione 70–170.
 - Mai dati personali della famiglia di alessio. Niente promesse mediche.
@@ -26,6 +27,6 @@ Inglese (alessio, 10/12/2026: il sito è pronto da subito anche per l'italiano-i
 
 ## Date da citare negli articoli
 
-- Collana italiano-russo completa (7 volumi) su Amazon entro gennaio 2027.
+- Collana italiano-russo: volumi 1–2 su Amazon, gli altri «in arrivo» (alessio 11/12/2026: il russo è in pausa, priorità all’inglese). Non citare date per i volumi 3–7.
 - Collana italiano-inglese su Amazon a febbraio 2027.
 - Non promettere altre date senza conferma di alessio.

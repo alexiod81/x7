@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 const posts = (await getCollection('blog')).filter((p) => p.data.cluster === 'russo-pratico').sort((a, b) => +b.data.date - +a.data.date).slice(0, 6);
 ---
 <Base title="Imparare il russo: alfabeto, parole e storie per iniziare gratis" description="Da dove iniziare per imparare il russo da zero: l'alfabeto cirillico con audio, le prime parole con disegni e pronuncia, storie illustrate per bambini e adulti.">
-  <PageHero kicker="Imparare il russo" title="Il russo, dalla prima lettera alla prima storia" lead="Tre passi gratuiti per cominciare oggi, da soli o con i bambini." img="milo_parla" bg="var(--ice)" />
+  <PageHero kicker="Imparare il russo" title="Il russo, dalla prima lettera alla prima storia" lead="Tre passi gratuiti per cominciare oggi, insieme ai bambini o da soli. Ideale per le famiglie bilingui che vogliono tenere viva la lingua di mamma o papà." img="milo_parla" bg="var(--ice)" />
   <section class="wrap section">
     <div class="grid" style="margin-top: 0">
       <a class="card step" href={LINKS.alfabeto}><span class="big">Аа</span><h2>1. L’alfabeto</h2><p>Le 33 lettere del cirillico: le uguali all’italiano, le «false amiche» e quelle nuove. Ognuna con audio e una parola d’esempio.</p><b>Apri l’alfabeto gratis →</b></a>
