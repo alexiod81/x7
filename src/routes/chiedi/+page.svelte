@@ -6,12 +6,12 @@
 
 <svelte:head><title>Paroloop · Chiedi a Lup</title></svelte:head>
 
-<h1>Chiedi a Lup <small>russo</small></h1>
+<h1>Chiedi a Lup <span class="flag" role="img" aria-label="russo" title="Russo">🇷🇺</span></h1>
 <LoginGate what="«Chiedi a Lup»" paid course="ru">
 	<LupChat pair="ru-it" {examples} />
 </LoginGate>
 
 <style>
 	h1 { font-size: 1.4rem; margin: 0.4rem 0; }
-	h1 small { font-size: 0.9rem; color: #6b7280; font-weight: 400; }
+	.flag { font-size: 1.3rem; vertical-align: -0.1em; }
 </style>
