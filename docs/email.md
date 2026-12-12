@@ -11,3 +11,9 @@ Il progetto Supabase è sul piano Free ed è nato dopo il 3/6/2026: **i template
 2. **Supabase** › Authentication › Emails › SMTP Settings: Enable custom SMTP; sender `info@paroloop.com`, nome `Paroloop`; host `smtp-relay.brevo.com`, porta `587`, utente = login Brevo, password = chiave SMTP (la digita alessio).
 3. **Supabase** › Authentication › Emails › Templates: per ogni template incolla oggetto e corpo (tabella in `supabase/templates/LEGGIMI.md`).
 4. Prova: chiedi un link da /profili su app.paroloop.com.
+
+## Recapito (anti-spam)
+
+- Brevo: dominio paroloop.com autenticato **e brandizzato** (DKIM brevo1/brevo2, DMARC, CNAME `em`, `r.em`, `img.em` → `*.brand.brevosend.com`, tutti «DNS only» nella zona paroloop.com). Così i link tracciati da Brevo usano em.paroloop.com e non un dominio estraneo.
+- Il link di riserva nei template è **testo semplice**, non un `<a>`: Brevo riscrive ogni href, e un testo che mostra app.paroloop.com con un href diverso sembra phishing ai filtri.
+- Dopo una modifica ai template: rigenera con `python3 tools/email/templates.py` e incolla di nuovo in Supabase (Authentication → Emails).
