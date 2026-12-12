@@ -1,8 +1,9 @@
 <script lang="ts">
 	import Speed from '../../../lib/Speed.svelte';
 	import { onMount } from 'svelte';
-	import { words, courseWords, playWord, wordAudioUrl, type Word } from '#lib/content';
-	import { account, logEvent } from '#lib/account.svelte';
+	import { words, courseWords, playWord, wordAudioUrl, isFreeWord, type Word } from '#lib/content';
+	import { seenFirst } from '#lib/mappa.svelte';
+	import { account, logEvent, hasCourse } from '#lib/account.svelte';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import { review, loadStates, isDue, answer, shuffle } from '#lib/review.svelte';
 
@@ -16,12 +17,16 @@
 	let started = $state(0);
 	let now = $state(Date.now());
 	let ready = $state(false);
+	let full = $state(true);
 	const left = $derived(Math.max(0, MINUTES * 60 - Math.floor((now - started) / 1000)));
 
 	async function start() {
 		await loadStates();
-		const due = words.filter((w) => w.ru && review.states[w.concept] && isDue(w.concept));
-		const fresh = courseWords().filter((w) => !review.states[w.concept]).slice(0, NEW_PER_SESSION);
+		// senza abbonamento: solo le parole dei libri usciti (alessio 12/12/2026); prima le parole incontrate nel libro e nelle carte
+		full = hasCourse('ru');
+		const inPool = (w: Word) => full || isFreeWord(w);
+		const due = words.filter((w) => w.ru && inPool(w) && review.states[w.concept] && isDue(w.concept));
+		const fresh = seenFirst('it-ru', courseWords().filter(inPool)).filter((w) => !review.states[w.concept]).slice(0, NEW_PER_SESSION);
 		queue = shuffle([...due, ...fresh]);
 		done = ok = 0;
 		shown = false;
@@ -56,9 +61,9 @@
 
 <h1>Ripasso di {MINUTES} minuti</h1>
 <p class="speedrow"><Speed /></p>
-<LoginGate what="il ripasso" paid>
+<LoginGate what="il ripasso">
 <p class="hint">
-	Prima le parole dei libri, poi tutte le altre del percorso A0→A1. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
+	Prima le parole che hai incontrato nel libro e nelle carte, poi le altre del percorso A0→A1. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
 	{#if !account.activeId}<br /><a href="/profili">Crea un profilo</a> per salvare i progressi di ogni bambino.{/if}
 </p>
 
@@ -69,6 +74,7 @@
 		<p class="big">Bravo! 🎉</p>
 		<p>{done} carte ripassate, {ok} sapute.</p>
 		{#if !current}<p>Per oggi non ci sono altre carte da ripassare.</p>{/if}
+		{#if !full}<p class="hint">Senza abbonamento il ripasso usa le parole dei libri già usciti.</p>{/if}
 		<button class="primary" onclick={start}>Ricomincia</button>
 	</section>
 {:else if current}

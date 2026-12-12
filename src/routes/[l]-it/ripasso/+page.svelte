@@ -1,8 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { words, hasText, speakIt, type WordIt } from '#lib/italiano';
+	import { words, hasText, speakIt, isFree, type WordIt } from '#lib/italiano';
+	import { seenFirst } from '#lib/mappa.svelte';
+	import type { PairId } from '#lib/pairs';
 	import { bookWordsIt, keyIt } from '#lib/gamesIt';
-	import { account, logEvent } from '#lib/account.svelte';
+	import { account, logEvent, hasCourse } from '#lib/account.svelte';
 	import { t } from '#lib/i18n.svelte';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import Speed from '../../../lib/Speed.svelte';
@@ -21,14 +23,17 @@
 	let started = $state(0);
 	let now = $state(Date.now());
 	let ready = $state(false);
+	let full = $state(true);
 	const left = $derived(Math.max(0, MINUTES * 60 - Math.floor((now - started) / 1000)));
 
 	async function start() {
 		await loadStates();
 		const book = bookWordsIt(l);
 		const course = [...book, ...words(l).filter((w) => hasText(w) && !book.includes(w)).sort((a, b) => a.volume - b.volume)];
-		const due = words(l).filter((w) => w.it && review.states[K(w)] && isDue(K(w)));
-		const fresh = course.filter((w) => !review.states[K(w)]).slice(0, NEW_PER_SESSION);
+		full = hasCourse(l);
+		const inPool = (w: WordIt) => full || isFree(l, w);
+		const due = words(l).filter((w) => w.it && inPool(w) && review.states[K(w)] && isDue(K(w)));
+		const fresh = seenFirst(`${l}-it` as PairId, course.filter(inPool)).filter((w) => !review.states[K(w)]).slice(0, NEW_PER_SESSION);
 		queue = shuffle([...due, ...fresh]);
 		done = ok = 0;
 		shown = false;
@@ -63,7 +68,7 @@
 <svelte:head><title>Paroloop · {t('lang.it')} · {t('nav.review')}</title></svelte:head>
 
 <h1>{t('r.title', { m: MINUTES })}</h1>
-<LoginGate what={t('what.review')} paid>
+<LoginGate what={t('what.review')}>
 <p class="hint">
 	{t('r.hint')}
 	{#if !account.activeId}<br /><a href="/profili">{t('r.profile')}</a>{/if}
@@ -77,6 +82,7 @@
 		<p class="big">{t('r.well')}</p>
 		<p>{t('r.done', { d: done, ok })}</p>
 		{#if !current}<p>{t('r.none')}</p>{/if}
+		{#if !full}<p class="hint">{t('r.free')}</p>{/if}
 		<button class="primary" onclick={start}>{t('r.restart')}</button>
 	</section>
 {:else if current}

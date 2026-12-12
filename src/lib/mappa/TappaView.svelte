@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { PairId } from '#lib/pairs';
 	import { tr3 } from '#lib/i18n.svelte';
-	import { TAPPE, stepsOf, tappeOf, unitTitle, laneOf, setCurrentTappa } from '#lib/mappa.svelte';
+	import { TAPPE, stepsOf, tappeOf, unitTitle, laneOf, setCurrentTappa, candoOf, hasUnit } from '#lib/mappa.svelte';
 	import LaneSwitch from './LaneSwitch.svelte';
 	import { onMount } from 'svelte';
 	let { t, u }: { t: PairId; u: number } = $props();
@@ -12,12 +12,16 @@
 	const next = $derived(list.find((x) => x > u));
 	const sugg = $derived(steps.find((s) => s.href && !s.done)?.id);
 	onMount(() => setCurrentTappa(t, u));
+	const cd = $derived(candoOf(t, u));
 </script>
 
 <p class="where"><a href={`/${t}/mappa`}>← {L('La mappa', 'Карта', 'The map')}</a></p>
 <h1>{L('Tappa', 'Этап', 'Stop')} {u} · {tr3(TAPPE[u - 1])}</h1>
 {#if unitTitle(t, u)}<p class="lead">{unitTitle(t, u)}</p>{/if}
 <p><LaneSwitch /></p>
+{#if hasUnit(t, u) && cd.total && laneOf() === 'grown'}
+	<a class="cando" href={`/${t}/percorso/${u}#obiettivi`}><strong>{L('So fare', 'Я умею', 'I can')}: {cd.done} {L('di', 'из', 'of')} {cd.total}</strong><small>{L('spunta gli obiettivi quando li sai fare', 'отмечай цели, когда умеешь', 'tick the goals when you can do them')}</small></a>
+{/if}
 
 <ol class="steps">
 	{#each steps as s, i (s.id)}
@@ -57,5 +61,7 @@
 	.tx small { display: block; color: var(--muted); }
 	.go { font-weight: 800; background: var(--ink); color: white; border-radius: 999px; padding: 0.15rem 0.7rem; white-space: nowrap; }
 	.hint { color: var(--muted); font-size: 0.9rem; }
+	.cando { display: block; background: #c9f0d4; border: 2px solid var(--ink); border-radius: 14px; padding: 0.45rem 0.8rem; margin-bottom: 0.6rem; text-decoration: none; color: var(--ink); }
+	.cando small { display: block; color: var(--muted); }
 	.pn { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1rem; font-weight: 700; }
 </style>

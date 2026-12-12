@@ -3,11 +3,13 @@
 	 *  Chi arriva dal QR trova il passo dopo senza cercarlo. L'indirizzo stampato non cambia. */
 	import type { PairId } from '#lib/pairs';
 	import { tr3 } from '#lib/i18n.svelte';
-	import { TAPPE, hasUnit } from '#lib/mappa.svelte';
+	import { TAPPE, hasUnit, markSeen } from '#lib/mappa.svelte';
 	import type { PW } from './pagewords';
 	let { t, v, words, lang }: { t: PairId; v: number; words: PW[]; lang: string } = $props();
 	const b = $derived(`/${t}`);
 	const L = (it: string, ru: string, en: string) => tr3({ it, ru, en });
+	// le parole della pagina diventano «incontrate»: il ripasso del giorno parte da queste
+	$effect(() => markSeen(t, words.map((w) => w.c)));
 </script>
 
 <section class="strip" aria-label={L('Su questa pagina', 'На этой странице', 'On this page')}>

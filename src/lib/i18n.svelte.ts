@@ -163,10 +163,11 @@ const D = {
 	'c.tap': { it: 'Tocca per girare', ru: 'Нажмите, чтобы перевернуть', en: 'Tap to flip' },
 	// ripasso
 	'r.title': { it: 'Ripasso di {m} minuti', ru: 'Повторение за {m} минут', en: '{m}-minute review' },
-	'r.hint': { it: 'Prima le parole dei libri, poi tutte le altre del percorso A0→A1. Le carte che sai tornano più tardi, quelle che non sai tornano presto.', ru: 'Сначала слова из книг, потом остальные слова курса A0→A1. Слова, которые вы знаете, вернутся позже, а незнакомые — скоро.', en: 'First the words from the books, then the rest of the A0→A1 course. Cards you know come back later, the others come back soon.' },
+	'r.hint': { it: 'Prima le parole che hai incontrato nel libro e nelle carte, poi le altre del percorso A0→A1. Le carte che sai tornano più tardi, quelle che non sai tornano presto.', ru: 'Сначала слова, которые вы встретили в книге и карточках, потом остальные слова курса A0→A1. Слова, которые вы знаете, вернутся позже, а незнакомые — скоро.', en: 'First the words you met in the book and on the cards, then the rest of the A0→A1 course. Cards you know come back later, the others come back soon.' },
 	'r.profile': { it: 'Crea un profilo per salvare i progressi di ogni persona.', ru: 'Создайте профиль, чтобы сохранять прогресс каждого.', en: 'Create a profile to save each person’s progress.' },
 	'r.well': { it: 'Bravo! 🎉', ru: 'Молодец! 🎉', en: 'Well done! 🎉' },
 	'r.done': { it: '{d} carte ripassate, {ok} sapute.', ru: 'Повторено карточек: {d}, знали: {ok}.', en: '{d} cards reviewed, {ok} known.' },
+	'r.free': { it: 'Senza abbonamento il ripasso usa le parole dei libri già usciti.', ru: 'Без подписки в повторении — слова из уже вышедших книг.', en: 'Without a subscription the review uses the words from the books already out.' },
 	'r.none': { it: 'Per oggi non ci sono altre carte da ripassare.', ru: 'На сегодня больше нечего повторять.', en: 'No more cards to review today.' },
 	'r.restart': { it: 'Ricomincia', ru: 'Начать снова', en: 'Start again' },
 	'r.todo': { it: '{n} da fare', ru: 'осталось {n}', en: '{n} to go' },
