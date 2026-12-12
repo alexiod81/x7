@@ -4,8 +4,9 @@ export type Ex = { t: string; tr: string; it: string };
 /** cella della tabella di Lup: testo semplice, oppure parola con pronuncia e traduzione (livello A0: ogni esempio tradotto) */
 export type Cell = string | { t: string; tr?: string; it?: string };
 export type Exercise =
-	| { type: 'choice'; q: string; options: string[]; answer: number; why?: string }
-	| { type: 'order'; words: string[]; answer: string; it?: string }
+	/** qtr, otr, wtr = pronuncia in caratteri latini (russo: tools/pron_esercizi.py), mostrata con «Pronuncia» acceso */
+	| { type: 'choice'; q: string; options: string[]; answer: number; why?: string; qtr?: string; otr?: string[] }
+	| { type: 'order'; words: string[]; answer: string; it?: string; wtr?: string[] }
 	/** ascolta una frase (voce del dispositivo) e scegli il significato; generato dai dialoghi */
 	| { type: 'listen'; say: string; options: string[]; answer: number }
 	/** scrivi la parola che manca; generato dai dialoghi. tiles = lettere da toccare (cirillico senza tastiera russa) */
@@ -195,14 +196,14 @@ export function bookExercises(u: Unit, max = 10): Exercise[] {
 	for (const l of shuffle(b.filter((l) => l.who !== 'tutti' && l.who !== 'narratore' && l.t.length <= 80), r)) {
 		if (out.length >= max / 2 || names.length < 3) break;
 		const opts = shuffle([l.name, ...shuffle(names.filter((n) => n !== l.name), r).slice(0, 2)], r);
-		out.push({ type: 'choice', q: `«${l.t}»`, options: opts, answer: opts.indexOf(l.name), why: l.it });
+		out.push({ type: 'choice', q: `«${l.t}»`, qtr: l.tr ? `«${l.tr}»` : undefined, options: opts, answer: opts.indexOf(l.name), why: l.it });
 	}
 	for (const l of shuffle(b.filter((l) => l.t.length <= 80), r)) {
 		if (out.length >= max) break;
 		const others = shuffle(its.filter((x) => x !== l.it), r).slice(0, 2);
 		if (others.length < 2) break;
 		const opts = shuffle([l.it, ...others], r);
-		out.push({ type: 'choice', q: l.t, options: opts, answer: opts.indexOf(l.it) });
+		out.push({ type: 'choice', q: l.t, qtr: l.tr || undefined, options: opts, answer: opts.indexOf(l.it) });
 	}
 	return shuffle(out, r);
 }

@@ -62,9 +62,10 @@
 <div class="ex" class:right={done && ok} class:wrong={done && !ok}>
 	{#if e.type === 'choice'}
 		<p class="q" {lang}>{e.q}</p>
+		{#if settings.showTr && e.qtr}<p class="ptr q2">{e.qtr}</p>{/if}
 		<div class="opts">
 			{#each e.options as o, i (i)}
-				<button type="button" {lang} class:sel={picked === i} class:good={picked !== null && i === e.answer} onclick={() => pick(i)}>{o}</button>
+				<button type="button" {lang} class:sel={picked === i} class:good={picked !== null && i === e.answer} onclick={() => pick(i)}>{o}{#if settings.showTr && e.otr?.[i]}<i class="ptr" lang="it">{e.otr[i]}</i>{/if}</button>
 			{/each}
 		</div>
 		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.answer', { a: e.options[e.answer] })} {#if e.why}<span>{e.why}</span>{/if}</p>{/if}
@@ -123,9 +124,10 @@
 	{:else}
 		{#if e.it}<p class="q">{t('ex.order_it', { t: e.it })}</p>{:else}<p class="q">{t('ex.order')}</p>{/if}
 		<p class="built" {lang}>{join(built.map((i) => e.words[i])) || '…'}</p>
+		{#if settings.showTr && e.wtr && built.length}<p class="ptr q2">{join(built.map((i) => e.wtr?.[i] || e.words[i]))}</p>{/if}
 		<div class="opts">
 			{#each e.words as w, i (i)}
-				<button type="button" {lang} disabled={built.includes(i)} onclick={() => add(i)}>{w}</button>
+				<button type="button" {lang} disabled={built.includes(i)} onclick={() => add(i)}>{w}{#if settings.showTr && e.wtr?.[i]}<i class="ptr" lang="it">{e.wtr[i]}</i>{/if}</button>
 			{/each}
 			{#if built.length && !done}<button type="button" class="undo" onclick={() => (built = built.slice(0, -1))}>⌫</button>{/if}
 		</div>
@@ -159,5 +161,8 @@
 	.slow { margin: 0 0 0.6rem 0.3rem; background: #dbeafe; }
 	.mode { margin-top: 0.5rem; border-style: dashed; font-size: 0.85rem; }
 	.fb { margin: 0.5rem 0 0; font-size: 0.95rem; }
+	/* pronuncia in caratteri latini sotto il cirillico (stesso colore delle schede) */
+	.ptr { display: block; font-size: 0.8em; font-style: italic; color: #8a4b12; line-height: 1.2; }
+	.q2 { margin: -0.35rem 0 0.5rem; font-size: 0.95rem; }
 	.fb span { color: #4b5563; display: block; margin-top: 0.2rem; }
 </style>
