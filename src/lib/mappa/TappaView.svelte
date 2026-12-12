@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { PairId } from '#lib/pairs';
 	import { tr3 } from '#lib/i18n.svelte';
-	import { TAPPE, stepsOf, tappeOf, unitTitle, laneOf, setCurrentTappa, candoOf, hasUnit } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName, stepsOf, tappeOf, unitTitle, laneOf, setCurrentTappa, candoOf, hasUnit } from '#lib/mappa.svelte';
 	import LaneSwitch from './LaneSwitch.svelte';
 	import { onMount } from 'svelte';
 	let { t, u }: { t: PairId; u: number } = $props();
@@ -17,8 +17,9 @@
 </script>
 
 <p class="where"><a href={`/${t}/mappa`}>← {L('La mappa', 'Карта', 'The map')}</a></p>
-<h1>{L('Tappa', 'Этап', 'Stop')} {u} · {tr3(TAPPE[u - 1])}</h1>
-{#if unitTitle(t, u)}<p class="lead">{unitTitle(t, u)}</p>{/if}
+<h1>{L('Tappa', 'Этап', 'Stop')} {u} · {tappaName(u)}</h1>
+{#if u === 0}<p class="lead">{L('Prima di partire: le regole che ti servono già dalla tappa 1, spiegate da zero da Lup. Una scheda per passo, pochi minuti ciascuna.', 'Перед стартом: правила, которые нужны уже на этапе 1, Луп объясняет с нуля. Одна карточка — один шаг, по несколько минут.', 'Before you set off: the rules you need from stop 1, explained from scratch by Lup. One card per step, a few minutes each.')}</p>
+{:else if unitTitle(t, u)}<p class="lead">{unitTitle(t, u)}</p>{/if}
 <p><LaneSwitch /></p>
 {#if hasUnit(t, u) && cd.total && laneOf() === 'grown'}
 	<a class="cando" href={`/${t}/percorso/${u}#obiettivi`}><strong>{L('So fare', 'Я умею', 'I can')}: {cd.done} {L('di', 'из', 'of')} {cd.total}</strong><small>{L('spunta gli obiettivi quando li sai fare', 'отмечай цели, когда умеешь', 'tick the goals when you can do them')}</small></a>
@@ -45,8 +46,8 @@
 <Svaghi {t} />
 
 <nav class="pn">
-	{#if prev}<a href={`/${t}/mappa/${prev}`}>← {prev} · {tr3(TAPPE[prev - 1])}</a>{:else}<span></span>{/if}
-	{#if next}<a href={`/${t}/mappa/${next}`}>{next} · {tr3(TAPPE[next - 1])} →</a>{/if}
+	{#if prev}<a href={`/${t}/mappa/${prev}`}>← {prev} · {tappaName(prev)}</a>{:else}<span></span>{/if}
+	{#if next}<a href={`/${t}/mappa/${next}`}>{next} · {tappaName(next)} →</a>{/if}
 </nav>
 
 <style>

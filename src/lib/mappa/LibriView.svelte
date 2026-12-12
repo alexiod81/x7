@@ -2,7 +2,7 @@
 	/** «Libri»: i sette volumi dell'isola. La porta dal QR resta /r/N/PP (indirizzi stampati, mai cambiati). */
 	import type { PairId } from '#lib/pairs';
 	import { tr3 } from '#lib/i18n.svelte';
-	import { TAPPE, type Libro } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName, type Libro } from '#lib/mappa.svelte';
 	let { t, books, lead }: { t: PairId; books: Libro[]; lead?: string } = $props();
 	const L = (it: string, ru: string, en: string) => tr3({ it, ru, en });
 	const b = $derived(`/${t}`);
@@ -20,7 +20,7 @@
 					{#if x.readable}
 						<a href={`${b}/r/${x.v}`}>{L('Leggi e ascolta', 'Читать и слушать', 'Read and listen')}</a>
 						<a href={`${b}/carte/${x.v}`}>{L('Carte parola', 'Карточки', 'Word cards')}</a>
-						<a href={`${b}/mappa/${x.v}`}>{L('Tappa', 'Этап', 'Stop')} {x.v} · {tr3(TAPPE[x.v - 1])}</a>
+						<a href={`${b}/mappa/${x.v}`}>{L('Tappa', 'Этап', 'Stop')} {x.v} · {tappaName(x.v)}</a>
 					{:else}
 						<span class="when">{L('In arrivo', 'Скоро', 'Coming soon')}</span>
 					{/if}
