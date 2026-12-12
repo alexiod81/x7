@@ -167,5 +167,63 @@
   "n": 15,
   "ready": true,
   "idea": "In inglese l'ordine delle parole è fisso: chi fa + verbo + cosa. E le parole che descrivono vanno prima della cosa: a red ball."
+ },
+ {
+  "slug": "passato",
+  "icon": "⏪",
+  "title": "Ieri: il passato (played, went, did)",
+  "units": [
+   6
+  ],
+  "n": 16,
+  "ready": true,
+  "idea": "Per raccontare che cosa hai fatto ieri, l'inglese usa una sola forma per tutte le persone: I played, she played, we played. Molti verbi prendono -ed; alcuni molto usati cambiano in modo speciale e si imparano a memoria."
+ },
+ {
+  "slug": "can-must",
+  "icon": "💪",
+  "title": "Can, must: so fare, posso, devo",
+  "units": [
+   3,
+   6
+  ],
+  "n": 17,
+  "ready": true,
+  "idea": "Per dire che cosa sai fare, che cosa puoi fare e che cosa devi fare bastano poche parole che non cambiano mai: can, can't, must, mustn't. Dopo di loro il verbo resta come nel dizionario."
+ },
+ {
+  "slug": "comandi",
+  "icon": "👆",
+  "title": "Guarda! Vieni! Dire di fare",
+  "units": [
+   4,
+   7
+  ],
+  "n": 18,
+  "ready": true,
+  "idea": "Per dire a qualcuno di fare qualcosa (guarda, vieni, aspetta) in inglese si usa il verbo da solo, come nel dizionario: Look! Come here! È uguale per uno o per tanti, per un amico o per un adulto: la gentilezza la fa please."
+ },
+ {
+  "slug": "unire",
+  "icon": "🔗",
+  "title": "Unire le frasi: and, but, because",
+  "units": [
+   5,
+   7
+  ],
+  "n": 19,
+  "ready": true,
+  "idea": "Con poche paroline puoi unire due frasi e raccontare di più: and (e), but (ma), or (o), because (perché), so (quindi), when (quando)."
+ },
+ {
+  "slug": "date",
+  "icon": "📅",
+  "title": "Primo, secondo… e le date",
+  "units": [
+   6
+  ],
+  "n": 20,
+  "ready": true,
+  "idea": "Per dire il piano, la classe, il compleanno o la data servono i numeri di posto: first (primo), second (secondo), third (terzo)… Dal quarto in poi quasi sempre basta aggiungere -th."
  }
 ]
