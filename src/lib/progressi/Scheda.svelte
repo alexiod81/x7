@@ -3,7 +3,7 @@
 	import { tr3 } from '#lib/i18n.svelte';
 	import { getPair, flagOf } from '#lib/pairs';
 	import { character } from '#lib/content';
-	import { TAPPE, LANE_LABEL } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName, LANE_LABEL } from '#lib/mappa.svelte';
 	import { advice, ago, pct, type LearnerStats } from '#lib/progressi';
 	let { s }: { s: LearnerStats } = $props();
 	const L = (it: string, ru: string, en: string) => tr3({ it, ru, en });
@@ -80,7 +80,7 @@
 			<ul class="tappe">
 				{#each tk.tappe as tp (tp.u)}
 					<li class:full={tp.total && tp.done >= tp.total}>
-						<a href={`/${tk.t}/mappa/${tp.u}`}>{tp.u}. {tr3(TAPPE[tp.u - 1])}</a>
+						<a href={`/${tk.t}/mappa/${tp.u}`}>{tp.u}. {tappaName(tp.u)}</a>
 						<span class="bar sm"><i style={`width:${tp.total ? (tp.done / tp.total) * 100 : 0}%`}></i></span>
 						<small>{tp.done}/{tp.total}</small>
 					</li>

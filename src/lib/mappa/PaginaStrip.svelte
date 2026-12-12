@@ -3,7 +3,7 @@
 	 *  Chi arriva dal QR trova il passo dopo senza cercarlo. L'indirizzo stampato non cambia. */
 	import type { PairId } from '#lib/pairs';
 	import { tr3 } from '#lib/i18n.svelte';
-	import { TAPPE, hasUnit, markSeen } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName, hasUnit, markSeen } from '#lib/mappa.svelte';
 	import type { PW } from './pagewords';
 	let { t, v, words, lang }: { t: PairId; v: number; words: PW[]; lang: string } = $props();
 	const b = $derived(`/${t}`);
@@ -28,7 +28,7 @@
 		{/if}
 	</div>
 	<a class="go" href={`${b}/mappa/${v}`}>
-		<strong>{L('Sei alla tappa', 'Ты на этапе', 'You are at stop')} {v} · {tr3(TAPPE[v - 1])}</strong>
+		<strong>{L('Sei alla tappa', 'Ты на этапе', 'You are at stop')} {v} · {tappaName(v)}</strong>
 		<small>{L('Continua sulla mappa', 'Дальше по карте', 'Carry on along the map')} ▸</small>
 	</a>
 </section>

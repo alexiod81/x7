@@ -5,7 +5,7 @@
 import { supabase } from '#lib/supabase';
 import { account, learnerPair, type Learner } from '#lib/account.svelte';
 import { PAIRS, type PairId } from '#lib/pairs';
-import { CONTENT, TAPPE, tappeOf, stepIdsOf, stepHref, stepLabel, candoTotal, type Lane, type StepId } from '#lib/mappa.svelte';
+import { CONTENT, TAPPE, tappaName, tappeOf, stepIdsOf, stepHref, stepLabel, candoTotal, type Lane, type StepId } from '#lib/mappa.svelte';
 import { tr3 } from '#lib/i18n.svelte';
 import { BASI } from '#lib/basi';
 import { getWord } from '#lib/content';
@@ -143,7 +143,7 @@ function trackStats(t: PairId, lane: Lane, ev: Ev[], st: St[]): TrackStats {
 	const cp = CONTENT[t];
 	// passi della mappa
 	const done = new Set(ev.filter((e) => e.type === 'map_step').map((e) => (e.item ?? '').split(':').slice(1).join(':')));
-	const tappe = tappeOf(t).map((u) => {
+	const tappe = tappeOf(t, lane).map((u) => {
 		const ids = stepIdsOf(t, u, lane);
 		return { u, done: ids.filter((id) => done.has(`${u}:${id}`)).length, total: ids.length };
 	});
@@ -216,7 +216,7 @@ export function advice(s: LearnerStats): { text: string; href: string }[] {
 	if (weak) out.push({ text: `${L('Rifare gli esercizi dell’unità', 'Повторить упражнения раздела', 'Redo the exercises of unit')} ${weak.u} (${pct(weak)}% ${L('giuste', 'верно', 'right')})`, href: `${b}/percorso/${weak.u}#esercizi` });
 	const weakB = tk.basi.filter((x) => x.n >= 3 && pct(x) < 70)[0];
 	if (weakB) out.push({ text: `${L('Rileggere la scheda', 'Перечитать карточку', 'Read again')} «${weakB.title}»`, href: `${b}/basi/${weakB.slug}` });
-	if (tk.next) out.push({ text: `${stepLabel(tk.next.id)} · ${L('tappa', 'этап', 'stop')} ${tk.next.u} (${tr3(TAPPE[tk.next.u - 1])})`, href: tk.next.href });
+	if (tk.next) out.push({ text: `${stepLabel(tk.next.id)} · ${L('tappa', 'этап', 'stop')} ${tk.next.u} (${tappaName(tk.next.u)})`, href: tk.next.href });
 	if (tk.hard.length && !tk.due) out.push({ text: `${L('Ripassare le parole difficili', 'Повторить трудные слова', 'Practise the tricky words')}: ${tk.hard.slice(0, 3).map((h) => h.t).join(', ')}`, href: `${b}/ripasso` });
 	return out.slice(0, 3);
 }

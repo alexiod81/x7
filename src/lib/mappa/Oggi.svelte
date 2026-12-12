@@ -5,7 +5,7 @@
 	import { getPair } from '#lib/pairs';
 	import { tr3 } from '#lib/i18n.svelte';
 	import { account } from '#lib/account.svelte';
-	import { TAPPE, nextStep, currentTappa, tappaScore, lastPage, laneOf, seenOf, familyOf } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName, nextStep, currentTappa, tappaScore, lastPage, laneOf, seenOf, familyOf } from '#lib/mappa.svelte';
 	import { review, loadStates } from '#lib/review.svelte';
 	import { courseSize, reviewKey } from './pagewords';
 	import Svaghi from './Svaghi.svelte';
@@ -38,7 +38,7 @@
 		<a class="big" href={nx.step.href}>
 			<span class="k">{L('Il tuo prossimo passo', 'Твой следующий шаг', 'Your next step')}</span>
 			<strong>{nx.step.label}</strong>
-			<small>{L('Tappa', 'Этап', 'Stop')} {nx.u} · {tr3(TAPPE[nx.u - 1])}{nx.step.hint ? ` · ${nx.step.hint}` : ''}</small>
+			<small>{L('Tappa', 'Этап', 'Stop')} {nx.u} · {tappaName(nx.u)}{nx.step.hint ? ` · ${nx.step.hint}` : ''}</small>
 			<span class="go">{L('Vai', 'Вперёд', 'Go')} ▸</span>
 		</a>
 	{:else}
