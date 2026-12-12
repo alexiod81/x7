@@ -69,6 +69,7 @@
 		<a href="/en/basi" aria-current={page.url.pathname.startsWith('/en/basi') ? 'page' : undefined}>Basi</a>
 		<a href="/en/suoni" aria-current={page.url.pathname.startsWith('/en/suoni') ? 'page' : undefined}>Suoni</a>
 		<a href="/en/parla" aria-current={page.url.pathname.startsWith('/en/parla') ? 'page' : undefined}>Parla</a>
+		<a href="/en/chiedi" aria-current={page.url.pathname.startsWith('/en/chiedi') ? 'page' : undefined}>Chiedi a Lup</a>
 	</nav>
 	{:else}
 	<nav>
@@ -80,6 +81,7 @@
 		<a href="/percorso" aria-current={page.url.pathname.startsWith('/percorso') ? 'page' : undefined}>Percorso A1</a>
 		<a href="/basi" aria-current={page.url.pathname.startsWith('/basi') ? 'page' : undefined}>Basi</a>
 		<a href="/alfabeto" aria-current={page.url.pathname.startsWith('/alfabeto') ? 'page' : undefined}>Alfabeto</a>
+		<a href="/chiedi" aria-current={page.url.pathname.startsWith('/chiedi') ? 'page' : undefined}>Chiedi a Lup</a>
 	</nav>
 	{/if}
 </header>
