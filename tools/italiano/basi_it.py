@@ -241,7 +241,7 @@ topic("aggettivi", "🎈", ("Какой? Прилагательные", "What is
       O("Il gatto è nero.", ("Кот чёрный.", "The cat is black."))])
 
 topic("possessivi", "🎒", ("Мой, твой, его…", "My, your, his…"), [2],
-  idea=("«Мой» по-итальянски согласуется с вещью, а не с владельцем, и обычно идёт С артиклем: «il mio libro» = «моя книга» (дословно «эта моя книга»).",
+  idea=("«Мой» по-итальянски согласуется с вещью, а не с владельцем, и обычно идёт С артиклем: «il mio libro» = «моя книга»: libro мужского рода, поэтому mio, хотя по-русски «книга» женского рода.",
         "Possessives agree with the thing owned, not the owner, and usually come WITH an article: «il mio libro» = «my book» (literally «the my book»)."),
   pages=[
     (("Таблица", "The table"), ("Suo = его, её и Ваш. Loro не меняется.", "Suo = his, her and polite your. Loro never changes."),
@@ -495,8 +495,8 @@ topic("ore-date", "🕒", ("Который час? Дни и даты", "What ti
   idea=("Время: «Sono le tre» = три часа (с артиклем le, потому что «часы» во множественном числе), но «È l’una» = час. Дни недели и месяцы пишутся с маленькой буквы.",
         "Time: «Sono le tre» = it's three o'clock (le because «hours» is plural), but «È l’una» = it's one. Days and months are written with a small letter."),
   pages=[
-    (("Che ore sono?", "Che ore sono?"), ("Sono le + число. È l’una, è mezzogiorno, è mezzanotte. Минуты: e dieci (десять минут), e un quarto (четверть), e mezza (половина), meno un quarto (без четверти).",
-      "Sono le + number. È l’una, è mezzogiorno (midday), è mezzanotte (midnight). Minutes: e dieci (ten past), e un quarto (quarter past), e mezza (half past), meno un quarto (quarter to)."),
+    (("Che ore sono?", "Che ore sono?"), ("Sono le + число. È l’una, è mezzogiorno, è mezzanotte. Минуты: e dieci (и десять минут: sono le tre e dieci = 3:10), e un quarto (и четверть: 3:15), e mezza (с половиной: 3:30), meno un quarto (без четверти: sono le quattro meno un quarto = 3:45).",
+      "Sono le + number. È l’una, è mezzogiorno (midday), è mezzanotte (midnight). Minutes: e dieci (ten past: sono le tre e dieci = 3:10), e un quarto (quarter past: 3:15), e mezza (half past: 3:30), meno un quarto (quarter to: sono le quattro meno un quarto = 3:45)."),
      None,
      [E("Che ore sono? — Sono le tre.", "Который час? — Три часа.", "What time is it? — It's three."), E("È l’una.", "Час.", "It's one o'clock."),
       E("Sono le sei e mezza.", "Половина седьмого.", "It's half past six."), E("Sono le otto meno un quarto.", "Без четверти восемь.", "It's quarter to eight.")]),
@@ -540,8 +540,8 @@ topic("imperativo", "📣", ("Guarda! Vieni! Как попросить и поз
      None,
      [E("Non correre!", "Не беги!", "Don't run!"), E("Non toccare!", "Не трогай!", "Don't touch!"), E("Non preoccuparti!", "Не волнуйся!", "Don't worry!")]),
   ],
-  trick=("Другу: guarda, prendi, senti. Взрослому: guardi, prenda, senta (буквы меняются местами). «Не…» другу: non + -are/-ere/-ire.",
-         "To a friend: guarda, prendi, senti. To an adult: guardi, prenda, senta (the vowels swap). «Don't» to a friend: non + infinitive."),
+  trick=("Другу: guarda, prendi, senti. Взрослому: guardi, prenda, senta (окончания -a и -i меняются местами). «Не…» другу: non + -are/-ere/-ire.",
+         "To a friend: guarda, prendi, senti. To an adult: guardi, prenda, senta (the endings -a and -i swap). «Don't» to a friend: non + infinitive."),
   ex=[C(("Другу: «Смотри!»", "To a friend: «Look!»"), ["Guarda!", "Guardi!", "Guardare!"], 0),
       C(("Продавцу: «Извините!»", "To a shop assistant: «Excuse me!»"), ["Scusa!", "Scusi!"], 1, ("Lei: -are → -i.", "Lei: -are → -i.")),
       C(("Детям: «Слушайте!»", "To the children: «Listen!»"), ["Senti!", "Sentite!", "Senta!"], 1),

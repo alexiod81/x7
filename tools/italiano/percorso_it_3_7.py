@@ -175,8 +175,8 @@ dict(
         ("Похвалить: Bravo! Abbiamo vinto!", "Praise someone: Bravo! Abbiamo vinto!")],
  grammar=dict(
   title=("Что ты сделал? Прошедшее время passato prossimo", "What did you do? The past: passato prossimo"),
-  intro=("Прошедшее время в итальянском — из двух слов: avere или essere + форма на -ato, -uto, -ito. Ho giocato = я играл(а). Почти все глаголы берут avere. Глаголы движения (andare, venire, arrivare, partire, stare) берут essere, и тогда окончание меняется, как у прилагательного: Tomás è andato, Fleur è andata.",
-         "The Italian past is two words: avere or essere + a form in -ato, -uto, -ito. Ho giocato = I played. Almost all verbs use avere. Verbs of movement (andare, venire, arrivare, partire, stare) use essere, and then the ending changes like an adjective: Tomás è andato, Fleur è andata."),
+  intro=("Прошедшее время в итальянском — из двух слов: avere или essere + форма на -ato, -uto, -ito. Ho giocato = я играл(а). Почти все глаголы берут avere. Глаголы движения (andare, venire, arrivare, partire), а также stare (быть, оставаться) берут essere, и тогда окончание меняется, как у прилагательного: Tomás è andato, Fleur è andata.",
+         "The Italian past is two words: avere or essere + a form in -ato, -uto, -ito. Ho giocato = I played. Almost all verbs use avere. Verbs of movement (andare, venire, arrivare, partire), and stare (to be, to stay), use essere, and then the ending changes like an adjective: Tomás è andato, Fleur è andata."),
   table=((("глагол", "verb"), ("сейчас", "now"), ("вчера", "yesterday")),
    [[E("giocare", "играть", "to play"), E("gioco", "я играю", "I play"), E("ho giocato", "я играл(а)", "I played")],
     [E("nuotare", "плавать", "to swim"), E("nuoto", "я плаваю", "I swim"), E("ho nuotato", "я плавал(а)", "I swam")],

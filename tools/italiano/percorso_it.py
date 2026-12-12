@@ -33,9 +33,9 @@ U = [dict(
     [E("voi", "вы", "you all"), E("siete", "вы есть", "you are"), E("non siete", "вы не…", "you aren't")],
     [E("loro", "они", "they"), E("sono", "они есть", "they are"), E("non sono", "они не…", "they aren't")]]),
   points=[
-   (("Вопрос — это голос", "A question is just your voice"), ("Чтобы спросить, порядок слов не меняют: поднимите голос в конце. È un pesce. → È un pesce?", "To ask, don't change the word order: raise your voice at the end. È un pesce. → È un pesce?"),
+   (("Как задать вопрос: голос вверх", "Asking a question: raise your voice"), ("Чтобы задать вопрос, порядок слов не меняют: та же фраза, только голос в конце идёт вверх. È un pesce. (Это рыба.) → È un pesce? (Это рыба?)", "To ask a question, keep the same word order and just raise your voice at the end. È un pesce. (It's a fish.) → È un pesce? (Is it a fish?)"),
     [E("È un pesce? — Sì, è un pesce.", "Это рыба? — Да, это рыба.", "Is it a fish? — Yes, it's a fish."), E("Sei stanco? — No, non sono stanco.", "Ты устал? — Нет, я не устал.", "Are you tired? — No, I'm not tired.")]),
-   (("Un, una перед словом", "Un, una before the noun"), ("Un — мужской род, una — женский. «Это раковина» = «È una conchiglia».", "Un for masculine words, una for feminine: «It's a shell» = «È una conchiglia»."),
+   (("Un, una: «один, какой-то»", "Un, una: «a, an»"), ("Перед словом мужского рода ставят un, перед словом женского рода — una: un pesce (рыба), una conchiglia (раковина). Перед мужским словом на s + согласная или на z — uno: uno zaino (рюкзак).", "Use un before a masculine word and una before a feminine one: un pesce (a fish), una conchiglia (a shell). Before a masculine word starting with s + consonant or z, use uno: uno zaino (a rucksack)."),
     [E("È un granchio.", "Это краб.", "It's a crab."), E("È una barca.", "Это лодка.", "It's a boat."), E("È un’isola!", "Это остров!", "It's an island!")]),
    (("Возраст — с avere", "Age uses avere"), ("«Мне семь лет» = «Ho sette anni» (дословно «имею семь лет»). Ho = у меня есть, hai = у тебя есть.", "«I'm seven» = «Ho sette anni» (literally «I have seven years»). Ho = I have, hai = you have."),
     [E("Quanti anni hai? — Ho sette anni.", "Сколько тебе лет? — Мне семь.", "How old are you? — I'm seven.")]),
