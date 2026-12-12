@@ -11,7 +11,7 @@ const hero = FRIENDS.find((f) => f.id === v.hero);
 const ISBN: Record<number, string> = { 1: '9798150941243' };
 const book = { '@context': 'https://schema.org', '@type': 'Book', name: `${v.it} (${v.ru})`, bookFormat: 'https://schema.org/Paperback', numberOfPages: 32, inLanguage: ['ru', 'it'], image: `${SITE}/img/libri/isola-${v.n}.webp`, isPartOf: { '@type': 'BookSeries', name: 'Il segreto dell’isola di Paroloop' }, position: v.n, ...(ISBN[v.n] ? { isbn: ISBN[v.n] } : {}), ...(v.amazon ? { offers: { '@type': 'Offer', url: v.amazon, availability: 'https://schema.org/InStock' } } : {}) };
 ---
-<Base title={`${v.it}: libro bilingue italiano-russo, volume ${v.n}`} description={`${v.blurb} ${words.length} parole russe nuove, con pronuncia, dizionario illustrato e QR su ogni pagina.`} image={`/img/libri/isola-${v.n}.webp`} jsonld={[book]} type="book">
+<Base title={`${v.it}: libro bilingue italiano-russo, vol. ${v.n}`} description={`${v.blurb} Con ${words.length} parole russe, pronuncia e QR audio.`} image={`/img/libri/isola-${v.n}.webp`} jsonld={[book]} type="book">
   <section class="wrap section split top">
     <img class="cover" src={`/img/libri/isola-${v.n}.webp`} alt={`Copertina del volume ${v.n}: ${v.it}`} width="800" height="800">
     <div>
@@ -22,7 +22,7 @@ const book = { '@context': 'https://schema.org', '@type': 'Book', name: `${v.it}
       <ul class="facts"><li>32 pagine a colori, 21,6 × 21,6 cm</li><li>{words.length} parole nuove, tutte con disegno nel dizionario finale</li><li>Un QR su ogni doppia pagina per ascoltarla</li><li>Dai 2 anni, e per adulti principianti</li></ul>
       <div class="btn-row">
         {v.published && v.amazon ? <a class="btn btn-cta" href={v.amazon} rel="nofollow sponsored">Compra su Amazon</a> : <span class="btn" aria-disabled="true">Presto su Amazon</span>}
-        <a class="btn" href={`${APP}/r/${v.n}/04`}>Leggi la prima pagina</a>
+        <a class="btn" href={`${APP}/it-ru/r/${v.n}/04`}>Leggi la prima pagina</a>
       </div>
     </div>
   </section>
@@ -37,7 +37,7 @@ const book = { '@context': 'https://schema.org', '@type': 'Book', name: `${v.it}
             <p class="pp">Pagine {s.pages.join('–')}</p>
             <p class="refrain"><span class="ru">{s.refrain.ru}</span> <span class="pron">{s.refrain.tr}</span> <span class="it">{s.refrain.it}</span></p>
             <ul>{s.lines.map((l) => <li><b>{l.speaker_label}:</b> <span class="ru">{l.ru}</span><br><span class="pron">{l.tr}</span><br><span class="it">{l.it}</span></li>)}</ul>
-            <a href={`${APP}/r/${v.n}/${s.slug}`}><b>Apri e ascolta questa pagina →</b></a>
+            <a href={`${APP}/it-ru/r/${v.n}/${s.slug}`}><b>Apri e ascolta questa pagina →</b></a>
           </article>
         ))}
       </div>

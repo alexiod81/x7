@@ -19,24 +19,24 @@ const faq: [string, string][] = [
   ['Quali lingue ci sono?', `Inglese britannico da ${EN_LAUNCH}, russo disponibile ora. Poi spagnolo, tedesco, olandese e francese, con gli stessi sette amici.`]
 ];
 ---
-<Base title="Libri bilingui per famiglie miste e bilingui" description="Per famiglie miste e bilingui che vogliono mantenere la lingua di casa: libri illustrati italiano-inglese e italiano-russo dai 2 anni, pronuncia scritta per il genitore italiano e audio madrelingua dal QR." jsonld={[faqSchema(faq)]}>
-  <PageHero kicker="In famiglia" title="La lingua di casa, una storia alla volta" lead="Mamma russa e papà italiano, papà inglese e mamma italiana, famiglie che vivono lontano dal paese d’origine: a scuola si parla italiano, e la seconda lingua rischia di spegnersi. Con una storia la sera la teniamo viva, e il genitore che non la parla legge insieme grazie alla pronuncia scritta." img="kalyna_esulta" bg="var(--pink)" cta={[[LINKS.prova, 'Crea l’account di famiglia'], ['/inglese', 'Scopri l’inglese']]} />
+<Base title="Famiglie bilingui: tenere viva la lingua di casa" description="Per famiglie italo-russe e italo-inglesi: storie bilingui da leggere insieme, pronuncia scritta per il genitore italiano, audio madrelingua e percorsi anche verso l’italiano." jsonld={[faqSchema(faq)]}>
+  <PageHero kicker="Due lingue, una famiglia" title="Famiglie bilingui: la lingua di casa, una storia alla volta" lead="Mamma russa e papà italiano, papà inglese e mamma italiana, famiglie che vivono lontano dal paese d’origine: a scuola si parla italiano, e la seconda lingua rischia di spegnersi. Con una storia la sera la teniamo viva, e il genitore che non la parla legge insieme grazie alla pronuncia scritta." img="kalyna_esulta" bg="var(--pink)" cta={[[LINKS.prova, 'Crea l’account di famiglia'], ['/inglese', 'Scopri l’inglese']]} />
 
   <section class="wrap section">
-    <h2 class="center">Perché in famiglia funziona</h2>
+    <h2 class="center">Perché funziona nelle famiglie bilingui</h2>
     <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))">
       <article class="card"><h3>Tutti e due i genitori leggono</h3><p style="margin-top: 8px">Il genitore madrelingua legge la sua lingua, quello italiano la legge con la pronuncia scritta e la traduzione sotto. Nessuno resta fuori dalla storia.</p></article>
       <article class="card"><h3>Un libro, non uno schermo</h3><p style="margin-top: 8px">Il cuore è la storia di carta sul divano. Il telefono si accende pochi secondi, per sentire la voce dei personaggi.</p></article>
       <article class="card"><h3>Dieci minuti al giorno</h3><p style="margin-top: 8px">Una storia la sera e cinque minuti di carte o di gioco. È una routine che una famiglia vera riesce a tenere.</p></article>
       <article class="card"><h3>Dai 2 ai 6 anni, e oltre</h3><p style="margin-top: 8px">I piccoli ripetono il ritornello, i più grandi leggono i fumetti dei personaggi, il genitore segue il percorso A0→A1.</p></article>
       <article class="card"><h3>Un profilo per ogni figlio</h3><p style="margin-top: 8px">Carte, giochi e ripasso tengono il segno per ciascun bambino. Tu vedi a che punto è, con un solo abbonamento per tutta la famiglia.</p></article>
-      <article class="card"><h3>Ognuno impara la lingua che gli manca</h3><p style="margin-top: 8px">Chi ha il russo o l’inglese come lingua forte usa gli stessi libri per rinforzare l’italiano, mentre il resto della famiglia studia l’altra lingua. Un percorso per ogni direzione, nello stesso abbonamento di famiglia.</p><p style="margin-top: 8px"><a href={`${APP}/italiano/ru`} lang="ru">Итальянский для русскоязычных</a> · <a href={`${APP}/italiano/en`} lang="en">Italian for English speakers</a></p></article>
+      <article class="card"><h3>Ognuno impara la lingua che gli manca</h3><p style="margin-top: 8px">Chi ha il russo o l’inglese come lingua forte usa gli stessi libri per rinforzare l’italiano, mentre il resto della famiglia studia l’altra lingua. Un percorso per ogni direzione, nello stesso abbonamento di famiglia.</p><p style="margin-top: 8px"><a href={`${APP}/ru-it`} lang="ru">Итальянский для русскоязычных</a> · <a href={`${APP}/en-it`} lang="en">Italian for English speakers</a></p></article>
       <article class="card"><h3>Sette amici, una mappa</h3><p style="margin-top: 8px">Ogni volume aggiunge un pezzo di mappa: i bambini vogliono sapere come va a finire, e la lingua arriva con la storia.</p></article>
     </div>
   </section>
 
   <section class="wrap section" style="padding-top: 0">
-    <h2 class="center">Una sera tipo</h2>
+    <h2 class="center">Una sera tipo, in dieci minuti</h2>
     <Steps />
   </section>
 
