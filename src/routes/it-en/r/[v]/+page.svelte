@@ -2,6 +2,7 @@
 	import { account } from '#lib/account.svelte';
 	import { BASE } from '#lib/en';
 	let { data } = $props();
+	import GamePanel from '../../../../lib/GamePanel.svelte';
 </script>
 
 <svelte:head><title>Paroloop · English · Volume {data.volume}</title></svelte:head>
@@ -26,8 +27,10 @@
 
 <section class="more">
 	{#if account.session}
-		<a href={`${BASE}/carte/${data.volume}`}>🃏 Carte parola</a>
-		<a href={`${BASE}/parole`}>🗂️ Tutte le carte</a>
+<div class="panels">
+		<GamePanel href={`${BASE}/carte/${data.volume}`} explore="carte" title="Carte parola" desc="Le parole di questo libro, con disegno e voce: girale e ascoltale." go="Apri le carte" />
+		<GamePanel href={`${BASE}/parole`} explore="carte" title="Tutte le carte" desc="Tutte le parole del corso, divise per argomento." go="Sfoglia" />
+	</div>
 	{:else}
 		<p>Con un account hai anche le carte parola con immagini e parole collegate.</p>
 		<a class="btn" href="/profili" onclick={() => localStorage.setItem('x7.next', `${BASE}/carte/${data.volume}`)}>Accedi</a>
@@ -35,6 +38,7 @@
 </section>
 
 <style>
+	.panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.8rem; margin: 0.8rem 0; }
 	.where { color: #6b7280; font-size: 0.85rem; margin: 0; }
 	h1 { font-size: 1.5rem; margin: 0.2rem 0 0; }
 	.sub { color: #6b7280; margin: 0.1rem 0 0; font-size: 0.9rem; }

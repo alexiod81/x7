@@ -140,6 +140,8 @@ const D = {
 	'u.read': { it: 'Leggi', ru: 'Читай', en: 'Read' },
 	'u.listenw': { it: 'Ascolta e scrivi', ru: 'Слушай и пиши', en: 'Listen and write' },
 	'u.speak': { it: 'Parla', ru: 'Говори', en: 'Speak' },
+	'gp.cards': { it: 'Le parole di questo libro, con disegno e voce: girale e ascoltale.', ru: 'Слова из этой книги, с картинкой и голосом: переворачивайте и слушайте.', en: 'The words of this book, with picture and voice: flip them and listen.' },
+	'gp.open': { it: 'Apri', ru: 'Открыть', en: 'Open' },
 	'u.book': { it: 'Dal libro', ru: 'Из книги', en: 'From the book' },
 	'u.forms': { it: 'Forme', ru: 'Формы', en: 'Forms' },
 	'u.role': { it: 'Fai una parte', ru: 'Роль', en: 'Play a part' },

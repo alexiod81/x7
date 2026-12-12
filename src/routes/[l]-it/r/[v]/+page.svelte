@@ -5,6 +5,7 @@
 	const B = $derived(base(data.l));
 	const v = $derived(data.vol.volume);
 	const thumb = (slug: string) => (data.l === 'ru' ? `/img/doppie/${v}/${slug}.webp` : `/img/doppie/en/${v}/${slug}.webp`);
+	import GamePanel from '../../../../lib/GamePanel.svelte';
 </script>
 
 <svelte:head><title>Paroloop · Italiano · {v}</title></svelte:head>
@@ -23,9 +24,10 @@
 		</li>
 	{/each}
 </ul>
-<p><a class="btn" href={`${B}/carte/${v}`}>🃏 {t('nav.cards')}</a></p>
+<div class="panels"><GamePanel href={`${B}/carte/${v}`} explore="carte" title={t('nav.cards')} desc={t('gp.cards')} go={t('gp.open')} /></div>
 
 <style>
+	.panels { margin: 0.8rem 0; max-width: 560px; }
 	.where { color: #6b7280; font-size: 0.85rem; margin: 0.3rem 0; }
 	h1 { font-size: 1.5rem; margin: 0.2rem 0; display: flex; gap: 0.6rem; align-items: center; }
 	.num { font-family: var(--head); background: var(--cta); border: 3px solid var(--ink); border-radius: 50%; width: 2.4rem; height: 2.4rem; display: grid; place-items: center; }
