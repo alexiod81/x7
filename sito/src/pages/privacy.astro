@@ -1,21 +1,66 @@
 ---
 import Base from '../layouts/Base.astro';
+// Titolare: Ittandarts BV (alessio 12/12/2026). INDIRIZZO e KVK da completare: finché mancano la pagina resta noindex.
+const OWNER = { name: 'Ittandarts BV', address: '', kvk: '', mail: 'info@paroloop.com' };
+const ready = !!OWNER.address;
+const UPDATED = '12 dicembre 2026';
 ---
-<Base title="Privacy" description="Informativa sulla privacy di paroloop.com." noindex>
+<Base title="Privacy" description="Informativa sulla privacy di paroloop.com e del portale Paroloop: quali dati trattiamo, perché, per quanto tempo e con chi." noindex={!ready}>
   <section class="wrap section prose">
     <h1>Privacy</h1>
-    <p><i>Bozza da completare con i dati del titolare prima della pubblicazione.</i></p>
-    <h2>Titolare</h2>
-    <p>[NOME E INDIRIZZO DEL TITOLARE] · <a href="mailto:info@paroloop.com">info@paroloop.com</a></p>
-    <h2>Questo sito</h2>
-    <p>paroloop.com non usa cookie di profilazione. Le statistiche di visita sono raccolte con Cloudflare Web Analytics, che non usa cookie e non traccia le persone tra siti diversi.</p>
-    <h2>Il portale e l’account</h2>
-    <p>L’account si crea su app.paroloop.com con la sola email. Per i bambini salviamo solo un soprannome e la fascia d’età, mai email o foto. I dati sono conservati nell’Unione Europea.</p>
+    <p>Ultimo aggiornamento: {UPDATED}. Questa informativa vale per il sito paroloop.com e per il portale app.paroloop.com.</p>
+
+    <h2>Chi è il titolare</h2>
+    <p>{OWNER.name}{OWNER.address && <>, {OWNER.address}</>}{OWNER.kvk && <> · KvK {OWNER.kvk}</>} · <a href={`mailto:${OWNER.mail}`}>{OWNER.mail}</a></p>
+    <p>Per qualsiasi domanda sui tuoi dati scrivi a questo indirizzo: rispondiamo entro 30 giorni, di solito molto prima.</p>
+
+    <h2>In breve</h2>
+    <ul>
+      <li>Raccogliamo il minimo che serve: un’email per l’adulto, mai email o foto dei bambini.</li>
+      <li>Non usiamo cookie di profilazione, non mostriamo pubblicità, non vendiamo dati.</li>
+      <li>I dati del portale sono conservati nell’Unione Europea.</li>
+      <li>Puoi chiedere in ogni momento di vedere, correggere o cancellare i tuoi dati.</li>
+    </ul>
+
+    <h2>Il sito paroloop.com</h2>
+    <p>Il sito non usa cookie. Le statistiche di visita sono raccolte con Cloudflare Web Analytics, che non usa cookie, non salva l’indirizzo IP completo e non segue le persone su altri siti. Base giuridica: nostro legittimo interesse a sapere quali pagine sono utili.</p>
+
     <h2>Lista d’attesa</h2>
-    <p>Se ti iscrivi alla lista d’attesa salviamo la tua email, la scelta (prova omaggio o sconto early-bird), la lingua e per chi ti interessa, la data e il testo del consenso che hai accettato. Li usiamo solo per scriverti della prova, dello sconto e dell’apertura del portale. Restano nell’Unione Europea (server Supabase in Europa) e non li vendiamo né li cediamo ad altri. Puoi cancellarti quando vuoi rispondendo a un’email o scrivendo a <a href="mailto:info@paroloop.com">info@paroloop.com</a>: cancelliamo i tuoi dati.</p>
+    <p>Se ti iscrivi alla lista d’attesa salviamo la tua email, la scelta (prova omaggio o sconto early-bird), la lingua e per chi ti interessa, la pagina da cui ti sei iscritto, la data e il testo del consenso che hai accettato. Li usiamo solo per scriverti della prova, dello sconto e dell’apertura del portale.</p>
+    <p>Base giuridica: il tuo consenso. Puoi ritirarlo quando vuoi rispondendo a un’email o scrivendo a <a href={`mailto:${OWNER.mail}`}>{OWNER.mail}</a>: cancelliamo i tuoi dati. Se non crei mai un account, cancelliamo l’iscrizione al più tardi due anni dopo l’ultimo contatto.</p>
+
+    <h2>Il portale e l’account</h2>
+    <p>Le pagine dei libri aperte dal QR, l’alfabeto e i suoni si usano senza account e senza lasciare dati personali.</p>
+    <p>L’account è dell’adulto e si apre con la sola email: ti mandiamo un link di accesso, niente password. Per ogni bambino salviamo solo un soprannome, la fascia d’età, la lingua di casa e la lingua che impara, mai email o foto. Per far funzionare il ripasso salviamo i progressi (quali carte e pagine sono state viste, le risposte ai giochi), legati al profilo e non a dati identificativi del bambino.</p>
+    <p>Sul telefono o sul computer il portale tiene alcune preferenze nella memoria del browser (per esempio il profilo scelto, la velocità della voce, la lingua): servono solo al funzionamento e non vengono usate per tracciarti.</p>
+    <p>Base giuridica: il contratto, cioè fornirti il servizio che hai chiesto. Teniamo i dati finché l’account è attivo; se chiedi di chiudere l’account li cancelliamo entro 30 giorni.</p>
+
+    <h2>Controllo della pronuncia e «Chiedi a Lup»</h2>
+    <p>Il controllo della pronuncia si attiva solo dopo il consenso di un adulto. La registrazione va al servizio di riconoscimento vocale di Microsoft Azure (data center in Europa), che restituisce il punteggio; noi non salviamo né l’audio né il testo riconosciuto.</p>
+    <p>La chat «Chiedi a Lup» è riservata agli abbonati e risponde solo su domande del corso. I messaggi vengono elaborati dal modello Claude di Anthropic per generare la risposta; noi non salviamo i testi, solo il numero di domande del giorno per applicare il limite. Ti chiediamo di non scrivere dati personali nella chat.</p>
+
     <h2>Pagamenti</h2>
-    <p>Gli abbonamenti sono venduti da Lemon Squeezy, che agisce come rivenditore e tratta i dati di pagamento secondo la propria informativa. Noi riceviamo solo lo stato dell’abbonamento.</p>
+    <p>Quando l’abbonamento sarà aperto, sarà venduto da Lemon Squeezy, che agisce come rivenditore (merchant of record), emette la ricevuta e tratta i dati di pagamento secondo la propria informativa. Noi non vediamo i dati della carta: riceviamo solo lo stato dell’abbonamento. I dati legati agli acquisti si conservano per il tempo previsto dalla legge fiscale.</p>
+
+    <h2>Chi ci aiuta a trattare i dati</h2>
+    <p>Usiamo questi fornitori, con contratti che li obbligano a proteggere i dati e a usarli solo per conto nostro:</p>
+    <ul>
+      <li><b>Supabase</b>: database e accesso al portale, server nell’Unione Europea.</li>
+      <li><b>Cloudflare</b>: pubblicazione del sito e del portale, protezione dagli abusi, statistiche senza cookie, inoltro delle email.</li>
+      <li><b>Microsoft Azure</b>: riconoscimento vocale per il controllo della pronuncia.</li>
+      <li><b>Anthropic</b>: modello di intelligenza artificiale della chat «Chiedi a Lup».</li>
+      <li><b>Lemon Squeezy</b>: vendita degli abbonamenti, quando sarà aperta.</li>
+      <li>Il servizio che usiamo per inviare le email di accesso e della lista d’attesa.</li>
+    </ul>
+    <p>Alcuni di questi fornitori hanno sede negli Stati Uniti: in quel caso il trasferimento avviene con le garanzie previste dal GDPR (EU-US Data Privacy Framework o clausole contrattuali standard).</p>
+
+    <h2>Bambini</h2>
+    <p>L’account può essere aperto solo da un adulto. I bambini usano il portale attraverso un profilo creato dal genitore o dall’insegnante, senza dati che li identifichino.</p>
+
     <h2>I tuoi diritti</h2>
-    <p>Puoi chiedere in ogni momento di vedere, correggere o cancellare i tuoi dati scrivendo all’indirizzo sopra.</p>
+    <p>Puoi chiedere di vedere i tuoi dati, correggerli, cancellarli, limitarne l’uso, opporti al loro trattamento, riceverli in un formato leggibile e ritirare il consenso, scrivendo a <a href={`mailto:${OWNER.mail}`}>{OWNER.mail}</a>. Se pensi che non abbiamo rispettato le regole puoi presentare reclamo all’Autoriteit Persoonsgegevens, l’autorità olandese per la protezione dei dati (autoriteitpersoonsgegevens.nl), o all’autorità del paese in cui vivi (in Italia il Garante per la protezione dei dati personali).</p>
+
+    <h2>Modifiche</h2>
+    <p>Se cambiamo questa informativa aggiorniamo la data in alto; per i cambiamenti importanti avvisiamo per email chi ha un account o è nella lista d’attesa.</p>
   </section>
 </Base>
