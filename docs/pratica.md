@@ -35,4 +35,4 @@ Verifica di Olga: `a1/pratica/verifica_Olga_letture.md`.
 `a1/pratica/scrittura.txt` (russo) e `inglese/pratica/scrittura.txt` (inglese) nei file del progetto.
 Formato: `@unit N`, `!! consegna || parole · da · usare`, poi le righe del modello `frase || traduzione`.
 `python3 tools/import_scrittura.py <scrittura.txt> <cartella uN.json> <ru|en>` scrive il campo `writing`, poi `build_percorso`.
-Senza `writing` (corso di italiano, per ora) il passo usa i «so fare» dell'unità come consegna.
+Corso di italiano: i compiti stanno in `tools/italiano/percorso_it_scrittura.py` (consegna in russo e inglese). Senza `writing` il passo usa i «so fare» come consegna.
