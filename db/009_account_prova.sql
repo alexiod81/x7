@@ -1,5 +1,5 @@
--- 008 · Account di prova, sospensione e pannello admin (alessio 12/12/2026)
--- (eseguire DOPO 004_statistiche.sql, 006_famiglia.sql e 007_lista_attesa.sql)
+-- 009 · Account di prova, sospensione e pannello admin (alessio 12/12/2026)
+-- (eseguire DOPO 004_statistiche.sql, 006_famiglia.sql e 007_lista_attesa.sql; indipendente da 008_segnalazioni.sql)
 --
 -- - Un account di prova ha accesso completo finché lo usa. Se non entra per 7 giorni o più, viene sospeso:
 --   non può più usare il portale (vede un messaggio chiaro) finché alessio non lo riattiva.

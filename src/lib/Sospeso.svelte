@@ -1,5 +1,5 @@
 <script lang="ts">
-	/** Schermata per chi ha l'account sospeso (db/008): prova ferma da 7 giorni o sospensione manuale. */
+	/** Schermata per chi ha l'account sospeso (db/009): prova ferma da 7 giorni o sospensione manuale. */
 	import { account, signOut } from '#lib/account.svelte';
 	import { tr3 } from '#lib/i18n.svelte';
 	const auto = $derived(account.access?.reason !== 'manuale');

@@ -1,6 +1,6 @@
 <script lang="ts">
 	/** Pannello admin · Account: crea account di prova, vede tutti gli account con stato e utilizzo,
-	 *  sospende e riattiva. Dati da Supabase (db/008, funzioni admin_*); l'invito passa dal Worker (chiave segreta). */
+	 *  sospende e riattiva. Dati da Supabase (db/009, funzioni admin_*); l'invito passa dal Worker (chiave segreta). */
 	import { supabase } from '#lib/supabase';
 	import { account } from '#lib/account.svelte';
 	import AdminGate from '../../lib/admin/AdminGate.svelte';
@@ -29,7 +29,7 @@
 	async function load() {
 		if (!supabase) return;
 		const [u, w] = await Promise.all([supabase.rpc('admin_users'), supabase.rpc('admin_waitlist')]);
-		if (u.error) err = u.error.message.includes('admin_users') ? 'Manca la migrazione db/008_account_prova.sql in Supabase.' : 'Non riesco a leggere gli account: ' + u.error.message;
+		if (u.error) err = u.error.message.includes('admin_users') ? 'Manca la migrazione db/009_account_prova.sql in Supabase.' : 'Non riesco a leggere gli account: ' + u.error.message;
 		else { err = ''; users = (u.data as U[]) ?? []; }
 		wait = (w.data as W[] | null) ?? [];
 		loaded = true;

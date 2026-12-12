@@ -58,7 +58,7 @@ export const courseOf = (path: string): Course => pairOf(trackOf(path));
 export type Subscription = { sub_id: string; course: Course; status: string; renews_at: string | null; ends_at: string | null; portal_url: string | null };
 /** Famiglia: titolare + adulti invitati (db/006_famiglia.sql). */
 export type Family = { owner: string; role: 'owner' | 'member'; members: { id: string; email: string }[]; owner_email?: string };
-/** Stato dell'account (db/008): prova attiva = accesso completo; sospeso = niente portale finché l'admin non riattiva. */
+/** Stato dell'account (db/009): prova attiva = accesso completo; sospeso = niente portale finché l'admin non riattiva. */
 export type Access = { trial: boolean; suspended: boolean; reason: 'auto' | 'manuale' | null; trial_until: string | null };
 const ACTIVE_SUB = new Set(['on_trial', 'active', 'past_due', 'cancelled']);
 
@@ -152,7 +152,7 @@ export async function touchAccess() {
 	if (was && !account.access.suspended) void loadAccount(); // riattivato mentre la pagina era aperta
 }
 
-/** Admin? (tabella app_admin, db/008) */
+/** Admin? (tabella app_admin, db/009) */
 export async function isAdmin(): Promise<boolean> {
 	if (!supabase || !account.session) return false;
 	const { data, error } = await supabase.rpc('is_admin');

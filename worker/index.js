@@ -127,7 +127,7 @@ async function isSubscriber(request, course) {
 		const [p, s, a] = await Promise.all([
 			fetch(`${SUPABASE_URL}/rest/v1/account_profile?select=subscribed`, { headers }),
 			fetch(`${SUPABASE_URL}/rest/v1/subscription?select=status,ends_at&course=eq.${course}`, { headers }),
-			// stato dell'account (db/008): sospeso = niente contenuti, prova attiva = accesso completo
+			// stato dell'account (db/009): sospeso = niente contenuti, prova attiva = accesso completo
 			fetch(`${SUPABASE_URL}/rest/v1/rpc/my_access`, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: '{}' })
 		]);
 		const prof = p.ok ? await p.json() : [];
@@ -158,7 +158,7 @@ async function userOf(request) {
 	}
 }
 
-// ---------- Pannello admin (db/008) ----------
+// ---------- Pannello admin (db/009) ----------
 // Solo per gli account nella tabella app_admin: lo verifica Supabase con la sessione di chi chiama (rpc is_admin).
 async function isAdmin(request) {
 	const auth = request.headers.get('Authorization') || '';

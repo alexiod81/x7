@@ -27,7 +27,7 @@ select email, interest, pair, who, lang, source, created_at from waitlist where 
 Pannello admin **/admin** (solo account in `app_admin`): «Crea un account di prova» con l'email, oppure «Crea prova»
 accanto a chi è in lista d'attesa. L'invito parte dal Worker (`/api/admin/invito`, chiave `SUPABASE_SECRET_KEY` nel Worker x7).
 - Un account di prova ha accesso completo; se non entra nel portale per **7 giorni o più** si sospende da solo
-  (`db/008_account_prova.sql`: tabella `account_access`, funzioni `access_touch`, `my_access`).
+  (`db/009_account_prova.sql`: tabella `account_access`, funzioni `access_touch`, `my_access`).
 - Chi è sospeso vede solo «Il tuo account è sospeso» (con info@paroloop.com) e il Worker non gli dà più i contenuti a pagamento.
 - Dal pannello: elenco di tutti gli account con stato (admin, in prova, sospeso, abbonato), ultimo accesso, minuti attivi,
   pagine, parole, attività; pulsanti Sospendi / Riattiva / Metti in prova / Togli dalla prova, nota.
