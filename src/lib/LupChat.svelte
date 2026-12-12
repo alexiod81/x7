@@ -87,7 +87,7 @@
 		<button class="primary" type="submit" disabled={busy || !text.trim()}>Invia</button>
 	</form>
 	<p class="foot">
-		{#if left !== null}Domande rimaste oggi: <b>{left}</b> · {/if}{text.length}/{MAX_INPUT}
+		{#if left !== null}Domande rimaste oggi: <b>{left}</b>{" · "}{/if}{text.length}/{MAX_INPUT}
 		{#if msgs.length} · <button type="button" class="link" onclick={reset}>Nuova chat</button>{/if}
 	</p>
 	<p class="small">Lup risponde solo sulla lingua del corso e può sbagliare: nel dubbio controlla le carte e le Basi. Le domande non vengono salvate.</p>
