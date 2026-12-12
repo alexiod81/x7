@@ -8,9 +8,10 @@ export default defineConfig({
 			adapter: adapter({ pages: 'build', fallback: '404.html' }),
 			prerender: {
 				entries: ['*'],
-				// #frase e #ru/#en (abbonamento) stanno dietro l'accesso (LoginGate): nella pagina prerenderizzata non c'è ancora, nel browser sì
+				// #frase e #ru/#en (abbonamento) stanno dietro l'accesso (LoginGate): nella pagina prerenderizzata non c'è ancora, nel browser sì.
+				// #lup #dialoghi #esercizi #test = passi dell'unità (UnitView legge il # e apre il passo; la mappa li linka)
 				handleMissingId: ({ id, message }) => {
-					if (!['frase', 'ru', 'en'].includes(id)) throw new Error(`${message} [${id}]`);
+					if (!['frase', 'ru', 'en', 'lup', 'dialoghi', 'esercizi', 'test'].includes(id)) throw new Error(`${message} [${id}]`);
 				}
 			}
 		})

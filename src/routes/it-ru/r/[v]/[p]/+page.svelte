@@ -6,8 +6,11 @@
 	import Speed from '../../../../../lib/Speed.svelte';
 	import Invito from '../../../../../lib/Invito.svelte';
 	import { applySpeed } from '#lib/settings.svelte';
+	import PaginaStrip from '../../../../../lib/mappa/PaginaStrip.svelte';
+	import { pageWordsRu } from '#lib/mappa/pagewords';
 	let { data } = $props();
 	const s = $derived(data.spread);
+	const pw = $derived(pageWordsRu(data.vol.volume, s.slug, [s.refrain.ru, ...s.lines.map((x) => x.ru)].join(' ')));
 	// audio della doppia pagina (letta tutta in russo, una voce per personaggio)
 	const key = $derived(`v${data.vol.volume}/${s.slug}`);
 	const src = $derived((audioIndex.ru as string[]).includes(key) ? `/audio/ru/${key}.mp3` : null);
@@ -78,11 +81,7 @@
 
 <Invito volume={data.vol.volume} />
 
-<nav class="more">
-	<a href={`/it-ru/carte/${data.vol.volume}`}>🃏 Carte parola</a>
-	<a href="/it-ru/ripasso">🔁 Ripasso</a>
-	<a href="/it-ru/giochi">🎲 Giochi</a>
-</nav>
+<PaginaStrip t="it-ru" v={data.vol.volume} words={pw} lang="ru" />
 
 <nav class="pager">
 	{#if data.prev}<a class="nb" href={`/it-ru/r/${data.vol.volume}/${data.prev}`}><img src={`/img/doppie/${data.vol.volume}/${data.prev}.webp`} alt="" loading="lazy" />← Indietro</a>{:else}<span></span>{/if}
@@ -147,20 +146,6 @@
 		50% {
 			transform: scale(1.08);
 		}
-	}
-	.more {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.6rem;
-		justify-content: center;
-		margin-top: 1.2rem;
-	}
-	.more a {
-		background: white;
-		border-radius: 999px;
-		padding: 0.5rem 0.9rem;
-		text-decoration: none;
-		box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
 	}
 	.play:disabled {
 		opacity: 0.45;
