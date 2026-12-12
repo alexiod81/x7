@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { t } from '#lib/i18n.svelte';
 	import { onMount } from 'svelte';
-	import { type Unit, candoKey } from '#lib/percorso';
+	import { type Unit, candoKey, extraExercises } from '#lib/percorso';
 	import { character } from '#lib/content';
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { logEvent } from '#lib/account.svelte';
@@ -64,6 +64,8 @@
 		saveCando(pair, u.unit, checked);
 	}
 
+	// esercizi del libro + ascolto e scrittura generati dai dialoghi
+	const exs = $derived([...u.exercises, ...extraExercises(u, lang === 'en-GB' ? 'en' : lang)]);
 	let exDone = $state<boolean[]>([]);
 	let exOk = $state(0);
 	let tDone = $state<boolean[]>([]);
@@ -116,7 +118,7 @@
 		<ol>
 			<li>{@html t('u.how1', { n: gPages })}</li>
 			<li>{@html t('u.how2', { n: u.dialogues.length })}</li>
-			<li>{@html t('u.how3', { n: u.exercises.length })}</li>
+			<li>{@html t('u.how3', { n: exs.length })}</li>
 			<li>{@html t('u.how4', { n: u.test.length })}</li>
 		</ol>
 	</section>
@@ -194,14 +196,14 @@
 <!-- esercizi e test restano montati (nascosti) per non perdere le risposte cambiando tappa -->
 <section hidden={step !== 'esercizi'}>
 	<h2>✏️ {t('u.exercises')}</h2>
-	<div class="bar"><div style={`width:${(exDone.filter(Boolean).length / u.exercises.length) * 100}%`}></div></div>
-	<p class="pager">{t('u.ex_of', { a: ep + 1, b: u.exercises.length, ok: exOk })}</p>
-	{#each u.exercises as e, i (i)}
+	<div class="bar"><div style={`width:${(exDone.filter(Boolean).length / exs.length) * 100}%`}></div></div>
+	<p class="pager">{t('u.ex_of', { a: ep + 1, b: exs.length, ok: exOk })}</p>
+	{#each exs as e, i (i)}
 		<div hidden={i !== ep}><Exercise {e} {lang} onanswer={(ok) => answer('ex', i, ok)} /></div>
 	{/each}
 	<div class="inner">
 		<button type="button" disabled={ep === 0} onclick={() => ep--}>{t('u.prev')}</button>
-		{#if ep < u.exercises.length - 1}
+		{#if ep < exs.length - 1}
 			<button type="button" class:cta={exDone[ep]} onclick={() => ep++}>{exDone[ep] ? t('u.next') : t('u.skip')}</button>
 		{:else if exDone[ep]}
 			<button type="button" class="cta" onclick={() => go('test')}>{t('u.to_test')}</button>
