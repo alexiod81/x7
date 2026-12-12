@@ -1,0 +1,783 @@
+{
+ "words": {
+  "C-112": {
+   "en": "tiger",
+   "tr": "táighe",
+   "it": "tigre",
+   "img": "/img/parole/C-112.webp"
+  },
+  "C-113": {
+   "en": "robot",
+   "tr": "róubot",
+   "it": "robot",
+   "img": "/img/parole/C-113.webp"
+  },
+  "C-118": {
+   "en": "water",
+   "tr": "uóote",
+   "it": "acqua",
+   "img": "/img/parole/C-118.webp"
+  },
+  "C-122": {
+   "en": "lighthouse",
+   "tr": "láit-haus",
+   "it": "faro",
+   "img": "/img/parole/C-122.webp"
+  },
+  "C-123": {
+   "en": "boat",
+   "tr": "bout",
+   "it": "barca",
+   "img": "/img/parole/C-123.webp"
+  },
+  "C-127": {
+   "en": "fish",
+   "tr": "fish",
+   "it": "pesce",
+   "img": "/img/parole/C-127.webp"
+  },
+  "C-130": {
+   "en": "jellyfish",
+   "tr": "g'élifish",
+   "it": "medusa",
+   "img": "/img/parole/C-130.webp"
+  },
+  "C-133": {
+   "en": "sun",
+   "tr": "san",
+   "it": "sole",
+   "img": "/img/parole/C-133.webp"
+  },
+  "C-209": {
+   "en": "grandma",
+   "tr": "grènmaa",
+   "it": "nonna",
+   "img": "/img/parole/C-209.webp"
+  },
+  "C-223": {
+   "en": "cat",
+   "tr": "kèt",
+   "it": "gatto",
+   "img": "/img/parole/C-223.webp"
+  },
+  "C-225": {
+   "en": "dog",
+   "tr": "dog",
+   "it": "cane",
+   "img": "/img/parole/C-225.webp"
+  },
+  "C-226": {
+   "en": "birthday",
+   "tr": "böthdei",
+   "it": "compleanno",
+   "img": "/img/parole/C-226.webp"
+  },
+  "C-333": {
+   "en": "horse",
+   "tr": "hoos",
+   "it": "cavallo",
+   "img": "/img/parole/C-333.webp"
+  },
+  "C-402": {
+   "en": "colour",
+   "tr": "kále",
+   "it": "colore",
+   "img": "/img/parole/C-402.webp"
+  },
+  "C-408": {
+   "en": "red",
+   "tr": "red",
+   "it": "rosso",
+   "img": "/img/parole/C-408.webp"
+  },
+  "C-409": {
+   "en": "orange",
+   "tr": "órin'g'",
+   "it": "arancione",
+   "img": "/img/parole/C-409.webp"
+  },
+  "C-410": {
+   "en": "yellow",
+   "tr": "iélou",
+   "it": "giallo",
+   "img": "/img/parole/C-410.webp"
+  },
+  "C-411": {
+   "en": "green",
+   "tr": "griin",
+   "it": "verde",
+   "img": "/img/parole/C-411.webp"
+  },
+  "C-412": {
+   "en": "light blue",
+   "tr": "lait bluu",
+   "it": "azzurro",
+   "img": "/img/parole/C-412.webp"
+  },
+  "C-413": {
+   "en": "blue",
+   "tr": "bluu",
+   "it": "blu",
+   "img": "/img/parole/C-413.webp"
+  },
+  "C-414": {
+   "en": "purple",
+   "tr": "pöpel",
+   "it": "viola",
+   "img": "/img/parole/C-414.webp"
+  },
+  "C-415": {
+   "en": "pink",
+   "tr": "pink",
+   "it": "rosa",
+   "img": "/img/parole/C-415.webp"
+  },
+  "C-416": {
+   "en": "brown",
+   "tr": "braun",
+   "it": "marrone",
+   "img": "/img/parole/C-416.webp"
+  },
+  "C-417": {
+   "en": "white",
+   "tr": "uait",
+   "it": "bianco",
+   "img": "/img/parole/C-417.webp"
+  },
+  "C-418": {
+   "en": "grey",
+   "tr": "grei",
+   "it": "grigio",
+   "img": "/img/parole/C-418.webp"
+  },
+  "C-419": {
+   "en": "black",
+   "tr": "blèk",
+   "it": "nero",
+   "img": "/img/parole/C-419.webp"
+  },
+  "C-420": {
+   "en": "apple",
+   "tr": "èpel",
+   "it": "mela",
+   "img": "/img/parole/C-420.webp"
+  },
+  "C-439": {
+   "en": "egg",
+   "tr": "eg",
+   "it": "uovo",
+   "img": "/img/parole/C-439.webp"
+  },
+  "C-524": {
+   "en": "nose",
+   "tr": "nouz",
+   "it": "naso",
+   "img": "/img/parole/C-524.webp"
+  },
+  "C-601": {
+   "en": "one",
+   "tr": "uan",
+   "it": "uno / una",
+   "img": "/img/parole/C-601.webp"
+  },
+  "C-602": {
+   "en": "two",
+   "tr": "tuu",
+   "it": "due",
+   "img": "/img/parole/C-602.webp"
+  },
+  "C-603": {
+   "en": "three",
+   "tr": "thrii",
+   "it": "tre",
+   "img": "/img/parole/C-603.webp"
+  },
+  "C-604": {
+   "en": "four",
+   "tr": "foo",
+   "it": "quattro",
+   "img": "/img/parole/C-604.webp"
+  },
+  "C-605": {
+   "en": "five",
+   "tr": "faiv",
+   "it": "cinque",
+   "img": "/img/parole/C-605.webp"
+  },
+  "C-606": {
+   "en": "six",
+   "tr": "siks",
+   "it": "sei",
+   "img": "/img/parole/C-606.webp"
+  },
+  "C-607": {
+   "en": "seven",
+   "tr": "séven",
+   "it": "sette",
+   "img": "/img/parole/C-607.webp"
+  },
+  "C-608": {
+   "en": "eight",
+   "tr": "eit",
+   "it": "otto",
+   "img": "/img/parole/C-608.webp"
+  },
+  "C-609": {
+   "en": "nine",
+   "tr": "nain",
+   "it": "nove",
+   "img": "/img/parole/C-609.webp"
+  },
+  "C-610": {
+   "en": "ten",
+   "tr": "ten",
+   "it": "dieci",
+   "img": "/img/parole/C-610.webp"
+  },
+  "C-611": {
+   "en": "how many?",
+   "tr": "hau méni?",
+   "it": "quanti?",
+   "img": "/img/parole/C-611.webp"
+  },
+  "C-615": {
+   "en": "first",
+   "tr": "föst",
+   "it": "primo",
+   "img": "/img/parole/C-615.webp"
+  },
+  "C-616": {
+   "en": "last",
+   "tr": "laast",
+   "it": "ultimo",
+   "img": "/img/parole/C-616.webp"
+  },
+  "C-619": {
+   "en": "moon",
+   "tr": "muun",
+   "it": "luna",
+   "img": "/img/parole/C-619.webp"
+  },
+  "C-620": {
+   "en": "planet",
+   "tr": "plènit",
+   "it": "pianeta",
+   "img": "/img/parole/C-620.webp"
+  },
+  "C-627": {
+   "en": "today",
+   "tr": "tedéi",
+   "it": "oggi",
+   "img": "/img/parole/C-627.webp"
+  },
+  "C-628": {
+   "en": "tomorrow",
+   "tr": "temórou",
+   "it": "domani",
+   "img": "/img/parole/C-628.webp"
+  },
+  "C-631": {
+   "en": "day",
+   "tr": "dei",
+   "it": "giorno",
+   "img": "/img/parole/C-631.webp"
+  },
+  "C-719": {
+   "en": "violin",
+   "tr": "vaielín",
+   "it": "violino",
+   "img": "/img/parole/C-719.webp"
+  },
+  "C-724": {
+   "en": "king",
+   "tr": "king",
+   "it": "re",
+   "img": "/img/parole/C-724.webp"
+  },
+  "C-E208": {
+   "en": "uncle",
+   "tr": "ánkel",
+   "it": "zio",
+   "img": "/img/parole/C-E208.svg"
+  },
+  "C-E356": {
+   "en": "winter",
+   "tr": "uínte",
+   "it": "inverno",
+   "img": "/img/parole/C-E356.svg"
+  },
+  "C-E357": {
+   "en": "spring",
+   "tr": "spring",
+   "it": "primavera",
+   "img": "/img/parole/C-E357.svg"
+  },
+  "C-E358": {
+   "en": "summer",
+   "tr": "sáme",
+   "it": "estate",
+   "img": "/img/parole/C-E358.svg"
+  },
+  "C-E359": {
+   "en": "autumn",
+   "tr": "óotem",
+   "it": "autunno",
+   "img": "/img/parole/C-E359.svg"
+  },
+  "C-E449": {
+   "en": "ice cream",
+   "tr": "ais kríim",
+   "it": "gelato",
+   "img": "/img/parole/C-E449.svg"
+  },
+  "C-E559": {
+   "en": "yesterday",
+   "tr": "iéstedei",
+   "it": "ieri",
+   "img": "/img/parole/C-E559.svg"
+  },
+  "C-E601": {
+   "en": "eleven",
+   "tr": "iléven",
+   "it": "undici",
+   "img": "/img/parole/C-E601.svg"
+  },
+  "C-E602": {
+   "en": "twelve",
+   "tr": "tuelv",
+   "it": "dodici",
+   "img": "/img/parole/C-E602.svg"
+  },
+  "C-E603": {
+   "en": "thirteen",
+   "tr": "thöötíin",
+   "it": "tredici",
+   "img": "/img/parole/C-E603.svg"
+  },
+  "C-E604": {
+   "en": "fourteen",
+   "tr": "footíin",
+   "it": "quattordici",
+   "img": "/img/parole/C-E604.svg"
+  },
+  "C-E605": {
+   "en": "fifteen",
+   "tr": "fiftíin",
+   "it": "quindici",
+   "img": "/img/parole/C-E605.svg"
+  },
+  "C-E606": {
+   "en": "sixteen",
+   "tr": "sikstíin",
+   "it": "sedici",
+   "img": "/img/parole/C-E606.svg"
+  },
+  "C-E607": {
+   "en": "seventeen",
+   "tr": "seventíin",
+   "it": "diciassette",
+   "img": "/img/parole/C-E607.svg"
+  },
+  "C-E608": {
+   "en": "eighteen",
+   "tr": "eitíin",
+   "it": "diciotto",
+   "img": "/img/parole/C-E608.svg"
+  },
+  "C-E609": {
+   "en": "nineteen",
+   "tr": "naintíin",
+   "it": "diciannove",
+   "img": "/img/parole/C-E609.svg"
+  },
+  "C-E610": {
+   "en": "twenty",
+   "tr": "tuénti",
+   "it": "venti",
+   "img": "/img/parole/C-E610.svg"
+  },
+  "C-E611": {
+   "en": "thirty",
+   "tr": "thööti",
+   "it": "trenta",
+   "img": "/img/parole/C-E611.svg"
+  },
+  "C-E612": {
+   "en": "forty",
+   "tr": "fóoti",
+   "it": "quaranta",
+   "img": "/img/parole/C-E612.svg"
+  },
+  "C-E613": {
+   "en": "fifty",
+   "tr": "fífti",
+   "it": "cinquanta",
+   "img": "/img/parole/C-E613.svg"
+  },
+  "C-E614": {
+   "en": "sixty",
+   "tr": "síksti",
+   "it": "sessanta",
+   "img": "/img/parole/C-E614.svg"
+  },
+  "C-E615": {
+   "en": "seventy",
+   "tr": "séventi",
+   "it": "settanta",
+   "img": "/img/parole/C-E615.svg"
+  },
+  "C-E616": {
+   "en": "eighty",
+   "tr": "éiti",
+   "it": "ottanta",
+   "img": "/img/parole/C-E616.svg"
+  },
+  "C-E617": {
+   "en": "ninety",
+   "tr": "náinti",
+   "it": "novanta",
+   "img": "/img/parole/C-E617.svg"
+  },
+  "C-E618": {
+   "en": "a hundred",
+   "tr": "e hándred",
+   "it": "cento",
+   "img": "/img/parole/C-E618.svg"
+  },
+  "C-E619": {
+   "en": "two hundred",
+   "tr": "tuu hándred",
+   "it": "duecento",
+   "img": "/img/parole/C-E619.svg"
+  },
+  "C-E620": {
+   "en": "three hundred",
+   "tr": "thrii hándred",
+   "it": "trecento",
+   "img": "/img/parole/C-E620.svg"
+  },
+  "C-E621": {
+   "en": "four hundred",
+   "tr": "foo hándred",
+   "it": "quattrocento",
+   "img": "/img/parole/C-E621.svg"
+  },
+  "C-E622": {
+   "en": "five hundred",
+   "tr": "faiv hándred",
+   "it": "cinquecento",
+   "img": "/img/parole/C-E622.svg"
+  },
+  "C-E623": {
+   "en": "a thousand",
+   "tr": "e tháuzend",
+   "it": "mille",
+   "img": "/img/parole/C-E623.svg"
+  },
+  "C-E624": {
+   "en": "zero",
+   "tr": "zíerou",
+   "it": "zero",
+   "img": "/img/parole/C-E624.svg"
+  },
+  "C-E625": {
+   "en": "half",
+   "tr": "haaf",
+   "it": "metà, mezzo",
+   "img": "/img/parole/C-E625.svg"
+  },
+  "C-E626": {
+   "en": "second",
+   "tr": "sékend",
+   "it": "secondo",
+   "img": "/img/parole/C-E626.svg"
+  },
+  "C-E627": {
+   "en": "third",
+   "tr": "thööd",
+   "it": "terzo",
+   "img": "/img/parole/C-E627.svg"
+  },
+  "C-E628": {
+   "en": "fourth",
+   "tr": "footh",
+   "it": "quarto",
+   "img": "/img/parole/C-E628.svg"
+  },
+  "C-E629": {
+   "en": "fifth",
+   "tr": "fifth",
+   "it": "quinto",
+   "img": "/img/parole/C-E629.svg"
+  },
+  "C-E634": {
+   "en": "week",
+   "tr": "uiik",
+   "it": "settimana",
+   "img": "/img/parole/C-E634.svg"
+  },
+  "C-E635": {
+   "en": "month",
+   "tr": "manth",
+   "it": "mese",
+   "img": "/img/parole/C-E635.svg"
+  },
+  "C-E636": {
+   "en": "year",
+   "tr": "iia",
+   "it": "anno",
+   "img": "/img/parole/C-E636.svg"
+  },
+  "C-E639": {
+   "en": "Monday",
+   "tr": "mándei",
+   "it": "lunedì",
+   "img": "/img/parole/C-E639.svg"
+  },
+  "C-E640": {
+   "en": "Tuesday",
+   "tr": "tiúuzdei",
+   "it": "martedì",
+   "img": "/img/parole/C-E640.svg"
+  },
+  "C-E641": {
+   "en": "Wednesday",
+   "tr": "uénzdei",
+   "it": "mercoledì",
+   "img": "/img/parole/C-E641.svg"
+  },
+  "C-E642": {
+   "en": "Thursday",
+   "tr": "thöözdei",
+   "it": "giovedì",
+   "img": "/img/parole/C-E642.svg"
+  },
+  "C-E643": {
+   "en": "Friday",
+   "tr": "fráidei",
+   "it": "venerdì",
+   "img": "/img/parole/C-E643.svg"
+  },
+  "C-E644": {
+   "en": "Saturday",
+   "tr": "sètedei",
+   "it": "sabato",
+   "img": "/img/parole/C-E644.svg"
+  },
+  "C-E645": {
+   "en": "Sunday",
+   "tr": "sándei",
+   "it": "domenica",
+   "img": "/img/parole/C-E645.svg"
+  },
+  "C-E646": {
+   "en": "weekend",
+   "tr": "uiikénd",
+   "it": "fine settimana",
+   "img": "/img/parole/C-E646.svg"
+  },
+  "C-E647": {
+   "en": "January",
+   "tr": "g'èniueri",
+   "it": "gennaio",
+   "img": "/img/parole/C-E647.svg"
+  },
+  "C-E648": {
+   "en": "February",
+   "tr": "fébrueri",
+   "it": "febbraio",
+   "img": "/img/parole/C-E648.svg"
+  },
+  "C-E649": {
+   "en": "March",
+   "tr": "maac'",
+   "it": "marzo",
+   "img": "/img/parole/C-E649.svg"
+  },
+  "C-E650": {
+   "en": "April",
+   "tr": "éipril",
+   "it": "aprile",
+   "img": "/img/parole/C-E650.svg"
+  },
+  "C-E651": {
+   "en": "May",
+   "tr": "mei",
+   "it": "maggio",
+   "img": "/img/parole/C-E651.svg"
+  },
+  "C-E652": {
+   "en": "June",
+   "tr": "g'uun",
+   "it": "giugno",
+   "img": "/img/parole/C-E652.svg"
+  },
+  "C-E653": {
+   "en": "July",
+   "tr": "g'uulái",
+   "it": "luglio",
+   "img": "/img/parole/C-E653.svg"
+  },
+  "C-E654": {
+   "en": "August",
+   "tr": "óogest",
+   "it": "agosto",
+   "img": "/img/parole/C-E654.svg"
+  },
+  "C-E655": {
+   "en": "September",
+   "tr": "septémbe",
+   "it": "settembre",
+   "img": "/img/parole/C-E655.svg"
+  },
+  "C-E656": {
+   "en": "October",
+   "tr": "októube",
+   "it": "ottobre",
+   "img": "/img/parole/C-E656.svg"
+  },
+  "C-E657": {
+   "en": "November",
+   "tr": "nouvémbe",
+   "it": "novembre",
+   "img": "/img/parole/C-E657.svg"
+  },
+  "C-E658": {
+   "en": "December",
+   "tr": "disémbe",
+   "it": "dicembre",
+   "img": "/img/parole/C-E658.svg"
+  },
+  "C-E724": {
+   "en": "question",
+   "tr": "kuésc'en",
+   "it": "domanda",
+   "img": "/img/parole/C-E724.svg"
+  }
+ },
+ "pages": {
+  "giorni": [
+   "C-E639",
+   "C-E640",
+   "C-E641",
+   "C-E642",
+   "C-E643",
+   "C-E644",
+   "C-E645",
+   "C-E646",
+   "C-627",
+   "C-628",
+   "C-E559",
+   "C-E634",
+   "C-631"
+  ],
+  "mesi": [
+   "C-E647",
+   "C-E648",
+   "C-E649",
+   "C-E650",
+   "C-E651",
+   "C-E652",
+   "C-E653",
+   "C-E654",
+   "C-E655",
+   "C-E656",
+   "C-E657",
+   "C-E658",
+   "C-E356",
+   "C-E357",
+   "C-E358",
+   "C-E359",
+   "C-E635",
+   "C-E636",
+   "C-226"
+  ],
+  "numeri": [
+   "C-601",
+   "C-602",
+   "C-603",
+   "C-604",
+   "C-605",
+   "C-606",
+   "C-607",
+   "C-608",
+   "C-609",
+   "C-610",
+   "C-E601",
+   "C-E602",
+   "C-E603",
+   "C-E604",
+   "C-E605",
+   "C-E606",
+   "C-E607",
+   "C-E608",
+   "C-E609",
+   "C-E610",
+   "C-E611",
+   "C-E612",
+   "C-E613",
+   "C-E614",
+   "C-E615",
+   "C-E616",
+   "C-E617",
+   "C-E618",
+   "C-E619",
+   "C-E620",
+   "C-E621",
+   "C-E622",
+   "C-E623",
+   "C-E624",
+   "C-E625",
+   "C-E626",
+   "C-E627",
+   "C-E628",
+   "C-E629",
+   "C-611",
+   "C-615",
+   "C-616"
+  ],
+  "colori": [
+   "C-402",
+   "C-408",
+   "C-409",
+   "C-410",
+   "C-411",
+   "C-412",
+   "C-413",
+   "C-414",
+   "C-415",
+   "C-416",
+   "C-417",
+   "C-418",
+   "C-419"
+  ],
+  "alfabeto": [
+   "C-420",
+   "C-123",
+   "C-223",
+   "C-225",
+   "C-439",
+   "C-127",
+   "C-209",
+   "C-333",
+   "C-E449",
+   "C-130",
+   "C-724",
+   "C-122",
+   "C-619",
+   "C-524",
+   "C-409",
+   "C-620",
+   "C-E724",
+   "C-113",
+   "C-133",
+   "C-112",
+   "C-E208",
+   "C-719",
+   "C-118",
+   "C-606",
+   "C-410",
+   "C-E624"
+  ]
+ }
+}

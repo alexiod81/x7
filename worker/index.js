@@ -10,6 +10,7 @@ const SUPABASE_URL = 'https://jpoqblikdjoofueohepp.supabase.co';
 const SUPABASE_PUBLISHABLE = 'sb_publishable_88lQWS-ByXXo51K8xHwNYQ__5pMgWfz'; // pubblica, come nel sito
 import extra from '../content/ru-it/lessico_extra.json';
 import esempi from '../content/ru-it/alfabeto_esempi.json';
+import seoLibero from '../content/seo/audio_libero.json';
 import extraEn from '../content/en-it/lessico_extra.json';
 import percorsoEn from '../content/en-it/percorso_extra.json';
 import percorsoRu from '../content/ru-it/percorso_extra.json';
@@ -31,6 +32,8 @@ const EXTRA = { 'ru-it': extra, 'en-it': extraEn, 'it-ru': extraItRu, 'it-en': e
 // parole riservate agli abbonati (testo e audio); quelle d'esempio dell'alfabeto hanno l'audio libero
 const LOCKED = new Set(extra.map((w) => w.concept));
 for (const list of Object.values(esempi)) for (const c of list) LOCKED.delete(c);
+// parole delle pagine pubbliche (saluti, frasi, numeri in russo…): testo già pubblico, audio libero
+for (const c of seoLibero) LOCKED.delete(c);
 // stati Lemon Squeezy che danno accesso: "cancelled" resta valido fino alla fine del periodo pagato
 const ACTIVE = new Set(['on_trial', 'active', 'past_due', 'cancelled']);
 

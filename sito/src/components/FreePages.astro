@@ -1,0 +1,21 @@
+---
+/** Elenco delle pagine gratuite del portale per una lingua (inglese o russo). */
+import { APP, FREE_PAGES } from '../data/site';
+interface Props { lang: 'en' | 'ru'; title?: string }
+const { lang, title = 'Gratis, subito' } = Astro.props;
+const list = FREE_PAGES.filter((p) => p.lang === lang);
+---
+<section class="wrap section" style="padding-top: 0">
+  <h2 class="center">{title}</h2>
+  <ul class="free">
+    {list.map((p) => <li><a class="card" href={`${APP}${p.path}`}><span class="em">{p.emoji}</span><span><b>{p.label}</b><small>{p.desc}</small></span></a></li>)}
+  </ul>
+</section>
+<style>
+  .free { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+  .free a { display: flex; gap: 12px; align-items: center; text-decoration: none; padding: 14px 16px; }
+  .free a:hover { color: var(--ink); transform: translateY(-2px); }
+  .em { font-size: 2rem; }
+  .free span:last-child { display: flex; flex-direction: column; }
+  .free small { color: #555; font-size: 0.92rem; }
+</style>

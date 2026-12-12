@@ -1,0 +1,29 @@
+/* Stile comune delle pagine SEO gratuite (contenitore .seo) */
+.seo h1 { font-size: 1.6rem; margin: 0.4rem 0; line-height: 1.2; }
+.seo h2 { font-size: 1.2rem; margin: 1.6rem 0 0.6rem; }
+.seo .lead { color: #374151; }
+.seo .note { color: #6b7280; font-size: 0.85rem; }
+.seo .tr { color: #92400e; font-style: italic; }
+.seo .tw { overflow-x: auto; margin: 0.4rem 0; border-radius: 14px; }
+.seo table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.95rem; }
+.seo th, .seo td { padding: 0.45rem 0.6rem; border-bottom: 1px solid #f3f4f6; text-align: left; }
+.seo th { background: var(--cream, #fbf6ec); white-space: nowrap; }
+.seo td.ipa { white-space: nowrap; color: #6b7280; }
+.seo .tips li { margin: 0.4rem 0; }
+.seo .frasi { list-style: none; padding: 0; display: grid; gap: 0.4rem; }
+.seo .frasi li { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; background: #fff; border-radius: 14px; padding: 0.5rem 0.8rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.08); }
+.seo .frasi li > span { display: flex; flex-direction: column; }
+.seo .frasi small { color: #6b7280; }
+.seo .faq dt { font-weight: 800; margin-top: 0.8rem; }
+.seo .faq dd { margin: 0.2rem 0 0; color: #374151; }
+.seo .box { background: #fff; border: 3px solid var(--ink, #2a2438); border-radius: 20px; padding: 0.8rem 1rem 1rem; margin: 1.2rem 0; box-shadow: 0 4px 0 var(--ink, #2a2438); }
+.seo .box h2 { margin-top: 0.2rem; }
+.seo .cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.6rem; }
+.seo .cards li { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.15rem; background: #fff; border: 2px solid var(--ink, #2a2438); border-radius: 16px; padding: 0.6rem 0.5rem; }
+.seo .cards img { width: 72px; height: 72px; object-fit: contain; }
+.seo .cards b { font-size: 1.15rem; font-family: 'Baloo 2', sans-serif; line-height: 1.1; }
+.seo .cards small { color: #6b7280; font-size: 0.85rem; }
+.seo .cards .say { margin-top: 0.2rem; }
+.seo input[type='text'], .seo input[type='number'], .seo select, .seo textarea { font: inherit; font-size: 1.1rem; border: 2px solid var(--ink, #2a2438); border-radius: 12px; padding: 0.4rem 0.6rem; background: #fff; max-width: 100%; }
+.seo .big-out { font-size: 1.5rem; font-weight: 800; font-family: 'Baloo 2', sans-serif; margin: 0.4rem 0 0; line-height: 1.2; }
+.seo .row { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }

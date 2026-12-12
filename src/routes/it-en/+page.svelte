@@ -1,4 +1,5 @@
 <script lang="ts">
+	import SeoLinks from '../../lib/seo/SeoLinks.svelte';
 	import { volumesEn, BASE, LAUNCH_EN } from '#lib/en';
 	import { SITE } from '#lib/site';
 	import Flag from '../../lib/Flag.svelte';
@@ -22,6 +23,8 @@
 <p class="lead">Dal livello zero (A0) all’A1, in inglese britannico, con la pronuncia scritta all’italiana: niente simboli fonetici da studiare.</p>
 
 <Oggi t="it-en" />
+
+<SeoLinks lang="en" />
 
 <h2 id="libri">I sette libri · <span lang="en-GB">The Secret of Paroloop Island</span></h2>
 <p class="lead">Ogni pagina si legge qui con la pronuncia e la traduzione; i volumi 1–2 hanno già l’audio. Su Amazon da {LAUNCH_EN}.</p>

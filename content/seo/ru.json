@@ -1,0 +1,902 @@
+{
+ "words": {
+  "C-101": {
+   "ru": "приве́т",
+   "tr": "priviét",
+   "it": "ciao (arrivo)",
+   "img": "/img/parole/C-101.webp",
+   "audio": true
+  },
+  "C-102": {
+   "ru": "пока́",
+   "tr": "paká",
+   "it": "ciao (saluto finale)",
+   "img": "/img/parole/C-102.webp",
+   "audio": true
+  },
+  "C-106": {
+   "ru": "да",
+   "tr": "da",
+   "it": "sì",
+   "img": "/img/parole/C-106.webp",
+   "audio": true
+  },
+  "C-107": {
+   "ru": "нет",
+   "tr": "niet",
+   "it": "no",
+   "img": "/img/parole/C-107.webp",
+   "audio": true
+  },
+  "C-133": {
+   "ru": "со́лнце",
+   "tr": "sóntse",
+   "it": "sole",
+   "img": "/img/parole/C-133.webp",
+   "audio": true
+  },
+  "C-138": {
+   "ru": "пошли́!",
+   "tr": "pashlí!",
+   "it": "andiamo!",
+   "img": "/img/parole/C-138.webp",
+   "audio": true
+  },
+  "C-205": {
+   "ru": "спаси́бо",
+   "tr": "spasíba",
+   "it": "grazie",
+   "img": "/img/parole/C-205.webp",
+   "audio": true
+  },
+  "C-206": {
+   "ru": "пожа́луйста",
+   "tr": "pazhálusta",
+   "it": "per favore, prego",
+   "img": "/img/parole/C-206.webp",
+   "audio": true
+  },
+  "C-207": {
+   "ru": "ма́ма",
+   "tr": "máma",
+   "it": "mamma",
+   "img": "/img/parole/C-207.webp",
+   "audio": true
+  },
+  "C-208": {
+   "ru": "па́па",
+   "tr": "pápa",
+   "it": "papà",
+   "img": "/img/parole/C-208.webp",
+   "audio": true
+  },
+  "C-209": {
+   "ru": "ба́бушка",
+   "tr": "bábushka",
+   "it": "nonna",
+   "img": "/img/parole/C-209.webp",
+   "audio": true
+  },
+  "C-210": {
+   "ru": "де́душка",
+   "tr": "diédushka",
+   "it": "nonno",
+   "img": "/img/parole/C-210.webp",
+   "audio": true
+  },
+  "C-211": {
+   "ru": "брат",
+   "tr": "brat",
+   "it": "fratello",
+   "img": "/img/parole/C-211.webp",
+   "audio": true
+  },
+  "C-212": {
+   "ru": "сестра́",
+   "tr": "sistrá",
+   "it": "sorella",
+   "img": "/img/parole/C-212.webp",
+   "audio": true
+  },
+  "C-213": {
+   "ru": "семья́",
+   "tr": "simiá",
+   "it": "famiglia",
+   "img": "/img/parole/C-213.webp",
+   "audio": true
+  },
+  "C-223": {
+   "ru": "кот",
+   "tr": "kot",
+   "it": "gatto",
+   "img": "/img/parole/C-223.webp",
+   "audio": true
+  },
+  "C-225": {
+   "ru": "соба́ка",
+   "tr": "sabáka",
+   "it": "cane",
+   "img": "/img/parole/C-225.webp",
+   "audio": true
+  },
+  "C-226": {
+   "ru": "день рожде́ния",
+   "tr": "dien razhdiénia",
+   "it": "compleanno",
+   "img": "/img/parole/C-226.webp",
+   "audio": true
+  },
+  "C-231": {
+   "ru": "сюрпри́з",
+   "tr": "siurprís",
+   "it": "sorpresa",
+   "img": "/img/parole/C-231.webp",
+   "audio": true
+  },
+  "C-233": {
+   "ru": "рад / ра́да",
+   "tr": "rat / ráda",
+   "it": "contento / contenta",
+   "img": "/img/parole/C-233.webp",
+   "audio": true
+  },
+  "C-234": {
+   "ru": "мне гру́стно",
+   "tr": "mnie grúsna",
+   "it": "sono triste",
+   "img": "/img/parole/C-234.webp",
+   "audio": true
+  },
+  "C-235": {
+   "ru": "ура́",
+   "tr": "urá",
+   "it": "evviva!",
+   "img": "/img/parole/C-235.webp",
+   "audio": true
+  },
+  "C-236": {
+   "ru": "здра́вствуйте",
+   "tr": "zdrástvuitie",
+   "it": "buongiorno (agli adulti)",
+   "img": "/img/parole/C-236.webp",
+   "audio": true
+  },
+  "C-237": {
+   "ru": "извини́",
+   "tr": "izviní",
+   "it": "scusa",
+   "img": "/img/parole/C-237.webp",
+   "audio": true
+  },
+  "C-241": {
+   "ru": "ско́лько тебе́ лет?",
+   "tr": "skólka tibié liet?",
+   "it": "quanti anni hai?",
+   "img": "/img/parole/C-241.webp",
+   "audio": true
+  },
+  "C-342": {
+   "ru": "до свида́ния",
+   "tr": "da svidánia",
+   "it": "arrivederci",
+   "img": "/img/parole/C-342.webp",
+   "audio": true
+  },
+  "C-343": {
+   "ru": "как тебя́ зову́т?",
+   "tr": "kak tibiá zavút?",
+   "it": "come ti chiami?",
+   "img": "/img/parole/C-343.webp",
+   "audio": true
+  },
+  "C-441": {
+   "ru": "прия́тного аппети́та!",
+   "tr": "priiátnava appitíta!",
+   "it": "buon appetito!",
+   "img": "/img/parole/C-441.webp",
+   "audio": true
+  },
+  "C-529": {
+   "ru": "молоде́ц",
+   "tr": "maladiéts",
+   "it": "bravo! brava!",
+   "img": "/img/parole/C-529.webp",
+   "audio": true
+  },
+  "C-530": {
+   "ru": "ещё раз",
+   "tr": "isció ras",
+   "it": "ancora una volta",
+   "img": "/img/parole/C-530.webp",
+   "audio": true
+  },
+  "C-539": {
+   "ru": "как дела́? — хорошо́!",
+   "tr": "kak dilá? — kharashó!",
+   "it": "come va? — bene!",
+   "img": "/img/parole/C-539.webp",
+   "audio": true
+  },
+  "C-601": {
+   "ru": "оди́н / одна́",
+   "tr": "adín / adná",
+   "it": "uno / una",
+   "img": "/img/parole/C-601.webp",
+   "audio": true
+  },
+  "C-602": {
+   "ru": "два",
+   "tr": "dva",
+   "it": "due",
+   "img": "/img/parole/C-602.webp",
+   "audio": true
+  },
+  "C-603": {
+   "ru": "три",
+   "tr": "tri",
+   "it": "tre",
+   "img": "/img/parole/C-603.webp",
+   "audio": true
+  },
+  "C-604": {
+   "ru": "четы́ре",
+   "tr": "citýrie",
+   "it": "quattro",
+   "img": "/img/parole/C-604.webp",
+   "audio": true
+  },
+  "C-605": {
+   "ru": "пять",
+   "tr": "piat",
+   "it": "cinque",
+   "img": "/img/parole/C-605.webp",
+   "audio": true
+  },
+  "C-606": {
+   "ru": "шесть",
+   "tr": "shest",
+   "it": "sei",
+   "img": "/img/parole/C-606.webp",
+   "audio": true
+  },
+  "C-607": {
+   "ru": "семь",
+   "tr": "siem",
+   "it": "sette",
+   "img": "/img/parole/C-607.webp",
+   "audio": true
+  },
+  "C-608": {
+   "ru": "во́семь",
+   "tr": "vósim",
+   "it": "otto",
+   "img": "/img/parole/C-608.webp",
+   "audio": true
+  },
+  "C-609": {
+   "ru": "де́вять",
+   "tr": "diéviat",
+   "it": "nove",
+   "img": "/img/parole/C-609.webp",
+   "audio": true
+  },
+  "C-610": {
+   "ru": "де́сять",
+   "tr": "diésiat",
+   "it": "dieci",
+   "img": "/img/parole/C-610.webp",
+   "audio": true
+  },
+  "C-611": {
+   "ru": "ско́лько",
+   "tr": "skólka",
+   "it": "quanti?",
+   "img": "/img/parole/C-611.webp",
+   "audio": true
+  },
+  "C-615": {
+   "ru": "пе́рвый",
+   "tr": "piérvyi",
+   "it": "primo",
+   "img": "/img/parole/C-615.webp",
+   "audio": true
+  },
+  "C-634": {
+   "ru": "до́брое у́тро!",
+   "tr": "dóbraie útra!",
+   "it": "buongiorno! (di mattina)",
+   "img": "/img/parole/C-634.webp",
+   "audio": true
+  },
+  "C-639": {
+   "ru": "не зна́ю",
+   "tr": "ni znáiu",
+   "it": "non lo so",
+   "img": "/img/parole/C-639.webp",
+   "audio": true
+  },
+  "C-701": {
+   "ru": "хочу́",
+   "tr": "khaciú",
+   "it": "voglio",
+   "img": "/img/parole/C-701.webp",
+   "audio": true
+  },
+  "C-702": {
+   "ru": "люблю́",
+   "tr": "liubliú",
+   "it": "amo, mi piace",
+   "img": "/img/parole/C-702.webp",
+   "audio": true
+  },
+  "C-705": {
+   "ru": "споко́йной но́чи",
+   "tr": "spakóinai nóci",
+   "it": "buonanotte",
+   "img": "/img/parole/C-705.webp",
+   "audio": true
+  },
+  "C-730": {
+   "ru": "бра́во",
+   "tr": "bráva",
+   "it": "bravi!",
+   "img": "/img/parole/C-730.webp",
+   "audio": true
+  },
+  "C-E158": {
+   "ru": "меня́ зову́т…",
+   "tr": "miniá zavút…",
+   "it": "mi chiamo…",
+   "img": "/img/parole/C-E158.svg",
+   "audio": true
+  },
+  "C-E159": {
+   "ru": "как вас зову́т?",
+   "tr": "kak vas zavút?",
+   "it": "come si chiama? (formale)",
+   "img": "/img/parole/C-E159.svg",
+   "audio": true
+  },
+  "C-E160": {
+   "ru": "о́чень прия́тно",
+   "tr": "ócin priiátna",
+   "it": "piacere!",
+   "img": "/img/parole/C-E160.svg",
+   "audio": true
+  },
+  "C-E161": {
+   "ru": "до́брый день",
+   "tr": "dóbryi dien",
+   "it": "buongiorno (di giorno)",
+   "img": "/img/parole/C-E161.svg",
+   "audio": true
+  },
+  "C-E162": {
+   "ru": "до́брый ве́чер",
+   "tr": "dóbryi viécir",
+   "it": "buonasera",
+   "img": "/img/parole/C-E162.svg",
+   "audio": true
+  },
+  "C-E163": {
+   "ru": "извини́те",
+   "tr": "izvinítie",
+   "it": "mi scusi",
+   "img": "/img/parole/C-E163.svg",
+   "audio": true
+  },
+  "C-E164": {
+   "ru": "коне́чно",
+   "tr": "kaniéshna",
+   "it": "certo",
+   "img": "/img/parole/C-E164.svg",
+   "audio": true
+  },
+  "C-E601": {
+   "ru": "оди́ннадцать",
+   "tr": "adínnattsat",
+   "it": "undici",
+   "img": "/img/parole/C-E601.svg",
+   "audio": true
+  },
+  "C-E602": {
+   "ru": "двена́дцать",
+   "tr": "dvináttsat",
+   "it": "dodici",
+   "img": "/img/parole/C-E602.svg",
+   "audio": true
+  },
+  "C-E603": {
+   "ru": "трина́дцать",
+   "tr": "trináttsat",
+   "it": "tredici",
+   "img": "/img/parole/C-E603.svg",
+   "audio": true
+  },
+  "C-E604": {
+   "ru": "четы́рнадцать",
+   "tr": "citýrnattsat",
+   "it": "quattordici",
+   "img": "/img/parole/C-E604.svg",
+   "audio": true
+  },
+  "C-E605": {
+   "ru": "пятна́дцать",
+   "tr": "pitnáttsat",
+   "it": "quindici",
+   "img": "/img/parole/C-E605.svg",
+   "audio": true
+  },
+  "C-E606": {
+   "ru": "шестна́дцать",
+   "tr": "shysnáttsat",
+   "it": "sedici",
+   "img": "/img/parole/C-E606.svg",
+   "audio": true
+  },
+  "C-E607": {
+   "ru": "семна́дцать",
+   "tr": "simnáttsat",
+   "it": "diciassette",
+   "img": "/img/parole/C-E607.svg",
+   "audio": true
+  },
+  "C-E608": {
+   "ru": "восемна́дцать",
+   "tr": "vasimnáttsat",
+   "it": "diciotto",
+   "img": "/img/parole/C-E608.svg",
+   "audio": true
+  },
+  "C-E609": {
+   "ru": "девятна́дцать",
+   "tr": "divitnáttsat",
+   "it": "diciannove",
+   "img": "/img/parole/C-E609.svg",
+   "audio": true
+  },
+  "C-E610": {
+   "ru": "два́дцать",
+   "tr": "dváttsat",
+   "it": "venti",
+   "img": "/img/parole/C-E610.svg",
+   "audio": true
+  },
+  "C-E611": {
+   "ru": "три́дцать",
+   "tr": "tríttsat",
+   "it": "trenta",
+   "img": "/img/parole/C-E611.svg",
+   "audio": true
+  },
+  "C-E612": {
+   "ru": "со́рок",
+   "tr": "sórak",
+   "it": "quaranta",
+   "img": "/img/parole/C-E612.svg",
+   "audio": true
+  },
+  "C-E613": {
+   "ru": "пятьдеся́т",
+   "tr": "pidisiát",
+   "it": "cinquanta",
+   "img": "/img/parole/C-E613.svg",
+   "audio": true
+  },
+  "C-E614": {
+   "ru": "шестьдеся́т",
+   "tr": "shyzdisiát",
+   "it": "sessanta",
+   "img": "/img/parole/C-E614.svg",
+   "audio": true
+  },
+  "C-E615": {
+   "ru": "се́мьдесят",
+   "tr": "siémdisit",
+   "it": "settanta",
+   "img": "/img/parole/C-E615.svg",
+   "audio": true
+  },
+  "C-E616": {
+   "ru": "во́семьдесят",
+   "tr": "vósimdisit",
+   "it": "ottanta",
+   "img": "/img/parole/C-E616.svg",
+   "audio": true
+  },
+  "C-E617": {
+   "ru": "девяно́сто",
+   "tr": "divinósta",
+   "it": "novanta",
+   "img": "/img/parole/C-E617.svg",
+   "audio": true
+  },
+  "C-E618": {
+   "ru": "сто",
+   "tr": "sto",
+   "it": "cento",
+   "img": "/img/parole/C-E618.svg",
+   "audio": true
+  },
+  "C-E619": {
+   "ru": "две́сти",
+   "tr": "dviésti",
+   "it": "duecento",
+   "img": "/img/parole/C-E619.svg",
+   "audio": true
+  },
+  "C-E620": {
+   "ru": "три́ста",
+   "tr": "trísta",
+   "it": "trecento",
+   "img": "/img/parole/C-E620.svg",
+   "audio": true
+  },
+  "C-E621": {
+   "ru": "четы́реста",
+   "tr": "citýrista",
+   "it": "quattrocento",
+   "img": "/img/parole/C-E621.svg",
+   "audio": true
+  },
+  "C-E622": {
+   "ru": "пятьсо́т",
+   "tr": "pitsót",
+   "it": "cinquecento",
+   "img": "/img/parole/C-E622.svg",
+   "audio": true
+  },
+  "C-E623": {
+   "ru": "ты́сяча",
+   "tr": "týsicia",
+   "it": "mille",
+   "img": "/img/parole/C-E623.svg",
+   "audio": true
+  },
+  "C-E624": {
+   "ru": "ноль",
+   "tr": "nol",
+   "it": "zero",
+   "img": "/img/parole/C-E624.svg",
+   "audio": true
+  },
+  "C-E626": {
+   "ru": "второ́й",
+   "tr": "ftarói",
+   "it": "secondo",
+   "img": "/img/parole/C-E626.svg",
+   "audio": true
+  },
+  "C-E627": {
+   "ru": "тре́тий",
+   "tr": "triétii",
+   "it": "terzo",
+   "img": "/img/parole/C-E627.svg",
+   "audio": true
+  },
+  "C-E628": {
+   "ru": "четвёртый",
+   "tr": "citviórtyi",
+   "it": "quarto",
+   "img": "/img/parole/C-E628.svg",
+   "audio": true
+  },
+  "C-E629": {
+   "ru": "пя́тый",
+   "tr": "piátyi",
+   "it": "quinto",
+   "img": "/img/parole/C-E629.svg",
+   "audio": true
+  },
+  "C-E758": {
+   "ru": "Я не понима́ю.",
+   "tr": "Ia nie panimáiu.",
+   "it": "non capisco",
+   "img": "/img/parole/C-E758.svg",
+   "audio": true
+  },
+  "C-E759": {
+   "ru": "Повтори́те, пожа́луйста.",
+   "tr": "Paftarítie, pazháluista.",
+   "it": "ripeta, per favore",
+   "img": "/img/parole/C-E759.svg",
+   "audio": true
+  },
+  "C-E760": {
+   "ru": "Говори́те ме́дленнее.",
+   "tr": "Gavarítie miédlinniie.",
+   "it": "parli più piano",
+   "img": "/img/parole/C-E760.svg",
+   "audio": true
+  },
+  "C-E761": {
+   "ru": "Как по-ру́сски…?",
+   "tr": "Kak pa-rússki…?",
+   "it": "come si dice in russo…?",
+   "img": "/img/parole/C-E761.svg",
+   "audio": true
+  },
+  "C-E762": {
+   "ru": "Что э́то зна́чит?",
+   "tr": "Shto éta znácit?",
+   "it": "cosa vuol dire?",
+   "img": "/img/parole/C-E762.svg",
+   "audio": true
+  }
+ },
+ "pages": {
+  "saluti": [
+   "C-101",
+   "C-102",
+   "C-236",
+   "C-634",
+   "C-E161",
+   "C-E162",
+   "C-705",
+   "C-342",
+   "C-205",
+   "C-206",
+   "C-237",
+   "C-E163",
+   "C-539",
+   "C-343",
+   "C-E159",
+   "C-E158",
+   "C-E160",
+   "C-106",
+   "C-107"
+  ],
+  "frasi": [
+   "C-E758",
+   "C-E759",
+   "C-E760",
+   "C-E761",
+   "C-E762",
+   "C-241",
+   "C-441",
+   "C-529",
+   "C-730",
+   "C-639",
+   "C-E164",
+   "C-701",
+   "C-702",
+   "C-233",
+   "C-234",
+   "C-231",
+   "C-226",
+   "C-213",
+   "C-207",
+   "C-208",
+   "C-209",
+   "C-210",
+   "C-211",
+   "C-212",
+   "C-235",
+   "C-530",
+   "C-138"
+  ],
+  "numeri": [
+   "C-601",
+   "C-602",
+   "C-603",
+   "C-604",
+   "C-605",
+   "C-606",
+   "C-607",
+   "C-608",
+   "C-609",
+   "C-610",
+   "C-E601",
+   "C-E602",
+   "C-E603",
+   "C-E604",
+   "C-E605",
+   "C-E606",
+   "C-E607",
+   "C-E608",
+   "C-E609",
+   "C-E610",
+   "C-E611",
+   "C-E612",
+   "C-E613",
+   "C-E614",
+   "C-E615",
+   "C-E616",
+   "C-E617",
+   "C-E618",
+   "C-E619",
+   "C-E620",
+   "C-E621",
+   "C-E622",
+   "C-E623",
+   "C-E624",
+   "C-611",
+   "C-615",
+   "C-E626",
+   "C-E627",
+   "C-E628",
+   "C-E629",
+   "C-241"
+  ],
+  "corsivo": [
+   "C-207",
+   "C-208",
+   "C-223",
+   "C-225",
+   "C-133",
+   "C-101",
+   "C-205",
+   "C-212"
+  ]
+ },
+ "num": {
+  "оди́н": {
+   "tr": "adín",
+   "c": "C-601"
+  },
+  "два": {
+   "tr": "dva",
+   "c": "C-602"
+  },
+  "три": {
+   "tr": "tri",
+   "c": "C-603"
+  },
+  "четы́ре": {
+   "tr": "citýrie",
+   "c": "C-604"
+  },
+  "пять": {
+   "tr": "piat",
+   "c": "C-605"
+  },
+  "шесть": {
+   "tr": "shest",
+   "c": "C-606"
+  },
+  "семь": {
+   "tr": "siem",
+   "c": "C-607"
+  },
+  "во́семь": {
+   "tr": "vósim",
+   "c": "C-608"
+  },
+  "де́вять": {
+   "tr": "diéviat",
+   "c": "C-609"
+  },
+  "де́сять": {
+   "tr": "diésiat",
+   "c": "C-610"
+  },
+  "оди́ннадцать": {
+   "tr": "adínnattsat",
+   "c": "C-E601"
+  },
+  "двена́дцать": {
+   "tr": "dvináttsat",
+   "c": "C-E602"
+  },
+  "трина́дцать": {
+   "tr": "trináttsat",
+   "c": "C-E603"
+  },
+  "четы́рнадцать": {
+   "tr": "citýrnattsat",
+   "c": "C-E604"
+  },
+  "пятна́дцать": {
+   "tr": "pitnáttsat",
+   "c": "C-E605"
+  },
+  "шестна́дцать": {
+   "tr": "shysnáttsat",
+   "c": "C-E606"
+  },
+  "семна́дцать": {
+   "tr": "simnáttsat",
+   "c": "C-E607"
+  },
+  "восемна́дцать": {
+   "tr": "vasimnáttsat",
+   "c": "C-E608"
+  },
+  "девятна́дцать": {
+   "tr": "divitnáttsat",
+   "c": "C-E609"
+  },
+  "два́дцать": {
+   "tr": "dváttsat",
+   "c": "C-E610"
+  },
+  "три́дцать": {
+   "tr": "tríttsat",
+   "c": "C-E611"
+  },
+  "со́рок": {
+   "tr": "sórak",
+   "c": "C-E612"
+  },
+  "пятьдеся́т": {
+   "tr": "pidisiát",
+   "c": "C-E613"
+  },
+  "шестьдеся́т": {
+   "tr": "shyzdisiát",
+   "c": "C-E614"
+  },
+  "се́мьдесят": {
+   "tr": "siémdisit",
+   "c": "C-E615"
+  },
+  "во́семьдесят": {
+   "tr": "vósimdisit",
+   "c": "C-E616"
+  },
+  "девяно́сто": {
+   "tr": "divinósta",
+   "c": "C-E617"
+  },
+  "сто": {
+   "tr": "sto",
+   "c": "C-E618"
+  },
+  "две́сти": {
+   "tr": "dviésti",
+   "c": "C-E619"
+  },
+  "три́ста": {
+   "tr": "trísta",
+   "c": "C-E620"
+  },
+  "четы́реста": {
+   "tr": "citýrista",
+   "c": "C-E621"
+  },
+  "пятьсо́т": {
+   "tr": "pitsót",
+   "c": "C-E622"
+  },
+  "ты́сяча": {
+   "tr": "týsicia",
+   "c": "C-E623"
+  },
+  "ноль": {
+   "tr": "nol",
+   "c": "C-E624"
+  },
+  "одна́": {
+   "tr": "adná",
+   "c": null
+  },
+  "две": {
+   "tr": "dvie",
+   "c": null
+  },
+  "шестьсо́т": {
+   "tr": "shyssót",
+   "c": null
+  },
+  "семьсо́т": {
+   "tr": "simsót",
+   "c": null
+  },
+  "восемьсо́т": {
+   "tr": "vasimsót",
+   "c": null
+  },
+  "девятьсо́т": {
+   "tr": "divitsót",
+   "c": null
+  },
+  "ты́сячи": {
+   "tr": "týsici",
+   "c": null
+  },
+  "ты́сяч": {
+   "tr": "týsic'",
+   "c": null
+  }
+ }
+}
