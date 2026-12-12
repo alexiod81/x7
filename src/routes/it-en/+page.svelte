@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { volumesEn, BASE, LAUNCH_EN } from '#lib/en';
 	import { SITE } from '#lib/site';
+	import Flag from '../../lib/Flag.svelte';
 	const title = 'Imparare l’inglese partendo dall’italiano: libri, suoni e percorso A1 · Paroloop';
 	const desc = `Inglese britannico dal livello zero all’A1 per bambini e adulti italiani: i suoni dell’inglese con la pronuncia scritta all’italiana, un percorso A1 in sette unità e sette libri illustrati (su Amazon da ${LAUNCH_EN}).`;
 </script>
@@ -15,7 +16,7 @@
 	<meta property="og:locale" content="it_IT" />
 </svelte:head>
 
-<p class="where">🇬🇧 Italiano → Inglese · libri e abbonamento da {LAUNCH_EN}</p>
+<p class="where"><Flag c="it" /> → <Flag c="en" /> Italiano → Inglese · libri e abbonamento da {LAUNCH_EN}</p>
 <h1>Imparare l’inglese partendo dall’italiano</h1>
 <p class="lead">Dal livello zero (A0) all’A1, in inglese britannico, con la pronuncia scritta all’italiana: niente simboli fonetici da studiare.</p>
 

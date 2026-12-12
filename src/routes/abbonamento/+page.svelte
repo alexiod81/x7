@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import Flag from '../../lib/Flag.svelte';
 	import { account, loadAccount, hasCourse, COURSES, TRACKS, type Course } from '#lib/account.svelte';
 	import { PLANS, shopReady, checkoutUrl } from '#lib/abbonamento';
 	import { ui, tr3 } from '#lib/i18n.svelte';
@@ -54,11 +55,11 @@
 	{#each COURSES as c (c.id)}
 		{@const sub = subOf(c.id)}
 		<section class="box" class:ok={hasCourse(c.id)} id={c.id}>
-			<h2>{c.flag} {x('Famiglia', 'Семья', 'Family')} {pairName(c.id)}</h2>
+			<h2><Flag c="it" /> <Flag c={c.id} /> {x('Famiglia', 'Семья', 'Family')} {pairName(c.id)}</h2>
 			<p class="tracks">
 				{#each c.tracks as tk (tk)}
 					{@const tr = TRACKS.find((z) => z.id === tk)!}
-					<a href={tr.home}>{tr.flag} {tr.name[ui.lang]}</a>
+					<a href={tr.home}><Flag c={tr.id.split('-')[0]} /> → <Flag c={tr.id.split('-')[1]} /> {tr.name[ui.lang]}</a>
 				{/each}
 			</p>
 			{#if hasCourse(c.id)}

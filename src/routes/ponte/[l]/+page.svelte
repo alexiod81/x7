@@ -11,10 +11,11 @@
 	import { t, tr3, ui } from '#lib/i18n.svelte';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import Speed from '../../../lib/Speed.svelte';
+	import Flag from '../../../lib/Flag.svelte';
 	let { data } = $props();
 	const l = $derived(data.l);
 	const x = (it: string, ru: string, en: string) => tr3({ it, ru, en });
-	const other = $derived(l === 'ru' ? { flag: '🇷🇺', name: t('lang.ru') } : { flag: '🇬🇧', name: t('lang.en') });
+	const other = $derived(l === 'ru' ? { flag: 'ru', name: t('lang.ru') } : { flag: 'en', name: t('lang.en') });
 
 	$effect(() => {
 		const token = account.session?.access_token;
@@ -53,7 +54,7 @@
 
 <svelte:head><title>Paroloop · {t('nav.bridge')}</title></svelte:head>
 
-<h1>🌉 {t('nav.bridge')} · 🇮🇹 ↔ {other.flag}</h1>
+<h1>🌉 {t('nav.bridge')} · <Flag c="it" /> ↔ <Flag c={other.flag} /></h1>
 <p class="lead">
 	{x(
 		`Un gioco per due: chi parla italiano e chi parla ${l === 'ru' ? 'russo' : 'inglese'}. Guardate il disegno: ognuno dice la parola nella sua lingua, poi provate a dirla nella lingua dell’altro. Girate la carta per controllare e ascoltare.`,
@@ -85,13 +86,13 @@
 			{:else}
 				<div class="two">
 					<button type="button" class="side it" onclick={() => speakIt(cur.it)}>
-						<span class="flag">🇮🇹</span>
+						<span class="flag"><Flag c="it" /></span>
 						<b lang="it">{cur.it}</b>
 						{#if ui.lang !== 'it'}<i>{cur.tr}</i>{/if}
 						<small>🔊</small>
 					</button>
 					<button type="button" class="side nat" disabled={!canSayOther(cur)} onclick={() => sayOther(cur)}>
-						<span class="flag">{other.flag}</span>
+						<span class="flag"><Flag c={other.flag} /></span>
 						<b lang={l}>{cur.nat}</b>
 						{#if ui.lang === 'it' && otherTr(cur)}<i>{otherTr(cur)}</i>{/if}
 						{#if canSayOther(cur)}<small>🔊</small>{/if}
