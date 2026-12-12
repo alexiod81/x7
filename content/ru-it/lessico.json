@@ -5261,7 +5261,7 @@
 "concept": "C-E127",
 "volume": 1,
 "ru": "немно́го",
-"tr": "nimnóva",
+"tr": "nimnóga",
 "it": "un po'",
 "origin": "extra",
 "cat": "parole",
@@ -5730,7 +5730,7 @@
 "kind": "object",
 "gender": "m",
 "forms": "мужчи́ны",
-"forms_tr": "mushcíny",
+"forms_tr": "muscíny",
 "img": "/img/parole/C-E155.svg",
 "rel": [
 {
@@ -6750,7 +6750,7 @@
 "concept": "C-E234",
 "volume": 2,
 "ru": "пра́здник",
-"tr": "prázdnik",
+"tr": "práznik",
 "it": "festa",
 "origin": "extra",
 "cat": "gioco",
@@ -6758,7 +6758,7 @@
 "kind": "object",
 "gender": "m",
 "forms": "пра́здники",
-"forms_tr": "prázdniki",
+"forms_tr": "prázniki",
 "img": "/img/parole/C-E234.svg"
 },
 {
@@ -6872,7 +6872,7 @@
 "presenter": "kalyna",
 "kind": "action",
 "forms": "я просыпа́юсь, ты просыпа́ешься",
-"forms_tr": "ia prasypáius, ty prasypáishsia",
+"forms_tr": "ia prasypáius, ty prasypáishsa",
 "img": "/img/parole/C-E241.svg"
 },
 {
@@ -6886,7 +6886,7 @@
 "presenter": "kalyna",
 "kind": "action",
 "forms": "я умыва́юсь, ты умыва́ешься",
-"forms_tr": "ia umyváius, ty umyváishsia",
+"forms_tr": "ia umyváius, ty umyváishsa",
 "img": "/img/parole/C-E242.svg"
 },
 {
@@ -6900,7 +6900,7 @@
 "presenter": "kalyna",
 "kind": "action",
 "forms": "я одева́юсь, ты одева́ешься",
-"forms_tr": "ia adiváius, ty adiváishsia",
+"forms_tr": "ia adiváius, ty adiváishsa",
 "img": "/img/parole/C-E243.svg"
 },
 {
@@ -7042,7 +7042,7 @@
 "presenter": "kalyna",
 "kind": "action",
 "forms": "я ложу́сь, ты ложи́шься",
-"forms_tr": "ia lazhús, ty lazhíshsia",
+"forms_tr": "ia lazhús, ty lazhíshsa",
 "img": "/img/parole/C-E251.svg",
 "rel": [
 {
@@ -8329,7 +8329,7 @@
 "presenter": "milo",
 "kind": "action",
 "forms": "я е́зжу, ты е́здишь",
-"forms_tr": "ia iézzhu, ty iézdish",
+"forms_tr": "ia iézhu, ty iézdish",
 "img": "/img/parole/C-E341.svg",
 "rel": [
 {
@@ -8439,7 +8439,7 @@
 "presenter": "milo",
 "kind": "action",
 "forms": "я возвраща́юсь, ты возвраща́ешься",
-"forms_tr": "ia vazvrasciáius, ty vazvrasciáishsia",
+"forms_tr": "ia vazvrasciáius, ty vazvrasciáishsa",
 "img": "/img/parole/C-E346.svg"
 },
 {
@@ -8933,7 +8933,7 @@
 "concept": "C-E375",
 "volume": 3,
 "ru": "за́яц",
-"tr": "záits",
+"tr": "záiats",
 "it": "lepre",
 "origin": "extra",
 "cat": "animali",
@@ -8986,14 +8986,14 @@
 "concept": "C-E382",
 "volume": 3,
 "ru": "приезжа́ть",
-"tr": "priizzhát",
+"tr": "priizhát",
 "it": "arrivare (con un mezzo)",
 "origin": "extra",
 "cat": "azioni",
 "presenter": "milo",
 "kind": "action",
 "forms": "приезжа́ю, приезжа́ешь",
-"forms_tr": "priizzháiu, priizzháish"
+"forms_tr": "priizháiu, priizháish"
 },
 {
 "concept": "C-E383",
@@ -9139,7 +9139,7 @@
 "presenter": "fleur",
 "kind": "action",
 "forms": "он сто́ит, они́ сто́ят",
-"forms_tr": "on stóit, aní stóit",
+"forms_tr": "on stóit, aní stóiat",
 "img": "/img/parole/C-E403.svg",
 "rel": [
 {
@@ -9264,7 +9264,7 @@
 "concept": "C-E411",
 "volume": 4,
 "ru": "до́рого",
-"tr": "dórava",
+"tr": "dóraga",
 "it": "costa caro",
 "origin": "extra",
 "cat": "negozi",
@@ -10552,7 +10552,7 @@
 "presenter": "tomas",
 "kind": "quality",
 "forms": "счастли́вая, счастли́вое",
-"forms_tr": "scistlívaia, scistlívaie",
+"forms_tr": "scislívaia, scislívaie",
 "img": "/img/parole/C-E512.svg",
 "rel": [
 {
@@ -10585,14 +10585,14 @@
 "concept": "C-E514",
 "volume": 5,
 "ru": "гру́стный",
-"tr": "grústnyi",
+"tr": "grúsnyi",
 "it": "triste",
 "origin": "extra",
 "cat": "emozioni",
 "presenter": "tomas",
 "kind": "quality",
 "forms": "гру́стная, гру́стное",
-"forms_tr": "grústnaia, grústnaie",
+"forms_tr": "grúsnaia, grúsnaie",
 "img": "/img/parole/C-E514.svg",
 "rel": [
 {
@@ -11263,7 +11263,7 @@
 "presenter": "tomas",
 "kind": "phrase",
 "forms": "я занима́юсь, ты занима́ешься",
-"forms_tr": "ia zanimáius, ty zanimáishsia",
+"forms_tr": "ia zanimáius, ty zanimáishsa",
 "img": "/img/parole/C-E553.svg",
 "rel": [
 {
@@ -11403,7 +11403,7 @@
 "presenter": "tomas",
 "kind": "action",
 "forms": "интересу́юсь, интересу́ешься",
-"forms_tr": "intirisúius, intirisúishsia"
+"forms_tr": "intirisúius, intirisúishsa"
 },
 {
 "concept": "C-E601",
@@ -12311,7 +12311,7 @@
 "concept": "C-E663",
 "volume": 6,
 "ru": "по́здно",
-"tr": "pózdna",
+"tr": "pózna",
 "it": "tardi",
 "origin": "extra",
 "cat": "tempo",
@@ -12549,7 +12549,7 @@
 "presenter": "esmee",
 "kind": "action",
 "forms": "я учу́сь, ты у́чишься",
-"forms_tr": "ia uciús, ty úcishsia",
+"forms_tr": "ia uciús, ty úcishsa",
 "img": "/img/parole/C-E702.svg"
 },
 {
@@ -13284,7 +13284,7 @@
 "presenter": "esmee",
 "kind": "action",
 "forms": "я встреча́юсь, ты встреча́ешься",
-"forms_tr": "ia fstriciáius, ty fstriciáishsia",
+"forms_tr": "ia fstriciáius, ty fstriciáishsa",
 "img": "/img/parole/C-E747.svg"
 },
 {
@@ -13298,7 +13298,7 @@
 "presenter": "esmee",
 "kind": "action",
 "forms": "я знако́млюсь, ты знако́мишься",
-"forms_tr": "ia znakómlius, ty znakómishsia",
+"forms_tr": "ia znakómlius, ty znakómishsa",
 "img": "/img/parole/C-E748.svg"
 },
 {

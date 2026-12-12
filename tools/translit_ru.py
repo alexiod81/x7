@@ -4,13 +4,17 @@ V="аеёиоуыэюя"
 VOICED={"б":"п","в":"ф","г":"к","д":"т","ж":"ш","з":"с"}
 UNV={v:k for k,v in VOICED.items()}
 VLESS=set("пфктшсхцчщ")
-SPECIAL={"поздно":"pózna","шестнадцать":"shysnáttsat","в":"v","счастливый":"scislívyi","мужчина":"musciína","горячий":"gariácii","горячая":"gariáciaia","горячее":"gariáciie","мороженое":"marózhynaie","лёгкий":"liókhkii","шестьдесят":"shyzdisiát","пятьдесят":"pidisiát","мягкий":"miákhkii","солнце":"sóntse","лестница":"liésnitsa","грустно":"grúsna","здравствуйте":"zdrástvuitie","чувствуешь":"ciústvuish","чувствовать":"ciústvavat","что":"shto","чтобы":"shtoby","конечно":"kaniéshna","сегодня":"sivódnia","его":"ivó","её":"iió","много":"mnóga","немного":"nimnóga","дорого":"dóraga","строго":"stróga","дарио":"Dário","мило":"Mílo","эсме":"Esmé","томас":"Tómas","сейчас":"siciás","лучше":"lúcshe","флёр":"Fliór","эсме":"Esmé"}
+SPECIAL={"поздно":"pózna","шестнадцать":"shysnáttsat","в":"v","счастливый":"scislívyi","мужчина":"musciína","горячий":"gariácii","горячая":"gariáciaia","горячее":"gariáciie","мороженое":"marózhynaie","лёгкий":"liókhkii","шестьдесят":"shyzdisiát","пятьдесят":"pidisiát","мягкий":"miákhkii","солнце":"sóntse","лестница":"liésnitsa","грустно":"grúsna","здравствуйте":"zdrástvuitie","чувствуешь":"ciústvuish","чувствовать":"ciústvavat","что":"shto","чтобы":"shtóby","конечно":"kaniéshna","сегодня":"sivódnia","его":"ivó","её":"iió","много":"mnóga","немного":"nimnóga","дорого":"dóraga","строго":"stróga","дарио":"Dário","мило":"Mílo","эсме":"Esmé","томас":"Tómas","сейчас":"siciás","лучше":"lúcshe","флёр":"Fliór","эсме":"Esmé"}
 LAT={"б":"b","в":"v","г":"g","д":"d","ж":"zh","з":"z","к":"k","л":"l","м":"m","н":"n","п":"p","р":"r","с":"s","т":"t","ф":"f","х":"kh","ц":"ts","ч":"c","ш":"sh","щ":"sc","й":"i"}
 ACC={"a":"á","e":"é","i":"í","o":"ó","u":"ú","y":"ý"}
 def word(w):
     lw=w.lower()
     key=lw.replace(A,"")
     if key in SPECIAL: return SPECIAL[key]
+    # gruppi di consonanti che si semplificano nella pronuncia
+    for a,b in (("сч","щ"),("жч","щ"),("зч","щ"),("вств","ств"),("стн","сн"),("здн","зн"),("стл","сл"),("лнц","нц"),("рдц","рц"),("зж","ж")):
+        lw=lw.replace(a,b)
+    refl=bool(re.search(r"(шься|лся)$",lw.replace(A,"")))
     # stress index
     chars=[];stress=None
     for c in lw:
@@ -60,7 +64,7 @@ def word(w):
                 if after_vowel and not st: r=("e" if prev=="и" else "ie") if final else "i"
             elif c=="я":
                 if st or final: r="a" if soft_sib else "ia"
-                else: r="ia" if prev is None else "i"
+                else: r="ia" if (prev is None or prev in V) else "i"
             elif c=="ю": r="u" if soft_sib else "iu"
             if c=="а" and soft_sib and not st and not final: r="i"
             if c=="а" and soft_sib and st: r="a"
@@ -75,7 +79,8 @@ def word(w):
             out.append(LAT.get(c,c))
         prev=c
     r="".join(out)
-    r=re.sub(r"tsia$","tsa",r).replace("tsa",'tsa')
+    r=re.sub(r"tsia$","tsa",r)
+    if refl: r=re.sub(r"sia$","sa",r)
     # ч/щ before consonant or end: c' / sc'  (ci before i)
     r=re.sub(r"(s?c)(?=[^aeiouyáéíóúý]|$)",r"\1'",r)
     r=r.replace("c'i","ci")
