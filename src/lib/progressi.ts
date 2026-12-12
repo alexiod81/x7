@@ -34,6 +34,8 @@ export type TrackStats = {
 export type LearnerStats = {
 	l: Learner; lane: Lane; main: PairId | null;
 	last: string | null; week: { day: string; n: number }[]; days30: number; streak: number; actions7: number;
+	/** minuti attivi negli ultimi 7 giorni (evento 'tempo') */
+	minutes7: number;
 	pron: { n: number; avg: number } | null;
 	tracks: TrackStats[];
 };
@@ -120,7 +122,8 @@ export function statsOf(l: Learner, all: { events: Ev[]; states: St[] }): Learne
 	let streak = 0;
 	for (let i = perDay.has(today()) ? 0 : 1; perDay.has(daysAgo(i)); i++) streak++;
 	const d7 = daysAgo(6);
-	const actions7 = ev.filter((e) => day(e.at) >= d7).length;
+	const actions7 = ev.filter((e) => day(e.at) >= d7 && e.type !== 'tempo').length;
+	const minutes7 = Math.round(ev.filter((e) => e.type === 'tempo' && day(e.at) >= d7).reduce((a, e) => a + Number(e.result?.s ?? 0), 0) / 60);
 	const prons = ev.filter((e) => e.type === 'pron' && typeof e.result?.score === 'number').slice(-20);
 	const pron = prons.length ? { n: prons.length, avg: Math.round(prons.reduce((a, e) => a + (e.result!.score as number), 0) / prons.length) } : null;
 
@@ -131,7 +134,7 @@ export function statsOf(l: Learner, all: { events: Ev[]; states: St[] }): Learne
 	for (const s of st) { const t = keyTrack(s.item); if (t) used.add(t); }
 	const order = [...(main ? [main] : []), ...PAIRS.map((p) => p.id).filter((t) => t !== main && used.has(t))];
 	const tracks = order.map((t) => trackStats(t, lane, ev.filter((e) => evTrack(e) === t), st.filter((s) => keyTrack(s.item) === t)));
-	return { l, lane, main, last: ev.length ? ev[ev.length - 1].at : null, week, days30, streak, actions7, pron, tracks };
+	return { l, lane, main, last: ev.length ? ev[ev.length - 1].at : null, week, days30, streak, actions7, minutes7, pron, tracks };
 }
 
 const PART_ORDER = ['lessico', 'lettura', 'ascolto', 'scrittura', 'parlato'];

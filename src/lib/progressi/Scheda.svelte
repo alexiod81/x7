@@ -37,7 +37,7 @@
 		{/each}
 		<p>
 			{#if s.streak > 1}🔥 {s.streak} {L('giorni di fila', 'дней подряд', 'days in a row')} · {/if}
-			{s.days30} {L('giorni attivi nell’ultimo mese', 'активных дней за месяц', 'active days this month')} · {s.actions7} {L('attività in 7 giorni', 'действий за 7 дней', 'actions in 7 days')}
+			{#if s.minutes7}⏱ {s.minutes7} {L('minuti questa settimana', 'мин. за неделю', 'minutes this week')} · {/if}{s.days30} {L('giorni attivi nell’ultimo mese', 'активных дней за месяц', 'active days this month')} · {s.actions7} {L('attività in 7 giorni', 'действий за 7 дней', 'actions in 7 days')}
 		</p>
 	</section>
 

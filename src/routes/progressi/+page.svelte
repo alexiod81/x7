@@ -92,7 +92,7 @@
 					{@const tip = advice(s)[0]}
 					<button type="button" class="card" class:me={s.l.id === account.activeId} onclick={() => open(s.l.id)}>
 						<span class="top"><span class="dot" style={`background:${character(s.l.avatar ?? '').color}`}></span><strong>{s.l.nickname}</strong><small>{pairName(s.main)}</small></span>
-						<span class="week">{#each s.week as d (d.day)}<i class:on={d.n > 0}></i>{/each}<small>{ago(s.last)}</small></span>
+						<span class="week">{#each s.week as d (d.day)}<i class:on={d.n > 0}></i>{/each}<small>{ago(s.last)}{#if s.minutes7} · ⏱ {s.minutes7} min{/if}</small></span>
 						{#if tk}
 							<span class="row"><b>{tk.known}</b> {L('parole sapute', 'слов выучено', 'words known')} · <b>{tk.seen}</b> {L('incontrate', 'встречено', 'met')}</span>
 							<span class="row">{L('Tappa', 'Этап', 'Stop')} {tappaNow(s)} · {tr3(TAPPE[tappaNow(s) - 1])}{#if tk.ex7.n} · {L('esercizi', 'упражнения', 'exercises')} {pct(tk.ex7)}%{/if}</span>

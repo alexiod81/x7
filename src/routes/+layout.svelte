@@ -9,6 +9,7 @@
 	import { page } from '$app/state';
 	import { afterNavigate, goto } from '$app/navigation';
 	import { logVisit } from '#lib/visite';
+	import { startTempo } from '#lib/tempo';
 	import { isPublicPath } from '#lib/site';
 	import { markFromPath, syncAccount } from '#lib/mappa.svelte';
 	import NavIcon from '../lib/mappa/NavIcon.svelte';
@@ -18,6 +19,7 @@
 	import '@fontsource/nunito/700.css';
 	import '@fontsource/nunito/800.css';
 	import '@fontsource/baloo-2/800.css';
+	onMount(() => startTempo());
 	onMount(() => {
 		initSettings();
 		initUi();
