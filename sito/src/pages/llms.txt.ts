@@ -10,7 +10,7 @@ export async function GET() {
   const friends = FRIENDS.map((f) => f.name).join(', ');
   const body = `# Paroloop
 
-> Paroloop è un metodo per imparare le lingue in famiglia partendo dall'italiano: libri illustrati bilingui (cartacei, su Amazon) da leggere insieme ai figli, con un QR su ogni doppia pagina che apre il portale web, dove si ascoltano i personaggi con voci madrelingua, si ripassano le parole con carte illustrate e si gioca. Pensato soprattutto per le famiglie miste e bilingui in Italia (per esempio italo-russe o con un genitore di lingua inglese) che vogliono mantenere la lingua di casa, e per i genitori che la regalano ai figli partendo da zero; bambini dai 2 anni; usato anche a scuola e da adulti principianti, dal livello A0 all'A1.
+> Paroloop («Imparare le lingue ad ogni età, anche in famiglia») è un metodo per imparare le lingue partendo dall'italiano: libri illustrati bilingui (cartacei, su Amazon) da leggere insieme ai figli, con un QR su ogni doppia pagina che apre il portale web, dove si ascoltano i personaggi con voci madrelingua, si ripassano le parole con carte illustrate e si gioca. Pensato soprattutto per le famiglie miste e bilingui in Italia (per esempio italo-russe o con un genitore di lingua inglese) che vogliono mantenere la lingua di casa, e per i genitori che la regalano ai figli partendo da zero; bambini dai 2 anni; usato anche a scuola e da adulti principianti, dal livello A0 all'A1.
 
 Fatti principali:
 - Lingue: italiano → inglese britannico (libri e percorso da ${EN_LAUNCH}; i suoni dell'inglese sono già online, gratis) e italiano → russo (disponibile ora, adatto anche alle famiglie bilingui). In programma: spagnolo, tedesco, olandese, francese.
@@ -23,10 +23,10 @@ Fatti principali:
 
 ## Pagine principali
 - [Home](${SITE}/): il metodo in breve: imparare le lingue ad ogni età, anche in famiglia
-- [Imparare in famiglia](${SITE}/famiglie): perché funziona leggere insieme ai figli, la routine di 10 minuti, domande dei genitori
+- [Famiglie miste e bilingui](${SITE}/famiglie): come mantenere la lingua di casa leggendo insieme, il genitore italiano legge con la pronuncia scritta, la routine di 10 minuti, domande dei genitori
 - [Come funziona](${SITE}/metodo): libro, QR, audio, carte e ripasso
-- [Imparare il russo](${SITE}/russo): alfabeto, prime parole e prima storia, gratis
-- [Imparare l'inglese](${SITE}/inglese): la collana italiano-inglese, da ${EN_LAUNCH}
+- [Russo per famiglie italo-russe](${SITE}/russo): mantenere il russo dei figli in Italia; alfabeto, prime parole e prima storia, gratis
+- [Inglese per bambini in famiglia](${SITE}/inglese): la collana italiano-inglese, anche per famiglie con un genitore di lingua inglese, da ${EN_LAUNCH}
 - [I libri](${SITE}/libri): le due collane con titoli e stato di uscita
 - [Prezzi e abbonamento](${SITE}/abbonamento): cosa è gratis e cosa è incluso
 - [Per gli adulti e i genitori da zero](${SITE}/adulti), [per maestre e scuole](${SITE}/scuole)
