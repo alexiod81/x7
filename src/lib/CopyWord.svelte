@@ -3,6 +3,7 @@
 </script>
 
 <script lang="ts">
+	import { t } from '#lib/i18n.svelte';
 	/** «La penna lampo»: compare la parola (disegno, traduzione, lettura): ricopiala prima che scada il tempo.
 	 *  Tempo in base alla lunghezza, 10 parole, 3 vite. Tasti grandi con le lettere della parola e qualche lettera in più. */
 	import { onDestroy, onMount } from 'svelte';
@@ -116,9 +117,9 @@
 	<section class="end">
 		<GameIcon name="penna" size={80} />
 		<p class="big">⭐ {score}</p>
-		{#if score > record}<p class="rec">🏆 Nuovo record!</p>{:else}<p class="muted">Il tuo record: {record}</p>{/if}
-		<button class="primary" onclick={start}>Gioca ancora</button>
-		{#if onexit}<p><button class="link" onclick={onexit}>Scegli un altro gioco</button></p>{/if}
+		{#if score > record}<p class="rec">{t('g.record_new')}</p>{:else}<p class="muted">{t('g.record', { n: record })}</p>{/if}
+		<button class="primary" onclick={start}>{t('g.again')}</button>
+		{#if onexit}<p><button class="link" onclick={onexit}>{t('g.other')}</button></p>{/if}
 	</section>
 {:else}
 	<p class="bar">

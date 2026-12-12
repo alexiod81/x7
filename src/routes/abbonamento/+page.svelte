@@ -1,8 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { account, loadAccount, hasCourse, COURSES, type Course } from '#lib/account.svelte';
-	import { PLANS, shopReady, checkoutUrl, subFrom } from '#lib/abbonamento';
+	import { account, loadAccount, hasCourse, COURSES, TRACKS, type Course } from '#lib/account.svelte';
+	import { PLANS, PRICE, shopReady, checkoutUrl, subFrom } from '#lib/abbonamento';
+	import { ui, tr3 } from '#lib/i18n.svelte';
 	import LoginGate from '../../lib/LoginGate.svelte';
+	const x = (it: string, ru: string, en: string) => tr3({ it, ru, en });
 	let waiting = $state<Course | null>(null);
 	// ritorno dal pagamento (?ok=1&c=en): il webhook arriva in pochi secondi, ricarichiamo lo stato
 	onMount(() => {
@@ -20,48 +22,67 @@
 		}, 2000);
 		return () => clearInterval(t);
 	});
-	const fmt = (d?: string | null) => (d ? new Date(d).toLocaleDateString('it-IT') : '');
+	const locale = $derived(ui.lang === 'ru' ? 'ru-RU' : ui.lang === 'en' ? 'en-GB' : 'it-IT');
+	const fmt = (d?: string | null) => (d ? new Date(d).toLocaleDateString(locale) : '');
 	const subOf = (c: Course) => account.subs.find((s) => s.course === c && account.courses.includes(c));
-	const WHAT: Record<Course, string> = {
-		ru: 'tutte le carte del russo A0→A1, il Percorso A1 in 7 unità, il ripasso, i giochi e l’audio di ogni parola',
-		en: 'tutte le carte dell’inglese A0→A1, il Percorso A1 in 7 unità, il ripasso e i giochi'
-	};
+	const pairName = (c: Course) => (c === 'ru' ? x('italiano–russo', 'итальянский–русский', 'Italian–Russian') : x('italiano–inglese', 'итальянский–английский', 'Italian–English'));
+	const planName = (id: string) => (id.endsWith('mese') ? x('Mensile', 'Помесячно', 'Monthly') : x('Annuale', 'На год', 'Yearly'));
+	const INCL = $derived([
+		x('fino a 6 profili (bambini e adulti), ognuno con la sua lingua di casa', 'до 6 профилей (дети и взрослые), у каждого свой родной язык', 'up to 6 profiles (children and adults), each with their own home language'),
+		x('2 adulti con il proprio accesso (l’altro genitore si invita da «Profili»)', '2 взрослых со своим входом (второго родителя приглашают в «Профилях»)', '2 adults with their own sign-in (invite the other parent from «Profiles»)'),
+		x('le due direzioni: chi parla italiano impara l’altra lingua, chi parla l’altra lingua impara l’italiano', 'оба направления: кто говорит по-итальянски, учит другой язык, а кто говорит на другом языке — итальянский', 'both directions: Italian speakers learn the other language, and the other language’s speakers learn Italian'),
+		x('tutte le carte parola A0→A1, Percorso A1, le basi, ripasso, giochi e «Il ponte»', 'все карточки A0→A1, курс A1, основы, повторение, игры и «Мостик»', 'all A0→A1 word cards, the A1 course, the basics, review, games and «The bridge»'),
+		x('controllo della pronuncia con il microfono', 'проверка произношения через микрофон', 'pronunciation check with the microphone')
+	]);
 </script>
 
-<svelte:head><title>Paroloop · Abbonamento</title></svelte:head>
+<svelte:head><title>Paroloop · {x('Abbonamento Famiglia', 'Семейная подписка', 'Family subscription')}</title></svelte:head>
 
-<h1>Abbonamenti</h1>
-<p class="small">Un abbonamento per ogni lingua, valido per tutti i profili della famiglia. Gratis restano l’ascolto delle pagine dei libri, le carte delle parole scritte nei libri e l’alfabeto.</p>
-<LoginGate what="l’abbonamento">
+<h1>👪 {x('Abbonamento Famiglia', 'Семейная подписка', 'Family subscription')}</h1>
+<p class="lead">{x('Un abbonamento per tutta la famiglia, per ogni coppia di lingue. Vale nei due sensi: ognuno impara la lingua dell’altro, con i menu e le spiegazioni nella sua lingua.', 'Одна подписка на всю семью для каждой пары языков. Она работает в обе стороны: каждый учит язык другого, а меню и объяснения — на его родном языке.', 'One subscription for the whole family, for each language pair. It works both ways: everyone learns the other’s language, with menus and explanations in their own.')}</p>
+
+<div class="price">
+	<p><b>{PRICE.year}</b> {x('all’anno', 'в год', 'a year')} · {x('oppure', 'или', 'or')} <b>{PRICE.month}</b> {x('al mese', 'в месяц', 'a month')}</p>
+	<p class="founder">⭐ {x('Prezzo fondatore', 'Цена для первых', 'Founder price')}: <b>{PRICE.founder}</b> {x('il primo anno per chi si abbona entro', 'за первый год, если оформить до', 'for the first year if you subscribe by')} {PRICE.founderUntil[ui.lang]}.</p>
+	<p class="small">{x('Seconda coppia di lingue a metà prezzo.', 'Вторая пара языков — за полцены.', 'Second language pair at half price.')}</p>
+</div>
+
+<h2>{x('Che cosa comprende', 'Что входит', 'What’s included')}</h2>
+<ul class="incl">{#each INCL as i (i)}<li>✓ {i}</li>{/each}</ul>
+<p class="small">{x('Gratis per sempre: l’ascolto delle pagine dei libri (QR), le carte delle parole scritte nei libri, l’alfabeto russo e i suoni dell’inglese e dell’italiano.', 'Бесплатно всегда: чтение и прослушивание страниц книг (QR), карточки слов из книг, русский алфавит и звуки английского и итальянского.', 'Always free: listening to the book pages (QR), the word cards from the books, the Russian alphabet and the sounds of English and Italian.')}</p>
+
+<LoginGate what={x('l’abbonamento', 'подписку', 'the subscription')}>
 	{#each COURSES as c (c.id)}
 		{@const sub = subOf(c.id)}
 		<section class="box" class:ok={hasCourse(c.id)} id={c.id}>
-			<h2>{c.flag} Corso di {c.name}</h2>
+			<h2>{c.flag} {x('Famiglia', 'Семья', 'Family')} {pairName(c.id)}</h2>
+			<p class="tracks">
+				{#each c.tracks as tk (tk)}
+					{@const tr = TRACKS.find((z) => z.id === tk)!}
+					<a href={tr.home}>{tr.flag} {tr.name[ui.lang]}</a>
+				{/each}
+			</p>
 			{#if hasCourse(c.id)}
-				<p class="big">✅ Abbonamento attivo</p>
+				<p class="big">✅ {x('Abbonamento attivo', 'Подписка активна', 'Subscription active')}</p>
 				{#if sub?.status === 'cancelled' && sub.ends_at}
-					<p>Disdetto: resta attivo fino al {fmt(sub.ends_at)}.</p>
+					<p>{x('Disdetto: resta attivo fino al', 'Отменена: действует до', 'Cancelled: active until')} {fmt(sub.ends_at)}.</p>
 				{:else if sub?.renews_at}
-					<p>Prossimo rinnovo: {fmt(sub.renews_at)}.</p>
+					<p>{x('Prossimo rinnovo', 'Следующее продление', 'Next renewal')}: {fmt(sub.renews_at)}.</p>
 				{/if}
 				{#if sub?.portal_url}
-					<p><a href={sub.portal_url} rel="noopener">Gestisci o disdici l’abbonamento</a></p>
+					<p><a href={sub.portal_url} rel="noopener">{x('Gestisci o disdici l’abbonamento', 'Управлять или отменить подписку', 'Manage or cancel the subscription')}</a></p>
 				{/if}
-				<p><a class="btn" href={c.home}>Vai al corso di {c.name} →</a></p>
 			{:else if waiting === c.id}
-				<p>Pagamento ricevuto, sto attivando l’abbonamento…</p>
+				<p>{x('Pagamento ricevuto, sto attivando l’abbonamento…', 'Оплата получена, включаю подписку…', 'Payment received, activating the subscription…')}</p>
+			{:else if shopReady(c.id)}
+				<div class="plans">
+					{#each PLANS.filter((p) => p.url && p.course === c.id) as p (p.id)}
+						<a class="btn" href={checkoutUrl(p.url, c.id)}>{planName(p.id)} · {p.price}</a>
+					{/each}
+				</div>
+				<p class="small">{x('Pagamento sicuro tramite Lemon Squeezy. Puoi disdire quando vuoi.', 'Безопасная оплата через Lemon Squeezy. Отменить можно в любой момент.', 'Secure payment via Lemon Squeezy. Cancel any time.')}</p>
 			{:else}
-				<p>Si aprono {WHAT[c.id]}.</p>
-				{#if shopReady(c.id)}
-					<div class="plans">
-						{#each PLANS.filter((p) => p.url && p.course === c.id) as p (p.id)}
-							<a class="btn" href={checkoutUrl(p.url, c.id)}>{p.name}{#if p.price} · {p.price}{/if}</a>
-						{/each}
-					</div>
-					<p class="small">Pagamento sicuro tramite Lemon Squeezy. Puoi disdire quando vuoi.</p>
-				{:else}
-					<p class="when">Online da {subFrom(c.id)}.</p>
-				{/if}
+				<p class="when">{x('Online da', 'Онлайн с', 'Online from')} {subFrom(c.id)}.</p>
 			{/if}
 		</section>
 	{/each}
@@ -76,4 +97,13 @@
 	.when { font-weight: 800; margin-top: 0.6rem; }
 	.small { color: #6b7280; font-size: 0.9rem; }
 	.plans { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 0.4rem; }
+	.lead { color: #4b5563; }
+	.price { background: white; border: 3px solid var(--ink); border-radius: 18px; padding: 0.6rem 1rem; box-shadow: 0 4px 0 var(--ink); margin: 0.8rem 0; }
+	.price p { margin: 0.3rem 0; }
+	.price b { font-size: 1.2rem; }
+	.founder { color: #92400e; }
+	.incl { list-style: none; padding: 0; display: grid; gap: 0.3rem; }
+	.tracks { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-weight: 700; }
+	.tracks a { text-decoration: none; }
+	h2 { margin-top: 1rem; }
 </style>

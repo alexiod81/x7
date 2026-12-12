@@ -1,0 +1,895 @@
+{
+ "groups": {
+  "vocali": {
+   "label": "Vowels",
+   "color": "#1f8fbf"
+  },
+  "cg": {
+   "label": "C and G: hard or soft",
+   "color": "#e07b24"
+  },
+  "altre": {
+   "label": "Other consonants",
+   "color": "#6b7280"
+  },
+  "ritmo": {
+   "label": "Rhythm: double letters and stress",
+   "color": "#b04fc9"
+  }
+ },
+ "sounds": [
+  {
+   "slug": "vocali",
+   "group": "vocali",
+   "letters": "a e i o u",
+   "ipa": "a e i o u",
+   "how": "Five vowels, and each one always sounds clear and full, even when not stressed. What you see is what you say.",
+   "trap": "Don't reduce vowels: unstressed vowels never become «uh». Say «ba-na-na» with three clear a's, and never glide o into «ou».",
+   "ex": [
+    {
+     "it": "casa",
+     "tr": "KAH-sah",
+     "nat": "house",
+     "img": "/img/parole/C-216.webp",
+     "c": "C-216"
+    },
+    {
+     "it": "mare",
+     "tr": "MAH-reh",
+     "nat": "sea",
+     "img": "/img/parole/C-117.webp",
+     "c": "C-117"
+    },
+    {
+     "it": "vino",
+     "tr": "VEE-noh",
+     "nat": "wine"
+    },
+    {
+     "it": "sole",
+     "tr": "SOH-leh",
+     "nat": "sun",
+     "img": "/img/parole/C-133.webp",
+     "c": "C-133"
+    },
+    {
+     "it": "luna",
+     "tr": "LOO-nah",
+     "nat": "moon",
+     "img": "/img/parole/C-619.webp",
+     "c": "C-619"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "e-o",
+   "group": "vocali",
+   "letters": "e, o (è, ò)",
+   "ipa": "e ɛ o ɔ",
+   "how": "E and o can be closed or open: é like the e in «they» without the glide, è wider like «bed». The accent mark is written only at the end of a word: perché, caffè.",
+   "trap": "One difference matters a lot: e = «and», è = «is». Say è with your mouth more open.",
+   "ex": [
+    {
+     "it": "è",
+     "tr": "eh",
+     "nat": "is"
+    },
+    {
+     "it": "perché",
+     "tr": "pehr-KEH",
+     "nat": "why; because"
+    },
+    {
+     "it": "caffè",
+     "tr": "kahf-FEH",
+     "nat": "coffee",
+     "img": "/img/parole/C-E453.svg",
+     "c": "C-E453"
+    },
+    {
+     "it": "però",
+     "tr": "peh-ROH",
+     "nat": "but"
+    },
+    {
+     "it": "bello",
+     "tr": "BEHL-loh",
+     "nat": "beautiful",
+     "img": "/img/parole/C-406.webp",
+     "c": "C-406"
+    }
+   ],
+   "pairs": [
+    [
+     "e",
+     "è"
+    ]
+   ]
+  },
+  {
+   "slug": "dittonghi",
+   "group": "vocali",
+   "letters": "ia ie io iu · ua uo ui",
+   "ipa": "j w",
+   "how": "I and u next to another vowel glide and sound short, like «y» and «w»: piano [PYAH-no], uomo [WO-mo]. You hear both vowels.",
+   "ex": [
+    {
+     "it": "piano",
+     "tr": "PYAH-noh",
+     "nat": "slowly; piano",
+     "img": "/img/parole/C-507.webp",
+     "c": "C-507"
+    },
+    {
+     "it": "piede",
+     "tr": "PYEH-deh",
+     "nat": "foot",
+     "img": "/img/parole/C-522.webp",
+     "c": "C-522"
+    },
+    {
+     "it": "uomo",
+     "tr": "WOH-moh",
+     "nat": "man",
+     "img": "/img/parole/C-E155.svg",
+     "c": "C-E155"
+    },
+    {
+     "it": "nuovo",
+     "tr": "NWOH-voh",
+     "nat": "new",
+     "img": "/img/parole/C-E259.svg",
+     "c": "C-E259"
+    },
+    {
+     "it": "aiuto",
+     "tr": "ah-YOO-toh",
+     "nat": "help"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "c-dura",
+   "group": "cg",
+   "letters": "ca co cu · che chi",
+   "ipa": "k",
+   "how": "C before a, o, u sounds like «k». To keep the «k» before e and i, Italian writes ch: che [keh], chi [kee]. The h is silent, it just keeps the sound hard.",
+   "trap": "Ch is always «k», never the «ch» of «church»: chiave = [KYAH-veh].",
+   "ex": [
+    {
+     "it": "cane",
+     "tr": "KAH-neh",
+     "nat": "dog",
+     "img": "/img/parole/C-225.webp",
+     "c": "C-225"
+    },
+    {
+     "it": "cosa",
+     "tr": "KOH-sah",
+     "nat": "thing; what"
+    },
+    {
+     "it": "cuore",
+     "tr": "KWOH-reh",
+     "nat": "heart"
+    },
+    {
+     "it": "chiave",
+     "tr": "KYAH-veh",
+     "nat": "key",
+     "img": "/img/parole/C-E233.svg",
+     "c": "C-E233"
+    },
+    {
+     "it": "chi",
+     "tr": "kee",
+     "nat": "who"
+    }
+   ],
+   "pairs": [
+    [
+     "ce",
+     "che"
+    ],
+    [
+     "ci",
+     "chi"
+    ]
+   ]
+  },
+  {
+   "slug": "c-dolce",
+   "group": "cg",
+   "letters": "ce ci · cia cio ciu",
+   "ipa": "tʃ",
+   "how": "C before e and i sounds like «ch» in «church». If ci is followed by a, o or u, the i is silent: ciao = [CHOW], arancia = [a-RAN-cha].",
+   "ex": [
+    {
+     "it": "ciao",
+     "tr": "CHAH-oh",
+     "nat": "hi; bye",
+     "img": "/img/parole/C-101.webp",
+     "c": "C-101"
+    },
+    {
+     "it": "cena",
+     "tr": "CHEH-nah",
+     "nat": "dinner",
+     "img": "/img/parole/C-E459.svg",
+     "c": "C-E459"
+    },
+    {
+     "it": "cinque",
+     "tr": "CHEEN-kweh",
+     "nat": "five",
+     "img": "/img/parole/C-605.webp",
+     "c": "C-605"
+    },
+    {
+     "it": "cielo",
+     "tr": "CHEH-loh",
+     "nat": "sky",
+     "img": "/img/parole/C-132.webp",
+     "c": "C-132"
+    },
+    {
+     "it": "arancia",
+     "tr": "ah-RAHN-chah",
+     "nat": "orange",
+     "img": "/img/parole/C-E438.svg",
+     "c": "C-E438"
+    }
+   ],
+   "pairs": [
+    [
+     "ce",
+     "che"
+    ],
+    [
+     "ci",
+     "chi"
+    ]
+   ]
+  },
+  {
+   "slug": "g-dura",
+   "group": "cg",
+   "letters": "ga go gu · ghe ghi",
+   "ipa": "ɡ",
+   "how": "G before a, o, u sounds like «g» in «go». Before e and i Italian writes gh to keep it hard: spaghetti, ghiaccio [GYAH-cho].",
+   "ex": [
+    {
+     "it": "gatto",
+     "tr": "GAHT-toh",
+     "nat": "cat",
+     "img": "/img/parole/C-223.webp",
+     "c": "C-223"
+    },
+    {
+     "it": "gonna",
+     "tr": "GOHN-nah",
+     "nat": "skirt",
+     "img": "/img/parole/C-E525.svg",
+     "c": "C-E525"
+    },
+    {
+     "it": "gufo",
+     "tr": "GOO-foh",
+     "nat": "owl"
+    },
+    {
+     "it": "spaghetti",
+     "tr": "spah-GEHT-tee",
+     "nat": "spaghetti"
+    },
+    {
+     "it": "ghiaccio",
+     "tr": "GYAHCH-choh",
+     "nat": "ice"
+    }
+   ],
+   "pairs": [
+    [
+     "ge",
+     "ghe"
+    ],
+    [
+     "gi",
+     "ghi"
+    ]
+   ]
+  },
+  {
+   "slug": "g-dolce",
+   "group": "cg",
+   "letters": "ge gi · gia gio giu",
+   "ipa": "dʒ",
+   "how": "G before e and i sounds like «j» in «jam». In gia, gio, giu the i is silent: giallo = [JAL-lo].",
+   "ex": [
+    {
+     "it": "gelato",
+     "tr": "jeh-LAH-toh",
+     "nat": "ice cream",
+     "img": "/img/parole/C-E449.svg",
+     "c": "C-E449"
+    },
+    {
+     "it": "giallo",
+     "tr": "JAHL-loh",
+     "nat": "yellow",
+     "img": "/img/parole/C-410.webp",
+     "c": "C-410"
+    },
+    {
+     "it": "giorno",
+     "tr": "JOHR-noh",
+     "nat": "day",
+     "img": "/img/parole/C-631.webp",
+     "c": "C-631"
+    },
+    {
+     "it": "gioco",
+     "tr": "JOH-koh",
+     "nat": "game",
+     "img": "/img/parole/C-E733.svg",
+     "c": "C-E733"
+    },
+    {
+     "it": "giraffa",
+     "tr": "jee-RAHF-fah",
+     "nat": "giraffe"
+    }
+   ],
+   "pairs": [
+    [
+     "ge",
+     "ghe"
+    ],
+    [
+     "gi",
+     "ghi"
+    ]
+   ]
+  },
+  {
+   "slug": "sc",
+   "group": "cg",
+   "letters": "sce sci · sca sco sche schi",
+   "ipa": "ʃ sk",
+   "how": "Sc before e and i sounds like «sh»: pesce [PEH-sheh]. Before a, o, u and in sch it is «sk»: scuola [SKWO-la], schiena [SKYEH-na].",
+   "ex": [
+    {
+     "it": "pesce",
+     "tr": "PEH-sheh",
+     "nat": "fish",
+     "img": "/img/parole/C-127.webp",
+     "c": "C-127"
+    },
+    {
+     "it": "sci",
+     "tr": "shee",
+     "nat": "skis",
+     "img": "/img/parole/C-E558.svg",
+     "c": "C-E558"
+    },
+    {
+     "it": "scuola",
+     "tr": "SKWOH-lah",
+     "nat": "school",
+     "img": "/img/parole/C-323.webp",
+     "c": "C-323"
+    },
+    {
+     "it": "scarpa",
+     "tr": "SKAHR-pah",
+     "nat": "shoe"
+    },
+    {
+     "it": "tasca",
+     "tr": "TAH-skah",
+     "nat": "pocket"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "gn",
+   "group": "cg",
+   "letters": "gn",
+   "ipa": "ɲ",
+   "how": "Gn sounds like the «ny» in «canyon» or «onion»: bagno [BAH-nyo], montagna [mon-TAH-nya].",
+   "ex": [
+    {
+     "it": "bagno",
+     "tr": "BAH-nyoh",
+     "nat": "bathroom",
+     "img": "/img/parole/C-E218.svg",
+     "c": "C-E218"
+    },
+    {
+     "it": "montagna",
+     "tr": "mohn-TAH-nyah",
+     "nat": "mountain",
+     "img": "/img/parole/C-325.webp",
+     "c": "C-325"
+    },
+    {
+     "it": "sogno",
+     "tr": "SOH-nyoh",
+     "nat": "dream",
+     "img": "/img/parole/C-729.webp",
+     "c": "C-729"
+    },
+    {
+     "it": "gnomo",
+     "tr": "NYOH-moh",
+     "nat": "gnome"
+    },
+    {
+     "it": "lavagna",
+     "tr": "lah-VAH-nyah",
+     "nat": "blackboard",
+     "img": "/img/parole/C-137.webp",
+     "c": "C-137"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "gli",
+   "group": "cg",
+   "letters": "gli",
+   "ipa": "ʎ",
+   "how": "Gli sounds like the «lli» in «million»: famiglia [fa-MEE-lya], figlio [FEE-lyo]. The g is silent.",
+   "ex": [
+    {
+     "it": "famiglia",
+     "tr": "fah-MEE-lyah",
+     "nat": "family",
+     "img": "/img/parole/C-213.webp",
+     "c": "C-213"
+    },
+    {
+     "it": "figlio",
+     "tr": "FEE-lyoh",
+     "nat": "son",
+     "img": "/img/parole/C-E201.svg",
+     "c": "C-E201"
+    },
+    {
+     "it": "foglia",
+     "tr": "FOH-lyah",
+     "nat": "leaf"
+    },
+    {
+     "it": "aglio",
+     "tr": "AH-lyoh",
+     "nat": "garlic"
+    },
+    {
+     "it": "coniglio",
+     "tr": "koh-NEE-lyoh",
+     "nat": "rabbit"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "r",
+   "group": "altre",
+   "letters": "r · rr",
+   "ipa": "r",
+   "how": "Italian r is rolled or tapped with the tip of the tongue, like the «tt» in American «butter». Double rr is rolled longer.",
+   "trap": "Never say the English r, and always pronounce it, also at the end of a syllable: mare, porta, per.",
+   "ex": [
+    {
+     "it": "rana",
+     "tr": "RAH-nah",
+     "nat": "frog"
+    },
+    {
+     "it": "mare",
+     "tr": "MAH-reh",
+     "nat": "sea",
+     "img": "/img/parole/C-117.webp",
+     "c": "C-117"
+    },
+    {
+     "it": "treno",
+     "tr": "TREH-noh",
+     "nat": "train",
+     "img": "/img/parole/C-309.webp",
+     "c": "C-309"
+    },
+    {
+     "it": "porta",
+     "tr": "POHR-tah",
+     "nat": "door",
+     "img": "/img/parole/C-219.webp",
+     "c": "C-219"
+    },
+    {
+     "it": "terra",
+     "tr": "TEHR-rah",
+     "nat": "earth"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "z",
+   "group": "altre",
+   "letters": "z · zz",
+   "ipa": "ts dz",
+   "how": "Z sounds like «ts» in «cats» (pizza [PEET-tsa]) or like «dz» in «adze» (zero [DZEH-ro]). Never like the English z.",
+   "ex": [
+    {
+     "it": "pizza",
+     "tr": "PEETS-tsah",
+     "nat": "pizza"
+    },
+    {
+     "it": "zio",
+     "tr": "TSEE-oh",
+     "nat": "uncle",
+     "img": "/img/parole/C-E208.svg",
+     "c": "C-E208"
+    },
+    {
+     "it": "piazza",
+     "tr": "PYAHTS-tsah",
+     "nat": "square",
+     "img": "/img/parole/C-E318.svg",
+     "c": "C-E318"
+    },
+    {
+     "it": "zucchero",
+     "tr": "DZOOK-keh-roh",
+     "nat": "sugar",
+     "img": "/img/parole/C-E451.svg",
+     "c": "C-E451"
+    },
+    {
+     "it": "zero",
+     "tr": "DZEH-roh",
+     "nat": "zero",
+     "img": "/img/parole/C-E624.svg",
+     "c": "C-E624"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "s",
+   "group": "altre",
+   "letters": "s · ss",
+   "ipa": "s z",
+   "how": "S is usually «s». Between two vowels it sounds like «z» in northern Italy (casa [KAH-za]) and «s» in Rome and the south (casa [KAH-sa]): both are correct. Our pronunciation guides use «s». Before b, d, g, l, m, n, r, v it is «z»: sbaglio [ZBAH-lyo].",
+   "ex": [
+    {
+     "it": "sole",
+     "tr": "SOH-leh",
+     "nat": "sun",
+     "img": "/img/parole/C-133.webp",
+     "c": "C-133"
+    },
+    {
+     "it": "casa",
+     "tr": "KAH-sah",
+     "nat": "house",
+     "img": "/img/parole/C-216.webp",
+     "c": "C-216"
+    },
+    {
+     "it": "rosso",
+     "tr": "ROHS-soh",
+     "nat": "red",
+     "img": "/img/parole/C-408.webp",
+     "c": "C-408"
+    },
+    {
+     "it": "sport",
+     "tr": "spohrt",
+     "nat": "sport",
+     "img": "/img/parole/C-514.webp",
+     "c": "C-514"
+    },
+    {
+     "it": "sbaglio",
+     "tr": "ZBAH-lyoh",
+     "nat": "mistake"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "h",
+   "group": "altre",
+   "letters": "h",
+   "ipa": "—",
+   "how": "The letter h is never pronounced. It's used in ch, gh and in four forms of avere (to have): ho, hai, ha, hanno, to tell them apart from o (or), ai, a, anno (year).",
+   "ex": [
+    {
+     "it": "ho",
+     "tr": "oh",
+     "nat": "I have"
+    },
+    {
+     "it": "hai",
+     "tr": "ahy",
+     "nat": "you have"
+    },
+    {
+     "it": "ha",
+     "tr": "ah",
+     "nat": "he/she has"
+    },
+    {
+     "it": "hanno",
+     "tr": "AHN-noh",
+     "nat": "they have"
+    },
+    {
+     "it": "hotel",
+     "tr": "oh-TEHL",
+     "nat": "hotel"
+    }
+   ],
+   "pairs": [
+    [
+     "ho",
+     "o"
+    ],
+    [
+     "hanno",
+     "anno"
+    ]
+   ]
+  },
+  {
+   "slug": "qu",
+   "group": "altre",
+   "letters": "qu",
+   "ipa": "kw",
+   "how": "Qu always sounds like «kw» in «quick»: quattro [KWAT-tro], acqua [AK-kwa].",
+   "ex": [
+    {
+     "it": "quattro",
+     "tr": "KWAHT-troh",
+     "nat": "four",
+     "img": "/img/parole/C-604.webp",
+     "c": "C-604"
+    },
+    {
+     "it": "quando",
+     "tr": "KWAHN-doh",
+     "nat": "when"
+    },
+    {
+     "it": "acqua",
+     "tr": "AHK-kwah",
+     "nat": "water",
+     "img": "/img/parole/C-118.webp",
+     "c": "C-118"
+    },
+    {
+     "it": "questo",
+     "tr": "KWEH-stoh",
+     "nat": "this"
+    },
+    {
+     "it": "quadro",
+     "tr": "KWAH-droh",
+     "nat": "painting",
+     "img": "/img/parole/C-720.webp",
+     "c": "C-720"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "l",
+   "group": "altre",
+   "letters": "l · ll",
+   "ipa": "l",
+   "how": "Italian l is always «light», like the l in «leaf», never the dark l of «ball». Double ll is held longer.",
+   "ex": [
+    {
+     "it": "latte",
+     "tr": "LAHT-teh",
+     "nat": "milk",
+     "img": "/img/parole/C-427.webp",
+     "c": "C-427"
+    },
+    {
+     "it": "libro",
+     "tr": "LEE-broh",
+     "nat": "book",
+     "img": "/img/parole/C-722.webp",
+     "c": "C-722"
+    },
+    {
+     "it": "palla",
+     "tr": "PAHL-lah",
+     "nat": "ball",
+     "img": "/img/parole/C-515.webp",
+     "c": "C-515"
+    },
+    {
+     "it": "sale",
+     "tr": "SAH-leh",
+     "nat": "salt",
+     "img": "/img/parole/C-E452.svg",
+     "c": "C-E452"
+    },
+    {
+     "it": "bello",
+     "tr": "BEHL-loh",
+     "nat": "beautiful",
+     "img": "/img/parole/C-406.webp",
+     "c": "C-406"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "ptc",
+   "group": "altre",
+   "letters": "p t c",
+   "ipa": "p t k",
+   "how": "P, t and c are said without the puff of air of English: put your hand in front of your mouth, you should feel almost nothing. Like the p in «spin», not in «pin».",
+   "ex": [
+    {
+     "it": "papà",
+     "tr": "pah-PAH",
+     "nat": "dad",
+     "img": "/img/parole/C-208.webp",
+     "c": "C-208"
+    },
+    {
+     "it": "tavolo",
+     "tr": "TAH-voh-loh",
+     "nat": "table",
+     "img": "/img/parole/C-221.webp",
+     "c": "C-221"
+    },
+    {
+     "it": "casa",
+     "tr": "KAH-sah",
+     "nat": "house",
+     "img": "/img/parole/C-216.webp",
+     "c": "C-216"
+    },
+    {
+     "it": "torta",
+     "tr": "TOHR-tah",
+     "nat": "cake",
+     "img": "/img/parole/C-228.webp",
+     "c": "C-228"
+    },
+    {
+     "it": "porta",
+     "tr": "POHR-tah",
+     "nat": "door",
+     "img": "/img/parole/C-219.webp",
+     "c": "C-219"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "doppie",
+   "group": "ritmo",
+   "letters": "bb cc dd ff gg ll mm nn pp rr ss tt zz",
+   "ipa": "ː",
+   "how": "A double consonant is held longer, with a tiny pause before it: palla [PAL-la]. It changes the meaning: palla (ball) ≠ pala (shovel), nonno (grandad) ≠ nono (ninth).",
+   "trap": "English has no double sounds: practise holding the consonant, like «bookcase» or «hot tea».",
+   "ex": [
+    {
+     "it": "palla",
+     "tr": "PAHL-lah",
+     "nat": "ball",
+     "img": "/img/parole/C-515.webp",
+     "c": "C-515"
+    },
+    {
+     "it": "nonno",
+     "tr": "NOHN-noh",
+     "nat": "grandad",
+     "img": "/img/parole/C-210.webp",
+     "c": "C-210"
+    },
+    {
+     "it": "mamma",
+     "tr": "MAHM-mah",
+     "nat": "mum",
+     "img": "/img/parole/C-207.webp",
+     "c": "C-207"
+    },
+    {
+     "it": "gatto",
+     "tr": "GAHT-toh",
+     "nat": "cat",
+     "img": "/img/parole/C-223.webp",
+     "c": "C-223"
+    },
+    {
+     "it": "sette",
+     "tr": "SEHT-teh",
+     "nat": "seven",
+     "img": "/img/parole/C-607.webp",
+     "c": "C-607"
+    }
+   ],
+   "pairs": [
+    [
+     "palla",
+     "pala"
+    ],
+    [
+     "nonno",
+     "nono"
+    ],
+    [
+     "caro",
+     "carro"
+    ],
+    [
+     "sete",
+     "sette"
+    ]
+   ]
+  },
+  {
+   "slug": "accento",
+   "group": "ritmo",
+   "letters": "à è é ì ò ù",
+   "ipa": "ˈ",
+   "how": "Most words are stressed on the second-to-last syllable: CA-sa, a-MI-co. Some on the third-to-last: TA-vo-lo, MAC-chi-na (learn them by ear). If the stress is on the last syllable, it is written: città, caffè, perché, papà.",
+   "trap": "On our cards the stressed syllable is always in CAPITALS in the pronunciation.",
+   "ex": [
+    {
+     "it": "amico",
+     "tr": "ah-MEE-koh",
+     "nat": "friend"
+    },
+    {
+     "it": "tavolo",
+     "tr": "TAH-voh-loh",
+     "nat": "table",
+     "img": "/img/parole/C-221.webp",
+     "c": "C-221"
+    },
+    {
+     "it": "macchina",
+     "tr": "MAHK-kee-nah",
+     "nat": "car",
+     "img": "/img/parole/C-310.webp",
+     "c": "C-310"
+    },
+    {
+     "it": "città",
+     "tr": "cheet-TAH",
+     "nat": "town",
+     "img": "/img/parole/C-318.webp",
+     "c": "C-318"
+    },
+    {
+     "it": "papà",
+     "tr": "pah-PAH",
+     "nat": "dad",
+     "img": "/img/parole/C-208.webp",
+     "c": "C-208"
+    }
+   ],
+   "pairs": [
+    [
+     "papa",
+     "papà"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '#lib/i18n.svelte';
 	/** «L'orecchio fino»: senti una parola e tocca la carta giusta tra tre (solo disegni: si gioca con l'orecchio).
 	 *  Dopo la risposta compaiono parola, lettura e traduzione. 10 parole. */
 	import { onMount } from 'svelte';
@@ -46,14 +47,14 @@
 	<section class="end">
 		<GameIcon name="orecchio" size={80} />
 		<p class="big">⭐ {score} / {rounds.length}</p>
-		<button class="primary" onclick={start}>Gioca ancora</button>
-		{#if onexit}<p><button class="link" onclick={onexit}>Scegli un altro gioco</button></p>{/if}
+		<button class="primary" onclick={start}>{t('g.again')}</button>
+		{#if onexit}<p><button class="link" onclick={onexit}>{t('g.other')}</button></p>{/if}
 	</section>
 {:else}
 	<p class="bar"><span>{i + 1} / {rounds.length}</span><span>⭐ {score}</span></p>
 	<section class="q">
-		<button type="button" class="hear" onclick={() => play(r.w.concept)}>🔊 Ascolta di nuovo</button>
-		<p class="muted">Quale carta hai sentito?</p>
+		<button type="button" class="hear" onclick={() => play(r.w.concept)}>{t('g.listen_again')}</button>
+		<p class="muted">{t('g.which_card')}</p>
 	</section>
 	<div class="cards">
 		{#each r.opts as o (o.concept)}
@@ -74,8 +75,8 @@
 		{/each}
 	</div>
 	{#if picked !== null}
-		<p class="muted center">Tocca una carta per sentirla.</p>
-		<button class="primary next" onclick={next}>Avanti →</button>
+		<p class="muted center">{t('g.tap_card')}</p>
+		<button class="primary next" onclick={next}>{t('g.next')}</button>
 	{/if}
 {/if}
 

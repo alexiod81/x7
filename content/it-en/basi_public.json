@@ -1,0 +1,178 @@
+[
+ {
+  "slug": "leggere",
+  "icon": "🔤",
+  "title": "Reading Italian aloud",
+  "units": [
+   1
+  ],
+  "n": 1,
+  "href": "/italiano/en/suoni"
+ },
+ {
+  "slug": "genere",
+  "icon": "🎨",
+  "title": "Masculine or feminine?",
+  "units": [
+   1,
+   2
+  ],
+  "n": 2,
+  "ready": true,
+  "idea": "In Italian every noun is masculine or feminine (there is no «it» gender for things). The last letter almost always tells you which. On the portal the colours help: blue = masculine, red = feminine."
+ },
+ {
+  "slug": "articoli",
+  "icon": "🏷️",
+  "title": "Il, la, un, una: articles",
+  "units": [
+   1,
+   2
+  ],
+  "n": 3,
+  "ready": true,
+  "idea": "Before a noun Italian almost always puts a little word, the article. Un, una = «a, an». Il, la = «the». It works like English, but the article changes with gender and the first letter of the word."
+ },
+ {
+  "slug": "plurale",
+  "icon": "🐟",
+  "title": "One or many: plurals",
+  "units": [
+   1,
+   2
+  ],
+  "n": 4,
+  "ready": true,
+  "idea": "In the plural Italian changes the last letter of the word, not by adding -s. The rule is simple: -o → -i, -a → -e, -e → -i. The article changes too."
+ },
+ {
+  "slug": "pronomi",
+  "icon": "🙋",
+  "title": "I, you, he… and polite «Lei»",
+  "units": [
+   1,
+   2
+  ],
+  "n": 5,
+  "ready": true,
+  "idea": "Subject pronouns: io, tu, lui, lei, noi, voi, loro. The big difference from English: Italians often drop them, because the verb ending already shows who is doing the action."
+ },
+ {
+  "slug": "essere-avere",
+  "icon": "🧩",
+  "title": "To be and to have: essere and avere",
+  "units": [
+   1,
+   2
+  ],
+  "n": 6,
+  "ready": true,
+  "idea": "The two most important verbs. Essere = to be (sono, sei, è…). Avere = to have (ho, hai, ha…). Italian also uses avere where English uses «to be»: «Ho sei anni» = «I am six»."
+ },
+ {
+  "slug": "verbi",
+  "icon": "🏃",
+  "title": "Verbs change: -are, -ere, -ire",
+  "units": [
+   2,
+   3
+  ],
+  "n": 7,
+  "ready": true,
+  "idea": "In the dictionary Italian verbs end in -are, -ere or -ire. Cut off those letters and add the ending for the person: parlare → parlo (I speak). Like «I go / he goes», but with an ending for every person."
+ },
+ {
+  "slug": "aggettivi",
+  "icon": "🎈",
+  "title": "What is it like? Adjectives",
+  "units": [
+   1,
+   2
+  ],
+  "n": 8,
+  "ready": true,
+  "idea": "Adjectives agree with the noun (masculine/feminine, one/many) and usually come AFTER it: «una casa grande» = «a big house»."
+ },
+ {
+  "slug": "possessivi",
+  "icon": "🎒",
+  "title": "My, your, his…",
+  "units": [
+   2
+  ],
+  "n": 9,
+  "ready": true,
+  "idea": "Possessives agree with the thing owned, not the owner, and usually come WITH an article: «il mio libro» = «my book» (literally «the my book»)."
+ },
+ {
+  "slug": "domande",
+  "icon": "❓",
+  "title": "Asking questions",
+  "units": [
+   1
+  ],
+  "n": 10,
+  "ready": true,
+  "idea": "The easiest question is the same sentence with rising intonation: «Sei stanco?» = «Are you tired?». No «do», no change of word order."
+ },
+ {
+  "slug": "negazione",
+  "icon": "🙅",
+  "title": "Saying no: non",
+  "units": [
+   1,
+   2
+  ],
+  "n": 11,
+  "ready": true,
+  "idea": "To make a sentence negative, put non before the verb. «No» is just the answer «no»."
+ },
+ {
+  "slug": "numeri",
+  "icon": "🔢",
+  "title": "Numbers 0 to 20 (and beyond)",
+  "units": [
+   1,
+   2
+  ],
+  "n": 12,
+  "ready": true,
+  "idea": "You need numbers from day one: age, phone, prices. Learn 0–20; after that everything follows one pattern: venti + uno = ventuno."
+ },
+ {
+  "slug": "c-e",
+  "icon": "👉",
+  "title": "C’è, ci sono · here, there · this, that",
+  "units": [
+   1,
+   3
+  ],
+  "n": 13,
+  "ready": true,
+  "idea": "C’è = «there is», ci sono = «there are». Questo = this (near), quello = that (far). Qui = here, lì = there."
+ },
+ {
+  "slug": "preposizioni",
+  "icon": "🧭",
+  "title": "Little words: a, in, di, da",
+  "units": [
+   2,
+   3
+  ],
+  "n": 14,
+  "ready": true,
+  "idea": "Prepositions are short but everywhere. The main ones: a (to, at — towns), in (in, to — countries, rooms), di (of, from), da (from, at someone's), con (with), per (for)."
+ },
+ {
+  "slug": "piacere",
+  "icon": "❤️",
+  "title": "Mi piace: I like",
+  "units": [
+   2,
+   4
+  ],
+  "n": 15,
+  "ready": true,
+  "idea": "Italian says «it pleases me», not «I like»: «Mi piace il gelato» = «I like ice cream». If you like several things: «Mi piacciono»."
+ }
+]

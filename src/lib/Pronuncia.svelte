@@ -2,6 +2,7 @@
 	// Microfono + giudizio della pronuncia di una parola (o sillaba/breve frase).
 	// Da solo gestisce: accesso, abbonamento al corso, consenso dell'adulto, registrazione, risultato lettera per lettera.
 	import { account, hasCourse, logEvent, type Course } from '#lib/account.svelte';
+	import { t } from '#lib/i18n.svelte';
 	import { subFrom, shopReady } from '#lib/abbonamento';
 	import {
 		assess, record, canRecord, hasConsent, giveConsent, revokeConsent, verdict, level, target,
@@ -15,7 +16,7 @@
 		onplay,
 		onresult,
 		reveal = true,
-		label = '🎤 Prova a dirla',
+		label = '',
 		focus
 	}: {
 		text: string; pair: Pair; item?: string;
@@ -26,8 +27,9 @@
 		focus?: { letter?: string; ipa?: string; name: string };
 	} = $props();
 
-	const course: Course = $derived(pair === 'en-it' ? 'en' : 'ru');
-	const lang = $derived(pair === 'en-it' ? 'en-GB' : 'ru');
+	const course: Course = $derived(pair === 'en-it' || pair === 'it-en' ? 'en' : 'ru');
+	const lang = $derived(pair === 'en-it' ? 'en-GB' : pair === 'ru-it' ? 'ru' : 'it');
+	const parts = (s: string) => s.split(/\{\/?a\}/);
 	let consent = $state(hasConsent());
 	let adult = $state(false);
 	let phase = $state<'idle' | 'rec' | 'wait' | 'done' | 'err'>('idle');
@@ -51,7 +53,7 @@
 			phase = 'rec';
 		} catch {
 			phase = 'err';
-			err = 'Non riesco a usare il microfono. Controlla di aver dato il permesso al browser.';
+			err = t('pr.mic_err');
 		}
 	}
 	async function finish() {
@@ -67,7 +69,7 @@
 			if (item) void logEvent('pron', item, { score: res.score, provider: res.provider });
 		} catch (e) {
 			phase = 'err';
-			err = e instanceof PronunciaError ? e.message : 'Non sono riuscito a sentire bene, riprova.';
+			err = e instanceof PronunciaError ? e.message : t('pr.heard_err');
 		}
 	}
 	const v = $derived(res ? verdict(res) : null);
@@ -94,22 +96,19 @@
 
 <section class="pron">
 	{#if !account.ready}
-		<p class="small">Carico…</p>
+		<p class="small">{t('gate.loading')}</p>
 	{:else if !account.session}
-		<p class="small">🎤 Per controllare la pronuncia <a href="/profili" onclick={remember}>accedi</a> (serve l’abbonamento).</p>
+		{@const p = parts(t('pr.login'))}<p class="small">{p[0]}<a href="/profili" onclick={remember}>{p[1]}</a>{p[2]}</p>
 	{:else if !hasCourse(course)}
-		<p class="small">🔒 Il controllo della pronuncia è compreso nell’abbonamento{#if !shopReady(course)}, online da {subFrom(course)}{/if}. <a href={`/abbonamento#${course}`}>Scopri</a></p>
+		<p class="small">{t('pr.paid')}{#if !shopReady(course)} {t('gate.from', { when: subFrom(course) })}{/if} <a href={`/abbonamento#${course}`}>{t('gate.discover')}</a></p>
 	{:else if !canRecord()}
-		<p class="small">🎤 Questo browser non permette di usare il microfono. Prova con Chrome o Safari aggiornati.</p>
+		<p class="small">{t('pr.nomic')}</p>
 	{:else if !consent}
 		<div class="consent">
-			<p><b>🎤 Controllo della pronuncia</b></p>
-			<p class="small">
-				Quando premi il microfono registriamo pochi secondi di voce e li mandiamo a Microsoft Azure solo per dare il voto alla
-				pronuncia. La voce <b>non viene salvata</b>, né da noi né per addestrare programmi: teniamo solo il voto, nei progressi del profilo.
-			</p>
-			<label><input type="checkbox" bind:checked={adult} /> Sono un adulto (il genitore o l’insegnante, se parla un bambino) e do il consenso.</label>
-			<p><button type="button" class="primary" disabled={!adult} onclick={agree}>Attiva il microfono</button></p>
+			<p><b>{t('pr.c_title')}</b></p>
+			<p class="small">{t('pr.c_text')}</p>
+			<label><input type="checkbox" bind:checked={adult} /> {t('pr.c_adult')}</label>
+			<p><button type="button" class="primary" disabled={!adult} onclick={agree}>{t('pr.c_on')}</button></p>
 		</div>
 	{:else}
 		{#if phase === 'done' && res}
@@ -125,9 +124,9 @@
 					{:else}<span class={`l ${level(w.score)}`}>{w.text}</span>{/if}
 				</p>
 			{/each}
-			{#if focus && focusScore != null}<p class={`focus ${level(focusScore)}`}>Il suono {focus.name}: <b>{focusScore}/100</b></p>{/if}
-			{#if res.heard}<p class="small">Ho sentito: <span {lang}>«{res.heard}»</span></p>{/if}
-			<p class="small legend"><span class="l ok">verde</span> bene · <span class="l quasi">giallo</span> quasi · <span class="l no">rosso</span> da rifare</p>
+			{#if focus && focusScore != null}<p class={`focus ${level(focusScore)}`}>{t('pr.focus', { n: focus.name })} <b>{focusScore}/100</b></p>{/if}
+			{#if res.heard}<p class="small">{t('pr.heard')} <span {lang}>«{res.heard}»</span></p>{/if}
+			{@const lg = t('pr.legend').split(/\{\/?[gyr]\}/)}<p class="small legend">{lg[0]}<span class="l ok">{lg[1]}</span>{lg[2]}<span class="l quasi">{lg[3]}</span>{lg[4]}<span class="l no">{lg[5]}</span>{lg[6]}</p>
 		{:else if !reveal && phase !== 'idle'}
 			<p class="small">…</p>
 		{:else if reveal}
@@ -136,16 +135,16 @@
 
 		<div class="row">
 			{#if phase === 'rec'}
-				<button type="button" class="mic on" onclick={finish}>⏺ Ti ascolto… tocca quando hai finito</button>
+				<button type="button" class="mic on" onclick={finish}>{t('pr.rec')}</button>
 			{:else if phase === 'wait'}
-				<button type="button" class="mic" disabled>⏳ Controllo…</button>
+				<button type="button" class="mic" disabled>{t('pr.wait')}</button>
 			{:else}
-				<button type="button" class="mic" onclick={start}>{phase === 'done' || phase === 'err' ? '🎤 Riprova' : label}</button>
+				<button type="button" class="mic" onclick={start}>{phase === 'done' || phase === 'err' ? t('pr.again') : label || t('pr.try')}</button>
 			{/if}
-			{#if onplay && (reveal || phase === 'done')}<button type="button" class="model" onclick={onplay}>🔊 Ascolta come si dice</button>{/if}
+			{#if onplay && (reveal || phase === 'done')}<button type="button" class="model" onclick={onplay}>{t('pr.model')}</button>{/if}
 		</div>
 		{#if err}<p class="err">{err}</p>{/if}
-		<p class="tiny"><button type="button" class="link" onclick={withdraw}>Ritira il consenso al microfono</button></p>
+		<p class="tiny"><button type="button" class="link" onclick={withdraw}>{t('pr.withdraw')}</button></p>
 	{/if}
 </section>
 

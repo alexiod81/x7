@@ -2,6 +2,7 @@
  *  e li manda al Worker (/api/pronuncia), che risponde sempre nel formato Paroloop v1 qualunque sia il fornitore.
  *  La voce non viene salvata da nessuna parte. Si usa solo dopo il consenso di un adulto (vedi consenso*). */
 import { account } from '#lib/account.svelte';
+import { t } from '#lib/i18n.svelte';
 
 export type Sound = { letters: string; score: number | null; ipa?: string };
 export type WordScore = { text: string; score: number; error: string; sounds: Sound[] };
@@ -10,7 +11,7 @@ export type Result = {
 	score: number; accuracy: number; fluency: number; completeness: number;
 	words: WordScore[]; silence?: boolean;
 };
-export type Pair = 'ru-it' | 'en-it';
+export type Pair = 'ru-it' | 'en-it' | 'it-ru' | 'it-en';
 
 /* ---------- consenso (per dispositivo) ---------- */
 const CONSENT_KEY = 'x7.voce.consenso';
@@ -89,7 +90,7 @@ export function target(t: string): string {
 
 export async function assess(text: string, pair: Pair, wav: Blob): Promise<Result> {
 	const token = account.session?.access_token;
-	if (!token) throw new PronunciaError('login', 'Accedi per usare la pronuncia.');
+	if (!token) throw new PronunciaError('login', t('pr.e_login'));
 	let r: Response;
 	try {
 		r = await fetch(`/api/pronuncia?pair=${pair}&text=${encodeURIComponent(target(text))}`, {
@@ -98,21 +99,21 @@ export async function assess(text: string, pair: Pair, wav: Blob): Promise<Resul
 			body: wav
 		});
 	} catch {
-		throw new PronunciaError('rete', 'Connessione assente, riprova.');
+		throw new PronunciaError('rete', t('pr.e_net'));
 	}
-	if (r.status === 403) throw new PronunciaError('abbonamento', 'Il controllo della pronuncia è compreso nell’abbonamento.');
-	if (r.status === 503) throw new PronunciaError('non-attivo', 'Il controllo della pronuncia non è ancora attivo.');
-	if (r.status === 429) throw new PronunciaError('occupato', 'Troppe prove insieme: riprova tra qualche secondo.');
-	if (!r.ok) throw new PronunciaError('rete', 'Non sono riuscito a sentire bene, riprova.');
+	if (r.status === 403) throw new PronunciaError('abbonamento', t('pr.paid'));
+	if (r.status === 503) throw new PronunciaError('non-attivo', t('pr.e_off'));
+	if (r.status === 429) throw new PronunciaError('occupato', t('pr.e_busy'));
+	if (!r.ok) throw new PronunciaError('rete', t('pr.heard_err'));
 	return r.json();
 }
 
 /* ---------- giudizio ---------- */
 export const level = (s: number | null) => (s == null ? 'na' : s >= 80 ? 'ok' : s >= 60 ? 'quasi' : 'no');
 export function verdict(r: Result): { emoji: string; text: string } {
-	if (r.silence || !r.heard) return { emoji: '🙉', text: 'Non ti ho sentito. Avvicinati al telefono e riprova.' };
-	if (r.score >= 85) return { emoji: '🌟', text: 'Perfetto!' };
-	if (r.score >= 70) return { emoji: '👍', text: 'Bravo, quasi perfetto!' };
-	if (r.score >= 50) return { emoji: '🙂', text: 'Ci sei quasi: ascolta e riprova.' };
-	return { emoji: '🔁', text: 'Ascolta bene il modello e riprova.' };
+	if (r.silence || !r.heard) return { emoji: '🙉', text: t('pr.v0') };
+	if (r.score >= 85) return { emoji: '🌟', text: t('pr.v1') };
+	if (r.score >= 70) return { emoji: '👍', text: t('pr.v2') };
+	if (r.score >= 50) return { emoji: '🙂', text: t('pr.v3') };
+	return { emoji: '🔁', text: t('pr.v4') };
 }

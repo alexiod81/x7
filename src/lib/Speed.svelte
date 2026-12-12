@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '#lib/i18n.svelte';
 	// Velocità dell'audio (pagine, carte, alfabeto): rallenta senza cambiare il tono della voce.
 	import { settings, saveSettings, SPEEDS } from '#lib/settings.svelte';
 	let { onchange }: { onchange?: () => void } = $props();
@@ -12,7 +13,7 @@
 	}
 </script>
 
-<button type="button" class="speed" onclick={next} title="Cambia la velocità della voce">{cur.v < 1 ? '🐢' : '🐇'} Voce: {cur.label.toLowerCase()}</button>
+<button type="button" class="speed" onclick={next} title={t('speed.title')}>{cur.v < 1 ? '🐢' : '🐇'} {t('speed.btn')}: {t(`speed.${cur.v}` as 'speed.1')}</button>
 
 <style>
 	.speed { border: 2px solid var(--ink, #1f2937); background: white; border-radius: 999px; padding: 0.25rem 0.7rem; font: inherit; font-size: 0.85rem; font-weight: 700; cursor: pointer; }

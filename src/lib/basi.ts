@@ -4,6 +4,8 @@
 import type { Exercise } from './percorso';
 import ru from '../../content/ru-it/basi_public.json';
 import en from '../../content/en-it/basi_public.json';
+import itru from '../../content/it-ru/basi_public.json';
+import iten from '../../content/it-en/basi_public.json';
 
 /** parola o frase con pronuncia e traduzione; g = genere (m/f/n) per i colori; c = codice della carta parola (audio) */
 export type BEx = { t: string; tr: string; it: string; g?: 'm' | 'f' | 'n'; c?: string };
@@ -16,8 +18,13 @@ export type Scheda = BasiIndex & {
 	exercises: Exercise[];
 };
 
-export const BASI: Record<string, BasiIndex[]> = { 'ru-it': ru as BasiIndex[], 'en-it': en as BasiIndex[] };
-export const basiBase = (pair: string) => (pair === 'en-it' ? '/en/basi' : '/basi');
+export const BASI: Record<string, BasiIndex[]> = {
+	'ru-it': ru as BasiIndex[], 'en-it': en as BasiIndex[], 'it-ru': itru as BasiIndex[], 'it-en': iten as BasiIndex[]
+};
+/** Radice delle pagine di ogni corso: ru-it = italiano→russo (/), en-it = italiano→inglese (/en), it-ru e it-en = italiano per russi e inglesi. */
+export const courseBase = (pair: string) => (pair === 'en-it' ? '/en' : pair === 'it-ru' ? '/italiano/ru' : pair === 'it-en' ? '/italiano/en' : '');
+export const basiBase = (pair: string) => `${courseBase(pair)}/basi`;
+export const percorsoBase = (pair: string) => `${courseBase(pair)}/percorso`;
 export const basiHref = (pair: string, b: BasiIndex) => b.href ?? `${basiBase(pair)}/${b.slug}`;
 /** Le basi che servono per un'unità del percorso (solo quelle già pronte o con una pagina). */
 export const basiForUnit = (pair: string, unit: number) => BASI[pair].filter((b) => (b.ready || b.href) && b.units.includes(unit));
