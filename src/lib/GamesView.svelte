@@ -4,6 +4,7 @@
 	import { account, logEvent } from '#lib/account.svelte';
 	import { t } from '#lib/i18n.svelte';
 	import GameIcon from './GameIcon.svelte';
+	import SegnalaLink from './SegnalaLink.svelte';
 	import LetterCatch from './LetterCatch.svelte';
 	import CardListen from './CardListen.svelte';
 	import CopyWord, { type CopyItem } from './CopyWord.svelte';
@@ -102,6 +103,7 @@
 		{#if canHearPrompt || picked !== null}
 			<button type="button" class="hear" onclick={() => say(q.concept)} aria-label={t('b.listen')}>{t('g.listen')}</button>
 		{/if}
+		<SegnalaLink detail={`${cur?.title ?? ''} ${i + 1}/${round.length}: «${q.prompt}» (${q.item})`} />
 	</section>
 	{#if q.options}
 		<div class="opts">

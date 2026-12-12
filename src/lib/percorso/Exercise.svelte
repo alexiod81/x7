@@ -2,6 +2,7 @@
 	import { t } from '#lib/i18n.svelte';
 	import { norm, type Exercise } from '#lib/percorso';
 	import { settings } from '#lib/settings.svelte';
+	import SegnalaLink from '../SegnalaLink.svelte';
 	let { e, lang, onanswer }: { e: Exercise; lang: string; onanswer?: (ok: boolean) => void } = $props();
 	let picked = $state<number | null>(null);
 	let built = $state<number[]>([]);
@@ -56,6 +57,14 @@
 		built = [...built, i];
 		if ((e.type === 'order' || e.type === 'dictation') && built.length === need) onanswer?.(ok);
 	}
+	/** testo dell'esercizio per la segnalazione d'errore (dove si trova esattamente) */
+	const exText = $derived(
+		e.type === 'choice' ? e.q
+			: e.type === 'write' ? `${e.before}___${e.after}`
+				: e.type === 'form' ? `${e.base} (${e.hint})`
+					: e.type === 'listen' || e.type === 'dictation' ? e.say
+						: e.answer
+	);
 	const join = (ws: string[]) => ws.join(' ').replace(/ ([?.!,])/g, '$1');
 </script>
 
@@ -133,6 +142,7 @@
 		</div>
 		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.say', { a: join(e.answer.split(' ')) })}</p>{/if}
 	{/if}
+	<div class="rep"><SegnalaLink detail={`«${exText}»`} /></div>
 </div>
 
 <style>
@@ -164,5 +174,7 @@
 	/* pronuncia in caratteri latini sotto il cirillico (stesso colore delle schede) */
 	.ptr { display: block; font-size: 0.8em; font-style: italic; color: #8a4b12; line-height: 1.2; }
 	.q2 { margin: -0.35rem 0 0.5rem; font-size: 0.95rem; }
+	.rep { text-align: right; }
+	.rep :global(.segnala-link) { margin-top: 0.3rem; }
 	.fb span { color: #4b5563; display: block; margin-top: 0.2rem; }
 </style>

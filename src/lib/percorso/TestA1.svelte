@@ -5,6 +5,7 @@
 	import { account, logEvent } from '#lib/account.svelte';
 	import { character } from '#lib/content';
 	import Pronuncia from '../Pronuncia.svelte';
+	import SegnalaLink from '../SegnalaLink.svelte';
 	import {
 		type Test, type Part, type PartId, type Block, type Item, type Given, type Results, type PartResult, type Review, type Status,
 		testStatus, saveResult, passed, checkWrite, playBlock, stopAudio, hasVoice, SPEAK_OK, VOICES, savedVoice, saveVoice
@@ -330,6 +331,7 @@
 					{/if}
 				</div>
 			{/if}
+			<div class="rep"><SegnalaLink detail={`${part?.title ?? ''} · domanda ${q.i + 1}: «${it.type === 'choice' ? it.q : it.label}»`} /></div>
 		{/each}
 
 		{#if part.id === 'scrittura' && ru}
@@ -418,4 +420,5 @@
 	.last { margin: 0; padding-left: 1.2rem; }
 	.voce { flex-basis: 100%; font-size: 0.9rem; }
 	.voce select { font: inherit; padding: 0.2rem 0.4rem; border-radius: 8px; }
+	.rep { text-align: right; margin: -0.3rem 0 0.6rem; }
 </style>
