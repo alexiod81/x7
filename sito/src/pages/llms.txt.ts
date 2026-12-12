@@ -10,7 +10,7 @@ export async function GET() {
   const friends = FRIENDS.map((f) => f.name).join(', ');
   const body = `# Paroloop
 
-> Paroloop («Imparare le lingue ad ogni età, anche in famiglia») è un metodo per imparare le lingue partendo dall'italiano: libri illustrati bilingui (cartacei, su Amazon) da leggere insieme ai figli, con un QR su ogni doppia pagina che apre il portale web, dove si ascoltano i personaggi con voci madrelingua, si ripassano le parole con carte illustrate e si gioca. Pensato soprattutto per le famiglie miste e bilingui in Italia (per esempio italo-russe o con un genitore di lingua inglese) che vogliono mantenere la lingua di casa, e per i genitori che la regalano ai figli partendo da zero; bambini dai 2 anni; usato anche a scuola e da adulti principianti, dal livello A0 all'A1.
+> Paroloop («Due lingue, una famiglia») è un metodo per le famiglie bilingui italo-russe e italo-inglesi, nei due sensi: russo o inglese per chi parla italiano, italiano per chi parla russo o inglese. Si usa in famiglia o da soli, a ogni età, livello A1 (A2 in arrivo). Si basa su libri illustrati bilingui (cartacei, su Amazon) da leggere insieme ai figli, con un QR su ogni doppia pagina che apre il portale web, dove si ascoltano i personaggi con voci madrelingua, si ripassano le parole con carte illustrate e si gioca. Pensato soprattutto per le famiglie miste e bilingui in Italia (per esempio italo-russe o con un genitore di lingua inglese) che vogliono mantenere la lingua di casa, e per i genitori che la regalano ai figli partendo da zero; bambini dai 2 anni; usato anche a scuola e da adulti principianti, dal livello A0 all'A1.
 
 Fatti principali:
 - Lingue: italiano → inglese britannico (libri e percorso da ${EN_LAUNCH}; i suoni dell'inglese sono già online, gratis) e italiano → russo (disponibile ora, adatto anche alle famiglie bilingui). In programma: spagnolo, tedesco, olandese, francese.
@@ -23,7 +23,7 @@ Fatti principali:
 - Contatto: info@paroloop.com. Sito: ${SITE}. Portale: ${APP}.
 
 ## Pagine principali
-- [Home](${SITE}/): il metodo in breve: imparare le lingue ad ogni età, anche in famiglia
+- [Home](${SITE}/): il metodo in breve: due lingue, una famiglia (italiano ↔ russo, italiano ↔ inglese)
 - [Famiglie miste e bilingui](${SITE}/famiglie): come mantenere la lingua di casa leggendo insieme, il genitore italiano legge con la pronuncia scritta, la routine di 10 minuti, domande dei genitori
 - [Come funziona](${SITE}/metodo): libro, QR, audio, carte e ripasso
 - [Russo per famiglie italo-russe](${SITE}/russo): mantenere il russo dei figli in Italia; alfabeto, prime parole e prima storia, gratis
