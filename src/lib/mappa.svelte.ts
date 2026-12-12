@@ -42,7 +42,7 @@ export const tappaName = (u: number) => tr3(u === 0 ? TAPPA0 : TAPPE[u - 1]);
 export const basi0 = (t: PairId) => basiForUnit(CONTENT[t], 1);
 
 export type Lane = 'kids' | 'grown';
-type BaseStep = 'libro' | 'parole' | 'gioco' | 'basi' | 'lup' | 'dialoghi' | 'esercizi' | 'ripasso' | 'test' | 'ponte' | 'lettere';
+type BaseStep = 'libro' | 'parole' | 'gioco' | 'basi' | 'lup' | 'dialoghi' | 'esercizi' | 'leggi' | 'ascolta' | 'parla' | 'ripasso' | 'test' | 'ponte' | 'lettere';
 /** basi:<slug> = una scheda delle basi nella tappa 0 */
 export type StepId = BaseStep | `basi:${string}`;
 export type Step = { id: StepId; label: string; hint: string; href: string | null; done: boolean };
@@ -55,6 +55,9 @@ const LABEL: Record<BaseStep, T3> = {
 	lup: L('Lup spiega', 'Луп объясняет', 'Lup explains'),
 	dialoghi: L('Dialoghi', 'Диалоги', 'Dialogues'),
 	esercizi: L('Esercizi', 'Упражнения', 'Exercises'),
+	leggi: L('Leggi', 'Читай', 'Read'),
+	ascolta: L('Ascolta e scrivi', 'Слушай и пиши', 'Listen and write'),
+	parla: L('Parla e scrivi', 'Говори и пиши', 'Speak and write'),
 	ripasso: L('Ripasso', 'Повторение', 'Review'),
 	test: L('Mini test · so fare', 'Мини-тест', 'Mini test'),
 	ponte: L('Il ponte: giocate insieme', 'Мостик: играем вместе', 'The bridge: play together'),
@@ -64,6 +67,9 @@ const HINT: Partial<Record<BaseStep, T3>> = {
 	libro: L('ogni pagina con la voce dei personaggi', 'каждая страница голосами героев', 'every page in the characters’ voices'),
 	parole: L('carte con disegno e audio', 'карточки с картинкой и звуком', 'cards with picture and sound'),
 	gioco: L('5 minuti, con le parole che conosci', '5 минут, со знакомыми словами', '5 minutes with words you know'),
+	leggi: L('letture brevi e frasi del libro', 'короткие тексты и фразы из книги', 'short readings and lines from the book'),
+	ascolta: L('dettati ed esercizi di forma', 'диктанты и упражнения на формы', 'dictations and form drills'),
+	parla: L('ad alta voce, la parte di un personaggio, scrittura', 'вслух, роль персонажа, письмо', 'out loud, a character’s part, writing'),
 	ripasso: L('le carte che servono oggi', 'карточки на сегодня', 'the cards you need today'),
 	ponte: L('un adulto e un bambino, ognuno nella sua lingua', 'взрослый и ребёнок, каждый на своём языке', 'an adult and a child, each in their language'),
 	lettere: L('leggere e scrivere, un passo alla volta', 'читать и писать, шаг за шагом', 'reading and writing, step by step'),
@@ -71,7 +77,9 @@ const HINT: Partial<Record<BaseStep, T3>> = {
 };
 export const LANE_LABEL: Record<Lane, T3> = { kids: L('Bambini', 'Дети', 'Children'), grown: L('Adulti', 'Взрослые', 'Adults') };
 const KIDS: BaseStep[] = ['libro', 'parole', 'gioco', 'ponte', 'lettere'];
-const GROWN: BaseStep[] = ['libro', 'parole', 'gioco', 'basi', 'lup', 'dialoghi', 'esercizi', 'ripasso', 'test'];
+const GROWN: BaseStep[] = ['libro', 'parole', 'gioco', 'basi', 'lup', 'dialoghi', 'esercizi', 'leggi', 'ascolta', 'parla', 'ripasso', 'test'];
+/** passi che vivono dentro la pagina dell'unità (#tappa) */
+const IN_UNIT: StepId[] = ['lup', 'dialoghi', 'esercizi', 'leggi', 'ascolta', 'parla', 'test'];
 /** Passi che si segnano sulla tappa in corso (non hanno un numero di libro nell'indirizzo). */
 const LOOSE: BaseStep[] = ['gioco', 'ripasso', 'ponte', 'lettere'];
 
@@ -106,7 +114,7 @@ function hrefOf(t: PairId, u: number, id: StepId): string | null {
 			const list = basiForUnit(cp, u);
 			return list.length ? basiHref(cp, list[0]) : BASI[cp]?.length ? basiBase(cp) : null;
 		}
-		case 'lup': case 'dialoghi': case 'esercizi': case 'test':
+		case 'lup': case 'dialoghi': case 'esercizi': case 'leggi': case 'ascolta': case 'parla': case 'test':
 			return hasUnit(t, u) ? `${b}/percorso/${u}#${id}` : null;
 		case 'ripasso': return `${b}/ripasso`;
 		case 'ponte': return `/ponte/${getPair(t)!.sub}`;
@@ -163,7 +171,7 @@ export function isDone(t: PairId, u: number, id: StepId): boolean {
 	if (typeof localStorage === 'undefined') return false;
 	if (read(t)[u]?.[id]) return true;
 	if (id.startsWith('basi:')) return localStorage.getItem(`paroloop.basi.${CONTENT[t]}.${id.slice(5)}`) === '1';
-	if (id === 'lup' || id === 'dialoghi' || id === 'esercizi' || id === 'test') return !!unitSeen(t, u)[id];
+	if (IN_UNIT.includes(id)) return !!unitSeen(t, u)[id] || (id === 'parla' && !!unitSeen(t, u).scrivi);
 	if (id === 'basi') {
 		const list = basiForUnit(CONTENT[t], u);
 		return list.length > 0 && list.every((b) => localStorage.getItem(`paroloop.basi.${CONTENT[t]}.${b.slug}`) === '1');
@@ -367,7 +375,8 @@ const TRACK_OF: Record<string, PairId> = Object.fromEntries(Object.entries(CONTE
 /** Passo dell'unità visto nella pagina del percorso (UnitView usa la cartella dei contenuti, es. ru-it). */
 export function unitStep(contentPair: string, u: number, step: string) {
 	const t = TRACK_OF[contentPair];
-	if (t && (step === 'lup' || step === 'dialoghi' || step === 'esercizi' || step === 'test')) mark(t, u, step);
+	if (t && (IN_UNIT as string[]).includes(step)) mark(t, u, step as StepId);
+	else if (t && step === 'scrivi') mark(t, u, 'parla');
 }
 /** «So fare» spuntati in un'unità. */
 export function saveCando(contentPair: string, u: number, checked: boolean[]) {

@@ -206,7 +206,9 @@ def build(lang):
     pub = [{k2: u[k2] for k2 in ("unit", "book", "theme", "title", "cando")} | {"grammar": u["grammar"]["title"],
            "n": {"dialogues": len(u["dialogues"]), "exercises": len(u["exercises"]), "test": len(u["test"])}} for u in units]
     json.dump(pub, open(os.path.join(out, "percorso_public.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    json.dump(units, open(os.path.join(out, "percorso_extra.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    sys.path.insert(0, os.path.dirname(HERE))
+    import pratica
+    json.dump(pratica.enrich(units, f"it-{lang}"), open(os.path.join(out, "percorso_extra.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(lang, len(units), "unità")
 
 if __name__ == "__main__":

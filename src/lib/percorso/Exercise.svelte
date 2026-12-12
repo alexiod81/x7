@@ -7,15 +7,24 @@
 	let built = $state<number[]>([]);
 	let typed = $state('');
 	let sent = $state(false);
+	let typing = $state(false); // dettato: scrivo io invece delle parole
+	const need = $derived(e.type === 'dictation' ? e.answer.split(' ').length : e.type === 'order' ? e.words.length : 0);
+	const sameWords = (a: string, b: string) => a.split(/\s+/).map(norm).filter(Boolean).join(' ') === b.split(/\s+/).map(norm).filter(Boolean).join(' ');
 	const done = $derived(
-		e.type === 'choice' || e.type === 'listen' ? picked !== null : e.type === 'write' ? sent : built.length === e.words.length
+		e.type === 'choice' || e.type === 'listen'
+			? picked !== null
+			: e.type === 'write' || e.type === 'form' || (e.type === 'dictation' && typing)
+				? sent
+				: built.length === need
 	);
 	const ok = $derived(
 		e.type === 'choice' || e.type === 'listen'
 			? picked === e.answer
-			: e.type === 'write'
-				? norm(typed) === norm(e.answer)
-				: built.map((i) => e.words[i]).join(' ') === e.answer
+			: e.type === 'write' || e.type === 'form'
+				? norm(typed) === norm(e.answer) || sameWords(typed, e.answer)
+				: e.type === 'dictation'
+					? sameWords(typing ? typed : built.map((i) => e.words[i]).join(' '), e.answer)
+					: built.map((i) => e.words[i]).join(' ') === e.answer
 	);
 	function pick(i: number) {
 		if (picked !== null) return;
@@ -27,6 +36,7 @@
 		sent = true;
 		onanswer?.(ok);
 		if (e.type === 'write') say(e.before + e.answer + e.after);
+		if (e.type === 'form') say(e.answer);
 	}
 	// voce del dispositivo nella lingua che si impara (gli esercizi generati non hanno audio registrato)
 	const VOICE: Record<string, string> = { ru: 'ru-RU', en: 'en-GB', 'en-GB': 'en-GB', it: 'it-IT' };
@@ -44,7 +54,7 @@
 	function add(i: number) {
 		if (done || built.includes(i)) return;
 		built = [...built, i];
-		if (e.type === 'order' && built.length === e.words.length) onanswer?.(ok);
+		if ((e.type === 'order' || e.type === 'dictation') && built.length === need) onanswer?.(ok);
 	}
 	const join = (ws: string[]) => ws.join(' ').replace(/ ([?.!,])/g, '$1');
 </script>
@@ -78,6 +88,38 @@
 		{/if}
 		{#if !sent}<button type="button" class="check" disabled={!typed.trim()} onclick={send}>{t('ex.check')}</button>{/if}
 		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.answer', { a: e.answer })}</p>{/if}
+	{:else if e.type === 'form'}
+		<p class="q">{t('ex.form')}</p>
+		<p class="base"><span {lang}>{e.base}</span>{#if e.it}<small>{e.it}</small>{/if}</p>
+		{#if e.hint}<p class="hintl">→ {e.hint}</p>{/if}
+		<p class="gap" {lang}><input {lang} bind:value={typed} disabled={sent} size={Math.max(6, e.answer.length + 2)} autocomplete="off" autocapitalize="off" spellcheck="false" onkeydown={(ev) => ev.key === 'Enter' && send()} /></p>
+		{#if e.tiles && !sent}
+			<div class="opts tiles">
+				{#each e.tiles as c, i (i)}<button type="button" {lang} onclick={() => (typed += c)}>{c}</button>{/each}
+				<button type="button" onclick={() => (typed += ' ')}>␣</button>
+				<button type="button" class="undo" onclick={() => (typed = typed.slice(0, -1))}>⌫</button>
+			</div>
+		{/if}
+		{#if !sent}<button type="button" class="check" disabled={!typed.trim()} onclick={send}>{t('ex.check')}</button>{/if}
+		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.answer', { a: e.answer })}</p>{/if}
+	{:else if e.type === 'dictation'}
+		<p class="q">{t('ex.dictation')}</p>
+		<button type="button" class="play" onclick={() => say(e.say)}>🔊 {t('ex.play')}</button>
+		<button type="button" class="slow" onclick={() => { const s0 = settings.speed; settings.speed = s0 * 0.7; say(e.say); settings.speed = s0; }}>🐢</button>
+		{#if typing}
+			<p class="gap" {lang}><input class="wide" {lang} bind:value={typed} disabled={sent} autocomplete="off" autocapitalize="off" spellcheck="false" onkeydown={(ev) => ev.key === 'Enter' && send()} /></p>
+			{#if !sent}<button type="button" class="check" disabled={!typed.trim()} onclick={send}>{t('ex.check')}</button>{/if}
+		{:else}
+			<p class="built" {lang}>{join(built.map((i) => e.words[i])) || '…'}</p>
+			<div class="opts">
+				{#each e.words as w, i (i)}
+					<button type="button" {lang} disabled={built.includes(i) || done} onclick={() => add(i)}>{w}</button>
+				{/each}
+				{#if built.length && !done}<button type="button" class="undo" onclick={() => (built = built.slice(0, -1))}>⌫</button>{/if}
+			</div>
+		{/if}
+		{#if !done && !built.length}<button type="button" class="mode" onclick={() => (typing = !typing)}>{typing ? t('ex.dict_tiles') : t('ex.dict_type')}</button>{/if}
+		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.answer', { a: e.say })} <span>{e.it}</span></p>{/if}
 	{:else}
 		{#if e.it}<p class="q">{t('ex.order_it', { t: e.it })}</p>{:else}<p class="q">{t('ex.order')}</p>{/if}
 		<p class="built" {lang}>{join(built.map((i) => e.words[i])) || '…'}</p>
@@ -110,6 +152,12 @@
 	.gap input { font: inherit; border: 0; border-bottom: 2px solid var(--ink); background: #fff8ee; padding: 0 0.3rem; margin: 0 0.15rem; }
 	.tiles button { min-width: 2.4rem; padding: 0.3rem 0.5rem; }
 	.check { margin-top: 0.5rem; background: var(--cta, #fde2d0); font-weight: 700; }
+	.base { margin: 0 0 0.3rem; font-size: 1.2rem; font-weight: 700; }
+	.base small { display: block; font-size: 0.85rem; font-weight: 400; color: #4b5563; }
+	.hintl { margin: 0 0 0.3rem; color: #4b5563; }
+	.wide { width: 100%; box-sizing: border-box; }
+	.slow { margin: 0 0 0.6rem 0.3rem; background: #dbeafe; }
+	.mode { margin-top: 0.5rem; border-style: dashed; font-size: 0.85rem; }
 	.fb { margin: 0.5rem 0 0; font-size: 0.95rem; }
 	.fb span { color: #4b5563; display: block; margin-top: 0.2rem; }
 </style>
