@@ -1,0 +1,42 @@
+[
+ {
+  "unit": 1,
+  "book": 1,
+  "theme": "The sea",
+  "title": "Ciao! Who are you? What is it?",
+  "cando": [
+   "Say hello and introduce myself: Ciao! Sono… / Mi chiamo…",
+   "Ask someone's name and say «nice to meet you»: Come ti chiami? Piacere!",
+   "Say where I'm from: Di dove sei? Sono di Londra.",
+   "Ask what something is and answer: Che cos’è? È una conchiglia.",
+   "Answer yes or no: Sì, è un pesce. / No, non è un pesce.",
+   "Say how old I am: Ho sette anni."
+  ],
+  "grammar": "I am, you are: the verb essere",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 2,
+  "book": 2,
+  "theme": "The party",
+  "title": "A party! What have you got? Whose is it?",
+  "cando": [
+   "Say what I have and haven't got: Ho un regalo. Non ho un palloncino.",
+   "Ask what someone has: Hai un fratello? — Sì, ho un fratello.",
+   "Introduce my family: Questa è mia mamma. Questi sono i miei fratelli.",
+   "Say whose something is: È la torta di Kalyna. È il suo regalo.",
+   "Give wishes and thank: Buon compleanno! Grazie! Prego!",
+   "Talk about more than one thing: un regalo → due regali"
+  ],
+  "grammar": "I have: avere and «my, your»",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ }
+]

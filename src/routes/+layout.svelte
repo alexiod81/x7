@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { initSettings } from '#lib/settings.svelte';
-	import { account, activeLearner, initAccount, COURSES, courseOf, hasCourse, type Course } from '#lib/account.svelte';
+	import { account, activeLearner, initAccount, TRACKS, trackOf, uiOf, hasCourse, type Track, type Lang } from '#lib/account.svelte';
+	import { ui, initUi, setUi, t, tr3 } from '#lib/i18n.svelte';
 	import { character } from '#lib/content';
 	import { page } from '$app/state';
 	import { afterNavigate } from '$app/navigation';
@@ -14,26 +15,92 @@
 	import '@fontsource/baloo-2/800.css';
 	onMount(() => {
 		initSettings();
+		initUi();
 		void initAccount();
 	});
-	/** Pagine comuni a tutti i corsi: il menu resta quello dell’ultimo corso aperto. */
+	/** Pagine comuni a tutti i corsi: il menu resta quello dell’ultimo corso aperto, la lingua segue il profilo. */
 	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci'];
-	let last = $state<Course>('ru');
+	const isNeutral = (p: string) => NEUTRAL.includes(p) || p === '/ponte' || p.startsWith('/ponte/');
+	let last = $state<Track>('ru');
 	onMount(() => {
-		if (localStorage.getItem('x7.course') === 'en') last = 'en';
+		const saved = localStorage.getItem('x7.course');
+		if (saved === 'en' || saved === 'itru' || saved === 'iten') last = saved;
 	});
 	afterNavigate(() => {
 		const p = page.url.pathname;
-		if (!NEUTRAL.includes(p)) {
-			last = courseOf(p);
+		if (!isNeutral(p)) {
+			last = trackOf(p);
 			localStorage.setItem('x7.course', last);
 		}
 		void logVisit(p);
 	});
 	const me = $derived(activeLearner());
-	// un corso per lingua (alessio 11/12/2026): dentro un corso si vedono solo le cose di quella lingua
-	const course = $derived<Course>(NEUTRAL.includes(page.url.pathname) ? last : courseOf(page.url.pathname));
-	const en = $derived(course === 'en');
+	const neutral = $derived(isNeutral(page.url.pathname));
+	// un corso per direzione: dentro un corso si vedono solo le cose di quella lingua
+	const track = $derived<Track>(neutral ? last : trackOf(page.url.pathname));
+	// lingua dei menu: fissa dentro un corso; sulle pagine comuni scelta fatta in fondo, poi lingua di casa del profilo
+	$effect(() => {
+		const l: Lang = neutral ? (ui.pref ?? me?.home_lang ?? 'it') : uiOf(track);
+		ui.lang = l;
+		document.documentElement.lang = l;
+	});
+	const SWITCH: Record<Lang, Track[]> = { it: ['ru', 'en'], ru: ['itru', 'ru'], en: ['iten', 'en'] };
+	const shown = $derived(TRACKS.filter((x) => SWITCH[ui.lang].includes(x.id)).sort((a, b) => SWITCH[ui.lang].indexOf(a.id) - SWITCH[ui.lang].indexOf(b.id)));
+	const SHORT: Record<Track, Record<Lang, string>> = {
+		ru: { it: 'Russo', ru: 'Русский', en: 'Russian' },
+		en: { it: 'Inglese', ru: 'Английский', en: 'English' },
+		itru: { it: 'Italiano', ru: 'Итальянский', en: 'Italian' },
+		iten: { it: 'Italiano', ru: 'Итальянский', en: 'Italian' }
+	};
+	const path = $derived(page.url.pathname);
+	type Item = { href: string; key: Parameters<typeof t>[0]; on: (p: string) => boolean; label?: { it: string; ru: string; en: string } };
+	const NAV: Record<Track, Item[]> = {
+		ru: [
+			{ href: '/russo', key: 'nav.books', on: (p) => p === '/russo' || p.startsWith('/r/') },
+			{ href: '/parole', key: 'nav.cards', on: (p) => p.startsWith('/parol') || p.startsWith('/carte') },
+			{ href: '/ripasso', key: 'nav.review', on: (p) => p.startsWith('/ripasso') },
+			{ href: '/giochi', key: 'nav.games', on: (p) => p.startsWith('/giochi') },
+			{ href: '/parla', key: 'nav.books', label: { it: 'Parla', ru: 'Говорить', en: 'Speak' }, on: (p) => p.startsWith('/parla') },
+			{ href: '/percorso', key: 'nav.path', on: (p) => p.startsWith('/percorso') },
+			{ href: '/basi', key: 'nav.basics', on: (p) => p.startsWith('/basi') },
+			{ href: '/alfabeto', key: 'nav.books', label: { it: 'Alfabeto', ru: 'Алфавит', en: 'Alphabet' }, on: (p) => p.startsWith('/alfabeto') },
+			{ href: '/chiedi', key: 'nav.books', label: { it: 'Chiedi a Lup', ru: 'Спроси Лупа', en: 'Ask Lup' }, on: (p) => p.startsWith('/chiedi') },
+			{ href: '/ponte/ru', key: 'nav.bridge', on: (p) => p.startsWith('/ponte') }
+		],
+		en: [
+			{ href: '/en', key: 'nav.books', on: (p) => p === '/en' || p.startsWith('/en/r') },
+			{ href: '/en/parole', key: 'nav.cards', on: (p) => p.startsWith('/en/parol') || p.startsWith('/en/carte') },
+			{ href: '/en/ripasso', key: 'nav.review', on: (p) => p.startsWith('/en/ripasso') },
+			{ href: '/en/giochi', key: 'nav.games', on: (p) => p.startsWith('/en/giochi') },
+			{ href: '/en/percorso', key: 'nav.path', on: (p) => p.startsWith('/en/percorso') },
+			{ href: '/en/basi', key: 'nav.basics', on: (p) => p.startsWith('/en/basi') },
+			{ href: '/en/suoni', key: 'nav.sounds', on: (p) => p.startsWith('/en/suoni') },
+			{ href: '/en/parla', key: 'nav.books', label: { it: 'Parla', ru: 'Говорить', en: 'Speak' }, on: (p) => p.startsWith('/en/parla') },
+			{ href: '/en/chiedi', key: 'nav.books', label: { it: 'Chiedi a Lup', ru: 'Спроси Лупа', en: 'Ask Lup' }, on: (p) => p.startsWith('/en/chiedi') },
+			{ href: '/ponte/en', key: 'nav.bridge', on: (p) => p.startsWith('/ponte') }
+		],
+		itru: [],
+		iten: []
+	};
+	for (const l of ['ru', 'en'] as const) {
+		const b = `/italiano/${l}`;
+		NAV[l === 'ru' ? 'itru' : 'iten'] = [
+			{ href: b, key: 'nav.books', on: (p) => p === b || p.startsWith(`${b}/r/`) },
+			{ href: `${b}/parole`, key: 'nav.cards', on: (p) => p.startsWith(`${b}/parol`) || p.startsWith(`${b}/carte`) },
+			{ href: `${b}/ripasso`, key: 'nav.review', on: (p) => p.startsWith(`${b}/ripasso`) },
+			{ href: `${b}/giochi`, key: 'nav.games', on: (p) => p.startsWith(`${b}/giochi`) },
+			{ href: `${b}/percorso`, key: 'nav.path', on: (p) => p.startsWith(`${b}/percorso`) },
+			{ href: `${b}/basi`, key: 'nav.basics', on: (p) => p.startsWith(`${b}/basi`) },
+			{ href: `${b}/suoni`, key: 'nav.sounds', on: (p) => p.startsWith(`${b}/suoni`) },
+			{ href: `/ponte/${l}`, key: 'nav.bridge', on: (p) => p.startsWith('/ponte') }
+		];
+	}
+	const sub = (x: Track) => (x === 'ru' || x === 'itru' ? 'ru' : 'en');
+	const footLink = $derived(
+		track === 'en' ? { href: '/en/suoni', text: { it: 'Suoni dell’inglese', ru: 'Звуки английского', en: 'Sounds of English' }[ui.lang] }
+		: track === 'ru' ? { href: '/alfabeto', text: { it: 'Alfabeto russo', ru: 'Русский алфавит', en: 'Russian alphabet' }[ui.lang] }
+		: { href: `/italiano/${track === 'itru' ? 'ru' : 'en'}/suoni`, text: t('foot.sounds_it') }
+	);
 </script>
 
 <svelte:head>
@@ -49,50 +116,38 @@
 		{#if me}
 			<span class="dot" style={`background:${character(me.avatar ?? '').color}`}></span>{me.nickname}
 		{:else if account.session}
-			Profili
+			{t('head.profiles')}
 		{:else}
-			Accedi
+			{t('head.login')}
 		{/if}
 	</a>
-	<div class="switch" role="group" aria-label="Corso">
-		{#each COURSES as c (c.id)}
-			<a href={c.home} aria-current={course === c.id ? 'true' : undefined} title={`Corso di ${c.name}${account.session && hasCourse(c.id) ? ' (abbonato)' : ''}`}>{c.flag} {c.name}</a>
+	<div class="switch" role="group" aria-label={t('head.course')}>
+		{#each shown as c (c.id)}
+			<a href={c.home} aria-current={track === c.id ? 'true' : undefined} title={`${c.name[ui.lang]}${account.session && hasCourse(c.id) ? ' ✅' : ''}`}>{c.flag} {SHORT[c.id][ui.lang]}</a>
 		{/each}
 	</div>
-	{#if en}
 	<nav>
-		<a href="/en" aria-current={page.url.pathname === '/en' || page.url.pathname.startsWith('/en/r') ? 'page' : undefined}>Libri</a>
-		<a href="/en/parole" aria-current={page.url.pathname.startsWith('/en/parol') || page.url.pathname.startsWith('/en/carte') ? 'page' : undefined}>Carte</a>
-		<a href="/en/ripasso" aria-current={page.url.pathname.startsWith('/en/ripasso') ? 'page' : undefined}>Ripasso</a>
-		<a href="/en/giochi" aria-current={page.url.pathname.startsWith('/en/giochi') ? 'page' : undefined}>Giochi</a>
-		<a href="/en/percorso" aria-current={page.url.pathname.startsWith('/en/percorso') ? 'page' : undefined}>Percorso A1</a>
-		<a href="/en/basi" aria-current={page.url.pathname.startsWith('/en/basi') ? 'page' : undefined}>Basi</a>
-		<a href="/en/suoni" aria-current={page.url.pathname.startsWith('/en/suoni') ? 'page' : undefined}>Suoni</a>
-		<a href="/en/parla" aria-current={page.url.pathname.startsWith('/en/parla') ? 'page' : undefined}>Parla</a>
-		<a href="/en/chiedi" aria-current={page.url.pathname.startsWith('/en/chiedi') ? 'page' : undefined}>Chiedi a Lup</a>
+		{#each NAV[track] as n (n.href)}
+			<a href={n.href} aria-current={n.on(path) ? 'page' : undefined}>{n.label ? tr3(n.label) : t(n.key)}</a>
+		{/each}
 	</nav>
-	{:else}
-	<nav>
-		<a href="/russo" aria-current={page.url.pathname === '/russo' || page.url.pathname.startsWith('/r/') ? 'page' : undefined}>Libri</a>
-		<a href="/parole" aria-current={page.url.pathname.startsWith('/parol') || page.url.pathname.startsWith('/carte') ? 'page' : undefined}>Carte</a>
-		<a href="/ripasso" aria-current={page.url.pathname.startsWith('/ripasso') ? 'page' : undefined}>Ripasso</a>
-		<a href="/giochi" aria-current={page.url.pathname.startsWith('/giochi') ? 'page' : undefined}>Giochi</a>
-		<a href="/parla" aria-current={page.url.pathname.startsWith('/parla') ? 'page' : undefined}>Parla</a>
-		<a href="/percorso" aria-current={page.url.pathname.startsWith('/percorso') ? 'page' : undefined}>Percorso A1</a>
-		<a href="/basi" aria-current={page.url.pathname.startsWith('/basi') ? 'page' : undefined}>Basi</a>
-		<a href="/alfabeto" aria-current={page.url.pathname.startsWith('/alfabeto') ? 'page' : undefined}>Alfabeto</a>
-		<a href="/chiedi" aria-current={page.url.pathname.startsWith('/chiedi') ? 'page' : undefined}>Chiedi a Lup</a>
-	</nav>
-	{/if}
 </header>
 
-<main>
+<main lang={ui.lang}>
 	{@render children()}
 </main>
 
 <footer>
-	<a href="https://paroloop.com">paroloop.com</a> · <a href="/">Tutti i corsi</a> ·
-	{#if en}<a href="/en/suoni">Suoni dell’inglese</a>{:else}<a href="/alfabeto">Alfabeto russo</a>{/if} · <a href={`/abbonamento#${course}`}>Abbonamento</a>
+	<a href="https://paroloop.com">paroloop.com</a> · <a href="/">{t('foot.all')}</a> ·
+	<a href={footLink.href}>{footLink.text}</a> · <a href={`/abbonamento#${sub(track)}`}>{t('foot.sub')}</a>
+	{#if neutral}
+		<p class="langsel">
+			{t('foot.lang')}:
+			{#each [['it', 'Italiano'], ['ru', 'Русский'], ['en', 'English']] as [l, name] (l)}
+				<button type="button" class:on={ui.lang === l} onclick={() => setUi(l as Lang)}>{name}</button>
+			{/each}
+		</p>
+	{/if}
 </footer>
 
 <style>
@@ -166,5 +221,8 @@
 		nav { flex: 1; justify-content: center; }
 	}
 	main { max-width: 720px; margin: 0 auto; padding: 1rem; }
+	.langsel { margin: 0.6rem 0 0; }
+	.langsel button { background: none; border: 2px solid #e5dccb; border-radius: 999px; padding: 0.1rem 0.7rem; margin: 0 0.15rem; font: inherit; cursor: pointer; color: var(--ink); }
+	.langsel button.on { border-color: var(--ink); font-weight: 800; }
 	footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 1.5rem 1rem 2rem; border-top: 2px dashed #e5dccb; margin-top: 2rem; }
 </style>

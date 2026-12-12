@@ -1,0 +1,42 @@
+[
+ {
+  "unit": 1,
+  "book": 1,
+  "theme": "Море",
+  "title": "Ciao! Кто ты? Что это?",
+  "cando": [
+   "Здороваться и представляться: Ciao! Sono… / Mi chiamo…",
+   "Спросить имя и сказать «очень приятно»: Come ti chiami? Piacere!",
+   "Сказать, откуда я: Di dove sei? Sono di Mosca.",
+   "Спросить, что это, и ответить: Che cos’è? È una conchiglia.",
+   "Ответить «да» или «нет»: Sì, è un pesce. / No, non è un pesce.",
+   "Сказать, сколько мне лет: Ho sette anni."
+  ],
+  "grammar": "Я есть, ты есть: глагол essere",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 2,
+  "book": 2,
+  "theme": "Праздник",
+  "title": "Праздник! Что у тебя есть? Чьё это?",
+  "cando": [
+   "Сказать, что у меня есть и чего нет: Ho un regalo. Non ho un palloncino.",
+   "Спросить, что есть у другого: Hai un fratello? — Sì, ho un fratello.",
+   "Представить свою семью: Questa è mia mamma. Questi sono i miei fratelli.",
+   "Сказать, чьё это: È la torta di Kalyna. È il suo regalo.",
+   "Поздравить и поблагодарить: Buon compleanno! Grazie! Prego!",
+   "Говорить о многих вещах: un regalo → due regali"
+  ],
+  "grammar": "У меня есть: avere и «мой, твой»",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ }
+]
