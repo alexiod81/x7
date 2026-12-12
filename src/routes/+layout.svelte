@@ -15,6 +15,7 @@
 	import NavIcon from '../lib/mappa/NavIcon.svelte';
 	import Segnala from '../lib/Segnala.svelte';
 	import Sospeso from '../lib/Sospeso.svelte';
+	import SegnalaLink from '../lib/SegnalaLink.svelte';
 	let { children } = $props();
 	import '@fontsource/nunito/400.css';
 	import '@fontsource/nunito/700.css';
@@ -168,6 +169,7 @@
 		<Sospeso />
 	{:else}
 		{@render children()}
+		<SegnalaLink page />
 	{/if}
 </main>
 <Segnala />

@@ -4,6 +4,7 @@
 //   SUPABASE_SECRET_KEY   = chiave segreta Supabase (sb_secret_..., Project Settings > API Keys)
 //   AZURE_SPEECH_KEY, AZURE_SPEECH_REGION = controllo della pronuncia (vedi worker/pronuncia.js)
 //   ELEVENLABS_API_KEY = voci dei personaggi dal vivo nell'ascolto del test finale A1 (vedi worker/testa1.js)
+//   BREVO_API_KEY (+ SEGNALA_TO facoltativa) = email delle segnalazioni «Segnala un errore» (vedi worker/segnala.js)
 //   ANTHROPIC_API_KEY (+ LUP_PER_USER_DAY, LUP_ALL_DAY facoltativi) = chat «Chiedi a Lup» (vedi worker/lup.js)
 const SUPABASE_URL = 'https://jpoqblikdjoofueohepp.supabase.co';
 const SUPABASE_PUBLISHABLE = 'sb_publishable_88lQWS-ByXXo51K8xHwNYQ__5pMgWfz'; // pubblica, come nel sito
@@ -22,6 +23,7 @@ import basiItRu from '../content/it-ru/basi_extra.json';
 import basiItEn from '../content/it-en/basi_extra.json';
 import { pronuncia } from './pronuncia.js';
 import { lup } from './lup.js';
+import { segnala, rispondi } from './segnala.js';
 import { speak, sha, testA1, testA1Audio } from './testa1.js';
 const PERCORSO = { 'en-it': percorsoEn, 'ru-it': percorsoRu, 'it-ru': percorsoItRu, 'it-en': percorsoItEn };
 const BASI = { 'en-it': basiEn, 'ru-it': basiRu, 'it-ru': basiItRu, 'it-en': basiItEn };
@@ -36,6 +38,9 @@ export default {
 	async fetch(request, env, ctx) {
 		const url = new URL(request.url);
 		if (url.pathname === '/api/lemon' && request.method === 'POST') return lemon(request, env);
+		// «Segnala un errore»: aperto a tutti (anche senza account), con freni anti-spam
+		if (url.pathname === '/api/segnala') return segnala(request, env, ctx, { url: SUPABASE_URL, publishable: SUPABASE_PUBLISHABLE });
+		if (url.pathname === '/api/segnala/rispondi') return rispondi(request, env, { url: SUPABASE_URL, publishable: SUPABASE_PUBLISHABLE });
 		if (url.pathname === '/api/parole-extra') {
 			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
 			const list = EXTRA[url.searchParams.get('pair') || 'ru-it'] ?? extra;
