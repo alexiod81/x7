@@ -29,3 +29,10 @@ Sorgenti: `a1/pratica/letture_u*.txt` (russo) e `inglese/pratica/letture_u*.txt`
 `python3 tools/import_letture.py <file> <cartella uN.json> ru|en` le scrive nel campo `readings` delle unità
 (pronuncia russa automatica; inglese dalle pronunce approvate + `tools/pron_en_extra.json`), poi `tools/build_percorso.py`.
 Verifica di Olga: `a1/pratica/verifica_Olga_letture.md`.
+
+## Compiti di scrittura (passo Scrivi)
+3 compiti per unità, con le parole da usare e un modello che si apre dopo aver scritto. Sorgenti:
+`a1/pratica/scrittura.txt` (russo) e `inglese/pratica/scrittura.txt` (inglese) nei file del progetto.
+Formato: `@unit N`, `!! consegna || parole · da · usare`, poi le righe del modello `frase || traduzione`.
+`python3 tools/import_scrittura.py <scrittura.txt> <cartella uN.json> <ru|en>` scrive il campo `writing`, poi `build_percorso`.
+Senza `writing` (corso di italiano, per ora) il passo usa i «so fare» dell'unità come consegna.
