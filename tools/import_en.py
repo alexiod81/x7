@@ -44,7 +44,7 @@ EXTRA_CAT = {
 # parole del corso A1 che in inglese coincidono con una parola del libro: una sola carta
 SAME_EN = {"C-E512": "C-233", "C-E330": "C-308", "C-E159": "C-343", "C-E539": "C-506"}
 # italiano delle carte A1 pensato per il russo (note sul russo) → versione per l'inglese
-IT_EN = {"C-E276": "da, presso (da qualcuno)"}
+IT_EN = {"C-E276": "da, presso (da qualcuno)", "C-E401": "comprare"}
 # inglese delle carte A1 nate dal russo che in inglese sono due parole diverse (учить = imparare e insegnare)
 EN_FIX = {"C-E704": ("to learn", "tu löön", "imparare")}
 # carte del corso russo che per l'inglese non servono (c'è già la versione inglese, o è solo russa)
