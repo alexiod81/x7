@@ -10,7 +10,7 @@ export async function GET() {
   const friends = FRIENDS.map((f) => f.name).join(', ');
   const body = `# Paroloop
 
-> Paroloop è un metodo per imparare le lingue in famiglia partendo dall'italiano: libri illustrati bilingui (cartacei, su Amazon) da leggere insieme ai figli, con un QR su ogni doppia pagina che apre il portale web, dove si ascoltano i personaggi con voci madrelingua, si ripassano le parole con carte illustrate e si gioca. Pensato per genitori e bambini dai 2 anni, anche quando i genitori non parlano la lingua; usato anche a scuola e da adulti principianti, dal livello A0 all'A1.
+> Paroloop è un metodo per imparare le lingue in famiglia partendo dall'italiano: libri illustrati bilingui (cartacei, su Amazon) da leggere insieme ai figli, con un QR su ogni doppia pagina che apre il portale web, dove si ascoltano i personaggi con voci madrelingua, si ripassano le parole con carte illustrate e si gioca. Pensato soprattutto per le famiglie miste e bilingui in Italia (per esempio italo-russe o con un genitore di lingua inglese) che vogliono mantenere la lingua di casa, e per i genitori che la regalano ai figli partendo da zero; bambini dai 2 anni; usato anche a scuola e da adulti principianti, dal livello A0 all'A1.
 
 Fatti principali:
 - Lingue: italiano → inglese britannico (libri e percorso da ${EN_LAUNCH}; i suoni dell'inglese sono già online, gratis) e italiano → russo (disponibile ora, adatto anche alle famiglie bilingui). In programma: spagnolo, tedesco, olandese, francese.
