@@ -3,6 +3,8 @@
 {
 	"name": "paroloop-sito",
 	"compatibility_date": "2026-12-01",
+	// richiesto da Cloudflare per le build di anteprima dei rami (npx wrangler preview); vuoto = stesse impostazioni
+	"previews": {},
 	"assets": {
 		"directory": "./dist",
 		"not_found_handling": "404-page",
