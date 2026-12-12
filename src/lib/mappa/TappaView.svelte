@@ -13,6 +13,7 @@
 	const sugg = $derived(steps.find((s) => s.href && !s.done)?.id);
 	onMount(() => setCurrentTappa(t, u));
 	const cd = $derived(candoOf(t, u));
+	import Svaghi from './Svaghi.svelte';
 </script>
 
 <p class="where"><a href={`/${t}/mappa`}>← {L('La mappa', 'Карта', 'The map')}</a></p>
@@ -40,6 +41,8 @@
 	{/each}
 </ol>
 <p class="hint">{L('I passi si segnano da soli quando li apri, anche se arrivi dal libro o da Esplora.', 'Шаги отмечаются сами, когда ты их открываешь — даже из книги или раздела «Обзор».', 'Steps tick themselves when you open them, even from the book or from Explore.')}</p>
+
+<Svaghi {t} />
 
 <nav class="pn">
 	{#if prev}<a href={`/${t}/mappa/${prev}`}>← {prev} · {tr3(TAPPE[prev - 1])}</a>{:else}<span></span>{/if}
