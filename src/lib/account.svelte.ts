@@ -143,7 +143,8 @@ export async function sendMagicLink(email: string) {
 	if (!supabase) throw new Error('Accesso non ancora configurato');
 	const { error } = await supabase.auth.signInWithOtp({
 		email,
-		options: { emailRedirectTo: `${location.origin}/profili` }
+		// accesso privato (alessio 12/12/2026): il link arriva solo a chi ha già un account, nessuno se ne crea uno nuovo
+		options: { emailRedirectTo: `${location.origin}/profili`, shouldCreateUser: false }
 	});
 	if (error) throw error;
 }

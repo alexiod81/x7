@@ -16,10 +16,11 @@
 	<p>{t('gate.loading')}</p>
 {:else if !account.session}
 	<section class="gate">
-		<p class="big">🔑</p>
+		<p class="big">🔐</p>
 		<p>{t('gate.login', { what })}</p>
-		<p><a class="btn" href="/profili" onclick={remember}>{t('gate.login_btn')}</a></p>
+		<p><a class="btn" href="/lista-attesa">{t('gate.login_btn')}</a></p>
 		<p class="small">{t('gate.login_note')}</p>
+		<p class="small"><a href="/profili" onclick={remember}>{t('gate.have')}</a></p>
 	</section>
 {:else if paid && !hasCourse(c)}
 	<section class="gate">

@@ -40,9 +40,10 @@ const D = {
 	'foot.lang': { it: 'Lingua dei menu', ru: 'Язык меню', en: 'Menu language' },
 	// accesso e lucchetti
 	'gate.loading': { it: 'Carico…', ru: 'Загрузка…', en: 'Loading…' },
-	'gate.login': { it: 'Per usare {what} accedi con la tua email: ricevi un link, niente password.', ru: 'Чтобы открыть {what}, войдите по электронной почте: придёт ссылка, пароль не нужен.', en: 'To use {what}, sign in with your email: you get a link, no password.' },
-	'gate.login_btn': { it: 'Accedi', ru: 'Войти', en: 'Sign in' },
-	'gate.login_note': { it: 'L’ascolto delle pagine del libro resta libero, senza accesso. Le carte parola sono gratuite con l’account.', ru: 'Страницы книги можно читать и слушать без входа. Карточки слов из книги бесплатны с аккаунтом.', en: 'Book pages stay free, no sign-in needed. Word cards from the book are free with an account.' },
+	'gate.login': { it: 'Per ora possono usare {what} solo le persone che provano il portale. Iscriviti alla lista d’attesa: prova omaggio o sconto del 50% sul primo abbonamento early-bird.', ru: 'Пока {what} — только для тех, кто тестирует портал. Запишитесь в список ожидания: бесплатный пробный доступ или скидка 50% на первую подписку early-bird.', en: 'For now {what} is open only to people testing the portal. Join the waiting list: a free trial or 50% off your first early-bird subscription.' },
+	'gate.login_btn': { it: 'Iscriviti alla lista d’attesa', ru: 'Записаться в список ожидания', en: 'Join the waiting list' },
+	'gate.login_note': { it: 'Le pagine dei libri dal QR, l’alfabeto e i suoni restano liberi, senza account.', ru: 'Страницы книг по QR-коду, алфавит и звуки открыты для всех, без аккаунта.', en: 'Book pages from the QR code, the alphabet and the sounds stay free, no account needed.' },
+	'gate.have': { it: 'Hai già un accesso di prova? Entra', ru: 'Уже есть пробный доступ? Войти', en: 'Already have a trial account? Sign in' },
 	'gate.paid': { it: 'Per usare {what} serve l’abbonamento Famiglia {pair}.', ru: 'Чтобы открыть {what}, нужна семейная подписка {pair}.', en: 'To use {what} you need the {pair} Family subscription.' },
 	'gate.from': { it: 'L’abbonamento online sarà disponibile da {when}.', ru: 'Онлайн-подписка будет доступна с {when}.', en: 'The online subscription will be available from {when}.' },
 	'gate.discover': { it: 'Scopri l’abbonamento', ru: 'О подписке', en: 'About the subscription' },
