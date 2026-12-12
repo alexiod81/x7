@@ -1,5 +1,6 @@
 <script lang="ts">
-	// Invito all'account gratuito per chi arriva dal QR senza essere registrato (KDP non dà le email dei lettori).
+	// Invito per chi arriva dal QR senza essere registrato (KDP non dà le email dei lettori).
+	// Portale in prova privata (alessio 12/12/2026): invece dell'account gratuito, la lista d'attesa.
 	import { onMount } from 'svelte';
 	import { account } from '#lib/account.svelte';
 	let { volume }: { volume: number } = $props();
@@ -10,9 +11,6 @@
 		closed = true;
 		localStorage.setItem(KEY, '1');
 	}
-	function remember() {
-		localStorage.setItem('x7.next', location.pathname);
-	}
 </script>
 
 {#if account.ready && !account.session && !closed}
@@ -20,8 +18,8 @@
 		<img src="/img/amici/lup.svg" alt="" width="54" height="39" />
 		<div>
 			<p class="t">Ti piace leggere con Lup?</p>
-			<p>Crea un <strong>account gratuito</strong>: avrai le carte parola del volume {volume} con l’audio e i profili per tutta la famiglia. Basta la tua email, niente password.</p>
-			<p class="row"><a class="btn" href="/profili" onclick={remember}>Crea l’account gratis</a> <button type="button" onclick={close}>Più tardi</button></p>
+			<p>Il portale con le carte parola del volume {volume}, i giochi e i profili per tutta la famiglia è in prova privata. Iscriviti alla <strong>lista d’attesa</strong>: scegli una prova omaggio oppure lo sconto del 50% sul primo abbonamento.</p>
+			<p class="row"><a class="btn" href="/lista-attesa">Iscriviti alla lista</a> <button type="button" onclick={close}>Più tardi</button></p>
 		</div>
 	</aside>
 {/if}

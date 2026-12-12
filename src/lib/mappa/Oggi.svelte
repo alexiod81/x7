@@ -48,7 +48,7 @@
 		</a>
 	</div>
 	{#if !account.session}
-		<p class="hint"><a href="/profili">{L('Crea un account gratis', 'Создай бесплатный аккаунт', 'Create a free account')}</a> {L('per salvare i progressi di ogni persona della famiglia.', 'чтобы сохранять успехи каждого в семье.', 'to save the progress of everyone in the family.')}</p>
+		<p class="hint">{L('Il portale è in prova privata:', 'Портал в закрытом тестировании:', 'The portal is in private testing:')} <a href="/lista-attesa">{L('iscriviti alla lista d’attesa', 'запишитесь в список ожидания', 'join the waiting list')}</a> {L('per una prova omaggio o lo sconto early-bird.', 'ради бесплатного пробного доступа или скидки early-bird.', 'for a free trial or the early-bird discount.')}</p>
 	{/if}
 </section>
 

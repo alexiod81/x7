@@ -24,7 +24,7 @@
 		void initAccount();
 	});
 	/** Pagine comuni a tutti i corsi: il menu resta quello del corso scelto, la lingua segue il profilo. */
-	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci', '/segnalazioni'];
+	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci', '/segnalazioni', '/lista-attesa'];
 	const isNeutral = (p: string) => NEUTRAL.includes(p) || p === '/ponte' || p.startsWith('/ponte/') || !pairOfPath(p);
 	let saved = $state<string | null>(null);
 	let last = $state<Track | null>(null);

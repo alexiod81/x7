@@ -4,9 +4,10 @@ export const APP = 'https://app.paroloop.com';
 export const NAME = 'Paroloop';
 export const SLOGAN = 'Due lingue, una famiglia';
 
-/** Link del portale. «Prova gratis» porta alla creazione dell'account (carte del libro gratuite). */
+/** Link del portale. Il portale è in prova privata (alessio 12/12/2026): le chiamate all'azione portano alla lista d'attesa del sito. */
 export const LINKS = {
-  prova: `${APP}/profili`,
+  /** Portale in prova privata (alessio 12/12/2026): «prova» porta alla lista d'attesa; «accedi» resta per chi ha già un accesso di prova. */
+  prova: '/lista-attesa',
   accedi: `${APP}/profili`,
   abbonati: `${APP}/abbonamento`,
   alfabeto: `${APP}/it-ru/alfabeto`,
@@ -16,9 +17,17 @@ export const LINKS = {
   percorsoEn: `${APP}/it-en/percorso`
 };
 
+/** Lista d'attesa: stessa funzione del portale (db/007_lista_attesa.sql). Chiave pubblica: i dati sono protetti dalle regole del database.
+ *  Il testo del consenso viene salvato com'è insieme alla data. */
+export const WAITLIST = {
+  url: 'https://jpoqblikdjoofueohepp.supabase.co',
+  key: 'sb_publishable_88lQWS-ByXXo51K8xHwNYQ__5pMgWfz',
+  consent: 'Acconsento a ricevere email da Paroloop (info@paroloop.com) sulla prova omaggio, sullo sconto early-bird e sull’apertura del portale. Posso cancellarmi quando voglio rispondendo a un’email o scrivendo a info@paroloop.com. I miei dati restano nell’Unione Europea e non vengono venduti né ceduti ad altri.'
+};
+
 /** Prezzi: da riempire quando i prodotti Lemon Squeezy sono pronti (vuoto = «prezzo in arrivo»). */
 export const PRICES = { mese: '', anno: '' };
-/** Abbonamento online (alessio 10/12/2026): italiano-russo da gennaio 2027, italiano-inglese da febbraio 2027. Finché OPEN è false la pagina prezzi invita a creare l’account gratuito. */
+/** Abbonamento online (alessio 10/12/2026): italiano-russo da gennaio 2027, italiano-inglese da febbraio 2027. Finché OPEN è false la pagina prezzi invita alla lista d'attesa. */
 export const SUBSCRIPTION = { open: false, ru: 'gennaio 2027', en: 'febbraio 2027' };
 
 export type Friend = { id: string; name: string; kind: string; detail: string; color: string; ru: string; pron: string; it: string; tint: string; img: string; pose: string };

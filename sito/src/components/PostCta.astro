@@ -9,8 +9,8 @@ const en = cluster === 'inglese-pratico';
   <img src={adult ? '/img/amici/romy_esulta.svg' : '/img/amici/kalyna_esulta.svg'} alt="" width="110" height="125" loading="lazy">
   <div>
     <h2>{en ? 'L’inglese con le storie dei sette amici' : adult ? 'Prova il russo con le storie' : 'Una storia la sera, una lingua per la vita'}</h2>
-    <p>{en ? `Libri illustrati italiano-inglese con pronuncia scritta all’italiana e un QR su ogni pagina: da ${EN_LAUNCH}.` : adult ? 'Alfabeto, carte con audio e la prima storia: gratis, sul telefono.' : 'Libri illustrati italiano-russo e italiano-inglese con un QR su ogni pagina per ascoltare le voci dei personaggi.'}</p>
-    <div class="btn-row" style="margin-top: 14px">{en ? <><a class="btn btn-cta" href={LINKS.prova}>Avvisami</a><a class="btn" href="/inglese">Scopri l’inglese</a></> : <><a class="btn btn-cta" href={LINKS.prova}>Prova gratis</a><a class="btn" href="/libri">Vedi i libri</a></>}</div>
+    <p>{en ? `Libri illustrati italiano-inglese con pronuncia scritta all’italiana e un QR su ogni pagina: da ${EN_LAUNCH}.` : adult ? 'Alfabeto e prima storia gratis sul telefono; per le carte e i giochi iscriviti alla lista d’attesa.' : 'Libri illustrati italiano-russo e italiano-inglese con un QR su ogni pagina per ascoltare le voci dei personaggi.'}</p>
+    <div class="btn-row" style="margin-top: 14px">{en ? <><a class="btn btn-cta" href={`${LINKS.prova}?lingua=it-en`}>Avvisami</a><a class="btn" href="/inglese">Scopri l’inglese</a></> : <><a class="btn btn-cta" href={LINKS.prova}>Prova omaggio</a><a class="btn" href="/libri">Vedi i libri</a></>}</div>
   </div>
 </aside>
 <style>

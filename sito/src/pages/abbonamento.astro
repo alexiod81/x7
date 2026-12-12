@@ -6,19 +6,19 @@ import { LINKS, PRICES, SUBSCRIPTION } from '../data/site';
 import { faqSchema } from '../data/faq';
 const price = (p: string) => p || (SUBSCRIPTION.open ? 'Prezzo in arrivo' : `Da ${SUBSCRIPTION.ru}`);
 const faq: [string, string][] = [
-  ['Quando posso abbonarmi?', `L’abbonamento online apre a ${SUBSCRIPTION.ru} per il russo e a ${SUBSCRIPTION.en} per l’inglese. Nel frattempo pagine dal QR, alfabeto e carte dei tuoi libri sono già gratis: crea l’account e ti avvisiamo quando si apre.`],
+  ['Quando posso abbonarmi?', `L’abbonamento online apre a ${SUBSCRIPTION.ru} per il russo e a ${SUBSCRIPTION.en} per l’inglese. Nel frattempo le pagine dal QR e l’alfabeto sono già gratis. Il portale è in prova privata: iscriviti alla lista d’attesa per una prova omaggio o per il 50% di sconto sul primo abbonamento early-bird.`],
   ['Posso disdire quando voglio?', 'Sì, dal tuo account, in qualsiasi momento. L’abbonamento resta attivo fino alla fine del periodo già pagato.'],
   ['Chi gestisce il pagamento?', 'Il pagamento è gestito da Lemon Squeezy, che emette la ricevuta e applica l’IVA del tuo paese. Noi non vediamo i dati della carta.'],
   ['Un abbonamento vale per tutta la famiglia?', 'Sì: con un abbonamento crei un profilo per ogni figlio e uno per te.']
 ];
 ---
 <Base title="Prezzi e abbonamento di famiglia" description="Cosa è gratis e cosa include l’abbonamento di famiglia Paroloop: pagine dal QR senza registrazione, carte del libro e alfabeto gratis, percorso A1 completo per tutti." jsonld={[faqSchema(faq)]}>
-  <PageHero kicker="Prezzi" title="Prezzi: inizia gratis, abbonati quando vuoi" lead="Leggere le pagine dal QR è sempre gratis. L’abbonamento, da gennaio 2027 per il russo e da febbraio 2027 per l’inglese, sblocca tutto il percorso per tutta la famiglia." img="milo_esulta" bg="var(--lemon)" />
+  <PageHero kicker="Prezzi" title="Inizia gratis dal libro, poi il portale" lead="Leggere le pagine dal QR è sempre gratis. Il portale è in prova privata: iscriviti alla lista d’attesa. L’abbonamento, da gennaio 2027 per il russo e da febbraio 2027 per l’inglese, sblocca tutto il percorso per tutta la famiglia." img="milo_esulta" bg="var(--lemon)" />
   <section class="wrap section">
     <div class="plans">
       <article class="card"><h2>Senza account</h2><p class="price">Gratis</p><ul><li>Ogni pagina dei libri dal QR</li><li>Testo russo, pronuncia e italiano</li><li>Alfabeto russo</li></ul></article>
-      <article class="card"><h2>Account gratuito</h2><p class="price">Gratis</p><ul><li>Tutto quello a sinistra</li><li>Carte delle parole dei tuoi libri</li><li>Un profilo per ogni figlio</li></ul><a class="btn" href={LINKS.prova}>Crea l’account</a></article>
-      <article class="card best"><h2>Abbonamento</h2><p class="price">{price(PRICES.mese)}<small>{PRICES.mese && ' / mese'}</small></p><p class="alt">{PRICES.anno ? `oppure ${PRICES.anno} / anno` : 'Mensile o annuale'}</p><ul><li>Tutte le carte del percorso A0→A1, con disegni e audio</li><li>Giochi e ripasso intelligente</li><li>Profili per tutta la famiglia</li><li>Nuovi volumi e funzioni man mano che escono</li></ul>{SUBSCRIPTION.open ? <a class="btn btn-cta" href={LINKS.abbonati}>Abbonati</a> : <><p class="when">Italiano-russo da {SUBSCRIPTION.ru}<br>Italiano-inglese da {SUBSCRIPTION.en}</p><a class="btn btn-cta" href={LINKS.prova}>Crea l’account e ti avvisiamo</a></>}</article>
+      <article class="card"><h2>Lista d’attesa</h2><p class="price">Prova privata</p><ul><li>Una prova omaggio del portale appena apriamo i primi posti</li><li>Oppure il 50% di sconto sul primo abbonamento early-bird</li><li>Ti scriviamo noi, niente spam</li></ul><a class="btn" href={LINKS.prova}>Iscriviti alla lista</a></article>
+      <article class="card best"><h2>Abbonamento</h2><p class="price">{price(PRICES.mese)}<small>{PRICES.mese && ' / mese'}</small></p><p class="alt">{PRICES.anno ? `oppure ${PRICES.anno} / anno` : 'Mensile o annuale'}</p><ul><li>Tutte le carte del percorso A0→A1, con disegni e audio</li><li>Giochi e ripasso intelligente</li><li>Profili per tutta la famiglia</li><li>Nuovi volumi e funzioni man mano che escono</li></ul>{SUBSCRIPTION.open ? <a class="btn btn-cta" href={LINKS.abbonati}>Abbonati</a> : <><p class="when">Italiano-russo da {SUBSCRIPTION.ru}<br>Italiano-inglese da {SUBSCRIPTION.en}</p><a class="btn btn-cta" href={`${LINKS.prova}?scelta=sconto`}>Voglio lo sconto early-bird</a></>}</article>
     </div>
   </section>
   <Faq items={faq} />

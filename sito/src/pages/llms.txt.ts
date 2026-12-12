@@ -18,7 +18,8 @@ Fatti principali:
 - Una routine da famiglia vera: una storia la sera e 5 minuti di carte o gioco; il libro di carta è al centro, il telefono serve per ascoltare e ripassare. Un solo abbonamento di famiglia con un profilo per ogni figlio.
 - Ogni frase straniera ha sotto la pronuncia scritta con lettere italiane e l'accento segnato (russo «Приве́т!» → Priviét!, inglese «Hello!» → helóu!), così anche un genitore che non conosce la lingua può leggere ai figli.
 - Collana «Il segreto dell'isola di Paroloop»: sette amici (${friends}) ricompongono una mappa, un pezzo per volume; Lup la lumachina si nasconde in ogni pagina. Libri a colori di 32 pagine con dizionario illustrato, solo cartacei (niente Kindle, perché il QR è il cuore del metodo).
-- Gratis: leggere e ascoltare le pagine dal QR senza registrazione; l'alfabeto russo con audio; con un account gratuito, le carte delle parole dei libri posseduti.
+- Gratis: leggere e ascoltare le pagine dal QR senza registrazione; l'alfabeto russo con audio.
+- Il portale (carte, giochi, ripasso, percorso A1) è in prova privata con le prime famiglie: ci si iscrive alla lista d'attesa (${SITE}/lista-attesa) per una prova omaggio o per il 50% di sconto sul primo abbonamento early-bird.
 - Abbonamento (famiglia, più profili): tutte le carte del percorso A0→A1, giochi, ripasso. Apre a ${SUBSCRIPTION.ru} per il russo e a ${SUBSCRIPTION.en} per l'inglese. Pagamento tramite Lemon Squeezy.
 - Contatto: info@paroloop.com. Sito: ${SITE}. Portale: ${APP}.
 

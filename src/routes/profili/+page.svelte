@@ -6,6 +6,7 @@
 	} from '#lib/account.svelte';
 	import { targetsOf } from '#lib/pairs';
 	import Flag from '../../lib/Flag.svelte';
+	import ListaAttesa from '../../lib/ListaAttesa.svelte';
 	import { character, characters } from '#lib/content';
 	import { ui, setUi, tr3 } from '#lib/i18n.svelte';
 
@@ -78,6 +79,7 @@
 		const m = e instanceof Error ? e.message : typeof e === 'object' && e && 'message' in e ? String((e as { message: string }).message) : String(e);
 		if (m.includes('non valido o scaduto')) return x('Codice non valido o scaduto (vale 14 giorni, una volta sola).', 'Код неверный или устарел (действует 14 дней, один раз).', 'Invalid or expired code (valid for 14 days, once).');
 		if (m.includes('il tuo codice')) return x('Questo è il tuo codice: mandalo all’altro adulto.', 'Это ваш собственный код: отправьте его другому взрослому.', 'This is your own code: send it to the other adult.');
+		if (/signup|not allowed|not found/i.test(m)) return x('Questa email non ha un accesso di prova. Iscriviti alla lista d’attesa qui sopra.', 'У этой почты нет пробного доступа. Запишитесь в список ожидания выше.', 'This email has no trial account. Join the waiting list above.');
 		if (m.includes('massimo 3')) return x('Puoi invitare al massimo 3 adulti.', 'Можно пригласить не больше 3 взрослых.', 'You can invite up to 3 adults.');
 		if (m.includes('solo chi ha creato')) return x('Solo chi ha creato la famiglia può invitare.', 'Приглашать может только тот, кто создал семью.', 'Only the person who created the family can invite.');
 		if (m.includes('già invitato')) return x('Hai già invitato altri adulti nella tua famiglia: non puoi entrare in un’altra.', 'Вы уже пригласили взрослых в свою семью и не можете войти в другую.', 'You have already invited adults to your family, so you can’t join another one.');
@@ -156,18 +158,22 @@
 {:else if !account.ready}
 	<p>{x('Caricamento…', 'Загрузка…', 'Loading…')}</p>
 {:else if !account.session}
-	<h1>{x('Accedi', 'Вход', 'Sign in')}</h1>
+	<h1>{x('Paroloop è in prova privata', 'Paroloop в закрытом тестировании', 'Paroloop is in private testing')}</h1>
 	<p class="hint">
-		{x('Ricevi un link via email: niente password da ricordare. L’account è dell’adulto; i bambini hanno un profilo con un soprannome.', 'Мы пришлём ссылку на почту: никаких паролей. Аккаунт принадлежит взрослому, у детей — профиль с прозвищем.', 'We’ll email you a link: no password to remember. The account belongs to the adult; children get a profile with a nickname.')}
+		{x('Per ora il portale è aperto solo a chi lo sta provando. Iscriviti alla lista d’attesa: scegli una prova omaggio oppure lo sconto del 50% sul primo abbonamento early-bird.', 'Пока портал открыт только для тех, кто его тестирует. Запишитесь в список ожидания: бесплатный пробный доступ или скидка 50% на первую подписку early-bird.', 'For now the portal is open only to testers. Join the waiting list: a free trial or 50% off your first early-bird subscription.')}
 	</p>
-	{#if sent}
-		<p class="ok">{x('Ti abbiamo mandato un link a', 'Мы отправили ссылку на', 'We’ve sent a link to')} <strong>{email}</strong>. {x('Aprilo da questo telefono.', 'Откройте её на этом телефоне.', 'Open it on this phone.')}</p>
-	{:else}
-		<form onsubmit={(e) => (e.preventDefault(), sendLink())}>
-			<input type="email" required placeholder={x('la tua email', 'ваша почта', 'your email')} bind:value={email} autocomplete="email" />
-			<button class="primary" disabled={busy}>{x('Mandami il link', 'Прислать ссылку', 'Send me the link')}</button>
-		</form>
-	{/if}
+	<ListaAttesa source="profili" />
+	<details class="riservato" open={sent || !!err}>
+		<summary>{x('Hai già un accesso di prova? Entra', 'Уже есть пробный доступ? Войти', 'Already have a trial account? Sign in')}</summary>
+		{#if sent}
+			<p class="ok">{x('Ti abbiamo mandato un link a', 'Мы отправили ссылку на', 'We’ve sent a link to')} <strong>{email}</strong>. {x('Aprilo da questo telefono.', 'Откройте её на этом телефоне.', 'Open it on this phone.')}</p>
+		{:else}
+			<form onsubmit={(e) => (e.preventDefault(), sendLink())}>
+				<input type="email" required placeholder={x('la tua email', 'ваша почта', 'your email')} bind:value={email} autocomplete="email" />
+				<button class="primary" disabled={busy}>{x('Mandami il link', 'Прислать ссылку', 'Send me the link')}</button>
+			</form>
+		{/if}
+	</details>
 {:else if !account.profile}
 	<h1>{x('Chi usa Paroloop?', 'Кто пользуется Paroloop?', 'Who uses Paroloop?')}</h1>
 	<div class="kinds">
@@ -287,6 +293,9 @@
 {#if err}<p class="err">{err}</p>{/if}
 
 <style>
+	.riservato { margin-top: 1.6rem; }
+	.riservato summary { cursor: pointer; color: #6b7280; font-size: 0.9rem; }
+	.riservato form { margin-top: 0.6rem; }
 	h1 {
 		font-size: 1.5rem;
 		margin: 0.5rem 0;

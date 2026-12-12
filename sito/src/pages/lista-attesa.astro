@@ -1,0 +1,101 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { WAITLIST, LINKS } from '../data/site';
+// Lista d'attesa (alessio 12/12/2026): il portale è in prova privata finché non arrivano i primi clienti.
+// Il modulo salva con la funzione waitlist_join del database del portale (db/007_lista_attesa.sql).
+---
+<Base title="Lista d’attesa: prova omaggio o sconto early-bird" description="Paroloop è in prova privata. Iscriviti alla lista d’attesa: una prova omaggio del portale oppure il 50% di sconto sul primo abbonamento early-bird.">
+  <PageHero kicker="Prova privata" title="Iscriviti alla lista d’attesa" lead="Stiamo provando il portale con le prime famiglie. Scegli che cosa vuoi: una prova omaggio appena apriamo i primi posti, oppure il 50% di sconto sul primo abbonamento early-bird. Ti scriviamo solo per questo, niente spam." img="lup" bg="var(--lemon)" />
+  <section class="wrap section">
+    <form id="lista" class="card form" novalidate>
+      <fieldset>
+        <legend>Che cosa ti interessa?</legend>
+        <label class="opt"><input type="radio" name="interest" value="prova" checked><span><b>Una prova omaggio</b><small>Un account di prova gratuito appena apriamo i primi posti.</small></span></label>
+        <label class="opt"><input type="radio" name="interest" value="sconto"><span><b>Sconto 50% early-bird</b><small>Metà prezzo sul primo abbonamento, quando apre.</small></span></label>
+      </fieldset>
+      <div class="row">
+        <label>Lingua
+          <select name="pair">
+            <option value="it-en">Inglese (per chi parla italiano)</option>
+            <option value="it-ru">Russo (per chi parla italiano)</option>
+            <option value="ru-it">Italiano (per chi parla russo)</option>
+            <option value="en-it">Italiano (per chi parla inglese)</option>
+            <option value="altro">Un’altra lingua</option>
+          </select>
+        </label>
+        <label>Per chi
+          <select name="who">
+            <option value="famiglia">La mia famiglia</option>
+            <option value="adulto">Solo per me</option>
+            <option value="scuola">Una classe o scuola</option>
+          </select>
+        </label>
+      </div>
+      <label>La tua email <input type="email" name="email" required maxlength="200" autocomplete="email" placeholder="nome@esempio.it"></label>
+      <label class="trap" aria-hidden="true">Sito web <input name="website" tabindex="-1" autocomplete="off"></label>
+      <label class="consent"><input type="checkbox" name="consent" required><span id="consent-text">{WAITLIST.consent}</span> <a href="/privacy">Privacy</a></label>
+      <button class="btn btn-cta" type="submit">Iscrivimi alla lista</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+    <div class="done card" id="done" hidden>
+      <p class="big">🎉</p>
+      <h2>Sei nella lista!</h2>
+      <p id="done-text"></p>
+      <p>Nel frattempo sono liberi per tutti: le pagine dei libri dal QR, <a href={LINKS.alfabeto}>l’alfabeto russo</a> e <a href={LINKS.suoniEn}>i suoni dell’inglese</a>.</p>
+    </div>
+  </section>
+</Base>
+<script define:vars={{ url: WAITLIST.url, key: WAITLIST.key }}>
+  const f = document.getElementById('lista');
+  const msg = document.getElementById('msg');
+  const params = new URLSearchParams(location.search);
+  if (params.get('lingua')) f.pair.value = params.get('lingua');
+  if (params.get('scelta') === 'sconto') f.interest.value = 'sconto';
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.textContent = '';
+    if (!f.email.checkValidity()) { msg.textContent = 'Controlla l’indirizzo email.'; return; }
+    if (!f.consent.checked) { msg.textContent = 'Per iscriverti serve il consenso qui sopra.'; return; }
+    const btn = f.querySelector('button'); btn.disabled = true;
+    const interest = f.interest.value;
+    try {
+      if (!f.website.value) {
+        const r = await fetch(`${url}/rest/v1/rpc/waitlist_join`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json', apikey: key },
+          body: JSON.stringify({ p_email: f.email.value.trim(), p_interest: interest, p_pair: f.pair.value, p_who: f.who.value, p_lang: 'it', p_source: `sito ${document.referrer ? new URL(document.referrer).pathname : location.pathname}`, p_consent: document.getElementById('consent-text').textContent })
+        });
+        if (!r.ok) {
+          const t = await r.text();
+          throw new Error(t.includes('email non valida') ? 'Controlla l’indirizzo email.' : 'Non siamo riusciti a salvare l’iscrizione. Riprova tra poco oppure scrivi a info@paroloop.com.');
+        }
+      }
+      document.getElementById('done-text').textContent = `Ti scriviamo a ${f.email.value.trim()} ` + (interest === 'prova' ? 'appena c’è un posto per la prova omaggio.' : 'quando apre l’abbonamento, con il tuo sconto del 50%.');
+      f.hidden = true;
+      document.getElementById('done').hidden = false;
+    } catch (err) {
+      msg.textContent = err.message;
+      btn.disabled = false;
+    }
+  });
+</script>
+<style>
+  .form, .done { max-width: 620px; margin: 0 auto; display: grid; gap: 16px; }
+  fieldset { border: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  legend { font-family: var(--head); font-weight: 800; font-size: 1.3rem; margin-bottom: 8px; }
+  label { display: grid; gap: 6px; font-weight: 700; }
+  .opt { display: flex; gap: 12px; align-items: flex-start; border: 3px solid #d6d3cc; border-radius: 18px; padding: 12px 14px; cursor: pointer; }
+  .opt:has(input:checked) { border-color: var(--ink); background: var(--lemon); }
+  .opt span { display: grid; gap: 2px; }
+  .opt small { font-weight: 400; color: var(--muted); }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 560px) { .row { grid-template-columns: 1fr; } }
+  input[type=email], select, .trap input { font: inherit; padding: 12px 14px; border: 2px solid var(--ink); border-radius: 14px; background: #fff; }
+  .consent { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: .92rem; color: var(--muted); }
+  .consent input { margin-top: 4px; flex: 0 0 auto; }
+  .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .btn { justify-self: start; cursor: pointer; font-family: inherit; }
+  .msg { color: #b91c1c; margin: 0; min-height: 1em; }
+  .big { font-size: 2.4rem; margin: 0; }
+</style>

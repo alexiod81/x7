@@ -84,7 +84,7 @@
 <section class="family">
 	<h2>👪 {x('Famiglie con due lingue', 'Семьи с двумя языками', 'Families with two languages')}</h2>
 	<p>{x('In una famiglia mista ognuno impara la lingua dell’altro: i bambini il russo (o l’inglese) di mamma, la mamma l’italiano. Stessi libri, stesse storie, un abbonamento per tutti. Ogni profilo sceglie la sua lingua di casa e vede menu e spiegazioni nella sua lingua.', 'В смешанной семье каждый учит язык другого: дети — русский (или английский) мамы, мама — итальянский. Одни и те же книги и истории, одна подписка на всех. Каждый профиль выбирает свой родной язык и видит меню и объяснения на нём.', 'In a mixed family everyone learns the other’s language: the children learn Mum’s English (or Russian), Mum learns Italian. Same books, same stories, one subscription for everyone. Each profile picks its home language and sees menus and explanations in it.')}</p>
-	<p><a class="btn" href="/profili">{x('Crea i profili', 'Создать профили', 'Create the profiles')}</a> <a href="/abbonamento">{x('Abbonamento Famiglia', 'Семейная подписка', 'Family subscription')} →</a></p>
+	<p><a class="btn" href="/lista-attesa">{x('Iscriviti alla lista d’attesa', 'Записаться в список ожидания', 'Join the waiting list')}</a> <a href="/abbonamento">{x('Abbonamento Famiglia', 'Семейная подписка', 'Family subscription')} →</a></p>
 </section>
 
 <section class="who">

@@ -46,11 +46,11 @@ const book = { '@context': 'https://schema.org', '@type': 'Book', name: `${v.it}
 
   <section class="wrap section">
     <h2 class="center">Le {words.length} parole del libro</h2>
-    <p class="lead center" style="margin-top: 10px">Con un account gratuito diventano carte con disegno e audio da ripassare.</p>
+    <p class="lead center" style="margin-top: 10px">Sul portale diventano carte con disegno e audio da ripassare: è in prova privata, iscriviti alla lista d’attesa per provarlo.</p>
     <ul class="words">
       {words.map((w) => <li>{w.img ? <img src={`${APP}${w.img}`} alt="" width="64" height="64" loading="lazy"> : <span class="noimg" aria-hidden="true">{w.ru.slice(0,1)}</span>}<span class="ru">{w.ru}</span><span class="pron">{w.tr}</span><span class="it">{w.it}</span></li>)}
     </ul>
-    <p class="center" style="margin-top: 28px"><a class="btn btn-cta" href={LINKS.prova}>Crea l’account gratis</a></p>
+    <p class="center" style="margin-top: 28px"><a class="btn btn-cta" href={LINKS.prova}>Iscriviti alla lista d’attesa</a></p>
   </section>
 
   {hero && (
