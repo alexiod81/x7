@@ -10,7 +10,7 @@
 	import { afterNavigate, goto } from '$app/navigation';
 	import { logVisit } from '#lib/visite';
 	import { isPublicPath } from '#lib/site';
-	import { markFromPath } from '#lib/mappa.svelte';
+	import { markFromPath, syncAccount } from '#lib/mappa.svelte';
 	import NavIcon from '../lib/mappa/NavIcon.svelte';
 	import Segnala from '../lib/Segnala.svelte';
 	let { children } = $props();
@@ -30,6 +30,10 @@
 	let last = $state<Track | null>(null);
 	onMount(() => {
 		saved = localStorage.getItem('x7.pair');
+	});
+	// progressi della mappa dall'account (tutti i profili della famiglia), una volta per accesso
+	$effect(() => {
+		if (account.ready && account.session && account.learners.length) void syncAccount();
 	});
 	afterNavigate(() => {
 		const p = page.url.pathname;

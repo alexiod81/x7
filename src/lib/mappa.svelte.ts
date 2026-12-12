@@ -11,6 +11,7 @@ import { PUBLISHED as PUB_IT } from '#lib/italiano';
 import { BASI, basiForUnit, basiHref, basiBase } from '#lib/basi';
 import { volConcepts } from '#lib/mappa/pagewords';
 import { learnerPair } from '#lib/account.svelte';
+import { supabase } from '#lib/supabase';
 import pRuIt from '../../content/ru-it/percorso_public.json';
 import pEnIt from '../../content/en-it/percorso_public.json';
 import pItRu from '../../content/it-ru/percorso_public.json';
@@ -139,6 +140,7 @@ export function mark(t: PairId, u: number, id: StepId) {
 	p[u] = { ...(p[u] ?? {}), [id]: true };
 	localStorage.setItem(key(t), JSON.stringify(p));
 	mappa.v++;
+	push([{ type: 'map_step', item: `${t}:${u}:${id}` }]);
 }
 
 // ---------- corsia ----------
@@ -155,6 +157,7 @@ export function laneOf(): Lane {
 export function setLane(l: Lane) {
 	localStorage.setItem(laneKey(), l);
 	mappa.v++;
+	push([{ type: 'lane', item: l }]);
 }
 
 export function stepsOf(t: PairId, u: number, lane: Lane = laneOf()): Step[] {
@@ -212,7 +215,11 @@ export function markFromPath(path: string, hash: string) {
 	let x: RegExpMatchArray | null;
 	if ((x = rest.match(/^\/r\/(\d)\/(\w+)/))) {
 		mark(t, +x[1], 'libro');
-		localStorage.setItem(`paroloop.ultima.${who()}.${t}`, `${x[1]}/${x[2]}`);
+		const lk = `paroloop.ultima.${who()}.${t}`;
+		if (localStorage.getItem(lk) !== `${x[1]}/${x[2]}`) {
+			localStorage.setItem(lk, `${x[1]}/${x[2]}`);
+			push([{ type: 'last_page', item: `${t}:${x[1]}/${x[2]}` }]);
+		}
 	}
 	else if ((x = rest.match(/^\/carte\/(\d)/))) {
 		mark(t, +x[1], 'parole');
@@ -260,11 +267,12 @@ export function markSeen(t: PairId, concepts: string[]) {
 	if (typeof localStorage === 'undefined' || !concepts.length) return;
 	const s = seenOf(t);
 	const day = new Date().toLocaleDateString('sv-SE');
-	let n = 0;
-	for (const c of concepts) if (!s[c]) (s[c] = day), n++;
-	if (!n) return;
+	const nw = concepts.filter((c) => !s[c]);
+	if (!nw.length) return;
+	for (const c of nw) s[c] = day;
 	localStorage.setItem(seenKey(t), JSON.stringify(s));
 	mappa.v++;
+	push(nw.map((c) => ({ type: 'word_seen', item: `${t}:${c}` })));
 }
 /** Ordine delle parole nuove del ripasso: prima quelle incontrate (dalla più vecchia), poi l'ordine del corso. */
 export function seenFirst<W extends { concept: string }>(t: PairId, list: W[]): W[] {
@@ -302,4 +310,70 @@ export function candoOf(t: PairId, u: number): { done: number; total: number } {
 	} catch {
 		return { done: 0, total };
 	}
+}
+
+// ---------- progressi anche sull'account (alessio 12/12/2026) ----------
+/** Ogni passo, parola incontrata, corsia e «so fare» va anche nella tabella event del profilo attivo;
+ *  all'accesso si rileggono per tutti i profili della famiglia, così i progressi seguono la persona su ogni dispositivo.
+ *  Il dispositivo resta la copia veloce (funziona anche senza rete e per gli ospiti). */
+const TYPES = ['map_step', 'word_seen', 'lane', 'last_page', 'cando'];
+function push(rows: { type: string; item: string; result?: Record<string, unknown> }[]) {
+	if (!supabase || !account.activeId || !rows.length) return;
+	const learner = account.activeId;
+	void supabase.from('event').insert(rows.map((r) => ({ learner, type: r.type, item: r.item, result: r.result ?? null })));
+}
+const TRACK_OF: Record<string, PairId> = Object.fromEntries(Object.entries(CONTENT).map(([t, c]) => [c, t as PairId]));
+/** Passo dell'unità visto nella pagina del percorso (UnitView usa la cartella dei contenuti, es. ru-it). */
+export function unitStep(contentPair: string, u: number, step: string) {
+	const t = TRACK_OF[contentPair];
+	if (t && (step === 'lup' || step === 'dialoghi' || step === 'esercizi' || step === 'test')) mark(t, u, step);
+}
+/** «So fare» spuntati in un'unità. */
+export function saveCando(contentPair: string, u: number, checked: boolean[]) {
+	push([{ type: 'cando', item: `${contentPair}:${u}`, result: { c: checked } }]);
+}
+let synced = '';
+/** Rilegge dall'account i progressi di tutti i profili e li unisce a quelli del dispositivo. */
+export async function syncAccount() {
+	if (!supabase || !account.session || !account.learners.length || typeof localStorage === 'undefined') return;
+	const ids = account.learners.map((l) => l.id);
+	const tag = ids.join(',');
+	if (synced === tag) return;
+	synced = tag;
+	type Row = { learner: string; type: string; item: string; result: { c?: boolean[] } | null; at: string };
+	const rows: Row[] = [];
+	for (let from = 0; from < 20000; from += 1000) {
+		const { data, error } = await supabase.from('event').select('learner, type, item, result, at').in('learner', ids).in('type', TYPES).order('at').range(from, from + 999);
+		if (error || !data) break;
+		rows.push(...(data as Row[]));
+		if (data.length < 1000) break;
+	}
+	const cache = new Map<string, Record<string, unknown>>();
+	const obj = (k: string) => {
+		if (!cache.has(k)) {
+			try {
+				cache.set(k, JSON.parse(localStorage.getItem(k) ?? '{}'));
+			} catch {
+				cache.set(k, {});
+			}
+		}
+		return cache.get(k)!;
+	};
+	for (const r of rows) {
+		const i = r.item.indexOf(':');
+		const t = r.item.slice(0, i);
+		const rest = r.item.slice(i + 1);
+		if (r.type === 'map_step') {
+			const [u, step] = rest.split(':');
+			const p = obj(`paroloop.mappa.${r.learner}.${t}`) as Prog;
+			p[u] = { ...(p[u] ?? {}), [step]: true };
+		} else if (r.type === 'word_seen') {
+			const s = obj(`paroloop.visto.${r.learner}.${t}`);
+			if (!s[rest]) s[rest] = r.at.slice(0, 10);
+		} else if (r.type === 'lane') localStorage.setItem(`paroloop.corsia.${r.learner}`, r.item);
+		else if (r.type === 'last_page') localStorage.setItem(`paroloop.ultima.${r.learner}.${t}`, rest);
+		else if (r.type === 'cando' && r.learner === account.activeId && r.result?.c) localStorage.setItem(`paroloop.cando.${t}.${rest}`, JSON.stringify(r.result.c));
+	}
+	for (const [k, v] of cache) localStorage.setItem(k, JSON.stringify(v));
+	mappa.v++;
 }

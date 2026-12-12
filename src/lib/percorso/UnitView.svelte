@@ -6,6 +6,7 @@
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { logEvent } from '#lib/account.svelte';
 	import Exercise from './Exercise.svelte';
+	import { unitStep, saveCando } from '#lib/mappa.svelte';
 	import { basiForUnit, basiHref, basiBase } from '#lib/basi';
 	let { u, pair, lang }: { u: Unit; pair: string; lang: string } = $props();
 
@@ -54,11 +55,13 @@
 	$effect(() => {
 		if (seen[step]) return;
 		seen[step] = true;
+		unitStep(pair, u.unit, step);
 		localStorage.setItem(seenKey, JSON.stringify(seen));
 	});
 	function tick(i: number) {
 		checked[i] = !checked[i];
 		localStorage.setItem(candoKey(pair, u.unit), JSON.stringify(checked));
+		saveCando(pair, u.unit, checked);
 	}
 
 	let exDone = $state<boolean[]>([]);
