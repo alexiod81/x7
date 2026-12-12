@@ -1,4 +1,5 @@
 <script lang="ts">
+	import SeoLinks from '../../lib/seo/SeoLinks.svelte';
 	import { publishedVolumes as volumes, volumes as allVolumes, PUBLISHED } from '#lib/content';
 	import { account, hasCourse } from '#lib/account.svelte';
 	import { SITE } from '#lib/site';
@@ -25,6 +26,8 @@
 <p class="lead">Dal livello zero (A0) all’A1, con la pronuncia scritta all’italiana sotto ogni parola russa.</p>
 
 <Oggi t="it-ru" />
+
+<SeoLinks lang="ru" />
 
 <h2 id="libri">I libri · Il segreto dell’isola di Paroloop</h2>
 <p class="lead">Scegli un volume: ascolta le pagine e gioca con le carte parola.</p>

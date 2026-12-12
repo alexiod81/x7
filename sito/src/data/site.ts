@@ -17,6 +17,20 @@ export const LINKS = {
   percorsoEn: `${APP}/it-en/percorso`
 };
 
+/** Pagine gratuite del portale pensate per Google (12/12/2026): una per ricerca molto frequente. Stesso elenco di src/lib/seo/pagine.ts del portale. */
+export const FREE_PAGES: { lang: 'en' | 'ru'; path: string; label: string; emoji: string; desc: string }[] = [
+  { lang: 'en', path: '/it-en/giorni-della-settimana', label: 'Giorni della settimana in inglese', emoji: '📅', desc: 'pronuncia, abbreviazioni e da dove vengono i nomi' },
+  { lang: 'en', path: '/it-en/alfabeto', label: 'Alfabeto inglese', emoji: '🔤', desc: 'le 26 lettere con audio e lo spelling del tuo nome' },
+  { lang: 'en', path: '/it-en/mesi', label: 'Mesi dell’anno in inglese', emoji: '🗓️', desc: 'stagioni, date e come dire il tuo compleanno' },
+  { lang: 'en', path: '/it-en/numeri', label: 'Numeri in inglese', emoji: '🔢', desc: 'scrivi un numero e lo leggiamo; thirteen o thirty?' },
+  { lang: 'en', path: '/it-en/colori', label: 'Colori in inglese', emoji: '🎨', desc: 'con i disegni, il gioco per mescolarli e le frasi' },
+  { lang: 'ru', path: '/it-ru/saluti', label: 'Saluti in russo', emoji: '👋', desc: 'ciao, grazie, buongiorno, come stai, con audio' },
+  { lang: 'ru', path: '/it-ru/frasi', label: 'Frasi in russo', emoji: '💬', desc: 'ti amo, mi manchi, auguri, non capisco' },
+  { lang: 'ru', path: '/it-ru/corsivo', label: 'Corsivo russo', emoji: '✍️', desc: 'le lettere scritte a mano e il tuo nome in corsivo' },
+  { lang: 'ru', path: '/it-ru/numeri', label: 'Numeri in russo', emoji: '🔢', desc: 'scrivi un numero e lo leggiamo; 2 года o 5 лет?' },
+  { lang: 'ru', path: '/it-ru/tastiera', label: 'Tastiera russa online', emoji: '⌨️', desc: 'scrivi in cirillico dalla tastiera italiana' }
+];
+
 /** Lista d'attesa: stessa funzione del portale (db/007_lista_attesa.sql). Chiave pubblica: i dati sono protetti dalle regole del database.
  *  Il testo del consenso viene salvato com'è insieme alla data. */
 export const WAITLIST = {

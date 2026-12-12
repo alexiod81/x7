@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
+import FreePages from '../components/FreePages.astro';
 import Faq from '../components/Faq.astro';
 import { EN_VOLUMES, EN_LAUNCH, LINKS } from '../data/site';
 import { faqSchema } from '../data/faq';
@@ -35,6 +36,8 @@ const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 
       <a class="card who" href={LINKS.percorsoEn}><span class="big">A1</span><h3>Il percorso A1 in sette unità</h3><p>Una unità per libro: la regola spiegata da Lup, dialoghi di tutti i giorni, esercizi e un mini test. Completo con l’abbonamento da {EN_LAUNCH}.</p></a>
     </div>
   </section>
+
+  <FreePages lang="en" title="Pagine gratuite per cominciare" />
 
   <section class="band" style="background: var(--lemon)">
     <div class="wrap section">

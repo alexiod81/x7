@@ -1,7 +1,7 @@
 // /llms.txt: guida in testo semplice per gli assistenti AI (formato llmstxt.org).
 // Si genera a ogni build da site.ts e dagli articoli del blog: niente da aggiornare a mano.
 import { getCollection } from 'astro:content';
-import { SITE, APP, VOLUMES, EN_VOLUMES, EN_LAUNCH, SUBSCRIPTION, FRIENDS } from '../data/site';
+import { SITE, APP, VOLUMES, EN_VOLUMES, EN_LAUNCH, SUBSCRIPTION, FRIENDS, FREE_PAGES } from '../data/site';
 
 export async function GET() {
   const posts = (await getCollection('blog')).filter((p) => !p.data.draft).sort((a, b) => +b.data.date - +a.data.date);
@@ -45,6 +45,7 @@ ${en}
 - [I suoni dell'italiano per chi parla russo](${APP}/ru-it/suoni): una pagina per suono, spiegata in russo, gratis
 - [I suoni dell'italiano per chi parla inglese](${APP}/en-it/suoni): una pagina per suono, spiegata in inglese, gratis
 - [Percorso di inglese A0→A1](${APP}/it-en/percorso): le unità del percorso, una per libro
+${FREE_PAGES.map((p) => `- [${p.label}](${APP}${p.path}): ${p.desc}`).join('\n')}
 
 ## Blog
 ${posts.map((p) => `- [${p.data.title}](${SITE}/blog/${p.id}): ${p.data.description}`).join('\n')}

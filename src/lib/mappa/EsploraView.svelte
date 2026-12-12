@@ -5,6 +5,7 @@
 	import { tr3 } from '#lib/i18n.svelte';
 	import { faroHref } from '#lib/mappa.svelte';
 	import ExploreIcon, { type IconKey } from './ExploreIcon.svelte';
+	import SeoLinks from '../seo/SeoLinks.svelte';
 	let { t }: { t: PairId } = $props();
 	type I = { k: IconKey; href: string; t: [string, string, string]; d: [string, string, string] };
 	const b = $derived(`/${t}`);
@@ -46,6 +47,7 @@
 		<a href={i.href} class={`c-${i.k}`}><span class="ic"><ExploreIcon k={i.k} /></span><span class="tx"><strong>{L3(i.t)}</strong><small>{L3(i.d)}</small></span></a>
 	{/each}
 </div>
+{#if t === 'it-en' || t === 'it-ru'}<SeoLinks lang={t === 'it-en' ? 'en' : 'ru'} title="Pagine veloci, gratis per tutti" />{/if}
 
 <style>
 	h1 { font-size: 1.6rem; margin: 0.4rem 0; }
