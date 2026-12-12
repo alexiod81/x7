@@ -1,4 +1,4 @@
-/** Corsi di ITALIANO per chi parla russo (/italiano/ru) o inglese (/italiano/en): la coppia inversa
+/** Corsi di ITALIANO per chi parla russo (/ru-it) o inglese (/en-it): la coppia inversa
  *  delle famiglie miste (alessio 12/12/2026). Stessi libri bilingui, stesse immagini e codici concetto.
  *  Dati generati da tools/italiano/build_italiano.py: non modificare i json a mano. */
 import ruLex from '../../content/it-ru/lessico_public.json';
@@ -24,7 +24,7 @@ export type VolumeIt = { volume: number; title_it: string | null; title_nat: str
 
 const LEX = { ru: ruLex, en: enLex } as unknown as Record<L, { categories: Category[]; words: WordIt[] }>;
 export const PUBLISHED: Record<L, number[]> = { ru: ruPub, en: enPub };
-export const base = (l: L) => `/italiano/${l}`;
+export const base = (l: L) => `/${l}-it`;
 export const pairId = (l: L) => (l === 'ru' ? 'it-ru' : 'it-en');
 export const words = (l: L) => LEX[l].words;
 export const categories = (l: L) => LEX[l].categories;

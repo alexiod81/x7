@@ -2,8 +2,9 @@
 	import { configured } from '#lib/supabase';
 	import {
 		account, addLearner, updateLearner, createProfile, sendMagicLink, setActive, signOut,
-		familyInvite, familyJoin, familyLeave, COURSES, TRACKS, hasCourse, type Learner, type Lang, type Track
+		familyInvite, familyJoin, familyLeave, COURSES, TRACKS, hasCourse, learnerPair, type Learner, type Lang, type Track
 	} from '#lib/account.svelte';
+	import { targetsOf } from '#lib/pairs';
 	import { character, characters } from '#lib/content';
 	import { ui, setUi, tr3 } from '#lib/i18n.svelte';
 
@@ -20,12 +21,9 @@
 	const langName = (l: Lang) => ({ it: x('italiano', 'итальянский', 'Italian'), ru: x('russo', 'русский', 'Russian'), en: x('inglese', 'английский', 'English') })[l];
 	const flag = (l: Lang) => LANGS.find((z) => z.id === l)?.flag ?? '';
 	/** che cosa può imparare chi ha questa lingua di casa */
-	const targets = (home: Lang): Lang[] => (home === 'it' ? ['ru', 'en'] : ['it']);
+	const targets = (home: Lang): Lang[] => targetsOf(home);
 	/** il corso (direzione) di un profilo */
-	const trackOfLearner = (l: Pick<Learner, 'home_lang' | 'target_lang'>): Track => {
-		const h = l.home_lang ?? 'it', tl = l.target_lang ?? 'ru';
-		return h === 'it' ? (tl === 'en' ? 'en' : 'ru') : h === 'ru' ? 'itru' : 'iten';
-	};
+	const trackOfLearner = (l: Pick<Learner, 'home_lang' | 'target_lang'>): Track => learnerPair(l as Learner) ?? 'it-ru';
 	const homeOf = (tk: Track) => TRACKS.find((z) => z.id === tk)!.home;
 
 	// dopo l'accesso torna alla pagina da cui si era partiti (carte, ripasso, giochi)

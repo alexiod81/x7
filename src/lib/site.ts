@@ -2,5 +2,5 @@
 export const SITE = 'https://app.paroloop.com';
 /** Pagine pubbliche indicizzabili dai motori di ricerca; tutto il resto è noindex. */
 export const isPublicPath = (p: string) =>
-	p === '/' || p === '/russo' || p === '/alfabeto' || p.startsWith('/alfabeto/') || p === '/en' || p === '/en/percorso' || p === '/en/suoni' || p.startsWith('/en/suoni/') ||
-	p === '/italiano/ru' || p === '/italiano/en' || /^\/italiano\/(ru|en)\/suoni(\/|$)/.test(p);
+	p === '/' || p === '/it-ru' || p === '/it-ru/alfabeto' || p.startsWith('/it-ru/alfabeto/') || p === '/it-en' || p === '/it-en/percorso' || p === '/it-en/suoni' || p.startsWith('/it-en/suoni/') ||
+	p === '/ru-it' || p === '/en-it' || /^\/(ru|en)-it\/suoni(\/|$)/.test(p);
