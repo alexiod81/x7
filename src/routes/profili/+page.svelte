@@ -2,8 +2,10 @@
 	import { configured } from '#lib/supabase';
 	import {
 		account, addLearner, updateLearner, createProfile, sendMagicLink, setActive, signOut,
-		familyInvite, familyJoin, familyLeave, COURSES, TRACKS, hasCourse, type Learner, type Lang, type Track
+		familyInvite, familyJoin, familyLeave, COURSES, TRACKS, hasCourse, learnerPair, type Learner, type Lang, type Track
 	} from '#lib/account.svelte';
+	import { targetsOf } from '#lib/pairs';
+	import Flag from '../../lib/Flag.svelte';
 	import { character, characters } from '#lib/content';
 	import { ui, setUi, tr3 } from '#lib/i18n.svelte';
 
@@ -20,12 +22,9 @@
 	const langName = (l: Lang) => ({ it: x('italiano', 'итальянский', 'Italian'), ru: x('russo', 'русский', 'Russian'), en: x('inglese', 'английский', 'English') })[l];
 	const flag = (l: Lang) => LANGS.find((z) => z.id === l)?.flag ?? '';
 	/** che cosa può imparare chi ha questa lingua di casa */
-	const targets = (home: Lang): Lang[] => (home === 'it' ? ['ru', 'en'] : ['it']);
+	const targets = (home: Lang): Lang[] => targetsOf(home);
 	/** il corso (direzione) di un profilo */
-	const trackOfLearner = (l: Pick<Learner, 'home_lang' | 'target_lang'>): Track => {
-		const h = l.home_lang ?? 'it', tl = l.target_lang ?? 'ru';
-		return h === 'it' ? (tl === 'en' ? 'en' : 'ru') : h === 'ru' ? 'itru' : 'iten';
-	};
+	const trackOfLearner = (l: Pick<Learner, 'home_lang' | 'target_lang'>): Track => learnerPair(l as Learner) ?? 'it-ru';
 	const homeOf = (tk: Track) => TRACKS.find((z) => z.id === tk)!.home;
 
 	// dopo l'accesso torna alla pagina da cui si era partiti (carte, ripasso, giochi)
@@ -187,7 +186,7 @@
 {:else}
 	<h1>{x('Chi sta imparando?', 'Кто учится?', 'Who is learning?')}</h1>
 	<p class="hint">
-		{kindName} · {COURSES.filter((c) => hasCourse(c.id)).map((c) => `${c.flag} ${x('Famiglia', 'Семья', 'Family')} ${c.id === 'ru' ? x('italiano–russo', 'итальянский–русский', 'Italian–Russian') : x('italiano–inglese', 'итальянский–английский', 'Italian–English')}`).join(' + ') || x('accesso con il libro', 'доступ по книге', 'access with the book')} · <a href="/abbonamento">{x('abbonamenti', 'подписка', 'subscriptions')}</a>
+		{kindName} · {COURSES.filter((c) => hasCourse(c.id)).map((c) => `${x('Famiglia', 'Семья', 'Family')} ${c.id === 'ru' ? x('italiano–russo', 'итальянский–русский', 'Italian–Russian') : x('italiano–inglese', 'итальянский–английский', 'Italian–English')}`).join(' + ') || x('accesso con il libro', 'доступ по книге', 'access with the book')} · <a href="/abbonamento">{x('abbonamenti', 'подписка', 'subscriptions')}</a>
 	</p>
 
 	<div class="learners">
@@ -197,7 +196,7 @@
 				<button type="button" class="pick" onclick={() => choose(l)}>
 					<span class="av" style={`background:${c.color}`}>{c.name[0]}</span>
 					<strong>{l.nickname}</strong>
-					<small>{flag(l.home_lang ?? 'it')} → {flag(l.target_lang ?? 'ru')}</small>
+					<small><Flag c={l.home_lang ?? 'it'} /> → <Flag c={l.target_lang ?? 'ru'} /></small>
 				</button>
 				<button type="button" class="edit" onclick={() => openEdit(l)} aria-label={x('Modifica', 'Изменить', 'Edit')}>✏️</button>
 			</div>
@@ -225,13 +224,13 @@
 				<legend>{x('Lingua di casa', 'Родной язык (язык дома)', 'Home language')}</legend>
 				<p class="small">{x('La lingua che parla meglio: menu e spiegazioni saranno in questa lingua.', 'Язык, на котором человек говорит лучше всего: на нём будут меню и объяснения.', 'The language this person speaks best: menus and explanations will be in it.')}</p>
 				<div class="chips">
-					{#each LANGS as z (z.id)}<button type="button" class:sel={home === z.id} onclick={() => (home = z.id)}>{z.flag} {langName(z.id)}</button>{/each}
+					{#each LANGS as z (z.id)}<button type="button" class:sel={home === z.id} onclick={() => (home = z.id)}><Flag c={z.id} /> {langName(z.id)}</button>{/each}
 				</div>
 			</fieldset>
 			<fieldset>
 				<legend>{x('Lingua da imparare', 'Какой язык учит', 'Language to learn')}</legend>
 				<div class="chips">
-					{#each targets(home) as z (z)}<button type="button" class:sel={target === z} onclick={() => (target = z)}>{flag(z)} {langName(z)}</button>{/each}
+					{#each targets(home) as z (z)}<button type="button" class:sel={target === z} onclick={() => (target = z)}><Flag c={z} /> {langName(z)}</button>{/each}
 				</div>
 				<p class="small">{x('Corso', 'Курс', 'Course')}: <b>{TRACKS.find((z) => z.id === trackOfLearner({ home_lang: home, target_lang: target }))?.name[ui.lang]}</b></p>
 			</fieldset>

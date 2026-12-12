@@ -18,7 +18,7 @@
 {/snippet}
 
 {#if locked}
-	<a class="card locked" class:small href={`/parola/${w.concept}`} title="Questa parola si apre con l’abbonamento">
+	<a class="card locked" class:small href={`/it-ru/parola/${w.concept}`} title="Questa parola si apre con l’abbonamento">
 		{@render pic()}
 		<span class="tr">🔒 con l’abbonamento</span>
 	</a>
@@ -45,8 +45,8 @@
 			{#if wordAudioUrl(w.concept)}
 				<button type="button" class="voice" style={`color:${who.color}`} onclick={() => playWord(w.concept)}>🔊 {who.name}</button>
 			{/if}
-			{#if HAS_EX.has(w.concept)}<a href={`/parola/${w.concept}#frase`} class="more" title="La frase del libro con questa parola">📖</a>{/if}
-			<a href={`/parola/${w.concept}`} class="more" title="Parole collegate">{w.rel?.length ? `🔗 ${w.rel.length}` : '›'}</a>
+			{#if HAS_EX.has(w.concept)}<a href={`/it-ru/parola/${w.concept}#frase`} class="more" title="La frase del libro con questa parola">📖</a>{/if}
+			<a href={`/it-ru/parola/${w.concept}`} class="more" title="Parole collegate">{w.rel?.length ? `🔗 ${w.rel.length}` : '›'}</a>
 		</span>
 	</div>
 {/if}

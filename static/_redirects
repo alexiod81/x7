@@ -1,0 +1,23 @@
+# Vecchi indirizzi → indirizzi per coppia di lingue (12/12/2026). Servono ai QR già stampati nei libri: non togliere.
+/russo /it-ru 301
+/r/* /it-ru/r/:splat 301
+/carte/* /it-ru/carte/:splat 301
+/parole /it-ru/parole 301
+/parole/* /it-ru/parole/:splat 301
+/parola/* /it-ru/parola/:splat 301
+/ripasso /it-ru/ripasso 301
+/giochi /it-ru/giochi 301
+/parla /it-ru/parla 301
+/percorso /it-ru/percorso 301
+/percorso/* /it-ru/percorso/:splat 301
+/basi /it-ru/basi 301
+/basi/* /it-ru/basi/:splat 301
+/alfabeto /it-ru/alfabeto 301
+/alfabeto/* /it-ru/alfabeto/:splat 301
+/chiedi /it-ru/chiedi 301
+/en /it-en 301
+/en/* /it-en/:splat 301
+/italiano/ru /ru-it 301
+/italiano/ru/* /ru-it/:splat 301
+/italiano/en /en-it 301
+/italiano/en/* /en-it/:splat 301

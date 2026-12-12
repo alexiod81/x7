@@ -5,8 +5,8 @@ import { LINKS, SITE_VOLUMES } from '../data/site';
 import { getCollection } from 'astro:content';
 const posts = (await getCollection('blog')).filter((p) => p.data.cluster === 'russo-pratico').sort((a, b) => +b.data.date - +a.data.date).slice(0, 6);
 ---
-<Base title="Russo per bambini in famiglie italo-russe" description="Libri illustrati italiano-russo per le famiglie italo-russe e russofone in Italia: il bambino mantiene il russo, il genitore italiano legge con la pronuncia scritta. Alfabeto e prime parole gratis.">
-  <PageHero kicker="Imparare il russo" title="Il russo, dalla prima lettera alla prima storia" lead="Per le famiglie italo-russe che vogliono tenere vivo il russo di mamma o papà: il bambino ascolta i madrelingua, il genitore italiano legge con la pronuncia scritta. Tre passi gratuiti per cominciare oggi." img="milo_parla" bg="var(--ice)" />
+<Base title="Russo per bambini nelle famiglie italo-russe" description="Libri illustrati italiano-russo per famiglie italo-russe: il bambino tiene vivo il russo, il genitore italiano legge con la pronuncia scritta. Alfabeto e prime parole gratis.">
+  <PageHero kicker="Imparare il russo" title="Russo per bambini: dalla prima lettera alla prima storia" lead="Per le famiglie italo-russe che vogliono tenere vivo il russo di mamma o papà: il bambino ascolta i madrelingua, il genitore italiano legge con la pronuncia scritta. Tre passi gratuiti per cominciare oggi." img="milo_parla" bg="var(--ice)" />
   <section class="wrap section">
     <div class="grid" style="margin-top: 0">
       <a class="card step" href={LINKS.alfabeto}><span class="big">Аа</span><h2>1. L’alfabeto</h2><p>Le 33 lettere del cirillico: le uguali all’italiano, le «false amiche» e quelle nuove. Ognuna con audio e una parola d’esempio.</p><b>Apri l’alfabeto gratis →</b></a>

@@ -1,7 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import Flag from '../../lib/Flag.svelte';
 	import { account, loadAccount, hasCourse, COURSES, TRACKS, type Course } from '#lib/account.svelte';
-	import { PLANS, PRICE, shopReady, checkoutUrl, subFrom } from '#lib/abbonamento';
+	import { PLANS, shopReady, checkoutUrl } from '#lib/abbonamento';
 	import { ui, tr3 } from '#lib/i18n.svelte';
 	import LoginGate from '../../lib/LoginGate.svelte';
 	const x = (it: string, ru: string, en: string) => tr3({ it, ru, en });
@@ -42,9 +43,8 @@
 <p class="lead">{x('Un abbonamento per tutta la famiglia, per ogni coppia di lingue. Vale nei due sensi: ognuno impara la lingua dell’altro, con i menu e le spiegazioni nella sua lingua.', 'Одна подписка на всю семью для каждой пары языков. Она работает в обе стороны: каждый учит язык другого, а меню и объяснения — на его родном языке.', 'One subscription for the whole family, for each language pair. It works both ways: everyone learns the other’s language, with menus and explanations in their own.')}</p>
 
 <div class="price">
-	<p><b>{PRICE.year}</b> {x('all’anno', 'в год', 'a year')} · {x('oppure', 'или', 'or')} <b>{PRICE.month}</b> {x('al mese', 'в месяц', 'a month')}</p>
-	<p class="founder">⭐ {x('Prezzo fondatore', 'Цена для первых', 'Founder price')}: <b>{PRICE.founder}</b> {x('il primo anno per chi si abbona entro', 'за первый год, если оформить до', 'for the first year if you subscribe by')} {PRICE.founderUntil[ui.lang]}.</p>
-	<p class="small">{x('Seconda coppia di lingue a metà prezzo.', 'Вторая пара языков — за полцены.', 'Second language pair at half price.')}</p>
+	<p><b>{x('Prezzi in definizione', 'Цены уточняются', 'Prices to be announced')}</b></p>
+	<p class="small">{x('L’abbonamento Famiglia non è ancora in vendita: prezzi e data di partenza saranno annunciati qui. Intanto tutto ciò che è gratuito resta gratuito.', 'Семейная подписка пока не продаётся: цены и дату старта мы объявим здесь. Всё бесплатное остаётся бесплатным.', 'The Family subscription isn’t on sale yet: prices and the start date will be announced here. Everything free stays free.')}</p>
 </div>
 
 <h2>{x('Che cosa comprende', 'Что входит', 'What’s included')}</h2>
@@ -55,11 +55,11 @@
 	{#each COURSES as c (c.id)}
 		{@const sub = subOf(c.id)}
 		<section class="box" class:ok={hasCourse(c.id)} id={c.id}>
-			<h2>{c.flag} {x('Famiglia', 'Семья', 'Family')} {pairName(c.id)}</h2>
+			<h2><Flag c="it" /> <Flag c={c.id} /> {x('Famiglia', 'Семья', 'Family')} {pairName(c.id)}</h2>
 			<p class="tracks">
 				{#each c.tracks as tk (tk)}
 					{@const tr = TRACKS.find((z) => z.id === tk)!}
-					<a href={tr.home}>{tr.flag} {tr.name[ui.lang]}</a>
+					<a href={tr.home}><Flag c={tr.id.split('-')[0]} /> → <Flag c={tr.id.split('-')[1]} /> {tr.name[ui.lang]}</a>
 				{/each}
 			</p>
 			{#if hasCourse(c.id)}
@@ -82,7 +82,7 @@
 				</div>
 				<p class="small">{x('Pagamento sicuro tramite Lemon Squeezy. Puoi disdire quando vuoi.', 'Безопасная оплата через Lemon Squeezy. Отменить можно в любой момент.', 'Secure payment via Lemon Squeezy. Cancel any time.')}</p>
 			{:else}
-				<p class="when">{x('Online da', 'Онлайн с', 'Online from')} {subFrom(c.id)}.</p>
+				<p class="when">{x('Non ancora in vendita.', 'Пока не продаётся.', 'Not on sale yet.')}</p>
 			{/if}
 		</section>
 	{/each}

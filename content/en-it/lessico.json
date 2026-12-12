@@ -3805,10 +3805,6 @@
 "t": "sim"
 },
 {
-"c": "C-E342",
-"t": "sim"
-},
-{
 "c": "C-E464",
 "t": "sound"
 },
@@ -8571,50 +8567,6 @@
 {
 "c": "C-533",
 "t": "sim"
-},
-{
-"c": "C-E341",
-"t": "sim"
-}
-]
-},
-{
-"concept": "C-E341",
-"volume": 3,
-"en": "to go (by transport, regularly)",
-"tr": "tu gou",
-"it": "andare (spesso, con un mezzo)",
-"origin": "extra",
-"cat": "viaggi",
-"presenter": "milo",
-"kind": "action",
-"img": "/img/parole/C-E341.svg",
-"forms": "passato: went",
-"forms_tr": "uent",
-"rel": [
-{
-"c": "C-E340",
-"t": "sim"
-}
-]
-},
-{
-"concept": "C-E342",
-"volume": 3,
-"en": "to walk, to go (regularly)",
-"tr": "tu uook, tu gou",
-"it": "andare a piedi (spesso)",
-"origin": "extra",
-"cat": "viaggi",
-"presenter": "milo",
-"kind": "action",
-"img": "/img/parole/C-E342.svg",
-"forms": "passato: went",
-"forms_tr": "uent",
-"rel": [
-{
-"c": "C-533",
-"t": "sim"
 }
 ]
 },
@@ -9234,32 +9186,7 @@
 "img": "/img/parole/C-E401.svg",
 "forms": "passato: bought",
 "forms_tr": "boot",
-"rel": [
-{
-"c": "C-E402",
-"t": "pair"
-}
-]
-},
-{
-"concept": "C-E402",
-"volume": 4,
-"en": "to buy (perfective)",
-"tr": "tu bai",
-"it": "comprare (una volta, comprato)",
-"origin": "extra",
-"cat": "negozi",
-"presenter": "fleur",
-"kind": "action",
-"img": "/img/parole/C-E402.svg",
-"forms": "passato: bought",
-"forms_tr": "boot",
-"rel": [
-{
-"c": "C-E401",
-"t": "pair"
-}
-]
+"rel": []
 },
 {
 "concept": "C-E403",
@@ -9899,7 +9826,7 @@
 "volume": 4,
 "en": "bun",
 "tr": "ban",
-"it": "panino dolce",
+"it": "panino",
 "origin": "extra",
 "cat": "cibo",
 "presenter": "fleur",
@@ -9925,7 +9852,7 @@
 "volume": 4,
 "en": "sweet",
 "tr": "suiit",
-"it": "caramella, cioccolatino",
+"it": "dolcetto",
 "origin": "book",
 "cat": "cibo",
 "presenter": "fleur",
@@ -15267,7 +15194,7 @@
 "volume": 4,
 "en": "sandwich",
 "tr": "sènuig'",
-"it": "panino",
+"it": "panino imbottito",
 "origin": "extra",
 "cat": "cibo",
 "presenter": "lup",

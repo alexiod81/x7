@@ -6,8 +6,8 @@ import { CLUSTERS } from '../../content.config';
 const posts = (await getCollection('blog', (p) => !p.data.draft)).sort((a, b) => +b.data.date - +a.data.date);
 const fmt = (d: Date) => d.toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
-<Base title="Blog: bambini bilingui, lingue in famiglia, russo da zero" description="Articoli pratici e basati sulla ricerca su bambini bilingui, lingue in famiglia, famiglie multilingui e su come imparare il russo da zero, anche da adulti.">
-  <PageHero kicker="Blog" title="Lingue in famiglia, bambini bilingui, russo da zero" lead="Consigli pratici e quello che dice la ricerca, per genitori, insegnanti e adulti che imparano." img="fleur_esulta" bg="var(--pink)" />
+<Base title="Blog per famiglie bilingui: bambini, lingue e routine" description="Consigli pratici e basati sulla ricerca per famiglie bilingui italo-russe e italo-inglesi: crescere figli bilingui, tenere viva la lingua di casa, imparare insieme.">
+  <PageHero kicker="Blog" title="Il blog delle famiglie bilingui" lead="Consigli pratici e quello che dice la ricerca, per genitori, insegnanti e adulti che imparano." img="fleur_esulta" bg="var(--pink)" />
   <section class="wrap section">
     {posts.length === 0 ? <p class="center">Il primo articolo arriva presto.</p> : (
       <div class="posts">

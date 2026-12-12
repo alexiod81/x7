@@ -2,18 +2,18 @@
 export const SITE = 'https://paroloop.com';
 export const APP = 'https://app.paroloop.com';
 export const NAME = 'Paroloop';
-export const SLOGAN = 'Imparare le lingue ad ogni età, anche in famiglia';
+export const SLOGAN = 'Due lingue, una famiglia';
 
 /** Link del portale. «Prova gratis» porta alla creazione dell'account (carte del libro gratuite). */
 export const LINKS = {
   prova: `${APP}/profili`,
   accedi: `${APP}/profili`,
   abbonati: `${APP}/abbonamento`,
-  alfabeto: `${APP}/alfabeto`,
-  parole: `${APP}/parole`,
-  inglese: `${APP}/en`,
-  suoniEn: `${APP}/en/suoni`,
-  percorsoEn: `${APP}/en/percorso`
+  alfabeto: `${APP}/it-ru/alfabeto`,
+  parole: `${APP}/it-ru/parole`,
+  inglese: `${APP}/it-en`,
+  suoniEn: `${APP}/it-en/suoni`,
+  percorsoEn: `${APP}/it-en/percorso`
 };
 
 /** Prezzi: da riempire quando i prodotti Lemon Squeezy sono pronti (vuoto = «prezzo in arrivo»). */

@@ -5,7 +5,8 @@ import { t } from '#lib/i18n.svelte';
  *  Online da (alessio 10/12/2026): italiano–russo gennaio 2027, italiano–inglese febbraio 2027. */
 export const SUB_FROM_BY: Record<Course, string> = { ru: 'gennaio 2027', en: 'febbraio 2027' };
 export const subFrom = (c: Course = 'ru') => t(c === 'en' ? 'when.feb' : 'when.jan');
-/** Prezzi Famiglia (alessio 12/12/2026): fino a 6 profili e 2 adulti con «Chiedi a Lup», le due direzioni incluse.
+/** IN SOSPESO (alessio 12/12/2026 09:32): prezzi non definiti, Lemon Squeezy fermo, la pagina dice «prezzi in definizione».
+ *  Bozza dei prezzi Famiglia (alessio 12/12/2026): fino a 6 profili e 2 adulti con «Chiedi a Lup», le due direzioni incluse.
  *  Prezzo fondatore: 29,95 € il primo anno per chi arriva dal libro (codice sconto Lemon Squeezy, fino a marzo 2027). */
 export const PRICE = { month: '4,90 €', year: '39 €', founder: '29,95 €', founderUntil: { it: 'marzo 2027', ru: 'марта 2027', en: 'March 2027' } };
 /** @deprecated usare subFrom(corso) */

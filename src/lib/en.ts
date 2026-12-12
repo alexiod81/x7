@@ -28,7 +28,7 @@ export type WordEn = {
 	origin: 'book' | 'extra'; book_vol?: number; cat: string; presenter: string; img?: string; kind?: string; rel?: Rel[];
 };
 
-export const BASE = '/en';
+export const BASE = '/it-en';
 export const volumesEn: VolumeEn[] = [v1, v2, v3, v4, v5, v6, v7] as VolumeEn[];
 export const wordsEn: WordEn[] = lessico.words as unknown as WordEn[];
 export const categoriesEn: Category[] = lessico.categories;
