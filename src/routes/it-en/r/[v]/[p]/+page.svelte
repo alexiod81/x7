@@ -6,9 +6,12 @@
 	import { applySpeed } from '#lib/settings.svelte';
 	import audioIndex from '../../../../../../content/en-it/audio.json';
 	import Speed from '../../../../../lib/Speed.svelte';
+	import PaginaStrip from '../../../../../lib/mappa/PaginaStrip.svelte';
+	import { pageWordsEn } from '#lib/mappa/pagewords';
 	let { data } = $props();
 	const s = $derived(data.spread);
 	const v = $derived(data.vol.volume);
+	const pw = $derived(pageWordsEn(data.vol.volume, [s.refrain?.en ?? '', ...s.lines.map((x) => x.en)].join(' ')));
 	const thumb = (slug: string) => `/img/doppie/en/${v}/${slug}.webp`;
 	// audio della doppia pagina (letta tutta in inglese, una voce per personaggio, con la regia)
 	const key = $derived(`v${data.vol.volume}/${data.spread.slug}`);
@@ -78,10 +81,7 @@
 	{/each}
 </ol>
 
-<nav class="more">
-	<a href={`${BASE}/carte/${v}`}>🃏 Carte parola</a>
-	<a href={`${BASE}/parole`}>🗂️ Tutte le carte</a>
-</nav>
+<PaginaStrip t="it-en" v={v} words={pw} lang="en-GB" />
 
 <nav class="pager">
 	{#if data.prev}<a class="nb" href={`${BASE}/r/${v}/${data.prev}`}><img src={thumb(data.prev)} alt="" loading="lazy" />← Indietro</a>{:else}<span></span>{/if}
@@ -108,8 +108,6 @@
 	.play:not(:disabled) { cursor: pointer; }
 	.pulse { animation: pulse 1.2s ease-in-out infinite; }
 	@keyframes pulse { 50% { transform: scale(1.08); } }
-	.more { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; margin-top: 1.2rem; }
-	.more a { background: white; border-radius: 999px; padding: 0.5rem 0.9rem; text-decoration: none; box-shadow: 0 1px 3px rgb(0 0 0 / 0.08); }
 	.lines { list-style: none; padding: 0; display: grid; gap: 0.7rem; }
 	.lines li { background: white; border-left: 6px solid var(--c); border-radius: 14px; padding: 0.7rem 0.9rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.06); }
 	.who { font-size: 0.8rem; font-weight: 700; color: var(--c); text-transform: uppercase; letter-spacing: 0.04em; }

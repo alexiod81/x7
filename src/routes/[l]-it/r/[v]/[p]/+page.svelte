@@ -6,11 +6,15 @@
 	import { account, logEvent } from '#lib/account.svelte';
 	import { t } from '#lib/i18n.svelte';
 	import Speed from '../../../../../lib/Speed.svelte';
+	import PaginaStrip from '../../../../../lib/mappa/PaginaStrip.svelte';
+	import { pageWordsIt } from '#lib/mappa/pagewords';
+	import type { PairId } from '#lib/pairs';
 	let { data } = $props();
 	const l = $derived(data.l);
 	const B = $derived(base(l));
 	const s = $derived(data.spread);
 	const v = $derived(data.vol.volume);
+	const pw = $derived(pageWordsIt(l, v, [s.refrain?.it ?? '', ...s.lines.map((x) => x.it)].join(' ')));
 	// le illustrazioni del libro che la famiglia ha in mano: edizione russa o inglese
 	const thumb = (slug: string) => (l === 'ru' ? `/img/doppie/${v}/${slug}.webp` : `/img/doppie/en/${v}/${slug}.webp`);
 	let reading = $state<number | null>(null);
@@ -79,10 +83,7 @@
 	{/each}
 </ol>
 
-<nav class="more">
-	<a href={`${B}/carte/${v}`}>🃏 {t('nav.cards')}</a>
-	<a href={`/ponte/${l}`}>🌉 {t('nav.bridge')}</a>
-</nav>
+<PaginaStrip t={`${l}-it` as PairId} {v} words={pw} lang="it" />
 
 <nav class="pager">
 	{#if data.prev}<a class="nb" href={`${B}/r/${v}/${data.prev}`}><img src={thumb(data.prev)} alt="" loading="lazy" />{t('p.prev')}</a>{:else}<span></span>{/if}
@@ -101,8 +102,6 @@
 	.toggles { display: flex; flex-wrap: wrap; gap: 0.8rem 1.2rem; align-items: center; margin: 0.9rem 0 0.2rem; font-size: 0.95rem; }
 	.note { color: #6b7280; font-size: 0.8rem; margin: 0 0 0.8rem; }
 	.play { margin-left: auto; border: 3px solid var(--ink); border-radius: 999px; padding: 0.55rem 1.1rem; background: var(--cta); color: var(--ink); font: inherit; font-weight: 800; font-size: 1rem; box-shadow: 0 4px 0 var(--ink); cursor: pointer; }
-	.more { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; margin-top: 1.2rem; }
-	.more a { background: white; border-radius: 999px; padding: 0.5rem 0.9rem; text-decoration: none; box-shadow: 0 1px 3px rgb(0 0 0 / 0.08); }
 	.lines { list-style: none; padding: 0; display: grid; gap: 0.7rem; }
 	.lines li { background: white; border-left: 6px solid var(--c); border-radius: 14px; padding: 0.7rem 0.9rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.06); }
 	.lines li.on, .refrain.on { outline: 3px solid var(--cta); }

@@ -10,6 +10,9 @@
 	import { afterNavigate, goto } from '$app/navigation';
 	import { logVisit } from '#lib/visite';
 	import { isPublicPath } from '#lib/site';
+	import { markFromPath } from '#lib/mappa.svelte';
+	import NavIcon from '../lib/mappa/NavIcon.svelte';
+	import Segnala from '../lib/Segnala.svelte';
 	let { children } = $props();
 	import '@fontsource/nunito/400.css';
 	import '@fontsource/nunito/700.css';
@@ -21,7 +24,7 @@
 		void initAccount();
 	});
 	/** Pagine comuni a tutti i corsi: il menu resta quello del corso scelto, la lingua segue il profilo. */
-	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci'];
+	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci', '/segnalazioni'];
 	const isNeutral = (p: string) => NEUTRAL.includes(p) || p === '/ponte' || p.startsWith('/ponte/') || !pairOfPath(p);
 	let saved = $state<string | null>(null);
 	let last = $state<Track | null>(null);
@@ -37,6 +40,13 @@
 		}
 		open = false;
 		void logVisit(p);
+		markFromPath(p, location.hash);
+	});
+	onMount(() => {
+		const h = () => markFromPath(location.pathname, location.hash);
+		addEventListener('hashchange', h);
+		addEventListener('popstate', h);
+		return () => { removeEventListener('hashchange', h); removeEventListener('popstate', h); };
 	});
 	const me = $derived(activeLearner());
 	const neutral = $derived(isNeutral(page.url.pathname));
@@ -77,28 +87,20 @@
 		return `${speak} ${from} · ${learn} ${langName(pr.to, L)}`;
 	};
 	const path = $derived(page.url.pathname);
-	type Item = { href: string; key: Parameters<typeof t>[0]; on: (p: string) => boolean; label?: { it: string; ru: string; en: string } };
+	type Item = { href: string; key: Parameters<typeof t>[0]; on: (p: string) => boolean; label?: { it: string; ru: string; en: string }; icon?: 'oggi' | 'mappa' | 'libri' | 'esplora' };
 	const L = (it: string, ru: string, en: string) => ({ it, ru, en });
-	/** Menu di ogni corso. Le sezioni sono le stesse; il russo per italiani ha in più parla, alfabeto e Lup. */
+	/** Menu di ogni corso (alessio 12/12/2026, opzione A): quattro voci invece di dieci.
+	 *  Oggi = casa del corso; Mappa = tappe e percorso; Libri = volumi e pagine dal QR; Esplora = tutto il resto. */
 	function navOf(id: Track): Item[] {
 		const b = `/${id}`;
-		const pr = getPair(id)!;
-		const it: Item[] = [
-			{ href: b, key: 'nav.books', on: (p) => p === b || p.startsWith(`${b}/r/`) },
-			{ href: `${b}/parole`, key: 'nav.cards', on: (p) => p.startsWith(`${b}/parol`) || p.startsWith(`${b}/carte`) },
-			{ href: `${b}/ripasso`, key: 'nav.review', on: (p) => p.startsWith(`${b}/ripasso`) },
-			{ href: `${b}/giochi`, key: 'nav.games', on: (p) => p.startsWith(`${b}/giochi`) },
-			{ href: `${b}/percorso`, key: 'nav.path', on: (p) => p.startsWith(`${b}/percorso`) },
-			{ href: `${b}/basi`, key: 'nav.basics', on: (p) => p.startsWith(`${b}/basi`) }
+		const inMap = (p: string) => p.startsWith(`${b}/mappa`) || p.startsWith(`${b}/percorso`);
+		const inBooks = (p: string) => p.startsWith(`${b}/libri`) || p.startsWith(`${b}/r/`);
+		return [
+			{ href: b, key: 'nav.books', label: L('Oggi', 'Сегодня', 'Today'), icon: 'oggi', on: (p) => p === b },
+			{ href: `${b}/mappa`, key: 'nav.books', label: L('Mappa', 'Карта', 'Map'), icon: 'mappa', on: inMap },
+			{ href: `${b}/libri`, key: 'nav.books', label: L('Libri', 'Книги', 'Books'), icon: 'libri', on: inBooks },
+			{ href: `${b}/esplora`, key: 'nav.books', label: L('Esplora', 'Обзор', 'Explore'), icon: 'esplora', on: (p) => p !== b && !inMap(p) && !inBooks(p) && (p.startsWith(`${b}/`) || p.startsWith('/ponte')) }
 		];
-		if (id === 'it-ru') it.push({ href: `${b}/alfabeto`, key: 'nav.books', label: L('Alfabeto', 'Алфавит', 'Alphabet'), on: (p) => p.startsWith(`${b}/alfabeto`) });
-		else it.push({ href: `${b}/suoni`, key: 'nav.sounds', on: (p) => p.startsWith(`${b}/suoni`) });
-		if (pr.from === 'it') {
-			it.push({ href: `${b}/parla`, key: 'nav.books', label: L('Parla', 'Говорить', 'Speak'), on: (p) => p.startsWith(`${b}/parla`) });
-			it.push({ href: `${b}/chiedi`, key: 'nav.books', label: L('Chiedi a Lup', 'Спроси Лупа', 'Ask Lup'), on: (p) => p.startsWith(`${b}/chiedi`) });
-		}
-		it.push({ href: `/ponte/${pr.sub}`, key: 'nav.bridge', on: (p) => p.startsWith('/ponte') });
-		return it;
 	}
 	const nav = $derived(navOf(track));
 	const footLink = $derived(
@@ -144,7 +146,7 @@
 	</div>
 	<nav>
 		{#each nav as n (n.href)}
-			<a href={n.href} aria-current={n.on(path) ? 'page' : undefined}>{n.label ? tr3(n.label) : t(n.key)}</a>
+			<a href={n.href} aria-current={n.on(path) ? 'page' : undefined}><NavIcon k={n.icon} />{n.label ? tr3(n.label) : t(n.key)}</a>
 		{/each}
 	</nav>
 </header>
@@ -152,6 +154,7 @@
 <main lang={ui.lang}>
 	{@render children()}
 </main>
+<Segnala />
 
 <footer>
 	<a href="https://paroloop.com">paroloop.com</a> · <a href="/">{t('foot.all')}</a> ·
@@ -212,7 +215,7 @@
 	header a { color: var(--ink); text-decoration: none; font-weight: 800; }
 	.logo { display: flex; align-items: center; gap: 0.5rem; font-family: var(--head); font-size: 1.6rem; }
 	nav { display: flex; gap: 1.1rem; align-items: center; overflow-x: auto; white-space: nowrap; }
-	nav a { padding: 2px 0; border-bottom: 3px solid transparent; }
+	nav a { display: inline-flex; align-items: center; gap: 0.35rem; padding: 2px 0; border-bottom: 3px solid transparent; }
 	nav a[aria-current] { border-color: var(--cta); }
 	.me {
 		display: flex;
@@ -234,8 +237,12 @@
 	.pairs a[aria-current] { background: var(--ink); color: white; }
 	.pairs .fl { display: inline-block; min-width: 4.2rem; }
 	.dot { width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 2px solid var(--ink); }
+	/* telefono: le quattro voci diventano una barra in basso, come un'app */
 	@media (max-width: 720px) {
-		nav { order: 3; flex-basis: 100%; }
+		nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; background: white; border-top: 3px solid var(--ink); padding-bottom: env(safe-area-inset-bottom, 0px); overflow: visible; }
+		nav a { flex-direction: column; justify-content: center; gap: 0.1rem; font-size: 0.8rem; padding: 0.4rem 0 0.5rem; border-bottom: 0; color: var(--muted); min-height: 54px; }
+		nav a[aria-current] { color: var(--ink); background: #ffe2ad; }
+		:global(body) { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
 	}
 	@media (min-width: 721px) {
 		.me { order: 3; }

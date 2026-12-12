@@ -4,6 +4,8 @@
 	import { tr3 } from '#lib/i18n.svelte';
 	import { SITE } from '#lib/site';
 	import Flag from '../../lib/Flag.svelte';
+	import Oggi from '../../lib/mappa/Oggi.svelte';
+	import type { PairId } from '#lib/pairs';
 	let { data } = $props();
 	const l = $derived(data.l);
 	const B = $derived(base(l));
@@ -57,19 +59,12 @@
 <h1>{x('h1')}</h1>
 <p class="lead">{x('lead')}</p>
 
-<div class="now">
-	<a href={`${B}/suoni`}><strong>{x('sounds')}</strong><small>{x('sounds_d')}</small></a>
-	<a href={`${B}/basi`}><strong>{x('basics')}</strong><small>{x('basics_d')}</small></a>
-	<a href={`${B}/percorso`}><strong>{x('path')}</strong><small>{x('path_d')}</small></a>
-	<a href={`${B}/ripasso`}><strong>{x('review')}</strong><small>{x('review_d')}</small></a>
-	<a href={`${B}/giochi`}><strong>{x('games')}</strong><small>{x('games_d')}</small></a>
-	<a href={`/ponte/${l}`} class="fam"><strong>🌉 {x('bridge')}</strong><small>{x('bridge_d')}</small></a>
-</div>
+<Oggi t={`${l}-it` as PairId} />
 
 <h2>{x('how_h')}</h2>
 <p class="lead">{x('how')}</p>
 
-<h2>{x('books')}</h2>
+<h2 id="libri">{x('books')}</h2>
 <p class="lead">{x('books_d')}</p>
 <ul class="vols">
 	{#each vols as v (v.volume)}
@@ -91,10 +86,6 @@
 	.where { color: #6b7280; font-size: 0.85rem; margin: 0.4rem 0 0; }
 	h1 { font-size: 1.6rem; margin: 0.2rem 0; }
 	.lead { color: #4b5563; }
-	.now { display: grid; gap: 0.6rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 1rem 0; }
-	.now a { display: block; background: white; border: 3px solid var(--ink); border-radius: 16px; padding: 0.8rem 1rem; text-decoration: none; color: inherit; }
-	.now a.fam { background: #fff3c4; }
-	.now small { display: block; color: #6b7280; }
 	h2 { font-size: 1.2rem; margin: 1.2rem 0 0.2rem; }
 	.vols { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
 	.vols li { display: flex; gap: 0.8rem; align-items: center; background: white; border: 3px solid var(--ink); border-radius: 16px; padding: 0.6rem 0.9rem; }

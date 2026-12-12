@@ -28,7 +28,9 @@ const URL_OF: Record<string, string> = { 'ru-it': '/it-ru', 'en-it': '/it-en', '
 export const courseBase = (pair: string) => URL_OF[pair] ?? '/it-ru';
 export const basiBase = (pair: string) => `${courseBase(pair)}/basi`;
 export const percorsoBase = (pair: string) => `${courseBase(pair)}/percorso`;
-export const basiHref = (pair: string, b: BasiIndex) => b.href ?? `${basiBase(pair)}/${b.slug}`;
+/** Vecchi indirizzi scritti nelle schede (prima delle URL per coppia, PR 19) → indirizzi di oggi. */
+const OLD: Record<string, string> = { '/alfabeto': '/it-ru/alfabeto', '/en/suoni': '/it-en/suoni', '/italiano/ru/suoni': '/ru-it/suoni', '/italiano/en/suoni': '/en-it/suoni' };
+export const basiHref = (pair: string, b: BasiIndex) => (b.href ? (OLD[b.href] ?? b.href) : `${basiBase(pair)}/${b.slug}`);
 /** Le basi che servono per un'unità del percorso (solo quelle già pronte o con una pagina). */
 export const basiForUnit = (pair: string, unit: number) => BASI[pair].filter((b) => (b.ready || b.href) && b.units.includes(unit));
 export const doneKey = (pair: string, slug: string) => `paroloop.basi.${pair}.${slug}`;
