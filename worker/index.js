@@ -12,9 +12,16 @@ import percorsoEn from '../content/en-it/percorso_extra.json';
 import percorsoRu from '../content/ru-it/percorso_extra.json';
 import basiEn from '../content/en-it/basi_extra.json';
 import basiRu from '../content/ru-it/basi_extra.json';
+import extraItRu from '../content/it-ru/lessico_extra.json';
+import extraItEn from '../content/it-en/lessico_extra.json';
+import percorsoItRu from '../content/it-ru/percorso_extra.json';
+import percorsoItEn from '../content/it-en/percorso_extra.json';
+import basiItRu from '../content/it-ru/basi_extra.json';
+import basiItEn from '../content/it-en/basi_extra.json';
 import { pronuncia } from './pronuncia.js';
-const PERCORSO = { 'en-it': percorsoEn, 'ru-it': percorsoRu };
-const BASI = { 'en-it': basiEn, 'ru-it': basiRu };
+const PERCORSO = { 'en-it': percorsoEn, 'ru-it': percorsoRu, 'it-ru': percorsoItRu, 'it-en': percorsoItEn };
+const BASI = { 'en-it': basiEn, 'ru-it': basiRu, 'it-ru': basiItRu, 'it-en': basiItEn };
+const EXTRA = { 'ru-it': extra, 'en-it': extraEn, 'it-ru': extraItRu, 'it-en': extraItEn };
 // parole riservate agli abbonati (testo e audio); quelle d'esempio dell'alfabeto hanno l'audio libero
 const LOCKED = new Set(extra.map((w) => w.concept));
 for (const list of Object.values(esempi)) for (const c of list) LOCKED.delete(c);
@@ -27,7 +34,7 @@ export default {
 		if (url.pathname === '/api/lemon' && request.method === 'POST') return lemon(request, env);
 		if (url.pathname === '/api/parole-extra') {
 			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
-			const list = url.searchParams.get('pair') === 'en-it' ? extraEn : extra;
+			const list = EXTRA[url.searchParams.get('pair') || 'ru-it'] ?? extra;
 			return new Response(JSON.stringify(list), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'private, no-store' } });
 		}
 		if (url.pathname === '/api/pronuncia') {
@@ -55,8 +62,9 @@ export default {
 	}
 };
 
-// Un abbonamento per ogni lingua (alessio 11/12/2026): pair=en-it -> corso 'en', il resto 'ru'.
-const courseOfPair = (url) => (url.searchParams.get('pair') === 'en-it' ? 'en' : 'ru');
+// Un abbonamento Famiglia per ogni coppia di lingue, valido nei due versi (alessio 11-12/12/2026):
+// en-it e it-en -> corso 'en'; ru-it e it-ru -> corso 'ru'.
+const courseOfPair = (url) => (['en-it', 'it-en'].includes(url.searchParams.get('pair') || '') ? 'en' : 'ru');
 
 // Abbonato a quel corso? Chiede a Supabase con la sessione dell'utente (le regole RLS fanno vedere solo le sue righe).
 // account_profile.subscribed = accesso completo dato a mano (prove, alessio); subscription = abbonamenti pagati, uno per corso.
@@ -78,7 +86,8 @@ async function isSubscriber(request, course) {
 		const prof = p.ok ? await p.json() : [];
 		const subs = s.ok ? await s.json() : [];
 		const now = Date.now();
-		ok = (prof.length > 0 && prof[0].subscribed === true) || subs.some((x) => ACTIVE.has(x.status) && (!x.ends_at || Date.parse(x.ends_at) > now));
+		// con la famiglia (db/006) RLS fa vedere anche le righe del titolare: basta che una sia valida
+		ok = prof.some((x) => x.subscribed === true) || subs.some((x) => ACTIVE.has(x.status) && (!x.ends_at || Date.parse(x.ends_at) > now));
 	} catch {
 		return false;
 	}

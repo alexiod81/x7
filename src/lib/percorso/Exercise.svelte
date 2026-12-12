@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '#lib/i18n.svelte';
 	import type { Exercise } from '#lib/percorso';
 	let { e, lang, onanswer }: { e: Exercise; lang: string; onanswer?: (ok: boolean) => void } = $props();
 	let picked = $state<number | null>(null);
@@ -28,9 +29,9 @@
 				<button type="button" {lang} class:sel={picked === i} class:good={picked !== null && i === e.answer} onclick={() => pick(i)}>{o}</button>
 			{/each}
 		</div>
-		{#if done}<p class="fb">{ok ? '✓ Giusto!' : `✗ La risposta giusta è «${e.options[e.answer]}».`} {#if e.why}<span>{e.why}</span>{/if}</p>{/if}
+		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.answer', { a: e.options[e.answer] })} {#if e.why}<span>{e.why}</span>{/if}</p>{/if}
 	{:else}
-		{#if e.it}<p class="q">Metti in ordine: «{e.it}»</p>{:else}<p class="q">Metti in ordine le parole</p>{/if}
+		{#if e.it}<p class="q">{t('ex.order_it', { t: e.it })}</p>{:else}<p class="q">{t('ex.order')}</p>{/if}
 		<p class="built" {lang}>{join(built.map((i) => e.words[i])) || '…'}</p>
 		<div class="opts">
 			{#each e.words as w, i (i)}
@@ -38,7 +39,7 @@
 			{/each}
 			{#if built.length && !done}<button type="button" class="undo" onclick={() => (built = built.slice(0, -1))}>⌫</button>{/if}
 		</div>
-		{#if done}<p class="fb">{ok ? '✓ Giusto!' : `✗ Si dice: «${join(e.answer.split(' '))}»`}</p>{/if}
+		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.say', { a: join(e.answer.split(' ')) })}</p>{/if}
 	{/if}
 </div>
 

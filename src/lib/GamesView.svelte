@@ -2,6 +2,7 @@
 	/** Giochi (russo e inglese): stessa pagina, cambiano parole, lingua e voce.
 	 *  Ogni parola della lingua studiata si può ascoltare (🔊); dopo la risposta la parola giusta si sente da sola. */
 	import { account, logEvent } from '#lib/account.svelte';
+	import { t } from '#lib/i18n.svelte';
 	import GameIcon from './GameIcon.svelte';
 	import LetterCatch from './LetterCatch.svelte';
 	import CardListen from './CardListen.svelte';
@@ -9,11 +10,11 @@
 
 	type Level = { n: number; icon: string; title: string; desc: string; kind?: string };
 	let {
-		levels, makeRound, isRight, lang, letter, langName, play: say, copyWords, abc = ''
+		levels, makeRound, isRight, lang, letter, langName, play: say, copyWords, abc = '', nat = 'it'
 	}: {
 		levels: Level[]; makeRound: (n: number) => Q[]; isRight: (q: Q, v: string) => boolean;
 		lang: string; letter: string; langName: string; play: (concept: string) => void;
-		copyWords?: () => CopyItem[]; abc?: string;
+		copyWords?: () => CopyItem[]; abc?: string; nat?: string;
 	} = $props();
 
 	let level = $state<number | null>(null);
@@ -58,7 +59,7 @@
 </script>
 
 {#if !account.ready}
-	<p>Carico…</p>
+	<p>{t('gate.loading')}</p>
 {:else if level === null}
 	<ul class="levels">
 		{#each levels as l (l.n)}
@@ -72,7 +73,7 @@
 	</ul>
 {:else if cur?.kind}
 	<p class="bar">
-		<button class="link" onclick={() => (level = null)}>← Giochi</button>
+		<button class="link" onclick={() => (level = null)}>{t('g.back')}</button>
 		<span class="name"><GameIcon name={cur.icon} {letter} size={28} /> {cur.title}</span>
 	</p>
 	{#if cur.kind === 'lettere'}
@@ -86,20 +87,20 @@
 	<section class="end">
 		{#if cur}<GameIcon name={cur.icon} {letter} size={80} />{/if}
 		<p class="big">⭐ {score} / {round.length}</p>
-		<button class="primary" onclick={() => start(level!)}>Gioca ancora</button>
-		<p><button class="link" onclick={() => (level = null)}>Scegli un altro gioco</button></p>
+		<button class="primary" onclick={() => start(level!)}>{t('g.again')}</button>
+		<p><button class="link" onclick={() => (level = null)}>{t('g.other')}</button></p>
 	</section>
 {:else}
 	<p class="bar">
-		<button class="link" onclick={() => (level = null)}>← Giochi</button>
+		<button class="link" onclick={() => (level = null)}>{t('g.back')}</button>
 		{#if cur}<span class="name"><GameIcon name={cur.icon} {letter} size={28} /> {cur.title}</span>{/if}
 		<span>{i + 1} / {round.length} · ⭐ {score}</span>
 	</p>
 	<section class="q">
-		<p class={q.promptLang === 'it' ? 'it' : 'tl'} lang={q.promptLang}>{q.prompt}</p>
+		<p class={q.promptLang === lang ? 'tl' : 'it'} lang={q.promptLang}>{q.prompt}</p>
 		{#if q.hint}<p class="hint">{q.hint}</p>{/if}
 		{#if canHearPrompt || picked !== null}
-			<button type="button" class="hear" onclick={() => say(q.concept)} aria-label="Ascolta la parola">🔊 Ascolta</button>
+			<button type="button" class="hear" onclick={() => say(q.concept)} aria-label={t('b.listen')}>{t('g.listen')}</button>
 		{/if}
 	</section>
 	{#if q.options}
@@ -109,13 +110,13 @@
 					<button
 						type="button"
 						class="choice"
-						lang={q.level === 1 ? 'it' : lang}
+						lang={q.level === 1 ? (q.promptLang === lang ? nat : lang) : lang}
 						class:right={picked !== null && isRight(q, o)}
 						class:wrong={picked === o && !isRight(q, o)}
 						onclick={() => choose(o)}>{o}</button
 					>
 					{#if q.optConcepts?.[o]}
-						<button type="button" class="mini" onclick={() => say(q.optConcepts![o])} aria-label={`Ascolta ${o}`}>🔊</button>
+						<button type="button" class="mini" onclick={() => say(q.optConcepts![o])} aria-label={`${t('b.listen')} ${o}`}>🔊</button>
 					{/if}
 				</div>
 			{/each}
@@ -128,17 +129,17 @@
 				choose(typed);
 			}}
 		>
-			<input {lang} bind:value={typed} disabled={picked !== null} placeholder={`scrivi in ${langName}`} autocapitalize="off" autocomplete="off" />
-			<button class="primary" disabled={picked !== null || !typed.trim()}>Controlla</button>
+			<input {lang} bind:value={typed} disabled={picked !== null} placeholder={t('g.write_in', { lang: langName })} autocapitalize="off" autocomplete="off" />
+			<button class="primary" disabled={picked !== null || !typed.trim()}>{t('g.check')}</button>
 		</form>
 	{/if}
 	{#if picked !== null && (!q.options || q.level === 2)}
 		<p class={isRight(q, picked) ? 'ok' : 'ko'}>
-			{isRight(q, picked) ? 'Giusto!' : 'Era:'}
+			{isRight(q, picked) ? t('g.right') : t('g.was')}
 			{#if q.level === 2}<span {lang}>{q.prompt.replace('_', q.answer)}</span>{:else}<span {lang}>{q.answer}</span>{/if}
 		</p>
 	{/if}
-	{#if picked !== null}<button class="primary next" onclick={next}>Avanti →</button>{/if}
+	{#if picked !== null}<button class="primary next" onclick={next}>{t('g.next')}</button>{/if}
 {/if}
 
 <style>

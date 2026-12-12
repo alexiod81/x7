@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '#lib/i18n.svelte';
 	// Indice di «Le basi di Lup» (russo e inglese): tutte le schede previste, in ordine; quelle non pronte «in preparazione».
 	import { onMount } from 'svelte';
 	import { BASI, basiHref, doneKey } from '#lib/basi';
@@ -16,11 +17,11 @@
 			{#if b.ready || b.href}
 				<a href={basiHref(pair, b)}>
 					<span class="ic">{b.icon}</span>
-					<div><strong>{b.title}</strong><small>Unità {b.units.join(', ')}{#if b.href} · pagina a parte{/if}</small></div>
-					{#if done[b.slug]}<span class="ok" title="Fatta">✓</span>{/if}
+					<div><strong>{b.title}</strong><small>{t('b.units', { u: b.units.join(', ') })}{#if b.href} · {t('b.page_apart')}{/if}</small></div>
+					{#if done[b.slug]}<span class="ok" title="✓">✓</span>{/if}
 				</a>
 			{:else}
-				<div class="soon"><span class="ic">{b.icon}</span><div><strong>{b.title}</strong><small>In preparazione · unità {b.units.join(', ')}</small></div></div>
+				<div class="soon"><span class="ic">{b.icon}</span><div><strong>{b.title}</strong><small>{t('b.soon')} · {t('b.units', { u: b.units.join(', ') })}</small></div></div>
 			{/if}
 		</li>
 	{/each}

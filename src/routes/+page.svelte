@@ -1,16 +1,29 @@
 <script lang="ts">
 	import { SITE } from '#lib/site';
-	import { account, hasCourse, COURSES } from '#lib/account.svelte';
+	import { account, hasCourse, TRACKS } from '#lib/account.svelte';
+	import { ui, tr3 } from '#lib/i18n.svelte';
+	const x = (it: string, ru: string, en: string) => tr3({ it, ru, en });
 	const title = 'Imparare le lingue a ogni età partendo dall’italiano: libri illustrati, audio e carte parola';
-	const desc = 'Libri illustrati con QR, audio letti da voci native, carte parola, ripasso e giochi per imparare il russo partendo dall’italiano. Inglese: suoni e percorso A1 già online, libri da febbraio 2027. Presto anche spagnolo, tedesco, olandese e francese.';
-	const LANGS = [
-		{ flag: '🇷🇺', name: 'Italiano → Russo', state: 'Disponibile', on: true, href: '/russo' },
-		{ flag: '🇬🇧', name: 'Italiano → Inglese', state: 'Libri da febbraio 2027', on: false, href: '/en' },
-		{ flag: '🇪🇸', name: 'Italiano → Spagnolo', state: 'Prossimamente', on: false },
-		{ flag: '🇩🇪', name: 'Italiano → Tedesco', state: 'Prossimamente', on: false },
-		{ flag: '🇳🇱', name: 'Italiano → Olandese', state: 'Prossimamente', on: false },
-		{ flag: '🇫🇷', name: 'Italiano → Francese', state: 'Prossimamente', on: false }
-	];
+	const desc = 'Libri illustrati con QR, audio letti da voci native, carte parola, ripasso e giochi per imparare il russo e l’inglese partendo dall’italiano, e l’italiano partendo dal russo o dall’inglese. Per bambini, adulti e famiglie con due lingue.';
+	const LANGS = $derived([
+		{ flag: '🇷🇺', name: x('Italiano → Russo', 'Итальянский → Русский', 'Italian → Russian'), state: x('Disponibile', 'Доступно', 'Available'), on: true, href: '/russo' },
+		{ flag: '🇮🇹', name: x('Russo → Italiano', 'Русский → Итальянский', 'Russian → Italian'), state: x('Nuovo: libri 1–2', 'Новое: книги 1–2', 'New: books 1–2'), on: true, href: '/italiano/ru' },
+		{ flag: '🇬🇧', name: x('Italiano → Inglese', 'Итальянский → Английский', 'Italian → English'), state: x('Libri da febbraio 2027', 'Книги с февраля 2027', 'Books from February 2027'), on: false, href: '/en' },
+		{ flag: '🇮🇹', name: x('Inglese → Italiano', 'Английский → Итальянский', 'English → Italian'), state: x('Suoni e percorso online', 'Звуки и курс онлайн', 'Sounds and course online'), on: false, href: '/italiano/en' },
+		{ flag: '🇪🇸', name: x('Italiano → Spagnolo', 'Итальянский → Испанский', 'Italian → Spanish'), state: x('Prossimamente', 'Скоро', 'Coming soon'), on: false },
+		{ flag: '🇩🇪', name: x('Italiano → Tedesco', 'Итальянский → Немецкий', 'Italian → German'), state: x('Prossimamente', 'Скоро', 'Coming soon'), on: false },
+		{ flag: '🇳🇱', name: x('Italiano → Olandese', 'Итальянский → Нидерландский', 'Italian → Dutch'), state: x('Prossimamente', 'Скоро', 'Coming soon'), on: false },
+		{ flag: '🇫🇷', name: x('Italiano → Francese', 'Итальянский → Французский', 'Italian → French'), state: x('Prossimamente', 'Скоро', 'Coming soon'), on: false }
+	]);
+	const SUB: Record<string, { it: string; ru: string; en: string }> = {
+		ru: { it: 'Libri 1–2 con audio, alfabeto, carte, percorso A1', ru: 'Книги 1–2 с аудио, алфавит, карточки, курс A1', en: 'Books 1–2 with audio, alphabet, cards, A1 course' },
+		en: { it: 'Suoni, percorso A1, carte · libri da febbraio 2027', ru: 'Звуки, курс A1, карточки · книги с февраля 2027', en: 'Sounds, A1 course, cards · books from February 2027' },
+		itru: { it: 'Per chi parla russo: libri 1–2, carte, suoni, basi, percorso', ru: 'Для говорящих по-русски: книги 1–2, карточки, звуки, основы, курс', en: 'For Russian speakers: books 1–2, cards, sounds, basics, course' },
+		iten: { it: 'Per chi parla inglese: suoni, basi, percorso, carte', ru: 'Для говорящих по-английски: звуки, основы, курс, карточки', en: 'For English speakers: sounds, basics, course, cards' }
+	};
+	// prima i corsi nella lingua di chi legge
+	const order = $derived(ui.lang === 'it' ? ['ru', 'en', 'itru', 'iten'] : ui.lang === 'ru' ? ['itru', 'ru', 'iten', 'en'] : ['iten', 'en', 'itru', 'ru']);
+	const tracks = $derived(order.map((id) => TRACKS.find((z) => z.id === id)!));
 </script>
 
 <svelte:head>
@@ -30,37 +43,42 @@
 </div>
 
 <section class="hero">
-	<h1>Imparare le lingue a ogni età, partendo dall’italiano</h1>
-	<p class="lead">Storie illustrate da leggere insieme, con un QR su ogni pagina: lo inquadri e senti il testo letto da voci native. Poi carte parola con immagini e audio, ripasso di 5 minuti e giochi, dal livello zero (A0) fino all’A1.</p>
+	<h1>{x('Imparare le lingue a ogni età, partendo dall’italiano', 'Языки в любом возрасте — вместе с итальянским', 'Languages at any age, together with Italian')}</h1>
+	<p class="lead">{x('Storie illustrate da leggere insieme, con un QR su ogni pagina: lo inquadri e senti il testo letto da voci native. Poi carte parola con immagini e audio, ripasso di 5 minuti e giochi, dal livello zero (A0) fino all’A1.', 'Иллюстрированные истории, которые читают вместе, с QR-кодом на каждой странице. Потом карточки слов с картинками, повторение за 5 минут и игры — с нуля (A0) до уровня A1.', 'Illustrated stories to read together, with a QR code on every page. Then picture word cards, 5-minute reviews and games, from zero (A0) up to A1.')}</p>
+</section>
+
+<section class="family">
+	<h2>👪 {x('Famiglie con due lingue', 'Семьи с двумя языками', 'Families with two languages')}</h2>
+	<p>{x('In una famiglia mista ognuno impara la lingua dell’altro: i bambini il russo (o l’inglese) di mamma, la mamma l’italiano. Stessi libri, stesse storie, un abbonamento per tutti. Ogni profilo sceglie la sua lingua di casa e vede menu e spiegazioni nella sua lingua.', 'В смешанной семье каждый учит язык другого: дети — русский (или английский) мамы, мама — итальянский. Одни и те же книги и истории, одна подписка на всех. Каждый профиль выбирает свой родной язык и видит меню и объяснения на нём.', 'In a mixed family everyone learns the other’s language: the children learn Mum’s English (or Russian), Mum learns Italian. Same books, same stories, one subscription for everyone. Each profile picks its home language and sees menus and explanations in it.')}</p>
+	<p><a class="btn" href="/profili">{x('Crea i profili', 'Создать профили', 'Create the profiles')}</a> <a href="/abbonamento">{x('Abbonamento Famiglia', 'Семейная подписка', 'Family subscription')} →</a></p>
 </section>
 
 <section class="who">
-	<div><span>👧</span><b>Bambini</b><small>storie, voci dei personaggi, giochi</small></div>
-	<div><span>👪</span><b>Famiglie</b><small>un profilo per ogni figlio</small></div>
-	<div><span>🏫</span><b>Scuole</b><small>da usare in classe</small></div>
-	<div><span>🧑</span><b>Adulti</b><small>percorso completo A0→A1</small></div>
+	<div><span>👧</span><b>{x('Bambini', 'Дети', 'Children')}</b><small>{x('storie, voci dei personaggi, giochi', 'истории, голоса героев, игры', 'stories, character voices, games')}</small></div>
+	<div><span>👪</span><b>{x('Famiglie', 'Семьи', 'Families')}</b><small>{x('un profilo per ognuno, anche con due lingue', 'профиль для каждого, даже с двумя языками', 'a profile for everyone, even with two languages')}</small></div>
+	<div><span>🏫</span><b>{x('Scuole', 'Школы', 'Schools')}</b><small>{x('da usare in classe', 'для работы в классе', 'for the classroom')}</small></div>
+	<div><span>🧑</span><b>{x('Adulti', 'Взрослые', 'Adults')}</b><small>{x('percorso completo A0→A1', 'полный курс A0→A1', 'full A0→A1 course')}</small></div>
 </section>
 
-<h2>Le lingue</h2>
+<h2>{x('Scegli il corso', 'Выберите курс', 'Choose a course')}</h2>
+<div class="courses">
+	{#each tracks as c (c.id)}
+		<a href={c.home} class="course">
+			<span class="flag">{c.flag}</span>
+			<strong>{c.name[ui.lang]}</strong>
+			<small>{SUB[c.id][ui.lang]}</small>
+			{#if account.session && hasCourse(c.id)}<span class="sub">✅ {x('il tuo abbonamento', 'ваша подписка', 'your subscription')}</span>{/if}
+		</a>
+	{/each}
+</div>
+
+<h2>{x('Le lingue', 'Языки', 'Languages')}</h2>
 <ul class="langs">
 	{#each LANGS as l (l.name)}
 		<li class:on={l.on}><span class="flag">{l.flag}</span><span class="ln">{#if l.href}<a href={l.href}>{l.name}</a>{:else}{l.name}{/if}</span><span class="st">{l.state}</span></li>
 	{/each}
 </ul>
-<p class="lead">🇬🇧 Già online, gratis: <a href="/en/suoni">i suoni dell’inglese</a> spiegati a chi parla italiano, e il <a href="/en/percorso">percorso A1 di inglese</a> in sette unità.</p>
-
-<h2>Scegli il corso</h2>
-<div class="courses">
-	{#each COURSES as c (c.id)}
-		<a href={c.home} class="course">
-			<span class="flag">{c.flag}</span>
-			<strong>Corso di {c.name}</strong>
-			<small>{c.id === 'ru' ? 'Libri 1–2 con audio, alfabeto, carte, percorso A1' : 'Suoni, percorso A1, carte · libri da febbraio 2027'}</small>
-			{#if account.session && hasCourse(c.id)}<span class="sub">✅ il tuo abbonamento</span>{/if}
-		</a>
-	{/each}
-</div>
-<p class="lead">Ogni corso è separato: dentro un corso vedi solo le cose di quella lingua. Chi ha più abbonamenti passa da un corso all’altro con il selettore in alto.</p>
+<p class="lead">{x('Gratis: ', 'Бесплатно: ', 'Free: ')}<a href="/alfabeto">{x('l’alfabeto russo', 'русский алфавит', 'the Russian alphabet')}</a> · <a href="/en/suoni">{x('i suoni dell’inglese', 'звуки английского', 'the sounds of English')}</a> · <a href={`/italiano/${ui.lang === 'en' ? 'en' : 'ru'}/suoni`}>{x('i suoni dell’italiano', 'звуки итальянского', 'the sounds of Italian')}</a></p>
 
 <style>
 	.courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8rem; }
@@ -87,4 +105,6 @@
 	.lead {
 		color: #4b5563;
 	}
+	.family { background: white; border: 3px solid var(--ink); border-radius: 18px; padding: 0.2rem 1rem 0.9rem; box-shadow: 0 4px 0 var(--ink); margin: 1rem 0; }
+	.family a.btn { margin-right: 0.8rem; }
 </style>

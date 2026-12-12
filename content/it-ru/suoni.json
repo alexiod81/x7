@@ -1,0 +1,897 @@
+{
+ "groups": {
+  "vocali": {
+   "label": "Гласные",
+   "color": "#1f8fbf"
+  },
+  "cg": {
+   "label": "C и G: твёрдые или мягкие",
+   "color": "#e07b24"
+  },
+  "altre": {
+   "label": "Другие согласные",
+   "color": "#6b7280"
+  },
+  "ritmo": {
+   "label": "Ритм: двойные согласные и ударение",
+   "color": "#b04fc9"
+  }
+ },
+ "sounds": [
+  {
+   "slug": "vocali",
+   "group": "vocali",
+   "letters": "a e i o u",
+   "ipa": "a e i o u",
+   "how": "Пять гласных, и каждая звучит всегда ясно и полностью, даже без ударения. Буква пишется — буква читается.",
+   "trap": "Не «акайте»: безударное o остаётся o, а e остаётся e. Pomodoro — это «помодо́ро», а не «памадора».",
+   "ex": [
+    {
+     "it": "casa",
+     "tr": "ка́са",
+     "nat": "дом",
+     "img": "/img/parole/C-216.webp",
+     "c": "C-216"
+    },
+    {
+     "it": "mare",
+     "tr": "ма́ре",
+     "nat": "море",
+     "img": "/img/parole/C-117.webp",
+     "c": "C-117"
+    },
+    {
+     "it": "vino",
+     "tr": "ви́но",
+     "nat": "вино"
+    },
+    {
+     "it": "sole",
+     "tr": "со́ле",
+     "nat": "солнце",
+     "img": "/img/parole/C-133.webp",
+     "c": "C-133"
+    },
+    {
+     "it": "luna",
+     "tr": "лу́на",
+     "nat": "луна",
+     "img": "/img/parole/C-619.webp",
+     "c": "C-619"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "e-o",
+   "group": "vocali",
+   "letters": "e, o (è, ò)",
+   "ipa": "e ɛ o ɔ",
+   "how": "У e и o бывает закрытый и открытый звук: é как в русском «е» после твёрдой согласной, è пошире (рот открыт больше). На письме ударение видно только в конце слова: perché, caffè.",
+   "trap": "Важно одно: e = «и» (союз), è = «есть, является». Произносите è с открытым ртом.",
+   "ex": [
+    {
+     "it": "è",
+     "tr": "э",
+     "nat": "есть, является"
+    },
+    {
+     "it": "perché",
+     "tr": "перке́",
+     "nat": "почему; потому что"
+    },
+    {
+     "it": "caffè",
+     "tr": "каффе́",
+     "nat": "кофе",
+     "img": "/img/parole/C-E453.svg",
+     "c": "C-E453"
+    },
+    {
+     "it": "però",
+     "tr": "перо́",
+     "nat": "но"
+    },
+    {
+     "it": "bello",
+     "tr": "бе́лло",
+     "nat": "красивый",
+     "img": "/img/parole/C-406.webp",
+     "c": "C-406"
+    }
+   ],
+   "pairs": [
+    [
+     "e",
+     "è"
+    ]
+   ]
+  },
+  {
+   "slug": "dittonghi",
+   "group": "vocali",
+   "letters": "ia ie io iu · ua uo ui",
+   "ipa": "j w",
+   "how": "i и u рядом с другой гласной скользят и звучат коротко, как «й» и «у»: ciao [чао], piano [пьяно], uomo [уомо]. Обе гласные слышны.",
+   "ex": [
+    {
+     "it": "piano",
+     "tr": "пья́но",
+     "nat": "медленно; пианино",
+     "img": "/img/parole/C-507.webp",
+     "c": "C-507"
+    },
+    {
+     "it": "piede",
+     "tr": "пье́де",
+     "nat": "нога (стопа)",
+     "img": "/img/parole/C-522.webp",
+     "c": "C-522"
+    },
+    {
+     "it": "uomo",
+     "tr": "уо́мо",
+     "nat": "мужчина",
+     "img": "/img/parole/C-E155.svg",
+     "c": "C-E155"
+    },
+    {
+     "it": "nuovo",
+     "tr": "нуо́во",
+     "nat": "новый",
+     "img": "/img/parole/C-E259.svg",
+     "c": "C-E259"
+    },
+    {
+     "it": "aiuto",
+     "tr": "аю́то",
+     "nat": "помощь"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "c-dura",
+   "group": "cg",
+   "letters": "ca co cu · che chi",
+   "ipa": "k",
+   "how": "C перед a, o, u звучит как «к». Чтобы получить «к» перед e и i, пишут ch: che [ке], chi [ки]. H здесь не читается, она только «охраняет» твёрдый звук.",
+   "trap": "Ch — это всегда «к», никогда не «ч»: chiave = [кьяве].",
+   "ex": [
+    {
+     "it": "cane",
+     "tr": "ка́не",
+     "nat": "собака",
+     "img": "/img/parole/C-225.webp",
+     "c": "C-225"
+    },
+    {
+     "it": "cosa",
+     "tr": "ко́са",
+     "nat": "вещь; что"
+    },
+    {
+     "it": "cuore",
+     "tr": "куо́ре",
+     "nat": "сердце"
+    },
+    {
+     "it": "chiave",
+     "tr": "кья́ве",
+     "nat": "ключ",
+     "img": "/img/parole/C-E233.svg",
+     "c": "C-E233"
+    },
+    {
+     "it": "chi",
+     "tr": "ки",
+     "nat": "кто"
+    }
+   ],
+   "pairs": [
+    [
+     "ce",
+     "che"
+    ],
+    [
+     "ci",
+     "chi"
+    ]
+   ]
+  },
+  {
+   "slug": "c-dolce",
+   "group": "cg",
+   "letters": "ce ci · cia cio ciu",
+   "ipa": "tʃ",
+   "how": "C перед e и i звучит как «ч». Если после ci идёт a, o или u, буква i не читается: ciao = [чао], arancia = [аранча].",
+   "ex": [
+    {
+     "it": "ciao",
+     "tr": "ча́о",
+     "nat": "привет; пока",
+     "img": "/img/parole/C-101.webp",
+     "c": "C-101"
+    },
+    {
+     "it": "cena",
+     "tr": "че́на",
+     "nat": "ужин",
+     "img": "/img/parole/C-E459.svg",
+     "c": "C-E459"
+    },
+    {
+     "it": "cinque",
+     "tr": "чи́нкве",
+     "nat": "пять",
+     "img": "/img/parole/C-605.webp",
+     "c": "C-605"
+    },
+    {
+     "it": "cielo",
+     "tr": "че́ло",
+     "nat": "небо",
+     "img": "/img/parole/C-132.webp",
+     "c": "C-132"
+    },
+    {
+     "it": "arancia",
+     "tr": "ара́нча",
+     "nat": "апельсин",
+     "img": "/img/parole/C-E438.svg",
+     "c": "C-E438"
+    }
+   ],
+   "pairs": [
+    [
+     "ce",
+     "che"
+    ],
+    [
+     "ci",
+     "chi"
+    ]
+   ]
+  },
+  {
+   "slug": "g-dura",
+   "group": "cg",
+   "letters": "ga go gu · ghe ghi",
+   "ipa": "ɡ",
+   "how": "G перед a, o, u звучит как «г». Перед e и i пишут gh, чтобы «г» осталось: spaghetti [спагетти], ghiaccio [гьяччо].",
+   "ex": [
+    {
+     "it": "gatto",
+     "tr": "га́тто",
+     "nat": "кот",
+     "img": "/img/parole/C-223.webp",
+     "c": "C-223"
+    },
+    {
+     "it": "gonna",
+     "tr": "го́нна",
+     "nat": "юбка",
+     "img": "/img/parole/C-E525.svg",
+     "c": "C-E525"
+    },
+    {
+     "it": "gufo",
+     "tr": "гу́фо",
+     "nat": "сова"
+    },
+    {
+     "it": "spaghetti",
+     "tr": "спаге́тти",
+     "nat": "спагетти"
+    },
+    {
+     "it": "ghiaccio",
+     "tr": "гья́ччо",
+     "nat": "лёд"
+    }
+   ],
+   "pairs": [
+    [
+     "ge",
+     "ghe"
+    ],
+    [
+     "gi",
+     "ghi"
+    ]
+   ]
+  },
+  {
+   "slug": "g-dolce",
+   "group": "cg",
+   "letters": "ge gi · gia gio giu",
+   "ipa": "dʒ",
+   "how": "G перед e и i звучит как слитное «дж». В gia, gio, giu буква i не читается: giallo = [джалло].",
+   "trap": "Это одно слитное «дж», а не «д» + «ж».",
+   "ex": [
+    {
+     "it": "gelato",
+     "tr": "джела́то",
+     "nat": "мороженое",
+     "img": "/img/parole/C-E449.svg",
+     "c": "C-E449"
+    },
+    {
+     "it": "giallo",
+     "tr": "джа́лло",
+     "nat": "жёлтый",
+     "img": "/img/parole/C-410.webp",
+     "c": "C-410"
+    },
+    {
+     "it": "giorno",
+     "tr": "джо́рно",
+     "nat": "день",
+     "img": "/img/parole/C-631.webp",
+     "c": "C-631"
+    },
+    {
+     "it": "gioco",
+     "tr": "джо́ко",
+     "nat": "игра",
+     "img": "/img/parole/C-E733.svg",
+     "c": "C-E733"
+    },
+    {
+     "it": "giraffa",
+     "tr": "джира́ффа",
+     "nat": "жираф"
+    }
+   ],
+   "pairs": [
+    [
+     "ge",
+     "ghe"
+    ],
+    [
+     "gi",
+     "ghi"
+    ]
+   ]
+  },
+  {
+   "slug": "sc",
+   "group": "cg",
+   "letters": "sce sci · sca sco sche schi",
+   "ipa": "ʃ sk",
+   "how": "Sc перед e и i звучит как мягкое долгое «щ» (ближе к «ш»): pesce [пеше]. Перед a, o, u и в sch это «ск»: scuola [скуола], schiena [скьена].",
+   "ex": [
+    {
+     "it": "pesce",
+     "tr": "пе́ше",
+     "nat": "рыба",
+     "img": "/img/parole/C-127.webp",
+     "c": "C-127"
+    },
+    {
+     "it": "sci",
+     "tr": "ши",
+     "nat": "лыжи",
+     "img": "/img/parole/C-E558.svg",
+     "c": "C-E558"
+    },
+    {
+     "it": "scuola",
+     "tr": "скуо́ла",
+     "nat": "школа",
+     "img": "/img/parole/C-323.webp",
+     "c": "C-323"
+    },
+    {
+     "it": "scarpa",
+     "tr": "ска́рпа",
+     "nat": "туфля, ботинок"
+    },
+    {
+     "it": "tasca",
+     "tr": "та́ска",
+     "nat": "карман"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "gn",
+   "group": "cg",
+   "letters": "gn",
+   "ipa": "ɲ",
+   "how": "Gn звучит как мягкое «нь» перед гласной, как в «осенью»: bagno [баньо], montagna [монтанья].",
+   "ex": [
+    {
+     "it": "bagno",
+     "tr": "ба́ньо",
+     "nat": "ванная",
+     "img": "/img/parole/C-E218.svg",
+     "c": "C-E218"
+    },
+    {
+     "it": "montagna",
+     "tr": "монта́нья",
+     "nat": "гора",
+     "img": "/img/parole/C-325.webp",
+     "c": "C-325"
+    },
+    {
+     "it": "sogno",
+     "tr": "со́ньо",
+     "nat": "сон, мечта",
+     "img": "/img/parole/C-729.webp",
+     "c": "C-729"
+    },
+    {
+     "it": "gnomo",
+     "tr": "ньо́мо",
+     "nat": "гном"
+    },
+    {
+     "it": "lavagna",
+     "tr": "лава́нья",
+     "nat": "доска (в классе)",
+     "img": "/img/parole/C-137.webp",
+     "c": "C-137"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "gli",
+   "group": "cg",
+   "letters": "gli",
+   "ipa": "ʎ",
+   "how": "Gli звучит как мягкое «ль» с «й»: famiglia [фамилья], figlio [фильо]. Буква g не читается.",
+   "ex": [
+    {
+     "it": "famiglia",
+     "tr": "фами́лья",
+     "nat": "семья",
+     "img": "/img/parole/C-213.webp",
+     "c": "C-213"
+    },
+    {
+     "it": "figlio",
+     "tr": "фи́льо",
+     "nat": "сын",
+     "img": "/img/parole/C-E201.svg",
+     "c": "C-E201"
+    },
+    {
+     "it": "foglia",
+     "tr": "фо́лья",
+     "nat": "лист"
+    },
+    {
+     "it": "aglio",
+     "tr": "а́льо",
+     "nat": "чеснок"
+    },
+    {
+     "it": "coniglio",
+     "tr": "кони́льо",
+     "nat": "кролик"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "r",
+   "group": "altre",
+   "letters": "r · rr",
+   "ipa": "r",
+   "how": "Итальянское r — раскатистое, как русское «р». Двойное rr раскатывается дольше.",
+   "ex": [
+    {
+     "it": "rana",
+     "tr": "ра́на",
+     "nat": "лягушка"
+    },
+    {
+     "it": "mare",
+     "tr": "ма́ре",
+     "nat": "море",
+     "img": "/img/parole/C-117.webp",
+     "c": "C-117"
+    },
+    {
+     "it": "treno",
+     "tr": "тре́но",
+     "nat": "поезд",
+     "img": "/img/parole/C-309.webp",
+     "c": "C-309"
+    },
+    {
+     "it": "porta",
+     "tr": "по́рта",
+     "nat": "дверь",
+     "img": "/img/parole/C-219.webp",
+     "c": "C-219"
+    },
+    {
+     "it": "terra",
+     "tr": "те́рра",
+     "nat": "земля"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "z",
+   "group": "altre",
+   "letters": "z · zz",
+   "ipa": "ts dz",
+   "how": "Z звучит как «ц» (pizza [пицца]) или как звонкое «дз» (zero [дзеро]). Не бывает простого «з».",
+   "ex": [
+    {
+     "it": "pizza",
+     "tr": "пи́цца",
+     "nat": "пицца"
+    },
+    {
+     "it": "zio",
+     "tr": "ци́о",
+     "nat": "дядя",
+     "img": "/img/parole/C-E208.svg",
+     "c": "C-E208"
+    },
+    {
+     "it": "piazza",
+     "tr": "пья́цца",
+     "nat": "площадь",
+     "img": "/img/parole/C-E318.svg",
+     "c": "C-E318"
+    },
+    {
+     "it": "zucchero",
+     "tr": "дзу́ккеро",
+     "nat": "сахар",
+     "img": "/img/parole/C-E451.svg",
+     "c": "C-E451"
+    },
+    {
+     "it": "zero",
+     "tr": "дзе́ро",
+     "nat": "ноль",
+     "img": "/img/parole/C-E624.svg",
+     "c": "C-E624"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "s",
+   "group": "altre",
+   "letters": "s · ss",
+   "ipa": "s z",
+   "how": "S обычно «с». Между двумя гласными на севере Италии звучит как «з» (casa [каза]), в Риме и на юге как «с» (casa [каса]): оба варианта правильные. В наших транскрипциях пишем «с». Перед b, d, g, l, m, n, r, v тоже «з»: sbaglio [збальо].",
+   "ex": [
+    {
+     "it": "sole",
+     "tr": "со́ле",
+     "nat": "солнце",
+     "img": "/img/parole/C-133.webp",
+     "c": "C-133"
+    },
+    {
+     "it": "casa",
+     "tr": "ка́са",
+     "nat": "дом",
+     "img": "/img/parole/C-216.webp",
+     "c": "C-216"
+    },
+    {
+     "it": "rosso",
+     "tr": "ро́ссо",
+     "nat": "красный",
+     "img": "/img/parole/C-408.webp",
+     "c": "C-408"
+    },
+    {
+     "it": "sport",
+     "tr": "спорт",
+     "nat": "спорт",
+     "img": "/img/parole/C-514.webp",
+     "c": "C-514"
+    },
+    {
+     "it": "sbaglio",
+     "tr": "зба́льо",
+     "nat": "ошибка"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "h",
+   "group": "altre",
+   "letters": "h",
+   "ipa": "—",
+   "how": "Буква h никогда не читается. Она нужна в ch, gh и в четырёх формах глагола avere (иметь): ho, hai, ha, hanno — чтобы отличать их от o (или), ai, a, anno (год).",
+   "ex": [
+    {
+     "it": "ho",
+     "tr": "о",
+     "nat": "у меня есть"
+    },
+    {
+     "it": "hai",
+     "tr": "ай",
+     "nat": "у тебя есть"
+    },
+    {
+     "it": "ha",
+     "tr": "а",
+     "nat": "у него/неё есть"
+    },
+    {
+     "it": "hanno",
+     "tr": "а́нно",
+     "nat": "у них есть"
+    },
+    {
+     "it": "hotel",
+     "tr": "оте́л",
+     "nat": "гостиница"
+    }
+   ],
+   "pairs": [
+    [
+     "ho",
+     "o"
+    ],
+    [
+     "hanno",
+     "anno"
+    ]
+   ]
+  },
+  {
+   "slug": "qu",
+   "group": "altre",
+   "letters": "qu",
+   "ipa": "kw",
+   "how": "Qu всегда звучит как «кв»: quattro [кваттро], acqua [акква].",
+   "ex": [
+    {
+     "it": "quattro",
+     "tr": "ква́ттро",
+     "nat": "четыре",
+     "img": "/img/parole/C-604.webp",
+     "c": "C-604"
+    },
+    {
+     "it": "quando",
+     "tr": "ква́ндо",
+     "nat": "когда"
+    },
+    {
+     "it": "acqua",
+     "tr": "а́кква",
+     "nat": "вода",
+     "img": "/img/parole/C-118.webp",
+     "c": "C-118"
+    },
+    {
+     "it": "questo",
+     "tr": "кве́сто",
+     "nat": "этот"
+    },
+    {
+     "it": "quadro",
+     "tr": "ква́дро",
+     "nat": "картина",
+     "img": "/img/parole/C-720.webp",
+     "c": "C-720"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "l",
+   "group": "altre",
+   "letters": "l · ll",
+   "ipa": "l",
+   "how": "Итальянское l — среднее, не твёрдое «л» и не мягкое «ль»: язык касается зубов. Двойное ll держится дольше.",
+   "ex": [
+    {
+     "it": "latte",
+     "tr": "ла́тте",
+     "nat": "молоко",
+     "img": "/img/parole/C-427.webp",
+     "c": "C-427"
+    },
+    {
+     "it": "libro",
+     "tr": "ли́бро",
+     "nat": "книга",
+     "img": "/img/parole/C-722.webp",
+     "c": "C-722"
+    },
+    {
+     "it": "palla",
+     "tr": "па́лла",
+     "nat": "мяч",
+     "img": "/img/parole/C-515.webp",
+     "c": "C-515"
+    },
+    {
+     "it": "sale",
+     "tr": "са́ле",
+     "nat": "соль",
+     "img": "/img/parole/C-E452.svg",
+     "c": "C-E452"
+    },
+    {
+     "it": "bello",
+     "tr": "бе́лло",
+     "nat": "красивый",
+     "img": "/img/parole/C-406.webp",
+     "c": "C-406"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "ptc",
+   "group": "altre",
+   "letters": "p t c",
+   "ipa": "p t k",
+   "how": "P, t, c — как русские «п», «т», «к», без придыхания. Здесь русскоязычным легко.",
+   "ex": [
+    {
+     "it": "papà",
+     "tr": "папа́",
+     "nat": "папа",
+     "img": "/img/parole/C-208.webp",
+     "c": "C-208"
+    },
+    {
+     "it": "tavolo",
+     "tr": "та́воло",
+     "nat": "стол",
+     "img": "/img/parole/C-221.webp",
+     "c": "C-221"
+    },
+    {
+     "it": "casa",
+     "tr": "ка́са",
+     "nat": "дом",
+     "img": "/img/parole/C-216.webp",
+     "c": "C-216"
+    },
+    {
+     "it": "torta",
+     "tr": "то́рта",
+     "nat": "торт",
+     "img": "/img/parole/C-228.webp",
+     "c": "C-228"
+    },
+    {
+     "it": "porta",
+     "tr": "по́рта",
+     "nat": "дверь",
+     "img": "/img/parole/C-219.webp",
+     "c": "C-219"
+    }
+   ],
+   "pairs": []
+  },
+  {
+   "slug": "doppie",
+   "group": "ritmo",
+   "letters": "bb cc dd ff gg ll mm nn pp rr ss tt zz",
+   "ipa": "ː",
+   "how": "Двойная согласная произносится дольше, с маленькой паузой перед ней: palla [пал-ла]. Это меняет смысл: palla (мяч) ≠ pala (лопата), nonno (дедушка) ≠ nono (девятый).",
+   "trap": "Двойные согласные в итальянском всегда слышны, не сокращайте их, как в русском «касса».",
+   "ex": [
+    {
+     "it": "palla",
+     "tr": "па́лла",
+     "nat": "мяч",
+     "img": "/img/parole/C-515.webp",
+     "c": "C-515"
+    },
+    {
+     "it": "nonno",
+     "tr": "но́нно",
+     "nat": "дедушка",
+     "img": "/img/parole/C-210.webp",
+     "c": "C-210"
+    },
+    {
+     "it": "mamma",
+     "tr": "ма́мма",
+     "nat": "мама",
+     "img": "/img/parole/C-207.webp",
+     "c": "C-207"
+    },
+    {
+     "it": "gatto",
+     "tr": "га́тто",
+     "nat": "кот",
+     "img": "/img/parole/C-223.webp",
+     "c": "C-223"
+    },
+    {
+     "it": "sette",
+     "tr": "се́тте",
+     "nat": "семь",
+     "img": "/img/parole/C-607.webp",
+     "c": "C-607"
+    }
+   ],
+   "pairs": [
+    [
+     "palla",
+     "pala"
+    ],
+    [
+     "nonno",
+     "nono"
+    ],
+    [
+     "caro",
+     "carro"
+    ],
+    [
+     "sete",
+     "sette"
+    ]
+   ]
+  },
+  {
+   "slug": "accento",
+   "group": "ritmo",
+   "letters": "à è é ì ò ù",
+   "ipa": "ˈ",
+   "how": "Чаще всего ударение падает на предпоследний слог: ca-sa, ami-co. Иногда на третий с конца: ta-vo-lo, mac-chi-na (их запоминают). Если ударение на последнем слоге, его пишут: città, caffè, perché, papà.",
+   "trap": "В наших карточках ударение всегда отмечено в транскрипции.",
+   "ex": [
+    {
+     "it": "amico",
+     "tr": "ами́ко",
+     "nat": "друг",
+     "img": "/img/parole/C-116.webp",
+     "c": "C-116"
+    },
+    {
+     "it": "tavolo",
+     "tr": "та́воло",
+     "nat": "стол",
+     "img": "/img/parole/C-221.webp",
+     "c": "C-221"
+    },
+    {
+     "it": "macchina",
+     "tr": "ма́ккина",
+     "nat": "машина",
+     "img": "/img/parole/C-310.webp",
+     "c": "C-310"
+    },
+    {
+     "it": "città",
+     "tr": "читта́",
+     "nat": "город",
+     "img": "/img/parole/C-318.webp",
+     "c": "C-318"
+    },
+    {
+     "it": "papà",
+     "tr": "папа́",
+     "nat": "папа",
+     "img": "/img/parole/C-208.webp",
+     "c": "C-208"
+    }
+   ],
+   "pairs": [
+    [
+     "papa",
+     "papà"
+    ]
+   ]
+  }
+ ]
+}
