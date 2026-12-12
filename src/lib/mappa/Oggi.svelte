@@ -8,6 +8,7 @@
 	import { TAPPE, nextStep, currentTappa, tappaScore, lastPage, laneOf, seenOf, familyOf } from '#lib/mappa.svelte';
 	import { review, loadStates } from '#lib/review.svelte';
 	import { courseSize, reviewKey } from './pagewords';
+	import Svaghi from './Svaghi.svelte';
 	import { getPair as gp } from '#lib/pairs';
 	let { t }: { t: PairId } = $props();
 	const L = (it: string, ru: string, en: string) => tr3({ it, ru, en });
@@ -43,6 +44,7 @@
 	{:else}
 		<a class="big" href={`${b}/mappa`}><span class="k">{L('Bravissimo!', 'Молодец!', 'Well done!')}</span><strong>{L('Hai fatto tutti i passi', 'Все шаги пройдены', 'You have done every step')}</strong><span class="go">{L('La mappa', 'Карта', 'The map')} ▸</span></a>
 	{/if}
+	<Svaghi {t} />
 	<div class="grid">
 		<a class="tile" href={last ? `${b}/r/${last.v}/${last.slug}` : `${b}/libri`}>
 			<strong>{last ? L('Continua il libro', 'Продолжить книгу', 'Carry on reading') : L('Apri un libro', 'Открыть книгу', 'Open a book')}</strong>
