@@ -3,7 +3,7 @@
 	import { tr3 } from '#lib/i18n.svelte';
 	import { getPair, flagOf } from '#lib/pairs';
 	import { character } from '#lib/content';
-	import { TAPPE, tappaName, LANE_LABEL } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName, LANE_LABEL, stepLabel } from '#lib/mappa.svelte';
 	import { advice, ago, pct, type LearnerStats } from '#lib/progressi';
 	let { s }: { s: LearnerStats } = $props();
 	const L = (it: string, ru: string, en: string) => tr3({ it, ru, en });
@@ -97,6 +97,15 @@
 						{#each tk.units as u (u.u)}<li class={pct(u) >= 80 ? 'ok' : pct(u) < 60 ? 'ko' : ''}><a href={`/${tk.t}/percorso/${u.u}#esercizi`}>{L('Unità', 'Раздел', 'Unit')} {u.u}</a><small>{pct(u)}% · {u.n}</small></li>{/each}
 					</ul>
 				{/if}
+			</section>
+		{/if}
+
+		{#if tk.practice.length}
+			<section>
+				<h3>{L('Pratica delle tappe', 'Практика этапов', 'Practice')}</h3>
+				<ul class="chips">
+					{#each [...tk.practice].sort((a, b) => a.u - b.u) as x (`${x.u}:${x.step}`)}<li class={pct(x) >= 80 ? 'ok' : pct(x) < 60 ? 'ko' : ''}><a href={`/${tk.t}/percorso/${x.u}#${x.step}`}>{x.u} · {stepLabel(x.step)}</a><small>{pct(x)}% · {x.n}</small></li>{/each}
+				</ul>
 			</section>
 		{/if}
 

@@ -25,6 +25,8 @@ export type TrackStats = {
 	hard: HardWord[];
 	ex: Score; ex7: Score;
 	units: ({ u: number } & Score)[];
+	/** risposte dei passi di pratica (leggi, frasi, ascolta, forme, ruolo) per unità */
+	practice: ({ u: number; step: StepId } & Score)[];
 	basi: { slug: string; title: string; icon: string; n: number; ok: number }[];
 	basiTotal: number;
 	test: { part: string; ok: number; n: number; at: string }[];
@@ -169,6 +171,7 @@ function trackStats(t: PairId, lane: Lane, ev: Ev[], st: St[]): TrackStats {
 	const ex: Score = { n: 0, ok: 0 }, ex7: Score = { n: 0, ok: 0 };
 	const d7 = daysAgo(6);
 	const unitMap = new Map<number, Score>();
+	const pracMap = new Map<string, { u: number; step: StepId } & Score>();
 	const basiMap = new Map<string, Score>();
 	for (const e of ev) {
 		if (e.type !== 'a1_answer' && e.type !== 'basi_answer' && e.type !== 'game_answer') continue;
@@ -177,7 +180,9 @@ function trackStats(t: PairId, lane: Lane, ev: Ev[], st: St[]): TrackStats {
 		const parts = (e.item ?? '').split(':');
 		if (e.type === 'a1_answer') {
 			const u = Number(parts[1]?.replace('u', ''));
-			if (u) { const x = unitMap.get(u) ?? { n: 0, ok: 0 }; add(x, e); unitMap.set(u, x); }
+			const step = stepOfKind(parts[2] ?? '');
+			if (u && step === 'esercizi') { const x = unitMap.get(u) ?? { n: 0, ok: 0 }; add(x, e); unitMap.set(u, x); }
+			else if (u && step && step !== 'test') { const k = `${u}:${step}`; const x = pracMap.get(k) ?? { u, step, n: 0, ok: 0 }; add(x, e); pracMap.set(k, x); }
 		} else if (e.type === 'basi_answer' && parts[1]) {
 			const x = basiMap.get(parts[1]) ?? { n: 0, ok: 0 }; add(x, e); basiMap.set(parts[1], x);
 		}
@@ -197,9 +202,21 @@ function trackStats(t: PairId, lane: Lane, ev: Ev[], st: St[]): TrackStats {
 	for (const e of ev) if (e.type === 'cando' && Array.isArray(e.result?.c)) cmap.set(Number((e.item ?? '').split(':')[1]), e.result!.c as boolean[]);
 	const cando = [...cmap.entries()].sort((a, b) => a[0] - b[0]).map(([u, c]) => ({ u, done: c.filter(Boolean).length, total: candoTotal(t, u) || c.length }));
 	return {
-		t, tappe, next, seen, known, learning: st.length - known, due, total: courseSize(t), hard, ex, ex7, units, basi,
+		t, tappe, next, seen, known, learning: st.length - known, due, total: courseSize(t), hard, ex, ex7, units, practice: [...pracMap.values()], basi,
 		basiTotal: idx.filter((b) => b.ready).length, test, cando, last: ev.length ? ev[ev.length - 1].at : null
 	};
+}
+
+/** Il tipo di risposta (ex3, dettato5, forma2, r1q2, libro4, ruolo1-3, test1) → il passo dell'unità. */
+function stepOfKind(k: string): StepId | null {
+	if (/^ex\d/.test(k)) return 'esercizi';
+	if (/^test\d/.test(k)) return 'test';
+	if (k.startsWith('dettato')) return 'ascolta';
+	if (k.startsWith('forma')) return 'forme';
+	if (k.startsWith('libro')) return 'frasi';
+	if (k.startsWith('ruolo')) return 'ruolo';
+	if (/^r\d+q/.test(k)) return 'leggi';
+	return null;
 }
 
 export const pct = (s: Score) => (s.n ? Math.round((s.ok / s.n) * 100) : 0);
@@ -215,6 +232,10 @@ export function advice(s: LearnerStats): { text: string; href: string }[] {
 	const weak = tk.units.filter((u) => u.n >= 4 && pct(u) < 70).sort((a, b) => pct(a) - pct(b))[0];
 	if (weak) out.push({ text: `${L('Rifare gli esercizi dell’unità', 'Повторить упражнения раздела', 'Redo the exercises of unit')} ${weak.u} (${pct(weak)}% ${L('giuste', 'верно', 'right')})`, href: `${b}/percorso/${weak.u}#esercizi` });
 	const weakB = tk.basi.filter((x) => x.n >= 3 && pct(x) < 70)[0];
+	const weakP = tk.practice.filter((x) => x.n >= 5 && pct(x) < 70).sort((a, b) => pct(a) - pct(b))[0];
+	if (weakP) out.push({ text: `${L('Rifare', 'Повторить', 'Redo')} «${stepLabel(weakP.step)}» · ${L('unità', 'раздел', 'unit')} ${weakP.u} (${pct(weakP)}% ${L('giuste', 'верно', 'right')})`, href: `${b}/percorso/${weakP.u}#${weakP.step}` });
+	const lastU = tk.units.at(-1)?.u ?? tk.practice.at(-1)?.u;
+	if (s.pron && s.pron.n >= 5 && s.pron.avg < 60 && lastU) out.push({ text: `${L('Ripetere le frasi ad alta voce', 'Повторять фразы вслух', 'Repeat the lines out loud')} · ${L('pronuncia', 'произношение', 'pronunciation')} ${s.pron.avg}/100`, href: `${b}/percorso/${lastU}#parla` });
 	if (weakB) out.push({ text: `${L('Rileggere la scheda', 'Перечитать карточку', 'Read again')} «${weakB.title}»`, href: `${b}/basi/${weakB.slug}` });
 	if (tk.next) out.push({ text: `${stepLabel(tk.next.id)} · ${L('tappa', 'этап', 'stop')} ${tk.next.u} (${tappaName(tk.next.u)})`, href: tk.next.href });
 	if (tk.hard.length && !tk.due) out.push({ text: `${L('Ripassare le parole difficili', 'Повторить трудные слова', 'Practise the tricky words')}: ${tk.hard.slice(0, 3).map((h) => h.t).join(', ')}`, href: `${b}/ripasso` });
