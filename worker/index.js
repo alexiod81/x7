@@ -22,7 +22,7 @@ import basiItRu from '../content/it-ru/basi_extra.json';
 import basiItEn from '../content/it-en/basi_extra.json';
 import { pronuncia } from './pronuncia.js';
 import { lup } from './lup.js';
-import { testA1, testA1Audio } from './testa1.js';
+import { speak, sha, testA1, testA1Audio } from './testa1.js';
 const PERCORSO = { 'en-it': percorsoEn, 'ru-it': percorsoRu, 'it-ru': percorsoItRu, 'it-en': percorsoItEn };
 const BASI = { 'en-it': basiEn, 'ru-it': basiRu, 'it-ru': basiItRu, 'it-en': basiItEn };
 const EXTRA = { 'ru-it': extra, 'en-it': extraEn, 'it-ru': extraItRu, 'it-en': extraItEn };
@@ -60,6 +60,11 @@ export default {
 			const token = (request.headers.get('Authorization') || '').slice(7);
 			return testA1(request, url, { token, supabaseUrl: SUPABASE_URL, publishable: SUPABASE_PUBLISHABLE });
 		}
+		if (url.pathname === '/api/percorso/audio') {
+			// una battuta dei dialoghi del percorso con la voce del personaggio (ElevenLabs, poi in cache): solo abbonati
+			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
+			return percorsoAudio(url, env, ctx);
+		}
 		if (url.pathname === '/api/percorso' || url.pathname === '/api/basi') {
 			// percorso A1 e «Le basi di Lup»: solo abbonati del corso
 			const list = (url.pathname === '/api/basi' ? BASI : PERCORSO)[url.searchParams.get('pair') || ''];
@@ -82,6 +87,27 @@ export default {
 
 // Un abbonamento Famiglia per ogni coppia di lingue, valido nei due versi (alessio 11-12/12/2026):
 // en-it e it-en -> corso 'en'; ru-it e it-ru -> corso 'ru'.
+// voce solo per le lingue con il cast (russo, inglese); per l'italiano il sito usa la voce del dispositivo
+async function percorsoAudio(url, env, ctx) {
+	const pair = url.searchParams.get('pair') || '';
+	if (pair !== 'ru-it' && pair !== 'en-it') return new Response('not found', { status: 404 });
+	if (!env.ELEVENLABS_API_KEY) return new Response('voce non attiva', { status: 503 });
+	const [u, d, l] = ['u', 'd', 'l'].map((k) => Number(url.searchParams.get(k)));
+	const line = PERCORSO[pair].find((x) => x.unit === u)?.dialogues[d]?.lines[l];
+	if (!line?.t) return new Response('not found', { status: 404 });
+	const cacheKey = new Request(`https://cache.paroloop.internal/percorso/${pair}/${line.who}/${await sha(line.who + line.t)}.mp3`);
+	const hit = await caches.default.match(cacheKey);
+	if (hit) return new Response(hit.body, { headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': 'private, max-age=86400' } });
+	let mp3;
+	try {
+		mp3 = await speak(pair, { t: line.t }, line.who, env.ELEVENLABS_API_KEY);
+	} catch {
+		return new Response('voce non disponibile', { status: 502 });
+	}
+	ctx?.waitUntil?.(caches.default.put(cacheKey, new Response(mp3, { headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': 'public, max-age=31536000' } })));
+	return new Response(mp3, { headers: { 'Content-Type': 'audio/mpeg', 'Cache-Control': 'private, max-age=86400' } });
+}
+
 const courseOfPair = (url) => (['en-it', 'it-en'].includes(url.searchParams.get('pair') || '') ? 'en' : 'ru');
 
 // Abbonato a quel corso? Chiede a Supabase con la sessione dell'utente (le regole RLS fanno vedere solo le sue righe).
