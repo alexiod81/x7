@@ -4,6 +4,8 @@
 	"name": "x7",
 	"main": "./worker/index.js",
 	"compatibility_date": "2026-12-01",
+	// richiesto da Cloudflare per le build di anteprima dei rami (npx wrangler preview); vuoto = stesse impostazioni
+	"previews": {},
 	"assets": {
 		"directory": "./build",
 		"binding": "ASSETS",
