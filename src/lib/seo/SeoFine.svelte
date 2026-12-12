@@ -3,14 +3,34 @@
 	import ListaAttesa from '../ListaAttesa.svelte';
 	import { SEO_PAGES } from './pagine';
 	import { page } from '$app/state';
-	let { lang }: { lang: 'en' | 'ru' } = $props();
+	import type { SeoLang } from './pagine';
+	let { lang }: { lang: SeoLang } = $props();
 	const others = $derived(SEO_PAGES.filter((p) => p.lang === lang && p.path !== page.url.pathname));
-	const more = $derived(lang === 'en'
+	const more = $derived(lang === 'it'
+		? [{ path: '/en-it/suoni', label: 'The sounds of Italian: how to read Italian', emoji: '👂' }, { path: '/en-it', label: 'The Italian course for families', emoji: '🗺️' }]
+		: lang === 'en'
 		? [{ path: '/it-en/suoni', label: 'I suoni dell’inglese', emoji: '👂' }, { path: '/it-en/percorso', label: 'Il percorso A1 di inglese', emoji: '🗺️' }]
 		: [{ path: '/it-ru/alfabeto', label: 'Alfabeto russo con audio', emoji: '🔤' }, { path: '/it-ru/alfabeto/leggi', label: 'Imparare a leggere il russo', emoji: '📖' }]);
-	const other = $derived(SEO_PAGES.filter((p) => p.lang !== lang).slice(0, 3));
+	const other = $derived(SEO_PAGES.filter((p) => p.lang !== lang && p.lang !== 'it' && lang !== 'it').slice(0, 3));
 </script>
 
+{#if lang === 'it'}
+<section class="altre">
+	<h2>More free pages</h2>
+	<ul>
+		{#each [...others, ...more] as p (p.path)}<li><a href={p.path}><span>{p.emoji}</span>{p.label}</a></li>{/each}
+	</ul>
+</section>
+
+<section class="chi">
+	<h2>Who made this page</h2>
+	<p><b>Paroloop</b> makes illustrated bilingual books and an online course for families with two languages: <b>two languages, one family</b>. Children and grown-ups learn Italian and English together, from zero to A1: every page of the books has both languages and a QR code that reads the page aloud. It’s made for English-speaking families with Italian roots, Italian–English couples and anyone who wants Italian at home.</p>
+	<p><a class="btn" href="https://paroloop.com/en">Discover Paroloop in English →</a></p>
+	<h3>The full course opens soon</h3>
+	<p class="small">Word cards with pictures, games, spaced review, grammar explained in plain English and a pronunciation check. Leave your email: choose a free trial or 50% off your first subscription.</p>
+	<ListaAttesa source={`seo${page.url.pathname.replace(/\//g, '-')}`} />
+</section>
+{:else}
 <section class="altre">
 	<h2>Altre pagine gratuite</h2>
 	<ul>
@@ -28,6 +48,8 @@
 	<p class="small">Flashcard con i disegni, giochi, ripasso, grammatica spiegata in italiano e controllo della pronuncia. Lasciaci la tua email: scegli una prova gratuita o lo sconto del 50% sul primo abbonamento.</p>
 	<ListaAttesa source={`seo${page.url.pathname.replace(/\//g, '-')}`} />
 </section>
+
+{/if}
 
 <style>
 	.altre, .chi { margin: 1.8rem 0; }

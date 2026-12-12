@@ -1,0 +1,94 @@
+---
+// Pagina in inglese (alessio 13/12/2026): per chi parla inglese e vuole l'italiano in famiglia, e per le famiglie anglo-italiane
+// che imparano un po' di inglese e un po' di italiano. Il resto del sito è in italiano.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import FreePages from '../components/FreePages.astro';
+import Faq from '../components/Faq.astro';
+import { APP, EN_VOLUMES, SUBSCRIPTION } from '../data/site';
+import { faqSchema } from '../data/faq';
+const MONTHS: Record<string, string> = { gennaio: 'January', febbraio: 'February', marzo: 'March', aprile: 'April', maggio: 'May', giugno: 'June', luglio: 'July', agosto: 'August', settembre: 'September', ottobre: 'October', novembre: 'November', dicembre: 'December' };
+const enDate = (s: string) => s.replace(/^[a-z]+/, (m) => MONTHS[m] ?? m);
+const LAUNCH = enDate(SUBSCRIPTION.en);
+const waitlist = `${APP}/lista-attesa?lang=en&pair=en-it`;
+const faq: [string, string][] = [
+  ['Who is Paroloop for?', 'Families with two languages, Italian and English: an Italian–English couple raising children, families abroad with Italian roots who want to keep nonna’s language alive, English-speaking families moving to Italy, and adults starting Italian from zero. Everyone in the family learns the language they need.'],
+  ['My children speak English. Can they learn Italian with Paroloop?', 'Yes. Every book has both languages on each page, so an English-speaking child can follow the story and pick up the Italian, and the online course explains everything in English. Children from 2 listen and repeat; from about 6 they read the characters’ lines.'],
+  ['I don’t speak Italian. Can I still read the books to my children?', 'Yes, that is what they are designed for. Under every Italian line there is an easy pronunciation guide with the stressed syllable marked, the English is on the same page, and a QR code plays the page aloud.'],
+  ['We live in Italy and our children go to an Italian school. Does it help with English too?', 'Yes. The same books and the same family subscription work in both directions: children can learn English from Italian, while an English-speaking parent improves their Italian. Each family member has a profile with their own home language.'],
+  ['What level does the course cover?', 'From zero (A0) to A1 of the Common European Framework: sounds and pronunciation, everyday words with picture cards, the basics of grammar explained in plain English, short dialogues, games and spaced review. A2 is in preparation.'],
+  ['Which Italian do you teach?', 'Standard, natural Italian as families speak it at home and as children hear it at school in Italy. Phrases are written the way a native speaker would say them, not translated word for word.'],
+  ['When can we start?', `The free pages are online now. The full course is in private testing with the first families: join the waiting list for a free trial or 50% off your first subscription. The Italian–English subscription opens in ${LAUNCH}.`],
+  ['How much screen time is involved?', 'Very little. The heart of the method is a paper book read together on the sofa. The phone is used for a few seconds to listen to a page, and for five minutes of cards or a game.']
+];
+const who = [
+  ['💑', 'Italian–English couples', 'One parent speaks Italian, the other English. The children hear both at home, and the books give everyone the same story in both languages.'],
+  ['🌍', 'Families with Italian roots abroad', 'In the US, the UK, Australia or Canada, with nonni in Italy or an Italian surname: keep the language alive, one story a night.'],
+  ['🏡', 'English-speaking families in Italy', 'The children go to an Italian school and learn fast; parents need Italian for school, doctors and neighbours, and the children keep their English.'],
+  ['🧑‍🎓', 'Adults from zero', 'Learn Italian with the same books, an easy pronunciation guide and an A1 course explained in English, on your own or with your children.']
+];
+const how = [
+  ['1', 'Read the story together', 'Bilingual picture books, 32 pages each: Italian and English on every page, with the pronunciation written under each line.'],
+  ['2', 'Scan the QR code', 'Every double page has a QR code: the characters read it aloud. No account needed.'],
+  ['3', 'Five minutes of cards and games', 'Picture word cards, games and spaced review on the web portal, each family member with their own profile.'],
+  ['4', 'Follow the course, A0 to A1', 'Sounds, basics, units with dialogues and exercises, explained in English, up to a final A1 test.']
+];
+const page = { '@context': 'https://schema.org', '@type': 'WebPage', name: 'Italian and English for bilingual families · Paroloop', inLanguage: 'en', about: ['Italian language', 'English language', 'Bilingual families', 'Language learning for children'], audience: { '@type': 'Audience', audienceType: 'English-speaking and bilingual Italian–English families, children and adult beginners' } };
+const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 'The Secret of Paroloop Island · Il segreto dell’isola di Paroloop', inLanguage: ['en', 'it'], author: { '@type': 'Organization', name: 'Paroloop' } };
+---
+<Base lang="en" title="Italian and English for bilingual families: books, audio and an A1 course" description="For Italian–English families and English speakers learning Italian: bilingual picture books with easy pronunciation, audio from a QR code on every page, and an online course from zero to A1 for children and adults." jsonld={[page, series, faqSchema(faq)]} alternates={[{ lang: 'en', href: '/en' }, { lang: 'it', href: '/' }, { lang: 'x-default', href: '/' }]}>
+  <PageHero kicker="Two languages, one family" title="Italian and English for bilingual families" lead="Picture books with both languages on every page, an easy pronunciation guide under every line, a QR code that reads each page aloud and an online course from zero to A1. Children and grown-ups learn together: Italian, English, or a bit of both." img="dario_esulta" bg="var(--mint)" cta={[[waitlist, 'Join the waiting list'], ['#free', 'Try the free pages']]} />
+
+  <section class="wrap section">
+    <h2 class="center">Made for families with two languages</h2>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))">
+      {who.map(([em, h, p]) => <article class="card"><span class="em">{em}</span><h3>{h}</h3><p style="margin-top: 8px">{p}</p></article>)}
+    </div>
+  </section>
+
+  <section class="wrap section" style="padding-top: 0">
+    <h2 class="center">How it works</h2>
+    <ol class="how">
+      {how.map(([n, h, p]) => <li class="card"><span class="n">{n}</span><div><h3>{h}</h3><p>{p}</p></div></li>)}
+    </ol>
+    <p class="center note">Each family member picks their strong language and the one to learn. One Family subscription covers everyone, in both directions: <a href={`${APP}/en-it`}>Italian for English speakers</a> · <a href={`${APP}/it-en`} lang="it">Inglese per chi parla italiano</a>.</p>
+  </section>
+
+  <div id="free"><FreePages lang="it" title="Free, right now" /></div>
+  <section class="wrap section" style="padding-top: 0">
+    <p class="center">Also free: <a href={`${APP}/en-it/suoni`}>The sounds of Italian</a>, how to read Italian, one sound per page, with a reading game.</p>
+  </section>
+
+  <section class="wrap section" style="padding-top: 0">
+    <h2 class="center">The books: The Secret of Paroloop Island</h2>
+    <p class="center" style="max-width: 720px; margin: 12px auto 0">Seven friends, seven stories, one map to put back together. Each 32-page colour book has an illustrated dictionary at the end. Paperback only, because the QR code is the heart of the method. The Italian–English series arrives in {LAUNCH}.</p>
+    <ul class="vols">
+      {EN_VOLUMES.map((v) => <li class="card"><img src={`/img/libri/island-${v.n}-small.webp`} alt={`${v.en} · ${v.it}`} width="150" height="150" loading="lazy"><b>{v.en}</b><small lang="it">{v.it}</small></li>)}
+    </ul>
+  </section>
+
+  <section class="wrap section" style="padding-top: 0">
+    <div class="card cta">
+      <h2>The full course opens soon</h2>
+      <p>We are testing the portal with the first families. Join the waiting list and choose: a free trial as soon as the first places open, or 50% off your first early-bird subscription.</p>
+      <p><a class="btn btn-cta" href={waitlist}>Join the waiting list</a></p>
+      <p class="note">Questions? Write to <a href="mailto:info@paroloop.com">info@paroloop.com</a>. The rest of this website is in Italian.</p>
+    </div>
+  </section>
+
+  <Faq items={faq} title="Frequently asked questions" />
+</Base>
+<style>
+  .em { font-size: 2.2rem; }
+  .how { list-style: none; padding: 0; margin: 24px auto 0; max-width: 820px; display: grid; gap: 14px; }
+  .how li { display: flex; gap: 16px; align-items: flex-start; }
+  .how .n { font-family: var(--head); font-weight: 800; font-size: 2rem; color: var(--cta); line-height: 1; }
+  .how p { margin-top: 4px; }
+  .note { margin-top: 18px; color: #555; }
+  .vols { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+  .vols li { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 14px; }
+  .vols img { width: 150px; height: auto; border-radius: 10px; }
+  .vols small { color: #555; }
+  .cta { max-width: 820px; margin: 0 auto; text-align: center; }
+  .cta p { margin-top: 12px; }
+</style>

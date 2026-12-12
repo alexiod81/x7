@@ -80,6 +80,8 @@
 		ui.lang = l;
 		document.documentElement.lang = l;
 	});
+	// nell'HTML generato (prerender) menu e testi sono già nella lingua del corso: /en-it in inglese, /ru-it in russo (per Google)
+	if (typeof window === 'undefined') ui.lang = isNeutral(page.url.pathname) ? 'it' : uiOf(trackOf(page.url.pathname));
 	let open = $state(false);
 	// senza profilo: prima i corsi di chi parla la lingua dei menu
 	const ordered = $derived(pairsInOrder().map((o, i) => ({ o, k: (o.group === 'me' ? 0 : o.group === 'family' ? 1 : getPair(o.id)!.from === ui.lang ? 2 : 3) * 10 + i })).sort((a, b) => a.k - b.k).map((z) => z.o));

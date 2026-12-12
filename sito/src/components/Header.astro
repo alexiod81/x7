@@ -12,6 +12,7 @@ const nav = [['/famiglie', 'In famiglia'], ['/libri', 'I libri'], ['/metodo', 'C
     {nav.map(([href, label]) => <a href={href} aria-current={path.startsWith(href) ? 'page' : undefined}>{label}</a>)}
   </nav>
   <div class="actions">
+    <a href="/en" class="login" lang="en" hreflang="en" title="Paroloop in English">EN</a>
     <a href={LINKS.accedi} class="login">Accedi</a>
     <a href={LINKS.prova} class="btn btn-cta small">Lista d’attesa</a>
   </div>

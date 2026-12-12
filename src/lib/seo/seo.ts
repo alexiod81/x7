@@ -2,6 +2,7 @@
 // Le parole vengono da content/seo/*.json (tools/build_seo.py): sono le stesse delle flashcard, con gli stessi disegni.
 import ru from '../../../content/seo/ru.json';
 import en from '../../../content/seo/en.json';
+import it from '../../../content/seo/it.json';
 import { settings } from '#lib/settings.svelte';
 import { applySpeed } from '#lib/settings.svelte';
 
@@ -57,6 +58,55 @@ export function sayRu(c: string | null, text: string) {
 	return playRu(c ? [c] : [], text);
 }
 export const sayEn = (text: string) => speak(text.replace(/\s*\(.*?\)\s*/g, ' ').trim(), 'en-GB');
+/** Italiano con la voce del dispositivo (niente registrazioni composte: regola di alessio). «/» = due forme: le legge entrambe con una pausa. */
+export const sayIt = (text: string) => speak(text.replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s*\/\s*/g, ', ').replace(/…/g, ' ').trim(), 'it-IT');
+
+/* ---------- pagine per chi parla inglese e impara l'italiano ---------- */
+export type ItEntry = { it: string; en: string; pron: string; img: string | null; note: string };
+export const IT = it as unknown as {
+	greetings: Record<string, ItEntry[]>; phrases: Record<string, ItEntry[]>; family: Record<string, ItEntry[]>;
+	alphabet: { l: string; name: string; pron: string; city: string; cityPron: string; foreign: boolean; ex: { it: string; en: string; pron: string; img: string } | null }[];
+	numbers: { table: { n: number; it: string; pron: string; img: string | null }[]; parts: Record<string, string>; big: ItEntry[]; ords: ItEntry[]; use: ItEntry[] };
+};
+const IT_U = ['zero', 'uno', 'due', 'tre', 'quattro', 'cinque', 'sei', 'sette', 'otto', 'nove', 'dieci', 'undici', 'dodici', 'tredici', 'quattordici', 'quindici', 'sedici', 'diciassette', 'diciotto', 'diciannove'];
+const IT_T = ['', '', 'venti', 'trenta', 'quaranta', 'cinquanta', 'sessanta', 'settanta', 'ottanta', 'novanta'];
+/** 1–999 in pezzi: venti+tré, cent+ottanta… (la parola si scrive tutta attaccata) */
+function it999(n: number): string[] {
+	const out: string[] = [];
+	const h = Math.floor(n / 100), r = n % 100;
+	if (h) { if (h > 1) out.push(IT_U[h]); out.push(r >= 80 && r < 90 ? 'cent' : 'cento'); }
+	if (r >= 20) {
+		const u = r % 10;
+		out.push(u === 1 || u === 8 ? IT_T[Math.floor(r / 10)].slice(0, -1) : IT_T[Math.floor(r / 10)]);
+		if (u) out.push(IT_U[u]);
+	} else if (r) out.push(IT_U[r]);
+	return out;
+}
+/** 0 – 999 999 999 in italiano: la parola (o le parole), i pezzi con la pronuncia per anglofoni. */
+export function numIt(n: number): { text: string; parts: { w: string; pron: string }[] } {
+	if (n === 0) return { text: 'zero', parts: [{ w: 'zero', pron: IT.numbers.parts.zero }] };
+	const m = Math.floor(n / 1e6), k = Math.floor((n % 1e6) / 1000), r = n % 1000;
+	const flat: string[] = [];
+	if (m) flat.push(...(m === 1 ? ['un', ' ', 'milione'] : [...it999(m), ' ', 'milioni']), ...(k || r ? [' '] : []));
+	if (k) flat.push(...(k === 1 ? ['mille'] : [...it999(k), 'mila']));
+	if (r) flat.push(...it999(r));
+	// uno → un davanti a mila (ventunmila); tre finale → tré nei composti (ventitré, centotré)
+	for (let i = 0; i < flat.length; i++) if (flat[i] === 'uno' && flat[i + 1] === 'mila') flat[i] = 'un';
+	const text0 = flat.join('').replace(/ +/g, ' ').trim();
+	const text = text0 !== 'tre' && /tre$/.test(text0) ? text0.slice(0, -3) + 'tré' : text0;
+	const ps = flat.filter((w) => w !== ' ').map((w) => ({ w, pron: IT.numbers.parts[w] ?? w }));
+	if (text.endsWith('tré') && ps.length > 1) ps[ps.length - 1] = { w: 'tré', pron: 'TREH' };
+	return { text, parts: ps };
+}
+/** 1° → primo; dall'11 in poi: numero senza l'ultima vocale + -esimo (trentatreesimo tiene la e). */
+const ORD_IT = ['', 'primo', 'secondo', 'terzo', 'quarto', 'quinto', 'sesto', 'settimo', 'ottavo', 'nono', 'decimo'];
+export function ordIt(n: number): string {
+	if (n <= 10) return ORD_IT[n];
+	const w = numIt(n).text.replace(/ /g, '');
+	if (w.endsWith('tré')) return w.slice(0, -1) + 'eesimo';
+	if (w.endsWith('sei')) return w + 'esimo';
+	return w.replace(/[aeiou]$/, '') + 'esimo';
+}
 
 /* ---------- numeri in inglese (britannico: «a hundred and five») ---------- */
 const EN_U = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];

@@ -3,14 +3,15 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, NAME, SLOGAN } from '../data/site';
-interface Props { title: string; description: string; image?: string; jsonld?: object[]; noindex?: boolean; type?: string }
-const { title, description, image = '/img/og/paroloop.png', jsonld = [], noindex = false, type = 'website' } = Astro.props;
+/** lang: lingua della pagina (quasi tutto il sito è in italiano; /en è in inglese). alternates: stessa pagina in altre lingue (hreflang). */
+interface Props { title: string; description: string; image?: string; jsonld?: object[]; noindex?: boolean; type?: string; lang?: 'it' | 'en'; alternates?: { lang: string; href: string }[] }
+const { title, description, image = '/img/og/paroloop.png', jsonld = [], noindex = false, type = 'website', lang = 'it', alternates = [] } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', SITE).href;
 const fullTitle = title.includes(NAME) ? title : `${title} · ${NAME}`;
 const org = { '@context': 'https://schema.org', '@type': 'Organization', name: NAME, url: SITE, logo: `${SITE}/img/amici/lup.svg`, slogan: SLOGAN };
 ---
 <!doctype html>
-<html lang="it">
+<html lang={lang}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,7 +22,8 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: N
   <link rel="icon" href="/img/amici/lup.svg" type="image/svg+xml">
   <link rel="sitemap" href="/sitemap-index.xml">
   <meta property="og:site_name" content={NAME}>
-  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale" content={lang === 'en' ? 'en_GB' : 'it_IT'}>
+  {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(a.href, SITE).href}>)}
   <meta property="og:type" content={type}>
   <meta property="og:title" content={fullTitle}>
   <meta property="og:description" content={description}>
@@ -34,7 +36,7 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: N
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ca5edee1224346e3b8b414f90088bca2"}'></script>
 </head>
 <body>
-  <a href="#main" class="sr">Vai al contenuto</a>
+  <a href="#main" class="sr">{lang === 'en' ? 'Skip to content' : 'Vai al contenuto'}</a>
   <Header />
   <main id="main"><slot /></main>
   <Footer />
