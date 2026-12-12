@@ -6,27 +6,30 @@ import Steps from '../components/Steps.astro';
 import Friends from '../components/Friends.astro';
 import Langs from '../components/Langs.astro';
 import Faq from '../components/Faq.astro';
-import { LINKS, VOLUMES, RU_SERIES_DONE, EN_LAUNCH } from '../data/site';
+import { LINKS, VOLUMES, EN_LAUNCH, APP } from '../data/site';
 import { HOME_FAQ, faqSchema } from '../data/faq';
 const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Paroloop', url: 'https://paroloop.com', inLanguage: 'it' };
 ---
-<Base title="Paroloop · Imparare le lingue ad ogni età, anche in famiglia" description="Libri illustrati bilingui da leggere insieme ai figli, con un QR su ogni pagina per ascoltare i madrelingua. Inglese e russo per bambini dai 2 anni, anche se mamma e papà partono da zero." jsonld={[site, faqSchema(HOME_FAQ)]}>
+<Base title="Paroloop · Due lingue, una famiglia: libri bilingui italiano-russo e italiano-inglese" description="Per le famiglie italo-russe e italo-inglesi: libri illustrati bilingui con audio madrelingua dal QR e un portale per imparare il russo o l’inglese dall’italiano, e l’italiano dal russo o dall’inglese. In famiglia o da soli, a ogni età, livello A1." jsonld={[site, faqSchema(HOME_FAQ)]}>
   <section class="wrap hero split">
     <div>
-      <p class="pill">Inglese da {EN_LAUNCH} · Russo disponibile ora</p>
-      <h1 style="margin-top: 16px">Imparare le lingue ad ogni età, <span style="color: var(--accent)">anche in famiglia</span>.</h1>
-      <p class="lead" style="margin-top: 20px">Storie illustrate bilingui da leggere <b>insieme ai tuoi figli</b>, la sera, sul divano. Per le <b>famiglie miste e bilingui</b> che vogliono tenere viva la lingua di mamma o papà, e per chi la regala ai figli partendo da zero. Su ogni pagina un QR fa sentire i personaggi con voci madrelingua.</p>
+      <p class="pill">Per famiglie italo-russe e italo-inglesi</p>
+      <h1 style="margin-top: 16px">Due lingue, <span style="color: var(--accent)">una famiglia</span>.</h1>
+      <p class="lead" style="margin-top: 20px">Storie illustrate con <b>le due lingue su ogni pagina</b>, da leggere insieme la sera. I figli tengono viva la lingua di mamma o papà; chi in famiglia ha l’italiano come lingua debole lo impara <b>con gli stessi libri</b>. Un QR su ogni pagina fa sentire i personaggi con voci madrelingua, e il portale accompagna ognuno fino al livello A1 (A2 in arrivo): <b>in famiglia o da soli, a ogni età</b>.</p>
       <div class="btn-row"><a class="btn btn-cta" href={LINKS.prova}>Prova gratis</a><a class="btn" href="/libri">Scopri i libri</a></div>
-      <p style="margin-top: 18px; font-size: .95rem; color: var(--muted)">Libri di carta su Amazon · Pronuncia scritta per il genitore che non parla la lingua · Un profilo per ogni figlio</p>
+      <p style="margin-top: 18px; font-size: .95rem; color: var(--muted)">Russo ↔ italiano · Inglese ↔ italiano · Libri di carta su Amazon · Un profilo per ognuno</p>
     </div>
     <Island />
   </section>
 
   <section class="wrap section pick">
-    <h2 class="center">Scegli la lingua</h2>
+    <h2 class="center">Chi impara cosa?</h2>
+    <p class="center lead" style="margin: 10px auto 0; max-width: 640px">Ogni profilo sceglie la sua lingua di casa e quella da imparare.</p>
     <div class="grid">
-      <a class="card lang" href="/inglese" style="background: var(--mint)"><span class="hi" lang="en">Hello!</span><span class="pron">helóu!</span><h3>Inglese</h3><p>Il primo inglese della famiglia, in inglese britannico: libri e percorso da {EN_LAUNCH}. I suoni sono già online, gratis.</p><b>Scopri l’inglese →</b></a>
-      <a class="card lang" href="/russo" style="background: var(--ice)"><span class="hi">Приве́т!</span><span class="pron">Priviét!</span><h3>Russo</h3><p>Disponibile ora, ideale per le famiglie bilingui: alfabeto e prime parole gratis, i primi libri.</p><b>Inizia con il russo →</b></a>
+      <a class="card lang" href="/inglese" style="background: var(--mint)"><span class="hi" lang="en">Hello!</span><span class="pron">helóu!</span><h3>Inglese</h3><p>Dall’italiano, in inglese britannico: libri e percorso da {EN_LAUNCH}. I suoni sono già online, gratis.</p><b>Scopri l’inglese →</b></a>
+      <a class="card lang" href="/russo" style="background: var(--ice)"><span class="hi">Приве́т!</span><span class="pron">Priviét!</span><h3>Russo</h3><p>Dall’italiano, disponibile ora: alfabeto e prime parole gratis, i primi libri.</p><b>Inizia con il russo →</b></a>
+      <a class="card lang" href={`${APP}/italiano/ru`} lang="ru" style="background: var(--lemon)"><span class="hi" lang="it">Ciao!</span><span class="pron">Ча́о!</span><h3>Итальянский</h3><p>Для тех, кто говорит по-русски: меню и объяснения на русском, те же книги, уровень A1.</p><b>Учить итальянский →</b></a>
+      <a class="card lang" href={`${APP}/italiano/en`} lang="en" style="background: var(--pink, var(--lemon))"><span class="hi" lang="it">Ciao!</span><span class="pron">CHOW!</span><h3>Italian</h3><p>For English speakers: menus and explanations in English, the same books, level A1.</p><b>Learn Italian →</b></a>
     </div>
   </section>
 

@@ -2,7 +2,7 @@
 export const SITE = 'https://paroloop.com';
 export const APP = 'https://app.paroloop.com';
 export const NAME = 'Paroloop';
-export const SLOGAN = 'Imparare le lingue ad ogni età, anche in famiglia';
+export const SLOGAN = 'Due lingue, una famiglia';
 
 /** Link del portale. «Prova gratis» porta alla creazione dell'account (carte del libro gratuite). */
 export const LINKS = {
