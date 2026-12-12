@@ -8,9 +8,10 @@
 	let failed = $state(false);
 	$effect(() => {
 		const token = account.session?.access_token;
+		const slug = data.idx.slug; // letto qui (non nel .then) così «Scheda dopo» ricarica la scheda
 		if (!hasCourse('ru') || !token) return;
 		void loadBasi('ru-it', token).then((list) => {
-			s = list?.find((x) => x.slug === data.idx.slug) ?? null;
+			s = list?.find((x) => x.slug === slug) ?? null;
 			failed = !s;
 		});
 	});
@@ -23,7 +24,7 @@
 
 <LoginGate what="le basi di Lup" paid>
 	{#if s}
-		<BasiView {s} pair="ru-it" lang="ru" />
+		{#key s.slug}<BasiView {s} pair="ru-it" lang="ru" />{/key}
 	{:else if failed}
 		<p>Non riesco a caricare la scheda. Riprova tra poco.</p>
 	{:else}
