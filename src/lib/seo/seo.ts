@@ -33,10 +33,12 @@ export function speak(text: string, lang: 'en-GB' | 'ru-RU' | 'it-IT') {
 }
 export const hasVoice = (lang: string) => typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices().some((x) => x.lang.startsWith(lang.slice(0, 2)));
 
-/** Registrazioni russe (voci dei personaggi) una dopo l'altra; se ne manca una legge tutto la voce del dispositivo. */
+/** Registrazione russa (voce del personaggio) di UNA parola o frase; altrimenti la voce del dispositivo.
+ *  Regola di alessio (12/12/2026): una frase non si compone mai con gli audio di parole diverse (voci diverse),
+ *  quindi i numeri composti (два́дцать оди́н) li legge la voce del dispositivo. */
 export async function playRu(concepts: (string | null)[], fallback: string) {
 	stop();
-	if (!concepts.length || concepts.some((c) => !c || !ruWord(c)?.audio && !NUM_AUDIO.has(c))) return speak(fallback, 'ru-RU');
+	if (concepts.length !== 1 || concepts.some((c) => !c || !ruWord(c)?.audio && !NUM_AUDIO.has(c))) return speak(fallback, 'ru-RU');
 	for (const c of concepts) {
 		const a = new Audio(`/audio/parole/ru/${c}.mp3`);
 		applySpeed(a);
