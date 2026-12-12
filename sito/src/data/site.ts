@@ -9,11 +9,11 @@ export const LINKS = {
   prova: `${APP}/profili`,
   accedi: `${APP}/profili`,
   abbonati: `${APP}/abbonamento`,
-  alfabeto: `${APP}/alfabeto`,
-  parole: `${APP}/parole`,
-  inglese: `${APP}/en`,
-  suoniEn: `${APP}/en/suoni`,
-  percorsoEn: `${APP}/en/percorso`
+  alfabeto: `${APP}/it-ru/alfabeto`,
+  parole: `${APP}/it-ru/parole`,
+  inglese: `${APP}/it-en`,
+  suoniEn: `${APP}/it-en/suoni`,
+  percorsoEn: `${APP}/it-en/percorso`
 };
 
 /** Prezzi: da riempire quando i prodotti Lemon Squeezy sono pronti (vuoto = «prezzo in arrivo»). */
