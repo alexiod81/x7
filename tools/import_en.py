@@ -48,7 +48,7 @@ IT_EN = {"C-E276": "da, presso (da qualcuno)"}
 # inglese delle carte A1 nate dal russo che in inglese sono due parole diverse (учить = imparare e insegnare)
 EN_FIX = {"C-E704": ("to learn", "tu löön", "imparare")}
 # carte del corso russo che per l'inglese non servono (c'è già la versione inglese, o è solo russa)
-SKIP_EN = {"C-E407", "C-E761"}
+SKIP_EN = {"C-E407", "C-E761", "C-E341", "C-E342", "C-E402"}  # 341/342/402: aspetto o moto ripetuto russo (alessio 2026-12-12: solo per IT-RU)
 # il russo distingue maschile/femminile e tu/voi; l'inglese no: si toglie la precisazione e si fa una carta sola
 QUAL = re.compile(r" \((?:fe)?male\)| \((?:wo)?man\)| \(informal\)| \(plural/formal\)| \(formal\)")
 

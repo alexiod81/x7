@@ -4344,24 +4344,6 @@
 "kind": "action"
 },
 {
-"concept": "C-E341",
-"volume": 3,
-"origin": "extra",
-"cat": "viaggi",
-"presenter": "milo",
-"img": "/img/parole/C-E341.svg",
-"kind": "action"
-},
-{
-"concept": "C-E342",
-"volume": 3,
-"origin": "extra",
-"cat": "viaggi",
-"presenter": "milo",
-"img": "/img/parole/C-E342.svg",
-"kind": "action"
-},
-{
 "concept": "C-E343",
 "volume": 3,
 "origin": "extra",
@@ -4666,15 +4648,6 @@
 "cat": "negozi",
 "presenter": "fleur",
 "img": "/img/parole/C-E401.svg",
-"kind": "action"
-},
-{
-"concept": "C-E402",
-"volume": 4,
-"origin": "extra",
-"cat": "negozi",
-"presenter": "fleur",
-"img": "/img/parole/C-E402.svg",
 "kind": "action"
 },
 {
