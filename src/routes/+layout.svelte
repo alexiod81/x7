@@ -2,7 +2,8 @@
 	import { onMount } from 'svelte';
 	import { initSettings } from '#lib/settings.svelte';
 	import { account, activeLearner, initAccount, trackOf, uiOf, hasCourse, learnerPair, pairsInOrder, defaultPair, type Track, type Lang } from '#lib/account.svelte';
-	import { getPair, pairOfPath, flagOf, LANGS } from '#lib/pairs';
+	import { getPair, pairOfPath, LANGS } from '#lib/pairs';
+	import Flag from '../lib/Flag.svelte';
 	import { ui, initUi, setUi, t, tr3 } from '#lib/i18n.svelte';
 	import { character } from '#lib/content';
 	import { page } from '$app/state';
@@ -127,14 +128,14 @@
 	</a>
 	<div class="switch">
 		<button type="button" class="pairbtn" aria-expanded={open} aria-label={`${t('head.course')}: ${pairText(track)}`} onclick={() => (open = !open)}>
-			{flagOf(cur.from)} → {flagOf(cur.to)} <span class="caret">▾</span>
+			<Flag c={cur.from} /> → <Flag c={cur.to} /> <span class="caret">▾</span>
 		</button>
 		{#if open}
 			<div class="pairs">
 				{#each ordered as o, i (o.id)}
 					{#if i === 0 || ordered[i - 1].group !== o.group}<p class="grp">{tr3(o.group === 'other' && i === 0 ? ALL : GROUP[o.group])}</p>{/if}
 					<a href={getPair(o.id)!.home} aria-current={track === o.id ? 'true' : undefined}>
-						<span class="fl">{flagOf(getPair(o.id)!.from)} → {flagOf(getPair(o.id)!.to)}</span>
+						<span class="fl"><Flag c={getPair(o.id)!.from} /> → <Flag c={getPair(o.id)!.to} /></span>
 						{pairText(o.id)}{account.session && hasCourse(o.id) ? ' ✅' : ''}
 					</a>
 				{/each}

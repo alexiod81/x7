@@ -3,6 +3,7 @@
 	import { account, hasCourse } from '#lib/account.svelte';
 	import { tr3 } from '#lib/i18n.svelte';
 	import { SITE } from '#lib/site';
+	import Flag from '../../lib/Flag.svelte';
 	let { data } = $props();
 	const l = $derived(data.l);
 	const B = $derived(base(l));
@@ -13,7 +14,7 @@
 	const T = {
 		title: { it: '', ru: 'Итальянский для русскоязычных: с нуля до A1, вместе с детьми · Paroloop', en: 'Italian for English speakers: from zero to A1, together with your children · Paroloop' },
 		desc: { it: '', ru: 'Итальянский язык для русскоговорящих родителей и детей в Италии: книги с картинками на двух языках, произношение русскими буквами, карточки, игры и курс A1 с объяснениями на русском.', en: 'Italian for English-speaking parents and children: bilingual picture books, easy pronunciation, word cards, games and an A1 course explained in English.' },
-		where: { it: '', ru: '🇮🇹 Итальянский · объяснения на русском', en: '🇮🇹 Italian · explained in English' },
+		where: { it: '', ru: 'Итальянский · объяснения на русском', en: 'Italian · explained in English' },
 		h1: { it: '', ru: 'Итальянский для всей семьи', en: 'Italian for the whole family' },
 		lead: { it: '', ru: 'Для мам и пап, которые говорят по-русски и живут в Италии (или собираются). Те же книги, что читают ваши дети, — только теперь вы учите итальянский, а они русский. С нуля (A0) до A1, произношение написано русскими буквами с ударением.', en: 'For parents who speak English and want Italian at home. The same books your children read — but now you learn Italian while they learn English. From zero (A0) to A1, with easy pronunciation and the stress marked.' },
 		how_h: { it: '', ru: 'Как это работает в семье', en: 'How it works at home' },
@@ -52,7 +53,7 @@
 	<link rel="alternate" hreflang="en" href={`${SITE}/en-it`} />
 </svelte:head>
 
-<p class="where">{x('where')}{#if account.session} · {hasCourse(l) ? x('sub_ok') : x('sub_no')}{/if}</p>
+<p class="where"><Flag c={l} /> → <Flag c="it" /> {x('where')}{#if account.session} · {hasCourse(l) ? x('sub_ok') : x('sub_no')}{/if}</p>
 <h1>{x('h1')}</h1>
 <p class="lead">{x('lead')}</p>
 

@@ -2,6 +2,7 @@
 	import { publishedVolumes as volumes, volumes as allVolumes, PUBLISHED } from '#lib/content';
 	import { account, hasCourse } from '#lib/account.svelte';
 	import { SITE } from '#lib/site';
+	import Flag from '../../lib/Flag.svelte';
 	/** Casa del corso di russo: solo cose di russo (alessio 11/12/2026, niente miscugli tra corsi). */
 	const upcoming = allVolumes.filter((v) => !PUBLISHED.includes(v.volume));
 	const title = 'Imparare il russo partendo dall’italiano: libri, audio, carte e percorso A1 · Paroloop';
@@ -25,7 +26,7 @@
 	<meta property="og:locale" content="it_IT" />
 </svelte:head>
 
-<p class="where">🇷🇺 Corso Italiano → Russo{#if account.session} · {hasCourse('ru') ? '✅ abbonamento attivo' : 'senza abbonamento'}{/if}</p>
+<p class="where"><Flag c="it" /> → <Flag c="ru" /> Corso Italiano → Russo{#if account.session} · {hasCourse('ru') ? '✅ abbonamento attivo' : 'senza abbonamento'}{/if}</p>
 <h1>Imparare il russo partendo dall’italiano</h1>
 <p class="lead">Dal livello zero (A0) all’A1, con la pronuncia scritta all’italiana sotto ogni parola russa.</p>
 
