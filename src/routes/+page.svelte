@@ -5,8 +5,8 @@
 	import Flag from '../lib/Flag.svelte';
 	import { ui, tr3 } from '#lib/i18n.svelte';
 	const x = (it: string, ru: string, en: string) => tr3({ it, ru, en });
-	const title = 'Imparare le lingue a ogni età partendo dall’italiano: libri illustrati, audio e carte parola';
-	const desc = 'Libri illustrati con QR, audio letti da voci native, carte parola, ripasso e giochi per imparare il russo e l’inglese partendo dall’italiano, e l’italiano partendo dal russo o dall’inglese. Per bambini, adulti e famiglie con due lingue.';
+	const title = 'Due lingue, una famiglia · Paroloop: italiano, russo e inglese con libri e audio';
+	const desc = 'Per famiglie italo-russe e italo-inglesi: libri illustrati con audio dal QR, carte, ripasso e giochi per imparare russo o inglese dall’italiano, o l’italiano dal russo e dall’inglese.';
 	const LANGS = $derived([
 		{ fl: ['it', 'ru'], name: x('Italiano → Russo', 'Итальянский → Русский', 'Italian → Russian'), state: x('Disponibile', 'Доступно', 'Available'), on: true, href: '/it-ru' },
 		{ fl: ['ru', 'it'], name: x('Russo → Italiano', 'Русский → Итальянский', 'Russian → Italian'), state: x('Nuovo: libri 1–2', 'Новое: книги 1–2', 'New: books 1–2'), on: true, href: '/ru-it' },
@@ -51,8 +51,8 @@
 </div>
 
 <section class="hero">
-	<h1>{x('Imparare le lingue a ogni età, partendo dall’italiano', 'Языки в любом возрасте — вместе с итальянским', 'Languages at any age, together with Italian')}</h1>
-	<p class="lead">{x('Storie illustrate da leggere insieme, con un QR su ogni pagina: lo inquadri e senti il testo letto da voci native. Poi carte parola con immagini e audio, ripasso di 5 minuti e giochi, dal livello zero (A0) fino all’A1.', 'Иллюстрированные истории, которые читают вместе, с QR-кодом на каждой странице. Потом карточки слов с картинками, повторение за 5 минут и игры — с нуля (A0) до уровня A1.', 'Illustrated stories to read together, with a QR code on every page. Then picture word cards, 5-minute reviews and games, from zero (A0) up to A1.')}</p>
+	<h1>{x('Due lingue, una famiglia', 'Два языка — одна семья', 'Two languages, one family')}</h1>
+	<p class="lead">{x('Storie illustrate da leggere insieme, con un QR su ogni pagina: lo inquadri e senti il testo letto da voci native. Poi carte parola con immagini e audio, ripasso di 5 minuti e giochi, dal livello zero (A0) fino all’A1, A2 in arrivo. In famiglia o da soli, a ogni età.', 'Иллюстрированные истории, которые читают вместе, с QR-кодом на каждой странице. Потом карточки слов с картинками, повторение за 5 минут и игры — с нуля (A0) до уровня A1, скоро A2. Всей семьёй или самостоятельно, в любом возрасте.', 'Illustrated stories to read together, with a QR code on every page. Then picture word cards, 5-minute reviews and games, from zero (A0) up to A1, with A2 coming soon. As a family or on your own, at any age.')}</p>
 </section>
 
 <section class="pick">
