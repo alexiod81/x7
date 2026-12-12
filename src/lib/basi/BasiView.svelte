@@ -1,7 +1,9 @@
 <script lang="ts">
+	import { t } from '#lib/i18n.svelte';
 	// Una scheda di «Le basi di Lup» (russo e inglese): l'idea, Lup spiega (una pagina alla volta, poi il trucco), prova.
 	import { onMount } from 'svelte';
-	import { type Scheda, type BEx, BASI, basiBase, basiHref, doneKey } from '#lib/basi';
+	import { type Scheda, type BEx, BASI, basiBase, basiHref, doneKey, percorsoBase } from '#lib/basi';
+	import { speakIt } from '#lib/italiano';
 	import { playWord, wordAudioUrl } from '#lib/content';
 	import { speakEn } from '#lib/en';
 	import { settings, saveSettings } from '#lib/settings.svelte';
@@ -11,9 +13,9 @@
 	let { s, pair, lang }: { s: Scheda; pair: string; lang: string } = $props();
 
 	const STEPS = [
-		{ id: 'idea', icon: '💡', label: 'L’idea' },
-		{ id: 'lup', icon: '🐌', label: 'Lup spiega' },
-		{ id: 'prova', icon: '✏️', label: 'Prova tu' }
+		{ id: 'idea', icon: '💡', label: t('b.idea') },
+		{ id: 'lup', icon: '🐌', label: t('u.lup') },
+		{ id: 'prova', icon: '✏️', label: t('b.try') }
 	] as const;
 	type StepId = (typeof STEPS)[number]['id'];
 	let step = $state<StepId>('idea');
@@ -21,7 +23,7 @@
 	let gp = $state(0);
 	let ep = $state(0);
 	const gPages = $derived(s.pages.length + 1); // + il trucco di Lup
-	const percorso = $derived(pair === 'en-it' ? '/en/percorso' : '/percorso');
+	const percorso = $derived(percorsoBase(pair));
 	const list = $derived(BASI[pair].filter((b) => b.ready || b.href));
 	const next = $derived(list[list.findIndex((b) => b.slug === s.slug) + 1]);
 
@@ -57,23 +59,24 @@
 		}
 	}
 	// 🔊 russo: la registrazione della carta parola (se c'è); inglese: voce britannica del dispositivo
+	// italiano (corsi per russi e inglesi): voce italiana del dispositivo finché non c'è l'audio registrato
 	const canPlay = (x: BEx) => (lang === 'ru' ? !!x.c && !!wordAudioUrl(x.c) : true);
-	const play = (x: BEx) => (lang === 'ru' ? x.c && playWord(x.c) : speakEn(x.t));
-	const G: Record<string, string> = { m: 'maschile', f: 'femminile', n: 'neutro' };
+	const play = (x: BEx) => (lang === 'ru' ? x.c && playWord(x.c) : lang === 'it' ? speakIt(x.t) : speakEn(x.t));
+	const G: Record<string, string> = $derived({ m: t('b.m'), f: t('b.f'), n: t('b.n') });
 </script>
 
 {#snippet word(x: BEx, cell = false)}
 	<span class="w g-{x.g ?? 'x'}">
 		<span class="t">
 			<span {lang}>{x.t}</span>
-			{#if canPlay(x)}<button type="button" class="play" aria-label="Ascolta" onclick={() => play(x)}>🔊</button>{/if}
+			{#if canPlay(x)}<button type="button" class="play" aria-label={t('b.listen')} onclick={() => play(x)}>🔊</button>{/if}
 		</span>
 		{#if settings.showTr && x.tr}<i>{x.tr}</i>{/if}
 		<small>{x.it}{#if x.g && !cell}{' · '}<b>{G[x.g]}</b>{/if}</small>
 	</span>
 {/snippet}
 
-<nav class="steps" aria-label="Parti della scheda">
+<nav class="steps" aria-label={t('b.parts')}>
 	{#each STEPS as x, i (x.id)}
 		<button type="button" class:on={x.id === step} aria-current={x.id === step ? 'step' : undefined} onclick={() => go(x.id)}>
 			<span class="n">{i + 1}</span><span class="l">{x.icon}<span class="lt"> {x.label}</span></span>
@@ -85,25 +88,25 @@
 	<section class="idea">
 		<p class="big">{s.icon}</p>
 		<p>{s.idea}</p>
-		{#if done}<p class="ok">✓ Scheda già fatta. Puoi ripassarla quando vuoi.</p>{/if}
+		{#if done}<p class="ok">{t('b.done')}</p>{/if}
 	</section>
-	{#if lang === 'ru' && s.pages.some((p) => p.ex.some((x) => x.g) || p.table?.rows.some((r) => r.some((c) => typeof c !== 'string' && c.g)))}
-		<p class="legend"><span class="g-m">■ maschile</span> <span class="g-f">■ femminile</span> <span class="g-n">■ neutro</span></p>
+	{#if (lang === 'ru' || lang === 'it') && s.pages.some((p) => p.ex.some((x) => x.g) || p.table?.rows.some((r) => r.some((c) => typeof c !== 'string' && c.g)))}
+		<p class="legend"><span class="g-m">■ {G.m}</span> <span class="g-f">■ {G.f}</span>{#if lang === 'ru'} <span class="g-n">■ {G.n}</span>{/if}</p>
 	{/if}
 	<section class="where">
-		<h2>Dove ti serve</h2>
-		<p>Nel Percorso A1:
-			{#each s.units as u, i (u)}{i ? ', ' : ''}<a href={`${percorso}/${u}`}>unità {u}</a>{/each}.
+		<h2>{t('b.where')}</h2>
+		<p>{t('b.in_path')}
+			{#each s.units as u, i (u)}{i ? ', ' : ''}<a href={`${percorso}/${u}`}>{t('b.unit_n', { n: u })}</a>{/each}.
 		</p>
-		<p class="hint">{s.pages.length} pagine brevi di Lup, poi {s.exercises.length} domande. Circa 5 minuti.</p>
+		<p class="hint">{t('b.length', { p: s.pages.length, q: s.exercises.length })}</p>
 	</section>
 {:else if step === 'lup'}
 	<section>
 		<div class="toggles">
-			<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
+			<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> {t('u.pron')}</label>
 			<Speed />
 		</div>
-		<p class="pager">Pagina {gp + 1} di {gPages}</p>
+		<p class="pager">{t('b.page_of', { a: gp + 1, b: gPages })}</p>
 		<div class="card">
 			{#if gp < s.pages.length}
 				{@const p = s.pages[gp]}
@@ -125,14 +128,14 @@
 					<p class="exl">{@render word(x)}</p>
 				{/each}
 			{:else}
-				<h3>🐌 Il trucco di Lup</h3>
+				<h3>{t('b.trick')}</h3>
 				<p class="trick">{s.trick}</p>
 			{/if}
 		</div>
-		<div class="dots">{#each Array(gPages) as _, i (i)}<button type="button" aria-label={`Pagina ${i + 1}`} class:on={i === gp} onclick={() => (gp = i)}></button>{/each}</div>
+		<div class="dots">{#each Array(gPages) as _, i (i)}<button type="button" aria-label={`${i + 1}`} class:on={i === gp} onclick={() => (gp = i)}></button>{/each}</div>
 		<div class="inner">
-			<button type="button" disabled={gp === 0} onclick={() => { gp--; top(); }}>← Pagina prima</button>
-			{#if gp < gPages - 1}<button type="button" class="cta" onclick={() => { gp++; top(); }}>Pagina dopo →</button>{/if}
+			<button type="button" disabled={gp === 0} onclick={() => { gp--; top(); }}>{t('b.prev')}</button>
+			{#if gp < gPages - 1}<button type="button" class="cta" onclick={() => { gp++; top(); }}>{t('b.next')}</button>{/if}
 		</div>
 	</section>
 {/if}
@@ -140,20 +143,20 @@
 <!-- le domande restano montate (nascoste) per non perdere le risposte cambiando parte -->
 <section hidden={step !== 'prova'}>
 	<div class="bar"><div style={`width:${(answered / s.exercises.length) * 100}%`}></div></div>
-	<p class="pager">Domanda {ep + 1} di {s.exercises.length} · giuste {exOk}</p>
+	<p class="pager">{t('u.q_of_ok', { a: ep + 1, b: s.exercises.length, ok: exOk })}</p>
 	{#each s.exercises as e, i (i)}
 		<div hidden={i !== ep}><Exercise {e} {lang} onanswer={(ok) => answer(i, ok)} /></div>
 	{/each}
 	<div class="inner">
-		<button type="button" disabled={ep === 0} onclick={() => ep--}>← Prima</button>
-		{#if ep < s.exercises.length - 1}<button type="button" class:cta={exDone[ep]} onclick={() => ep++}>{exDone[ep] ? 'Avanti →' : 'Salta →'}</button>{/if}
+		<button type="button" disabled={ep === 0} onclick={() => ep--}>{t('u.prev')}</button>
+		{#if ep < s.exercises.length - 1}<button type="button" class:cta={exDone[ep]} onclick={() => ep++}>{exDone[ep] ? t('u.next') : t('u.skip')}</button>{/if}
 	</div>
 	{#if answered === s.exercises.length}
 		<div class="end">
-			<p class="score">Giuste {exOk} su {s.exercises.length}. {exOk >= Math.ceil(s.exercises.length * 0.75) ? 'Bravissimo! 🎉' : 'Rileggi «Lup spiega» e riprova quando vuoi.'}</p>
+			<p class="score">{t('b.finished', { ok: exOk, n: s.exercises.length })} {exOk >= Math.ceil(s.exercises.length * 0.75) ? '🎉' : t('u.retry')}</p>
 			<p>
-				{#each s.units as u, i (u)}<a class="btn" href={`${percorso}/${u}`}>Vai all’unità {u}</a>{#if i < s.units.length - 1}{' '}{/if}{/each}
-				{#if next}<a class="btn cta" href={basiHref(pair, next)}>Scheda dopo: {next.title} →</a>{:else}<a class="btn cta" href={basiBase(pair)}>Tutte le basi</a>{/if}
+				{#each s.units as u, i (u)}<a class="btn" href={`${percorso}/${u}`}>{t('u.unit')} {u} →</a>{#if i < s.units.length - 1}{' '}{/if}{/each}
+				{#if next}<a class="btn cta" href={basiHref(pair, next)}>{t('b.next_card')}: {next.title} →</a>{:else}<a class="btn cta" href={basiBase(pair)}>{t('b.all')}</a>{/if}
 			</p>
 		</div>
 	{/if}

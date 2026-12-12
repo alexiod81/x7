@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { t } from '#lib/i18n.svelte';
 	import { onMount } from 'svelte';
 	import { type Unit, candoKey } from '#lib/percorso';
 	import { character } from '#lib/content';
@@ -10,11 +11,11 @@
 
 	// L'unità è divisa in tappe (una alla volta), con l'indirizzo #tappa così «indietro» del telefono funziona.
 	const STEPS = [
-		{ id: 'obiettivi', icon: '🎯', label: 'Obiettivi' },
-		{ id: 'lup', icon: '🐌', label: 'Lup spiega' },
-		{ id: 'dialoghi', icon: '💬', label: 'Dialoghi' },
-		{ id: 'esercizi', icon: '✏️', label: 'Esercizi' },
-		{ id: 'test', icon: '🏁', label: 'Mini test' }
+		{ id: 'obiettivi', icon: '🎯', label: t('u.goals') },
+		{ id: 'lup', icon: '🐌', label: t('u.lup') },
+		{ id: 'dialoghi', icon: '💬', label: t('u.dialogues') },
+		{ id: 'esercizi', icon: '✏️', label: t('u.exercises') },
+		{ id: 'test', icon: '🏁', label: t('u.test') }
 	] as const;
 	type StepId = (typeof STEPS)[number]['id'];
 	let step = $state<StepId>('obiettivi');
@@ -79,7 +80,7 @@
 	const basi = $derived(basiForUnit(pair, u.unit));
 </script>
 
-<nav class="steps" id="unit-steps" aria-label="Tappe dell’unità">
+<nav class="steps" id="unit-steps" aria-label={t('u.steps')}>
 	{#each STEPS as s, i (s.id)}
 		<button type="button" class:on={s.id === step} class:seen={seen[s.id] && s.id !== step} aria-current={s.id === step ? 'step' : undefined} onclick={() => go(s.id)}>
 			<span class="n">{seen[s.id] && s.id !== step ? '✓' : i + 1}</span><span class="l">{s.icon}<span class="lt"> {s.label}</span></span>
@@ -89,8 +90,8 @@
 
 {#if step === 'obiettivi'}
 	<section class="cando">
-		<h2>🎯 Alla fine dell’unità so…</h2>
-		<p class="hint">Spunta ogni frase quando ti senti sicuro. Le spunte restano salvate su questo telefono.</p>
+		<h2>{t('u.cando_h')}</h2>
+		<p class="hint">{t('u.cando_hint')}</p>
 		<ul>
 			{#each u.cando as c, i (i)}
 				<li><label><input type="checkbox" checked={!!checked[i]} onchange={() => tick(i)} /> {c}</label></li>
@@ -99,30 +100,30 @@
 	</section>
 	{#if basi.length}
 		<section class="basi">
-			<h2>🧰 Prima di iniziare ti servono queste basi</h2>
-			<p class="hint">Schede brevi di Lup che spiegano da zero le cose usate in questa unità.</p>
+			<h2>{t('u.basics_h')}</h2>
+			<p class="hint">{t('u.basics_hint')}</p>
 			<ul>
 				{#each basi as b (b.slug)}<li><a href={basiHref(pair, b)}>{b.icon} {b.title}</a></li>{/each}
 			</ul>
-			<p class="hint"><a href={basiBase(pair)}>Tutte le basi</a></p>
+			<p class="hint"><a href={basiBase(pair)}>{t('u.basics_all')}</a></p>
 		</section>
 	{/if}
 	<section class="plan">
-		<h2>Come funziona</h2>
+		<h2>{t('u.how')}</h2>
 		<ol>
-			<li><strong>🐌 Lup spiega</strong> la regola in {gPages} schede brevi.</li>
-			<li><strong>💬 Dialoghi</strong>: {u.dialogues.length} scenette con i personaggi, con pronuncia e traduzione.</li>
-			<li><strong>✏️ Esercizi</strong>: {u.exercises.length}, uno alla volta, con la spiegazione dell’errore.</li>
-			<li><strong>🏁 Mini test</strong>: {u.test.length} domande per vedere se l’unità è superata.</li>
+			<li>{@html t('u.how1', { n: gPages })}</li>
+			<li>{@html t('u.how2', { n: u.dialogues.length })}</li>
+			<li>{@html t('u.how3', { n: u.exercises.length })}</li>
+			<li>{@html t('u.how4', { n: u.test.length })}</li>
 		</ol>
 	</section>
 {:else if step === 'lup'}
 	<section>
-		<h2>🐌 Lup spiega: {u.grammar.title}</h2>
+		<h2>🐌 {t('u.lup')}: {u.grammar.title}</h2>
 		<div class="toggles">
-			<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
+			<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> {t('u.pron')}</label>
 		</div>
-		<p class="pager">Scheda {gp + 1} di {gPages}</p>
+		<p class="pager">{t('u.page_of', { a: gp + 1, b: gPages })}</p>
 		<div class="card">
 			{#if gp === 0}
 				<p>{u.grammar.intro}</p>
@@ -147,23 +148,23 @@
 				{/each}
 			{/if}
 		</div>
-		<div class="dots">{#each Array(gPages) as _, i (i)}<button type="button" aria-label={`Scheda ${i + 1}`} class:on={i === gp} onclick={() => (gp = i)}></button>{/each}</div>
+		<div class="dots">{#each Array(gPages) as _, i (i)}<button type="button" aria-label={`${i + 1}`} class:on={i === gp} onclick={() => (gp = i)}></button>{/each}</div>
 		<div class="inner">
-			<button type="button" disabled={gp === 0} onclick={() => { gp--; top(); }}>← Scheda prima</button>
-			{#if gp < gPages - 1}<button type="button" class="cta" onclick={() => { gp++; top(); }}>Scheda dopo →</button>{/if}
+			<button type="button" disabled={gp === 0} onclick={() => { gp--; top(); }}>{t('u.prev_page')}</button>
+			{#if gp < gPages - 1}<button type="button" class="cta" onclick={() => { gp++; top(); }}>{t('u.next_page')}</button>{/if}
 		</div>
 	</section>
 {:else if step === 'dialoghi'}
 	<section>
-		<h2>💬 Dialoghi</h2>
+		<h2>💬 {t('u.dialogues')}</h2>
 		<div class="tabs">
 			{#each u.dialogues as d, i (d.title)}
 				<button type="button" class:on={i === dp} onclick={() => (dp = i)}><span {lang}>{i + 1}. {d.title}</span></button>
 			{/each}
 		</div>
 		<div class="toggles">
-			<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> Pronuncia</label>
-			<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> Italiano</label>
+			<label><input type="checkbox" bind:checked={settings.showTr} onchange={saveSettings} /> {t('u.pron')}</label>
+			<label><input type="checkbox" bind:checked={settings.showIt} onchange={saveSettings} /> {t('u.transl')}</label>
 		</div>
 		{#each u.dialogues as d, k (d.title)}
 			<div hidden={k !== dp}>
@@ -181,43 +182,43 @@
 			</div>
 		{/each}
 		<div class="inner">
-			<button type="button" disabled={dp === 0} onclick={() => { dp--; top(); }}>← Dialogo prima</button>
-			{#if dp < u.dialogues.length - 1}<button type="button" class="cta" onclick={() => { dp++; top(); }}>Dialogo dopo →</button>{/if}
+			<button type="button" disabled={dp === 0} onclick={() => { dp--; top(); }}>{t('u.prev_dlg')}</button>
+			{#if dp < u.dialogues.length - 1}<button type="button" class="cta" onclick={() => { dp++; top(); }}>{t('u.next_dlg')}</button>{/if}
 		</div>
 	</section>
 {/if}
 
 <!-- esercizi e test restano montati (nascosti) per non perdere le risposte cambiando tappa -->
 <section hidden={step !== 'esercizi'}>
-	<h2>✏️ Esercizi</h2>
+	<h2>✏️ {t('u.exercises')}</h2>
 	<div class="bar"><div style={`width:${(exDone.filter(Boolean).length / u.exercises.length) * 100}%`}></div></div>
-	<p class="pager">Esercizio {ep + 1} di {u.exercises.length} · giuste {exOk}</p>
+	<p class="pager">{t('u.ex_of', { a: ep + 1, b: u.exercises.length, ok: exOk })}</p>
 	{#each u.exercises as e, i (i)}
 		<div hidden={i !== ep}><Exercise {e} {lang} onanswer={(ok) => answer('ex', i, ok)} /></div>
 	{/each}
 	<div class="inner">
-		<button type="button" disabled={ep === 0} onclick={() => ep--}>← Prima</button>
+		<button type="button" disabled={ep === 0} onclick={() => ep--}>{t('u.prev')}</button>
 		{#if ep < u.exercises.length - 1}
-			<button type="button" class:cta={exDone[ep]} onclick={() => ep++}>{exDone[ep] ? 'Avanti →' : 'Salta →'}</button>
+			<button type="button" class:cta={exDone[ep]} onclick={() => ep++}>{exDone[ep] ? t('u.next') : t('u.skip')}</button>
 		{:else if exDone[ep]}
-			<button type="button" class="cta" onclick={() => go('test')}>Vai al mini test →</button>
+			<button type="button" class="cta" onclick={() => go('test')}>{t('u.to_test')}</button>
 		{/if}
 	</div>
 </section>
 
 <section hidden={step !== 'test'}>
-	<h2>🏁 Mini test</h2>
+	<h2>🏁 {t('u.test')}</h2>
 	<div class="bar"><div style={`width:${(answered / u.test.length) * 100}%`}></div></div>
-	<p class="pager">Domanda {tp + 1} di {u.test.length}</p>
+	<p class="pager">{t('u.q_of', { a: tp + 1, b: u.test.length })}</p>
 	{#each u.test as e, i (i)}
 		<div hidden={i !== tp}><Exercise {e} {lang} onanswer={(ok) => answer('test', i, ok)} /></div>
 	{/each}
 	<div class="inner">
-		<button type="button" disabled={tp === 0} onclick={() => tp--}>← Prima</button>
-		{#if tp < u.test.length - 1}<button type="button" class:cta={tDone[tp]} disabled={!tDone[tp]} onclick={() => tp++}>Avanti →</button>{/if}
+		<button type="button" disabled={tp === 0} onclick={() => tp--}>{t('u.prev')}</button>
+		{#if tp < u.test.length - 1}<button type="button" class:cta={tDone[tp]} disabled={!tDone[tp]} onclick={() => tp++}>{t('u.next')}</button>{/if}
 	</div>
 	{#if answered === u.test.length}
-		<p class="score">Risultato: {score} su {u.test.length}. {score >= Math.ceil(u.test.length * 0.75) ? 'Bravissimo, unità superata! 🎉' : 'Rileggi «Lup spiega» e riprova.'}</p>
+		<p class="score">{t('u.result', { s: score, n: u.test.length })} {score >= Math.ceil(u.test.length * 0.75) ? t('u.passed') : t('u.retry')}</p>
 	{/if}
 </section>
 
