@@ -1,0 +1,41 @@
+{
+ "minutes": 25,
+ "pass": 0.66,
+ "parts": [
+  {
+   "id": "lessico",
+   "icon": "🧩",
+   "title": "Слова и грамматика",
+   "minutes": 6,
+   "n": 16
+  },
+  {
+   "id": "lettura",
+   "icon": "📖",
+   "title": "Чтение",
+   "minutes": 6,
+   "n": 9
+  },
+  {
+   "id": "ascolto",
+   "icon": "🎧",
+   "title": "Аудирование",
+   "minutes": 5,
+   "n": 8
+  },
+  {
+   "id": "scrittura",
+   "icon": "✍️",
+   "title": "Письмо",
+   "minutes": 5,
+   "n": 10
+  },
+  {
+   "id": "parlato",
+   "icon": "🎤",
+   "title": "Говорение",
+   "minutes": 3,
+   "n": 5
+  }
+ ]
+}

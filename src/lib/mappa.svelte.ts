@@ -252,7 +252,9 @@ export function nextStep(t: PairId, lane: Lane = laneOf()): { u: number; step: S
 	return s ? { u, step: s } : null;
 }
 /** Il faro: test A1, dopo l'ultima tappa (solo corsi con tutte e sette le unità). */
-const FARO = Object.keys(import.meta.glob('/src/routes/*/percorso/test/+page.svelte')).map((k) => k.split('/')[3]);
+const FARO = Object.keys(import.meta.glob('/src/routes/*/percorso/test/+page.svelte'))
+	.map((k) => k.split('/')[3])
+	.flatMap((d) => (d === '[l]-it' ? ['ru-it', 'en-it'] : [d])); // [l]-it = una cartella per /ru-it e /en-it
 export const faroHref = (t: PairId) => (UNITS[CONTENT[t]].length >= N_TAPPE && FARO.includes(t) ? `${base(t)}/percorso/test` : null);
 
 /** Segna il passo che corrisponde alla pagina aperta (chiamata dal layout a ogni navigazione e cambio di #). */
