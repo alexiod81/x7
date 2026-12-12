@@ -22,3 +22,9 @@ Formato dei testi nuovi (fase 4), dentro `uN.json`:
                "questions": [{ "type": "choice", "q": "…", "options": ["…"], "answer": 0 }] }],
 "writing":  [{ "task": "…", "use": ["…"], "model": [{ "t": "…", "tr": "…", "it": "…" }] }]
 ```
+
+## Letture (fase 4)
+Sorgenti: `a1/pratica/letture_u*.txt` (russo) e `inglese/pratica/letture_u*.txt` (inglese) nella cartella del progetto.
+`python3 tools/import_letture.py <file> <cartella uN.json> ru|en` le scrive nel campo `readings` delle unità
+(pronuncia russa automatica; inglese dalle pronunce approvate + `tools/pron_en_extra.json`), poi `tools/build_percorso.py`.
+Verifica di Olga: `a1/pratica/verifica_Olga_letture.md`.
