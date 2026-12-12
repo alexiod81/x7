@@ -10,14 +10,14 @@ import { LINKS, VOLUMES, RU_SERIES_DONE, EN_LAUNCH } from '../data/site';
 import { HOME_FAQ, faqSchema } from '../data/faq';
 const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Paroloop', url: 'https://paroloop.com', inLanguage: 'it' };
 ---
-<Base title="Paroloop · Imparare le lingue ad ogni età, con storie illustrate" description="Libri illustrati bilingui con un QR su ogni pagina: ascolti i personaggi, ripeti le parole e giochi. Russo e inglese per bambini dai 2 anni e per adulti da zero, in famiglia, con gli amici o da soli." jsonld={[site, faqSchema(HOME_FAQ)]}>
+<Base title="Paroloop · Imparare le lingue ad ogni età, anche in famiglia" description="Libri illustrati bilingui da leggere insieme ai figli, con un QR su ogni pagina per ascoltare i madrelingua. Inglese e russo per bambini dai 2 anni, anche se mamma e papà partono da zero." jsonld={[site, faqSchema(HOME_FAQ)]}>
   <section class="wrap hero split">
     <div>
-      <p class="pill">Russo disponibile ora · Inglese da febbraio 2027</p>
-      <h1 style="margin-top: 16px">Imparare le lingue <span style="color: var(--accent)">ad ogni età</span>.</h1>
-      <p class="lead" style="margin-top: 20px">Storie illustrate da leggere <b>in famiglia, con gli amici o da soli</b>. Su ogni pagina c’è un QR: inquadri, ascolti la voce dei personaggi, ripeti le parole e giochi con le carte.</p>
+      <p class="pill">Inglese da {EN_LAUNCH} · Russo disponibile ora</p>
+      <h1 style="margin-top: 16px">Imparare le lingue ad ogni età, <span style="color: var(--accent)">anche in famiglia</span>.</h1>
+      <p class="lead" style="margin-top: 20px">Storie illustrate bilingui da leggere <b>insieme ai tuoi figli</b>, la sera, sul divano. Per le <b>famiglie miste e bilingui</b> che vogliono tenere viva la lingua di mamma o papà, e per chi la regala ai figli partendo da zero. Su ogni pagina un QR fa sentire i personaggi con voci madrelingua.</p>
       <div class="btn-row"><a class="btn btn-cta" href={LINKS.prova}>Prova gratis</a><a class="btn" href="/libri">Scopri i libri</a></div>
-      <p style="margin-top: 18px; font-size: .95rem; color: var(--muted)">Libri su Amazon · Audio e carte sul telefono · Revisione di madrelingua</p>
+      <p style="margin-top: 18px; font-size: .95rem; color: var(--muted)">Libri di carta su Amazon · Pronuncia scritta per il genitore che non parla la lingua · Un profilo per ogni figlio</p>
     </div>
     <Island />
   </section>
@@ -25,8 +25,8 @@ const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Paro
   <section class="wrap section pick">
     <h2 class="center">Scegli la lingua</h2>
     <div class="grid">
-      <a class="card lang" href="/russo" style="background: var(--ice)"><span class="hi">Приве́т!</span><span class="pron">Priviét!</span><h3>Russo</h3><p>Disponibile ora: alfabeto e prime parole gratis, i primi libri, gli altri volumi in arrivo.</p><b>Inizia con il russo →</b></a>
-      <a class="card lang" href="/inglese" style="background: var(--mint)"><span class="hi" lang="en">Hello!</span><span class="pron">helóu!</span><h3>Inglese</h3><p>Le stesse storie in inglese britannico: libri e percorso da {EN_LAUNCH}.</p><b>Scopri l’inglese →</b></a>
+      <a class="card lang" href="/inglese" style="background: var(--mint)"><span class="hi" lang="en">Hello!</span><span class="pron">helóu!</span><h3>Inglese</h3><p>Il primo inglese della famiglia, in inglese britannico: libri e percorso da {EN_LAUNCH}. I suoni sono già online, gratis.</p><b>Scopri l’inglese →</b></a>
+      <a class="card lang" href="/russo" style="background: var(--ice)"><span class="hi">Приве́т!</span><span class="pron">Priviét!</span><h3>Russo</h3><p>Disponibile ora, ideale per le famiglie bilingui: alfabeto e prime parole gratis, i primi libri.</p><b>Inizia con il russo →</b></a>
     </div>
   </section>
 
@@ -58,8 +58,8 @@ const site = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Paro
   <section class="wrap" style="padding-bottom: 72px">
     <div class="card final">
       <img src="/img/amici/esmee_esulta.svg" alt="" width="140" height="165" loading="lazy">
-      <div><h2>Inizia oggi, è gratis</h2><p class="lead" style="margin-top: 10px">Crea l’account in un minuto: alfabeto russo e carte delle parole del libro, subito sul telefono.</p></div>
-      <a class="btn btn-cta" href={LINKS.prova}>Crea l’account gratis</a>
+      <div><h2>La vostra prima storia, stasera</h2><p class="lead" style="margin-top: 10px">Crea l’account di famiglia in un minuto: un profilo per ogni figlio, le carte delle parole del vostro libro e i suoni della lingua, gratis.</p></div>
+      <a class="btn btn-cta" href={LINKS.prova}>Crea l’account di famiglia</a>
     </div>
   </section>
 </Base>

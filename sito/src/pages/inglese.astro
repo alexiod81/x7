@@ -10,13 +10,14 @@ const faq: [string, string][] = [
   ['Quando escono i libri italiano-inglese?', `I sette volumi arrivano su Amazon a ${EN_LAUNCH}, insieme all’abbonamento al percorso di inglese. Crea ora l’account gratuito e ti avvisiamo quando escono.`],
   ['Che inglese si impara?', 'L’inglese britannico, con frasi naturali e non tradotte parola per parola dall’italiano: è la lingua che i bambini sentono a scuola in Italia.'],
   ['Come si legge la pronuncia?', 'Sotto ogni frase inglese c’è la pronuncia scritta con le lettere italiane e l’accento segnato: «Hello!» si legge helóu, «A Piece of the Map» si legge e píis ov dhe mèp. Così anche chi non sa l’inglese può leggere ai bambini.'],
-  ['Da che età?', 'Dai 2 anni con un adulto che legge, dai 6 da soli. Gli adulti principianti usano gli stessi libri e il percorso A0→A1 sul portale.'],
+  ['Da che età?', 'Dai 2 anni con un genitore che legge, dai 6 da soli. Il genitore principiante usa gli stessi libri e il percorso A0→A1 sul portale: si impara insieme.'],
+  ['Non parlo inglese: posso leggerli ai miei figli?', 'Sì, sono pensati proprio per questo. Ogni frase ha sotto la pronuncia scritta all’italiana e dal QR ascoltate la voce di madrelingua. Non serve insegnare: basta leggere insieme.'],
   ['Sono le stesse storie dei libri italiano-russo?', 'Sì: stessi sette amici, stessi disegni e stessa mappa da ricomporre. Cambia la lingua e le frasi sono scritte come le direbbe un madrelingua inglese.']
 ];
 const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 'The Secret of Paroloop Island · Il segreto dell’isola di Paroloop', inLanguage: ['en', 'it'], author: { '@type': 'Organization', name: 'Paroloop' } };
 ---
-<Base title="Imparare l’inglese partendo dall’italiano: libri illustrati per bambini e adulti" description={`Libri illustrati italiano-inglese con pronuncia scritta all’italiana e un QR su ogni pagina per ascoltare i madrelingua. Per bambini dai 2 anni e adulti da zero. Su Amazon da ${EN_LAUNCH}.`} jsonld={[series, faqSchema(faq)]}>
-  <PageHero kicker={`Inglese · da ${EN_LAUNCH}`} title="L’inglese, una storia alla volta" lead="Sette libri illustrati italiano-inglese per leggere in famiglia, in classe o da soli: frasi vere, pronuncia scritta all’italiana e la voce dei madrelingua dal QR." img="dario_esulta" bg="var(--mint)" cta={[[LINKS.prova, 'Avvisami quando escono'], ['/libri#inglese', 'Vedi i libri']]} />
+<Base title="Inglese per bambini in famiglia: libri con audio" description={`Libri illustrati italiano-inglese da leggere insieme ai figli: pronuncia scritta all’italiana per i genitori e un QR su ogni pagina per ascoltare i madrelingua. Dai 2 anni. Su Amazon da ${EN_LAUNCH}.`} jsonld={[series, faqSchema(faq)]}>
+  <PageHero kicker={`Inglese · da ${EN_LAUNCH}`} title="Il primo inglese della famiglia" lead="Sette libri illustrati italiano-inglese da leggere insieme ai tuoi figli, anche se tu l’inglese non lo parli: frasi vere, pronuncia scritta all’italiana e la voce dei madrelingua dal QR." img="dario_esulta" bg="var(--mint)" cta={[[LINKS.prova, 'Crea l’account di famiglia'], [LINKS.suoniEn, 'Ascolta i suoni, gratis']]} />
 
   <section class="wrap section">
     <h2 class="center">Cosa trovi in ogni libro</h2>
@@ -53,11 +54,11 @@ const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 
   </section>
 
   <section class="wrap section">
-    <h2 class="center">Per chi è</h2>
+    <h2 class="center">Pensato per la famiglia</h2>
     <div class="grid">
-      <a class="card who" href="/famiglie"><h3>Famiglie</h3><p>Una storia la sera, anche se mamma e papà non parlano inglese: la pronuncia è scritta e l’audio fa il resto.</p></a>
-      <a class="card who" href="/scuole"><h3>Scuole e insegnanti</h3><p>Ritornelli da ripetere in coro, carte da proiettare e un percorso A0→A1 con le classi.</p></a>
-      <a class="card who" href="/adulti"><h3>Adulti da zero</h3><p>Frasi semplici ma vere, ripasso di 5 minuti al giorno e giochi sul telefono.</p></a>
+      <a class="card who" href="/famiglie" style="background: var(--pink)"><h3>Famiglie miste e bilingui</h3><p>Un genitore di lingua inglese in Italia? Le storie tengono vivo l’inglese di casa, e il genitore italiano legge con la pronuncia scritta. Va bene anche se nessuno dei due lo parla: l’audio fa il resto.</p><b>Imparare in famiglia →</b></a>
+      <a class="card who" href="/scuole"><h3>Anche in classe</h3><p>Ritornelli da ripetere in coro e carte da proiettare. Poi a casa si continua con la famiglia.</p></a>
+      <a class="card who" href="/adulti"><h3>Anche per i grandi</h3><p>Il genitore o il nonno che parte da zero: frasi semplici ma vere e ripasso di 5 minuti al giorno.</p></a>
     </div>
   </section>
 

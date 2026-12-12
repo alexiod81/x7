@@ -1,25 +1,54 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
+import Steps from '../components/Steps.astro';
 import Faq from '../components/Faq.astro';
-import { LINKS } from '../data/site';
+import { LINKS, EN_LAUNCH, APP } from '../data/site';
 import { faqSchema } from '../data/faq';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog')).filter((p) => !p.data.draft && ['bambini-lingue', 'bilinguismo-famiglia', 'famiglie-multilingui', 'metodo-pratico', 'inglese-famiglia'].includes(p.data.cluster)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 6);
 const faq: [string, string][] = [
+  ['Mio figlio capisce la lingua del papà (o della mamma) ma risponde in italiano: può servire?', 'Sì. È la situazione più comune nelle famiglie miste. Le storie danno al bambino frasi pronte da usare, i ritornelli si ripetono ad alta voce e il gioco con le carte lo fa parlare, non solo ascoltare.'],
+  ['Non parlo inglese: posso insegnarlo a mio figlio?', 'Sì. Non devi insegnare: leggete insieme. Sotto ogni frase c’è la pronuncia scritta all’italiana con l’accento segnato, in fondo alla pagina la traduzione, e dal QR ascoltate la voce di madrelingua. Il genitore impara insieme al bambino.'],
+  ['Da che età si comincia?', 'Dai 2 anni il bambino ascolta e ripete il ritornello. Verso i 5–6 anni legge le battute dei personaggi. Lo stesso libro accompagna la famiglia per anni.'],
+  ['Quanti minuti al giorno?', 'Una storia la sera e 5 minuti di carte o di gioco. La costanza conta più della durata.'],
+  ['Non voglio che stia davanti a uno schermo: come funziona?', 'Il cuore è il libro di carta, letto insieme. Il telefono serve per pochi secondi, per ascoltare la pagina dal QR, e per un ripasso breve con le carte che potete fare insieme.'],
+  ['Posso avere un profilo per ogni figlio?', 'Sì. Con un solo account di famiglia crei un profilo per ogni bambino, con il suo nome o soprannome e la sua età, e uno per te. I bambini non hanno account propri.'],
   ['Mio figlio sente già il russo da un genitore: serve lo stesso?', 'Sì: i libri danno al bambino parole e frasi in più da usare con il genitore madrelingua, e all’altro genitore un modo per partecipare anche senza sapere il russo.'],
-  ['Quanti minuti al giorno?', 'Bastano una storia la sera e 5 minuti di carte o ripasso. La costanza conta più della durata.'],
-  ['Posso avere un profilo per ogni figlio?', 'Sì. Con un solo account crei un profilo per ogni bambino, con il suo nome o soprannome e la sua età. I bambini non hanno account propri.']
+  ['Mia moglie è russa e il suo italiano è ancora debole: può usarlo anche lei?', 'Sì. Il libro ha già entrambe le lingue su ogni pagina, e sul portale c’è il percorso inverso, dal russo all’italiano (e dall’inglese all’italiano), con menu e spiegazioni nella sua lingua: ogni profilo della famiglia sceglie la propria lingua forte e quella da imparare.'],
+  ['Quali lingue ci sono?', `Inglese britannico da ${EN_LAUNCH}, russo disponibile ora. Poi spagnolo, tedesco, olandese e francese, con gli stessi sette amici.`]
 ];
-import AlsoEnglish from '../components/AlsoEnglish.astro';
 ---
-<Base title="Russo per bambini in famiglia: libri bilingui e audio" description="Libri illustrati italiano-russo per bambini dai 2 anni: ritornelli da ripetere, pronuncia scritta per i genitori, QR per ascoltare madrelingua e un profilo per ogni figlio. Ideale per famiglie bilingui." jsonld={[faqSchema(faq)]}>
-  <PageHero kicker="In famiglia" title="La storia della buonanotte, in un’altra lingua" lead="Per le famiglie bilingui che vogliono tenere viva la lingua di mamma o papà, e per chi vuole regalare ai figli una seconda lingua fin da piccoli." img="kalyna_esulta" bg="var(--pink)" cta={[[LINKS.prova, 'Prova gratis'], ['/libri', 'Vedi i libri']]} />
+<Base title="Libri bilingui per famiglie miste e bilingui" description="Per famiglie miste e bilingui che vogliono mantenere la lingua di casa: libri illustrati italiano-inglese e italiano-russo dai 2 anni, pronuncia scritta per il genitore italiano e audio madrelingua dal QR." jsonld={[faqSchema(faq)]}>
+  <PageHero kicker="In famiglia" title="La lingua di casa, una storia alla volta" lead="Mamma russa e papà italiano, papà inglese e mamma italiana, famiglie che vivono lontano dal paese d’origine: a scuola si parla italiano, e la seconda lingua rischia di spegnersi. Con una storia la sera la teniamo viva, e il genitore che non la parla legge insieme grazie alla pronuncia scritta." img="kalyna_esulta" bg="var(--pink)" cta={[[LINKS.prova, 'Crea l’account di famiglia'], ['/inglese', 'Scopri l’inglese']]} />
+
   <section class="wrap section">
-    <div class="grid">
-      <article class="card"><h3>Anche se non sai il russo</h3><p style="margin-top: 8px">La pronuncia scritta all’italiana e l’audio dal QR ti permettono di leggere con i tuoi figli dalla prima sera.</p></article>
-      <article class="card"><h3>Dai 2 ai 6 anni, e oltre</h3><p style="margin-top: 8px">I piccoli ripetono il ritornello, i più grandi leggono i fumetti dei personaggi. Il percorso cresce con loro.</p></article>
-      <article class="card"><h3>Un profilo per ogni figlio</h3><p style="margin-top: 8px">Carte, giochi e ripasso tengono il segno per ciascun bambino. Tu vedi a che punto è.</p></article>
+    <h2 class="center">Perché in famiglia funziona</h2>
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))">
+      <article class="card"><h3>Tutti e due i genitori leggono</h3><p style="margin-top: 8px">Il genitore madrelingua legge la sua lingua, quello italiano la legge con la pronuncia scritta e la traduzione sotto. Nessuno resta fuori dalla storia.</p></article>
+      <article class="card"><h3>Un libro, non uno schermo</h3><p style="margin-top: 8px">Il cuore è la storia di carta sul divano. Il telefono si accende pochi secondi, per sentire la voce dei personaggi.</p></article>
+      <article class="card"><h3>Dieci minuti al giorno</h3><p style="margin-top: 8px">Una storia la sera e cinque minuti di carte o di gioco. È una routine che una famiglia vera riesce a tenere.</p></article>
+      <article class="card"><h3>Dai 2 ai 6 anni, e oltre</h3><p style="margin-top: 8px">I piccoli ripetono il ritornello, i più grandi leggono i fumetti dei personaggi, il genitore segue il percorso A0→A1.</p></article>
+      <article class="card"><h3>Un profilo per ogni figlio</h3><p style="margin-top: 8px">Carte, giochi e ripasso tengono il segno per ciascun bambino. Tu vedi a che punto è, con un solo abbonamento per tutta la famiglia.</p></article>
+      <article class="card"><h3>Ognuno impara la lingua che gli manca</h3><p style="margin-top: 8px">Chi ha il russo o l’inglese come lingua forte usa gli stessi libri per rinforzare l’italiano, mentre il resto della famiglia studia l’altra lingua. Un percorso per ogni direzione, nello stesso abbonamento di famiglia.</p><p style="margin-top: 8px"><a href={`${APP}/italiano/ru`} lang="ru">Итальянский для русскоязычных</a> · <a href={`${APP}/italiano/en`} lang="en">Italian for English speakers</a></p></article>
+      <article class="card"><h3>Sette amici, una mappa</h3><p style="margin-top: 8px">Ogni volume aggiunge un pezzo di mappa: i bambini vogliono sapere come va a finire, e la lingua arriva con la storia.</p></article>
     </div>
   </section>
+
+  <section class="wrap section" style="padding-top: 0">
+    <h2 class="center">Una sera tipo</h2>
+    <Steps />
+  </section>
+
+  {posts.length > 0 && (
+    <section class="wrap section" style="padding-top: 0">
+      <h2>Dal blog, per i genitori</h2>
+      <ul class="posts">{posts.map((p) => <li><a href={`/blog/${p.id}`}>{p.data.title}</a></li>)}</ul>
+    </section>
+  )}
+
   <Faq items={faq} />
-  <AlsoEnglish text="Le stesse storie e gli stessi personaggi arrivano anche in italiano-inglese, con la pronuncia scritta per i genitori." />
 </Base>
+<style>
+  .posts { margin-top: 16px; padding-left: 20px; font-weight: 700; }
+</style>
