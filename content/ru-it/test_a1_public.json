@@ -1,0 +1,41 @@
+{
+ "minutes": 25,
+ "pass": 0.66,
+ "parts": [
+  {
+   "id": "lessico",
+   "icon": "🧩",
+   "title": "Parole e grammatica",
+   "minutes": 6,
+   "n": 16
+  },
+  {
+   "id": "lettura",
+   "icon": "📖",
+   "title": "Lettura",
+   "minutes": 6,
+   "n": 9
+  },
+  {
+   "id": "ascolto",
+   "icon": "🎧",
+   "title": "Ascolto",
+   "minutes": 5,
+   "n": 8
+  },
+  {
+   "id": "scrittura",
+   "icon": "✍️",
+   "title": "Scrittura",
+   "minutes": 5,
+   "n": 10
+  },
+  {
+   "id": "parlato",
+   "icon": "🎤",
+   "title": "Parlato",
+   "minutes": 3,
+   "n": 5
+  }
+ ]
+}

@@ -17,7 +17,8 @@
 		onresult,
 		reveal = true,
 		label = '',
-		focus
+		focus,
+		maxMs = 4000
 	}: {
 		text: string; pair: Pair; item?: string;
 		onplay?: () => void; onresult?: (r: Result) => void;
@@ -25,6 +26,8 @@
 		reveal?: boolean; label?: string;
 		/** suono da allenare (pagine alfabeto/suoni): lettera russa o simbolo IPA inglese */
 		focus?: { letter?: string; ipa?: string; name: string };
+		/** durata massima della registrazione (frasi intere del test A1: 8 s) */
+		maxMs?: number;
 	} = $props();
 
 	const course: Course = $derived(pair === 'en-it' || pair === 'it-en' ? 'en' : 'ru');
@@ -49,7 +52,7 @@
 		err = '';
 		res = null;
 		try {
-			rec = await record(4000, () => void finish());
+			rec = await record(maxMs, () => void finish());
 			phase = 'rec';
 		} catch {
 			phase = 'err';
