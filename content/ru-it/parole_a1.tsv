@@ -25,7 +25,7 @@ C-E123	1	Mare	questo	э́тот	état	this	dhis	function_word		э́та, э́т�
 C-E124	1	Mare	quello	тот	tot	that	dhèt	function_word		та, то, те	ta, to, tie	rel:э́тот	lup	False	1	A1
 C-E125	1	Mare	altro	друго́й	drugói	other, another	ádhe, enádhe	quality		друга́я, друго́е	drugáia, drugóie		dario	False	1	A1
 C-E126	1	Mare	così	так	tak	so, like this	sou, laik dhis	function_word					lup	False	1	A1
-C-E127	1	Mare	un po'	немно́го	nimnóva	a little	e lítel	function_word				ant:мно́го	lup	False	1	A1
+C-E127	1	Mare	un po'	немно́го	nimnóga	a little	e lítel	function_word				ant:мно́го	lup	False	1	A1
 C-E128	1	Mare	paese, nazione	страна́	straná	country	kántri	object	f	стра́ны	strány		dario	False	1	A1
 C-E129	1	Mare	Italia	Ита́лия	Itáliia	Italy	ítali	object	f				dario	False	1	A1
 C-E130	1	Mare	Russia	Росси́я	Rassíia	Russia	ráshe	object	f				dario	False	1	A1
@@ -53,7 +53,7 @@ C-E151	1	Mare	cognome	фами́лия	famíliia	surname	söneim	object	f	фам
 C-E152	1	Mare	indirizzo	а́дрес	ádris	address	edrés	object	m	адреса́	adrisá		dario	False	2	A1
 C-E153	1	Mare	persona	челове́к	cilaviék	person	pöösen	object	m	лю́ди	liúdi		dario	False	2	A1
 C-E154	1	Mare	donna	же́нщина	zhénscina	woman	uúmen	object	f	же́нщины	zhénsciny	pair:мужчи́на	dario	False	2	A1
-C-E155	1	Mare	uomo	мужчи́на	musciína	man	mèn	object	m	мужчи́ны	mushcíny	pair:же́нщина	dario	False	2	A1
+C-E155	1	Mare	uomo	мужчи́на	musciína	man	mèn	object	m	мужчи́ны	muscíny	pair:же́нщина	dario	False	2	A1
 C-E156	1	Mare	bambino, bimbo	ребёнок	ribiónak	child	c'aild	object	m	де́ти	diéti		dario	False	2	A1
 C-E157	1	Mare	amica	подру́га	padrúga	friend (female)	frend	object	f	подру́ги	padrúghi	pair:друг	dario	False	2	A1
 C-E158	1	Mare	mi chiamo…	меня́ зову́т…	miniá zavút…	my name is…	mai neim iz…	phrase				rel:как тебя́ зову́т?	dario	True	2	A1
@@ -111,16 +111,16 @@ C-E230	2	Festa	televisore	телеви́зор	tilivízar	TV	tii vii	object	m	т
 C-E231	2	Festa	computer	компью́тер	kampiútir	computer	kempiúute	object	m	компью́теры	kampiútiry		kalyna	False	3	A1
 C-E232	2	Festa	frigorifero	холоди́льник	khaladílnik	fridge	frig'	object	m	холоди́льники	khaladílniki		kalyna	False	3	A1
 C-E233	2	Festa	chiave	ключ	kliuc'	key	kii	object	m	ключи́	kliucí		kalyna	False	3	A1
-C-E234	2	Festa	festa	пра́здник	prázdnik	holiday, celebration	hólidei, selibréishen	object	m	пра́здники	prázdniki		kalyna	False	3	A1
+C-E234	2	Festa	festa	пра́здник	práznik	holiday, celebration	hólidei, selibréishen	object	m	пра́здники	prázniki		kalyna	False	3	A1
 C-E235	2	Festa	Capodanno	Но́вый год	Nóvyi got	New Year	niuu iia	object	m				kalyna	False	3	A1
 C-E236	2	Festa	buon compleanno!	С днём рожде́ния!	S dniom razhdiéniia!	happy birthday!	hèpi böthdei!	phrase				rel:день рожде́ния	kalyna	True	3	A1
 C-E237	2	Festa	fare gli auguri	поздравля́ть	pazdravliát	to congratulate	tu kengrèc'uleit	action		я поздравля́ю, ты поздравля́ешь	ia pazdravliáiu, ty pazdravliáish		kalyna	False	3	A1
 C-E238	2	Festa	invitare	приглаша́ть	priglashát	to invite	tu inváit	action		я приглаша́ю, ты приглаша́ешь	ia priglasháiu, ty priglasháish		kalyna	False	3	A1
 C-E239	2	Festa	regalare	дари́ть	darít	to give (a present)	tu ghiv	action		я дарю́, ты да́ришь	ia dariú, ty dárish	rel:пода́рок	kalyna	False	3	A1
 C-E240	2	Festa	alzarsi	встава́ть	fstavát	to get up	tu get ap	action		я встаю́, ты встаёшь	ia fstaiú, ty fstaiósh	ant:ложи́ться спать	kalyna	False	3	A1
-C-E241	2	Festa	svegliarsi	просыпа́ться	prasypátsa	to wake up	tu ueik ap	action		я просыпа́юсь, ты просыпа́ешься	ia prasypáius, ty prasypáishsia		kalyna	False	3	A1
-C-E242	2	Festa	lavarsi (viso e mani)	умыва́ться	umyvátsa	to wash (oneself)	tu uosh	action		я умыва́юсь, ты умыва́ешься	ia umyváius, ty umyváishsia		kalyna	False	3	A1
-C-E243	2	Festa	vestirsi	одева́ться	adivátsa	to get dressed	tu get drest	action		я одева́юсь, ты одева́ешься	ia adiváius, ty adiváishsia		kalyna	False	3	A1
+C-E241	2	Festa	svegliarsi	просыпа́ться	prasypátsa	to wake up	tu ueik ap	action		я просыпа́юсь, ты просыпа́ешься	ia prasypáius, ty prasypáishsa		kalyna	False	3	A1
+C-E242	2	Festa	lavarsi (viso e mani)	умыва́ться	umyvátsa	to wash (oneself)	tu uosh	action		я умыва́юсь, ты умыва́ешься	ia umyváius, ty umyváishsa		kalyna	False	3	A1
+C-E243	2	Festa	vestirsi	одева́ться	adivátsa	to get dressed	tu get drest	action		я одева́юсь, ты одева́ешься	ia adiváius, ty adiváishsa		kalyna	False	3	A1
 C-E244	2	Festa	fare colazione	за́втракать	záftrakat	to have breakfast	tu hèv brékfest	action		я за́втракаю, ты за́втракаешь	ia záftrakaiu, ty záftrakaish		kalyna	False	3	A1
 C-E245	2	Festa	pranzare	обе́дать	abiédat	to have lunch	tu hèv lanc'	action		я обе́даю, ты обе́даешь	ia abiédaiu, ty abiédaish		kalyna	False	3	A1
 C-E246	2	Festa	cenare	у́жинать	úzhinat	to have dinner	tu hèv díne	action		я у́жинаю, ты у́жинаешь	ia úzhinaiu, ty úzhinaish		kalyna	False	3	A1
@@ -128,7 +128,7 @@ C-E247	2	Festa	cucinare, preparare	гото́вить	gatóvit	to cook	tu kuk	ac
 C-E248	2	Festa	riordinare, pulire	убира́ть	ubirát	to tidy up	tu táidi ap	action		я убира́ю, ты убира́ешь	ia ubiráiu, ty ubiráish		kalyna	False	3	A1
 C-E249	2	Festa	fare	де́лать	diélat	to do, to make	tu du, tu meik	action		я де́лаю, ты де́лаешь	ia diélaiu, ty diélaish		kalyna	False	3	A1
 C-E250	2	Festa	lavorare	рабо́тать	rabótat	to work	tu uöök	action		я рабо́таю, ты рабо́таешь	ia rabótaiu, ty rabótaish		kalyna	False	3	A1
-C-E251	2	Festa	andare a letto	ложи́ться спать	lazhítsa spat	to go to bed	tu gou tu bed	action		я ложу́сь, ты ложи́шься	ia lazhús, ty lazhíshsia	ant:встава́ть	kalyna	False	3	A1
+C-E251	2	Festa	andare a letto	ложи́ться спать	lazhítsa spat	to go to bed	tu gou tu bed	action		я ложу́сь, ты ложи́шься	ia lazhús, ty lazhíshsa	ant:встава́ть	kalyna	False	3	A1
 C-E252	2	Festa	guardare	смотре́ть	smatriét	to watch, to look	tu uoc', tu luk	action		я смотрю́, ты смо́тришь	ia smatriú, ty smótrish		kalyna	False	3	A1
 C-E253	2	Festa	vedere	ви́деть	vídit	to see	tu sii	action		я ви́жу, ты ви́дишь	ia vízhu, ty vídish		kalyna	False	3	A1
 C-E254	2	Festa	stare seduto	сиде́ть	sidiét	to sit	tu sit	action		я сижу́, ты сиди́шь	ia sizhú, ty sidísh		kalyna	False	3	A1
@@ -202,12 +202,12 @@ C-E337	3	Neve	fino a	до	do	until, as far as	entíl, èz faa èz	function_word	
 C-E338	3	Neve	lungo, per (la strada)	по	po	along, around	elóng, eráund	function_word					lup	True	4	A1
 C-E339	3	Neve	dove si trova…?	Где нахо́дится…?	Gdie nakhóditsa…?	where is…?	uèar iz…?	phrase					milo	False	4	A1
 C-E340	3	Neve	andare (con un mezzo)	е́хать	iékhat	to go (by transport)	tu gou	action		я е́ду, ты е́дешь	ia iédu, ty iédish	rel:идти́	milo	False	4	A1
-C-E341	3	Neve	andare (spesso, con un mezzo)	е́здить	iézdit	to go (by transport, regularly)	tu gou	action		я е́зжу, ты е́здишь	ia iézzhu, ty iézdish	rel:е́хать	milo	False	4	A1
+C-E341	3	Neve	andare (spesso, con un mezzo)	е́здить	iézdit	to go (by transport, regularly)	tu gou	action		я е́зжу, ты е́здишь	ia iézhu, ty iézdish	rel:е́хать	milo	False	4	A1
 C-E342	3	Neve	andare a piedi (spesso)	ходи́ть	khadít	to walk, to go (regularly)	tu uook, tu gou	action		я хожу́, ты хо́дишь	ia khazhú, ty khódish	rel:идти́	milo	False	4	A1
 C-E343	3	Neve	volare, andare in aereo	лете́ть	litiét	to fly	tu flai	action		я лечу́, ты лети́шь	ia liciú, ty litísh		milo	False	4	A1
 C-E344	3	Neve	arrivare (a piedi)	приходи́ть	prikhadít	to come, to arrive	tu kam, tu eráiv	action		я прихожу́, ты прихо́дишь	ia prikhazhú, ty prikhódish	ant:уходи́ть	milo	False	4	A1
 C-E345	3	Neve	andare via	уходи́ть	ukhadít	to leave	tu liiv	action		я ухожу́, ты ухо́дишь	ia ukhazhú, ty ukhódish	ant:приходи́ть	milo	False	4	A1
-C-E346	3	Neve	tornare	возвраща́ться	vazvrasciátsa	to come back	tu kam bèk	action		я возвраща́юсь, ты возвраща́ешься	ia vazvrasciáius, ty vazvrasciáishsia		milo	False	4	A1
+C-E346	3	Neve	tornare	возвраща́ться	vazvrasciátsa	to come back	tu kam bèk	action		я возвраща́юсь, ты возвраща́ешься	ia vazvrasciáius, ty vazvrasciáishsa		milo	False	4	A1
 C-E347	3	Neve	cercare	иска́ть	iskát	to look for	tu luk foo	action		я ищу́, ты и́щешь	ia isciú, ty íscish		milo	False	4	A1
 C-E348	3	Neve	passaporto	па́спорт	páspart	passport	páaspoot	object	m	паспорта́	paspartá		milo	False	4	A1
 C-E349	3	Neve	valigia	чемода́н	cimadán	suitcase	súutkeis	object	m	чемода́ны	cimadány		milo	False	4	A1
@@ -236,10 +236,10 @@ C-E371	3	Neve	animale	живо́тное	zhivótnaie	animal	ènimel	object	n	ж�
 C-E372	3	Neve	orso	медве́дь	midviét	bear	bèa	object	m	медве́ди	midviédi		milo	False	5	A1
 C-E373	3	Neve	lupo	волк	volk	wolf	uulf	object	m	во́лки	vólki		milo	False	5	A1
 C-E374	3	Neve	volpe	лиса́	lisá	fox	foks	object	f	ли́сы	lísy		milo	False	5	A1
-C-E375	3	Neve	lepre	за́яц	záits	hare	hèa	object	m	за́йцы	záitsy		milo	False	5	A1
+C-E375	3	Neve	lepre	за́яц	záiats	hare	hèa	object	m	за́йцы	záitsy		milo	False	5	A1
 C-E380	3	Neve	arrivare (a piedi, una volta)	прийти́	priití	to arrive on foot (once)		action		приду́, придёшь; пришёл	pridú, pridiósh; prishól	pair:приходи́ть	milo	False	11	A1
 C-E381	3	Neve	andare via (una volta)	уйти́	uití	to leave (once)		action		уйду́, уйдёшь; ушёл	uidú, uidiósh; ushól	pair:уходи́ть	milo	False	11	A1
-C-E382	3	Neve	arrivare (con un mezzo)	приезжа́ть	priizzhát	to arrive (by transport)		action		приезжа́ю, приезжа́ешь	priizzháiu, priizzháish	pair:прие́хать	milo	False	11	A1
+C-E382	3	Neve	arrivare (con un mezzo)	приезжа́ть	priizhát	to arrive (by transport)		action		приезжа́ю, приезжа́ешь	priizháiu, priizháish	pair:прие́хать	milo	False	11	A1
 C-E383	3	Neve	a che scopo? perché?	заче́м	zaciém	what for?		function_word				rel:почему́	milo	False	11	A1
 C-E384	3	Neve	sopra	над	nat	above, over		function_word				ant:под	milo	False	11	A1
 C-E385	3	Neve	davanti a	пе́ред	piérit	in front of		function_word				ant:за	milo	False	11	A1
@@ -247,7 +247,7 @@ C-E386	3	Neve	dietro, oltre	за	za	behind		function_word				ant:пе́ред	mi
 C-E387	3	Neve	tra, fra	ме́жду	miézhdu	between		function_word					milo	False	11	A1
 C-E401	4	Giardino	comprare	покупа́ть	pakupát	to buy	tu bai	action		я покупа́ю, ты покупа́ешь; pf купи́ть	ia pakupáiu, ty pakupáish; pf kupít		fleur	False	5	A1
 C-E402	4	Giardino	comprare (una volta, comprato)	купи́ть	kupít	to buy (perfective)	tu bai	action		я куплю́, ты ку́пишь	ia kupliú, ty kúpish	pair:покупа́ть	fleur	False	5	A1
-C-E403	4	Giardino	costare	сто́ить	stóit	to cost	tu kost	action		он сто́ит, они́ сто́ят	on stóit, aní stóit		fleur	False	5	A1
+C-E403	4	Giardino	costare	сто́ить	stóit	to cost	tu kost	action		он сто́ит, они́ сто́ят	on stóit, aní stóiat		fleur	False	5	A1
 C-E404	4	Giardino	quanto costa?	Ско́лько сто́ит?	Skólka stóit?	how much is it?	hau mac' iz it?	phrase					fleur	False	5	A1
 C-E405	4	Giardino	mi dia, per favore…	да́йте, пожа́луйста…	dáitie, pazháluista…	Can I have…, please?	kèn ai hèv…, pliiz?	phrase					fleur	False	5	A1
 C-E406	4	Giardino	soldi	де́ньги	diénghi	money	máni	object	pl				fleur	False	5	A1
@@ -255,7 +255,7 @@ C-E407	4	Giardino	rublo	рубль	rubl	rouble	rúubel	object	m	рубли́	rub
 C-E408	4	Giardino	euro	е́вро	iévra	euro	iúurou	object	m				fleur	False	5	A1
 C-E409	4	Giardino	prezzo	цена́	tsená	price	prais	object	f	це́ны	tsény		fleur	False	5	A1
 C-E410	4	Giardino	costa poco	дёшево	diósheva	it's cheap	its c'iip	quality				ant:до́рого	fleur	False	5	A1
-C-E411	4	Giardino	costa caro	до́рого	dórava	it's expensive	its ikspénsiv	quality				ant:дёшево	fleur	False	5	A1
+C-E411	4	Giardino	costa caro	до́рого	dóraga	it's expensive	its ikspénsiv	quality				ant:дёшево	fleur	False	5	A1
 C-E412	4	Giardino	economico	дешёвый	dishóvyi	cheap	c'iip	quality		дешёвая, дешёвое	dishóvaia, dishóvaie	ant:дорого́й	fleur	False	5	A1
 C-E413	4	Giardino	caro	дорого́й	daragói	expensive, dear	ikspénsiv, dia	quality		дорога́я, дорого́е	daragáia, daragóie	ant:дешёвый	fleur	False	5	A1
 C-E414	4	Giardino	cassa	ка́сса	kássa	till, ticket office	til, tíkit ofis	object	f	ка́ссы	kássy		fleur	False	5	A1
@@ -333,9 +333,9 @@ C-E508	5	Sport	dente	зуб	zup	tooth	tuuth	object	m	зу́бы	zúby		tomas	Fal
 C-E509	5	Sport	schiena	спина́	spiná	back	bèk	object	f	спи́ны	spíny		tomas	False	7	A1
 C-E510	5	Sport	gola	го́рло	górla	throat	throut	object	n				tomas	False	7	A1
 C-E511	5	Sport	come ti senti?	Как ты себя́ чу́вствуешь?	Kak ty sibiá ciústvuish?	how are you feeling?	hau aa iu fíiling?	phrase					tomas	False	7	A1
-C-E512	5	Sport	felice	счастли́вый	scislívyi	happy	hèpi	quality		счастли́вая, счастли́вое	scistlívaia, scistlívaie	ant:гру́стный	tomas	False	7	A1
+C-E512	5	Sport	felice	счастли́вый	scislívyi	happy	hèpi	quality		счастли́вая, счастли́вое	scislívaia, scislívaie	ant:гру́стный	tomas	False	7	A1
 C-E513	5	Sport	allegro	весёлый	visiólyi	cheerful	c'íeful	quality		весёлая, весёлое	visiólaia, visiólaie	ant:гру́стный	tomas	False	7	A1
-C-E514	5	Sport	triste	гру́стный	grústnyi	sad	sèd	quality		гру́стная, гру́стное	grústnaia, grústnaie	ant:весёлый	tomas	False	7	A1
+C-E514	5	Sport	triste	гру́стный	grúsnyi	sad	sèd	quality		гру́стная, гру́стное	grúsnaia, grúsnaie	ant:весёлый	tomas	False	7	A1
 C-E515	5	Sport	arrabbiato	серди́тый	sirdítyi	angry	ènggri	quality		серди́тая, серди́тое	sirdítaia, sirdítaie	ant:споко́йный	tomas	False	7	A1
 C-E516	5	Sport	tranquillo	споко́йный	spakóinyi	calm	kaam	quality		споко́йная, споко́йное	spakóinaia, spakóinaie	ant:серди́тый	tomas	False	7	A1
 C-E517	5	Sport	è interessante	интере́сно	intiriésna	it's interesting	its íntresting	quality				ant:ску́чно	tomas	False	7	A1
@@ -374,7 +374,7 @@ C-E549	5	Sport	essere	быть	byt	to be	tu bii	action		я был, она́ бы
 C-E550	5	Sport	passeggiare	гуля́ть	guliát	to go for a walk	tu gou foo e uook	action		я гуля́ю, ты гуля́ешь	ia guliáiu, ty guliáish		tomas	False	7	A1
 C-E551	5	Sport	cominciare	начина́ть	nacinát	to begin	tu bighín	action		я начина́ю, ты начина́ешь	ia nacináiu, ty nacináish		tomas	False	8	A1
 C-E552	5	Sport	perdere (una partita)	проигра́ть	praigrát	to lose (a game)	tu luuz	action		я проигра́ю, ты проигра́ешь	ia praigráiu, ty praigráish	ant:мы победи́ли!	tomas	False	8	A1
-C-E553	5	Sport	fare sport	занима́ться спо́ртом	zanimátsa spórtam	to do sport	tu du spoot	phrase		я занима́юсь, ты занима́ешься	ia zanimáius, ty zanimáishsia	rel:спорт	tomas	False	8	A1
+C-E553	5	Sport	fare sport	занима́ться спо́ртом	zanimátsa spórtam	to do sport	tu du spoot	phrase		я занима́юсь, ты занима́ешься	ia zanimáius, ty zanimáishsa	rel:спорт	tomas	False	8	A1
 C-E554	5	Sport	calcio	футбо́л	fudból	football	fútbool	object	m				tomas	False	8	A1
 C-E555	5	Sport	tennis	те́ннис	tiénnis	tennis	ténis	object	m				tomas	False	8	A1
 C-E556	5	Sport	piscina	бассе́йн	bassiéin	swimming pool	súiming puul	object	m	бассе́йны	bassiéiny		tomas	False	8	A1
@@ -384,7 +384,7 @@ C-E559	5	Sport	ieri	вчера́	fcirá	yesterday	iéstedei	function_word				ant
 C-E560	5	Sport	prima, una volta	ра́ньше	ránshe	before, earlier	bifóo, öölie	function_word					lup	False	8	A1
 C-E580	5	Sport	se	е́сли	iésli	if		function_word					tomas	False	11	A1
 C-E581	5	Sport	perché, affinché	что́бы	shtóby	so that, in order to		function_word					tomas	False	11	A1
-C-E582	5	Sport	interessarsi	интересова́ться	intirisavátsa	to be interested in		action		интересу́юсь, интересу́ешься	intirisúius, intirisúishsia		tomas	False	11	A1
+C-E582	5	Sport	interessarsi	интересова́ться	intirisavátsa	to be interested in		action		интересу́юсь, интересу́ешься	intirisúius, intirisúishsa		tomas	False	11	A1
 C-E601	6	Razzo	undici	оди́ннадцать	adínnattsat	eleven	iléven	function_word					romy	False	8	A1
 C-E602	6	Razzo	dodici	двена́дцать	dvináttsat	twelve	tuelv	function_word					romy	False	8	A1
 C-E603	6	Razzo	tredici	трина́дцать	trináttsat	thirteen	thöötíin	function_word					romy	False	8	A1
@@ -447,7 +447,7 @@ C-E659	6	Razzo	dopo (di)	по́сле	póslie	after	áafte	function_word				ant:
 C-E660	6	Razzo	poi	пото́м	patóm	then, later	dhen, léite	function_word				rel:снача́ла	romy	False	9	A1
 C-E661	6	Razzo	prima, all'inizio	снача́ла	snaciála	first, at first	föst, èt föst	function_word				rel:пото́м	romy	False	9	A1
 C-E662	6	Razzo	presto	ра́но	rána	early	ööli	function_word				ant:по́здно	romy	False	9	A1
-C-E663	6	Razzo	tardi	по́здно	pózdna	late	leit	function_word				ant:ра́но	romy	False	9	A1
+C-E663	6	Razzo	tardi	по́здно	pózna	late	leit	function_word				ant:ра́но	romy	False	9	A1
 C-E664	6	Razzo	presto, tra poco	ско́ро	skóra	soon	suun	function_word					romy	False	9	A1
 C-E665	6	Razzo	a lungo	до́лго	dólga	for a long time	foo e long taim	function_word					romy	False	9	A1
 C-E666	6	Razzo	tra (tempo)	че́рез	ciéris	in (time), across	in, ekrós	function_word					romy	False	9	A1
@@ -462,7 +462,7 @@ C-E680	6	Razzo	ora, adesso (ormai)	тепе́рь	tipiér	now (from now on)		fun
 C-E681	6	Razzo	finire	зака́нчивать	zakáncivat	to finish		action		зака́нчиваю, зака́нчиваешь	zakáncivaiu, zakáncivaish	ant:начина́ть	romy	False	11	A1
 C-E682	6	Razzo	anche, inoltre	та́кже	tágzhe	also, as well		function_word				rel:то́же	romy	False	11	A1
 C-E701	7	Concerto	piacere	нра́виться	nrávitsa	to like (it pleases me)	tu laik	action		мне нра́вится, мне нра́вятся	mnie nrávitsa, mnie nrávitsa	rel:люби́ть	esmee	False	9	A1
-C-E702	7	Concerto	studiare (a scuola, all'università)	учи́ться	ucítsa	to study (at school)	tu stádi	action		я учу́сь, ты у́чишься	ia uciús, ty úcishsia		esmee	False	9	A1
+C-E702	7	Concerto	studiare (a scuola, all'università)	учи́ться	ucítsa	to study (at school)	tu stádi	action		я учу́сь, ты у́чишься	ia uciús, ty úcishsa		esmee	False	9	A1
 C-E703	7	Concerto	studiare (una materia)	изуча́ть	izuciát	to study (a subject)	tu stádi	action		я изуча́ю, ты изуча́ешь	ia izuciáiu, ty izuciáish		esmee	False	9	A1
 C-E704	7	Concerto	imparare, insegnare	учи́ть	ucít	to learn, to teach	tu löön, tu tiic'	action		я учу́, ты у́чишь	ia uciú, ty úcish		esmee	False	9	A1
 C-E705	7	Concerto	lavoro	рабо́та	rabóta	work, job	uöök, g'ob	object	f	рабо́ты	rabóty	rel:рабо́тать	esmee	False	9	A1
@@ -507,8 +507,8 @@ C-E743	7	Concerto	ripetere	повторя́ть	paftariát	to repeat	tu ripíit	
 C-E744	7	Concerto	tradurre	переводи́ть	pirivadít	to translate	tu trènsléit	action		я перевожу́, ты перево́дишь	ia pirivazhú, ty pirivódish		esmee	False	10	A1
 C-E745	7	Concerto	ricordare	по́мнить	pómnit	to remember	tu rimémbe	action		я по́мню, ты по́мнишь	ia pómniu, ty pómnish	ant:забыва́ть	esmee	False	10	A1
 C-E746	7	Concerto	dimenticare	забыва́ть	zabyvát	to forget	tu fegét	action		я забыва́ю, ты забыва́ешь	ia zabyváiu, ty zabyváish	ant:по́мнить	esmee	False	10	A1
-C-E747	7	Concerto	incontrarsi	встреча́ться	fstriciátsa	to meet	tu miit	action		я встреча́юсь, ты встреча́ешься	ia fstriciáius, ty fstriciáishsia		esmee	False	10	A1
-C-E748	7	Concerto	fare conoscenza	знако́миться	znakómitsa	to get to know, to meet	tu get tu nou, tu miit	action		я знако́млюсь, ты знако́мишься	ia znakómlius, ty znakómishsia		esmee	False	10	A1
+C-E747	7	Concerto	incontrarsi	встреча́ться	fstriciátsa	to meet	tu miit	action		я встреча́юсь, ты встреча́ешься	ia fstriciáius, ty fstriciáishsa		esmee	False	10	A1
+C-E748	7	Concerto	fare conoscenza	знако́миться	znakómitsa	to get to know, to meet	tu get tu nou, tu miit	action		я знако́млюсь, ты знако́мишься	ia znakómlius, ty znakómishsa		esmee	False	10	A1
 C-E749	7	Concerto	dare	дава́ть	davát	to give	tu ghiv	action		я даю́, ты даёшь	ia daiú, ty daiósh		esmee	False	10	A1
 C-E750	7	Concerto	ricevere	получа́ть	paluciát	to receive	tu risíiv	action		я получа́ю, ты получа́ешь	ia paluciáiu, ty paluciáish		esmee	False	10	A1
 C-E751	7	Concerto	mandare, spedire	отправля́ть	atpravliát	to send	tu send	action		я отправля́ю, ты отправля́ешь	ia atpravliáiu, ty atpravliáish		esmee	False	10	A1
