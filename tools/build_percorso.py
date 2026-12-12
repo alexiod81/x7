@@ -19,3 +19,5 @@ pub = [{k: u[k] for k in ("unit", "book", "theme", "title", "cando")} | {"gramma
 json.dump(pub, open(os.path.join(out, "percorso_public.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(pratica.enrich(units, pair), open(os.path.join(out, "percorso_extra.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(len(units), "unità")
+if pair == "ru-it":
+    import pron_spiegazioni; print(pron_spiegazioni.run(), "parole russe nelle spiegazioni")

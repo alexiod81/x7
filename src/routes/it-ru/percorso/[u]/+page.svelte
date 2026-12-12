@@ -3,6 +3,7 @@
 	import { loadPercorso, type Unit } from '#lib/percorso';
 	import LoginGate from '../../../../lib/LoginGate.svelte';
 	import UnitView from '../../../../lib/percorso/UnitView.svelte';
+	import { pr } from '#lib/pron';
 	let { data } = $props();
 	let unit = $state<Unit | null>(null);
 	let failed = $state(false);
@@ -20,7 +21,7 @@
 <svelte:head><title>Paroloop · Russo · Unità {data.idx.unit}</title></svelte:head>
 
 <p class="crumb"><a href="/it-ru/percorso">Percorso A1</a> › Unità {data.idx.unit}</p>
-<h1>Unità {data.idx.unit} · {data.idx.title}</h1>
+<h1>Unità {data.idx.unit} · {pr(data.idx.title)}</h1>
 <p class="sub">Tema: {data.idx.theme} · Libro {data.idx.book} · <a href={`/it-ru/r/${data.idx.book}`}>leggi il libro</a> · <a href={`/it-ru/carte/${data.idx.book}`}>carte</a></p>
 
 <LoginGate what="il percorso A1" paid>

@@ -56,3 +56,5 @@ if missing: sys.exit(f"pronuncia mancante (scrivila nella scheda): {missing}")
 json.dump(indice, open(os.path.join(out, "basi_public.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(schede, open(os.path.join(out, "basi_extra.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(len(schede), "schede pronte su", len(indice))
+if lang == "ru":
+    import pron_spiegazioni; print(pron_spiegazioni.run(), "parole russe nelle spiegazioni")
