@@ -64,6 +64,7 @@
 			{ href: '/percorso', key: 'nav.path', on: (p) => p.startsWith('/percorso') },
 			{ href: '/basi', key: 'nav.basics', on: (p) => p.startsWith('/basi') },
 			{ href: '/alfabeto', key: 'nav.books', label: { it: 'Alfabeto', ru: 'Алфавит', en: 'Alphabet' }, on: (p) => p.startsWith('/alfabeto') },
+			{ href: '/chiedi', key: 'nav.books', label: { it: 'Chiedi a Lup', ru: 'Спроси Лупа', en: 'Ask Lup' }, on: (p) => p.startsWith('/chiedi') },
 			{ href: '/ponte/ru', key: 'nav.bridge', on: (p) => p.startsWith('/ponte') }
 		],
 		en: [
@@ -75,6 +76,7 @@
 			{ href: '/en/basi', key: 'nav.basics', on: (p) => p.startsWith('/en/basi') },
 			{ href: '/en/suoni', key: 'nav.sounds', on: (p) => p.startsWith('/en/suoni') },
 			{ href: '/en/parla', key: 'nav.books', label: { it: 'Parla', ru: 'Говорить', en: 'Speak' }, on: (p) => p.startsWith('/en/parla') },
+			{ href: '/en/chiedi', key: 'nav.books', label: { it: 'Chiedi a Lup', ru: 'Спроси Лупа', en: 'Ask Lup' }, on: (p) => p.startsWith('/en/chiedi') },
 			{ href: '/ponte/en', key: 'nav.bridge', on: (p) => p.startsWith('/ponte') }
 		],
 		itru: [],

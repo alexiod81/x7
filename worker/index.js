@@ -3,6 +3,7 @@
 //   LEMON_SIGNING_SECRET  = "Signing secret" del webhook creato in Lemon Squeezy
 //   SUPABASE_SECRET_KEY   = chiave segreta Supabase (sb_secret_..., Project Settings > API Keys)
 //   AZURE_SPEECH_KEY, AZURE_SPEECH_REGION = controllo della pronuncia (vedi worker/pronuncia.js)
+//   ANTHROPIC_API_KEY (+ LUP_PER_USER_DAY, LUP_ALL_DAY facoltativi) = chat «Chiedi a Lup» (vedi worker/lup.js)
 const SUPABASE_URL = 'https://jpoqblikdjoofueohepp.supabase.co';
 const SUPABASE_PUBLISHABLE = 'sb_publishable_88lQWS-ByXXo51K8xHwNYQ__5pMgWfz'; // pubblica, come nel sito
 import extra from '../content/ru-it/lessico_extra.json';
@@ -19,6 +20,7 @@ import percorsoItEn from '../content/it-en/percorso_extra.json';
 import basiItRu from '../content/it-ru/basi_extra.json';
 import basiItEn from '../content/it-en/basi_extra.json';
 import { pronuncia } from './pronuncia.js';
+import { lup } from './lup.js';
 const PERCORSO = { 'en-it': percorsoEn, 'ru-it': percorsoRu, 'it-ru': percorsoItRu, 'it-en': percorsoItEn };
 const BASI = { 'en-it': basiEn, 'ru-it': basiRu, 'it-ru': basiItRu, 'it-en': basiItEn };
 const EXTRA = { 'ru-it': extra, 'en-it': extraEn, 'it-ru': extraItRu, 'it-en': extraItEn };
@@ -41,6 +43,13 @@ export default {
 			// controllo della pronuncia: solo abbonati del corso (la voce non viene salvata)
 			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
 			return pronuncia(request, env, url);
+		}
+		if (url.pathname === '/api/lup') {
+			// «Chiedi a Lup»: solo abbonati del corso, con un limite di messaggi al giorno
+			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
+			const userId = await userOf(request);
+			if (!userId) return new Response('accesso richiesto', { status: 401 });
+			return lup(request, env, url, { userId, supabaseUrl: SUPABASE_URL });
 		}
 		if (url.pathname === '/api/percorso' || url.pathname === '/api/basi') {
 			// percorso A1 e «Le basi di Lup»: solo abbonati del corso
@@ -94,6 +103,20 @@ async function isSubscriber(request, course) {
 	if (subCache.size > 500) subCache.clear();
 	subCache.set(key, { ok, until: Date.now() + 5 * 60 * 1000 });
 	return ok;
+}
+
+// Chi è l'utente (id Supabase) a partire dalla sua sessione: Supabase verifica il token.
+async function userOf(request) {
+	const auth = request.headers.get('Authorization') || '';
+	if (!auth.startsWith('Bearer ')) return null;
+	try {
+		const r = await fetch(`${SUPABASE_URL}/auth/v1/user`, { headers: { apikey: SUPABASE_PUBLISHABLE, Authorization: auth } });
+		if (!r.ok) return null;
+		const u = await r.json();
+		return typeof u?.id === 'string' ? u.id : null;
+	} catch {
+		return null;
+	}
 }
 
 async function hmacHex(secret, body) {
