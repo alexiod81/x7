@@ -2,7 +2,7 @@
 	/** L'isola disegnata: sette tappe sul sentiero e il faro (test A1). Ogni tappa è un link. */
 	import type { PairId } from '#lib/pairs';
 	import { tr3 } from '#lib/i18n.svelte';
-	import { TAPPE, tappeOf, tappaScore, currentTappa, faroHref } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName, tappeOf, tappaScore, currentTappa, faroHref } from '#lib/mappa.svelte';
 	let { t }: { t: PairId } = $props();
 	const P = [[95, 285], [215, 290], [300, 215], [410, 250], [330, 140], [200, 160], [120, 215]];
 	const list = $derived(tappeOf(t));
@@ -30,6 +30,16 @@
 			<text x={x} y={y + (u === 5 || u === 6 ? -30 : 40)} text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="13" fill="#2a2438">{tr3(TAPPE[i])}</text>
 		</a>
 	{/each}
+	{#if list.includes(0)}
+		<!-- tappa 0: il pontile da cui si parte, con le basi -->
+		<a href={`/${t}/mappa/0`} aria-label={`0 · ${tappaName(0)}`}>
+			<path d="M20 352 H78 M30 352 V372 M48 352 V372 M66 352 V372" stroke="#2a2438" stroke-width="4" stroke-linecap="round" />
+			<path d="M78 345 C88 320 92 305 95 285" fill="none" stroke="#2a2438" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round" />
+			<circle cx="48" cy="330" r={cur === 0 ? 24 : 20} fill={fill(0)} stroke="#2a2438" stroke-width="3" />
+			<text x="48" y="336" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="#2a2438">0</text>
+			<text x="48" y="392" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="13" fill="#2a2438">{tappaName(0)}</text>
+		</a>
+	{/if}
 	<a href={faro ?? undefined} aria-label={tr3({ it: 'Il faro: test A1', ru: 'Маяк: тест A1', en: 'The lighthouse: A1 test' })}>
 		<rect x="438" y="44" width="26" height="56" fill="#fff" stroke="#2a2438" stroke-width="3" />
 		<rect x="438" y="60" width="26" height="10" fill="#c2510f" />

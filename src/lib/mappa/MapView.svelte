@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { PairId } from '#lib/pairs';
 	import { tr3 } from '#lib/i18n.svelte';
-	import { TAPPE, N_TAPPE, tappeOf, tappaScore, currentTappa, faroHref, unitTitle, laneOf } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName, N_TAPPE, tappeOf, tappaScore, currentTappa, faroHref, unitTitle, laneOf } from '#lib/mappa.svelte';
 	import Isola from './Isola.svelte';
 	import LaneSwitch from './LaneSwitch.svelte';
 	let { t }: { t: PairId } = $props();
@@ -13,24 +13,24 @@
 </script>
 
 <h1>{L('La mappa dell’isola', 'Карта острова', 'The island map')}</h1>
-<p class="lead">{L('Sette tappe, una per libro. Il sentiero è un consiglio: puoi aprire qualunque tappa e qualunque passo, quando vuoi.', 'Семь этапов, по одному на книгу. Тропинка — только подсказка: открывай любой этап и любой шаг, когда хочешь.', 'Seven stops, one for each book. The path is a suggestion: open any stop and any step whenever you like.')}</p>
+<p class="lead">{L('Prima la tappa 0 con le basi, poi sette tappe, una per libro. Il sentiero è un consiglio: puoi aprire qualunque tappa e qualunque passo, quando vuoi.', 'Сначала этап 0 с основами, потом семь этапов, по одному на книгу. Тропинка — только подсказка: открывай любой этап и любой шаг, когда хочешь.', 'First stop 0 with the basics, then seven stops, one for each book. The path is a suggestion: open any stop and any step whenever you like.')}</p>
 <p class="lanerow"><LaneSwitch /> <small>{lane === 'kids' ? L('libro, carte, giochi e attività insieme', 'книга, карточки, игры и занятия вместе', 'book, cards, games and things to do together') : L('tutto il percorso fino all’A1', 'весь курс до A1', 'the whole course up to A1')}</small></p>
 
 <Isola {t} />
 
 <ol class="tappe">
-	{#each Array.from({ length: N_TAPPE }, (_, i) => i + 1) as u (u)}
+	{#each [...(list.includes(0) ? [0] : []), ...Array.from({ length: N_TAPPE }, (_, i) => i + 1)] as u (u)}
 		{@const s = tappaScore(t, u)}
 		{#if list.includes(u)}
 			<li class:cur={u === cur} class:done={s.total > 0 && s.done === s.total}>
 				<a href={`/${t}/mappa/${u}`}>
 					<span class="n">{s.total > 0 && s.done === s.total ? '✓' : u}</span>
-					<span class="tx"><strong>{tr3(TAPPE[u - 1])}</strong><small>{unitTitle(t, u)}</small></span>
+					<span class="tx"><strong>{tappaName(u)}</strong><small>{u === 0 ? L('prima di partire: le regole che servono subito', 'перед стартом: правила, нужные сразу', 'before you set off: the rules you need straight away') : unitTitle(t, u)}</small></span>
 					<span class="sc">{s.done}/{s.total}</span>
 				</a>
 			</li>
 		{:else}
-			<li class="soon"><span class="n">{u}</span><span class="tx"><strong>{tr3(TAPPE[u - 1])}</strong><small>{L('In arrivo', 'Скоро', 'Coming soon')}</small></span></li>
+			<li class="soon"><span class="n">{u}</span><span class="tx"><strong>{tappaName(u)}</strong><small>{L('In arrivo', 'Скоро', 'Coming soon')}</small></span></li>
 		{/if}
 	{/each}
 	<li class="faro">

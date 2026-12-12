@@ -7,7 +7,7 @@
 	import { logEvent, account } from '#lib/account.svelte';
 	import Exercise from './Exercise.svelte';
 	import { unitStep, saveCando } from '#lib/mappa.svelte';
-	import { basiForUnit, basiHref, basiBase } from '#lib/basi';
+	import { basiForUnit, basiHref, basiBase, courseBase } from '#lib/basi';
 	let { u, pair, lang }: { u: Unit; pair: string; lang: string } = $props();
 
 	// L'unità è divisa in tappe (una alla volta), con l'indirizzo #tappa così «indietro» del telefono funziona.
@@ -178,8 +178,14 @@
 	</section>
 	{#if basi.length}
 		<section class="basi">
-			<h2>{t('u.basics_h')}</h2>
-			<p class="hint">{t('u.basics_hint')}</p>
+			{#if u.unit === 1}
+				<!-- alessio 12/12/2026: le basi dell'unità 1 vengono prima, nella tappa 0 della mappa -->
+				<h2>{t('u.basics0_h')}</h2>
+				<p class="hint">{t('u.basics0_hint')} <a href={`${courseBase(pair)}/mappa/0`}>{t('u.basics0_go')}</a></p>
+			{:else}
+				<h2>{t('u.basics_h')}</h2>
+				<p class="hint">{t('u.basics_hint')}</p>
+			{/if}
 			<ul>
 				{#each basi as b (b.slug)}<li><a href={basiHref(pair, b)}>{b.icon} {b.title}</a></li>{/each}
 			</ul>

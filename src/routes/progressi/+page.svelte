@@ -8,7 +8,7 @@
 	import { character, loadExtra as loadExtraRu } from '#lib/content';
 	import { loadExtraEn } from '#lib/en';
 	import { loadExtra as loadExtraIt } from '#lib/italiano';
-	import { TAPPE } from '#lib/mappa.svelte';
+	import { TAPPE, tappaName } from '#lib/mappa.svelte';
 	import { loadFamily, statsOf, advice, ago, pct, type Ev, type St, type LearnerStats } from '#lib/progressi';
 	import LoginGate from '../../lib/LoginGate.svelte';
 	import Scheda from '../../lib/progressi/Scheda.svelte';
@@ -95,7 +95,7 @@
 						<span class="week">{#each s.week as d (d.day)}<i class:on={d.n > 0}></i>{/each}<small>{ago(s.last)}{#if s.minutes7} · ⏱ {s.minutes7} min{/if}</small></span>
 						{#if tk}
 							<span class="row"><b>{tk.known}</b> {L('parole sapute', 'слов выучено', 'words known')} · <b>{tk.seen}</b> {L('incontrate', 'встречено', 'met')}</span>
-							<span class="row">{L('Tappa', 'Этап', 'Stop')} {tappaNow(s)} · {tr3(TAPPE[tappaNow(s) - 1])}{#if tk.ex7.n} · {L('esercizi', 'упражнения', 'exercises')} {pct(tk.ex7)}%{/if}</span>
+							<span class="row">{L('Tappa', 'Этап', 'Stop')} {tappaNow(s)} · {tappaName(tappaNow(s))}{#if tk.ex7.n} · {L('esercizi', 'упражнения', 'exercises')} {pct(tk.ex7)}%{/if}</span>
 							{#if tk.due}<span class="row warn">{tk.due} {L('carte da ripassare oggi', 'карточек повторить сегодня', 'cards due today')}</span>{/if}
 							{#if tip}<span class="tip">👉 {tip.text}</span>{/if}
 						{:else}

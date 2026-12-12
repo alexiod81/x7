@@ -35,12 +35,19 @@ export const TAPPE: T3[] = [
 	L('Il concerto', 'Концерт', 'The concert')
 ];
 export const N_TAPPE = 7;
+/** Tappa 0 (alessio 12/12/2026): le basi che servono già dall'unità 1, prima di partire. */
+export const TAPPA0 = L('Le basi', 'Основы', 'The basics');
+export const tappaName = (u: number) => tr3(u === 0 ? TAPPA0 : TAPPE[u - 1]);
+/** Le schede delle basi della tappa 0 = quelle che servono all'unità 1. */
+export const basi0 = (t: PairId) => basiForUnit(CONTENT[t], 1);
 
 export type Lane = 'kids' | 'grown';
-export type StepId = 'libro' | 'parole' | 'gioco' | 'basi' | 'lup' | 'dialoghi' | 'esercizi' | 'ripasso' | 'test' | 'ponte' | 'lettere';
+type BaseStep = 'libro' | 'parole' | 'gioco' | 'basi' | 'lup' | 'dialoghi' | 'esercizi' | 'ripasso' | 'test' | 'ponte' | 'lettere';
+/** basi:<slug> = una scheda delle basi nella tappa 0 */
+export type StepId = BaseStep | `basi:${string}`;
 export type Step = { id: StepId; label: string; hint: string; href: string | null; done: boolean };
 
-const LABEL: Record<StepId, T3> = {
+const LABEL: Record<BaseStep, T3> = {
 	libro: L('Leggi e ascolta il libro', 'Читай и слушай книгу', 'Read and listen to the book'),
 	parole: L('Le parole del libro', 'Слова из книги', 'The words of the book'),
 	gioco: L('Un gioco', 'Игра', 'A game'),
@@ -53,7 +60,7 @@ const LABEL: Record<StepId, T3> = {
 	ponte: L('Il ponte: giocate insieme', 'Мостик: играем вместе', 'The bridge: play together'),
 	lettere: L('Lettere e suoni', 'Буквы и звуки', 'Letters and sounds')
 };
-const HINT: Partial<Record<StepId, T3>> = {
+const HINT: Partial<Record<BaseStep, T3>> = {
 	libro: L('ogni pagina con la voce dei personaggi', 'каждая страница голосами героев', 'every page in the characters’ voices'),
 	parole: L('carte con disegno e audio', 'карточки с картинкой и звуком', 'cards with picture and sound'),
 	gioco: L('5 minuti, con le parole che conosci', '5 минут, со знакомыми словами', '5 minutes with words you know'),
@@ -63,10 +70,10 @@ const HINT: Partial<Record<StepId, T3>> = {
 	test: L('per vedere che cosa sai fare', 'проверь, что умеешь', 'see what you can do')
 };
 export const LANE_LABEL: Record<Lane, T3> = { kids: L('Bambini', 'Дети', 'Children'), grown: L('Adulti', 'Взрослые', 'Adults') };
-const KIDS: StepId[] = ['libro', 'parole', 'gioco', 'ponte', 'lettere'];
-const GROWN: StepId[] = ['libro', 'parole', 'gioco', 'basi', 'lup', 'dialoghi', 'esercizi', 'ripasso', 'test'];
+const KIDS: BaseStep[] = ['libro', 'parole', 'gioco', 'ponte', 'lettere'];
+const GROWN: BaseStep[] = ['libro', 'parole', 'gioco', 'basi', 'lup', 'dialoghi', 'esercizi', 'ripasso', 'test'];
 /** Passi che si segnano sulla tappa in corso (non hanno un numero di libro nell'indirizzo). */
-const LOOSE: StepId[] = ['gioco', 'ripasso', 'ponte', 'lettere'];
+const LOOSE: BaseStep[] = ['gioco', 'ripasso', 'ponte', 'lettere'];
 
 export const base = (t: PairId) => `/${t}`;
 /** Il libro N si può leggere in questo corso? (russo: i volumi usciti; inglese: tutti in lettura; italiano: quelli dei corsi) */
@@ -80,17 +87,22 @@ export function bookReadable(t: PairId, v: number): boolean {
 export const hasUnit = (t: PairId, u: number) => UNITS[CONTENT[t]].some((x) => x.unit === u);
 export const unitTitle = (t: PairId, u: number) => UNITS[CONTENT[t]].find((x) => x.unit === u)?.title ?? '';
 /** Tappe che hanno qualcosa: libro leggibile o unità del percorso. */
-export const tappeOf = (t: PairId) => Array.from({ length: N_TAPPE }, (_, i) => i + 1).filter((u) => bookReadable(t, u) || hasUnit(t, u));
+export const tappeOf = (t: PairId, lane: Lane = laneOf()) => [...(lane === 'grown' && basi0(t).length ? [0] : []), ...Array.from({ length: N_TAPPE }, (_, i) => i + 1).filter((u) => bookReadable(t, u) || hasUnit(t, u))];
 const lettereHref = (t: PairId) => (t === 'it-ru' ? '/it-ru/alfabeto' : `${base(t)}/suoni`);
 
 function hrefOf(t: PairId, u: number, id: StepId): string | null {
 	const b = base(t);
 	const cp = CONTENT[t];
+	if (id.startsWith('basi:')) {
+		const x = basi0(t).find((k) => `basi:${k.slug}` === id);
+		return x ? basiHref(cp, x) : null;
+	}
 	switch (id) {
 		case 'libro': return bookReadable(t, u) ? `${b}/r/${u}` : null;
 		case 'parole': return `${b}/carte/${u}`;
 		case 'gioco': return `${b}/giochi`;
 		case 'basi': {
+			if (u === 1 && basi0(t).length) return null; // le basi dell'unità 1 sono nella tappa 0
 			const list = basiForUnit(cp, u);
 			return list.length ? basiHref(cp, list[0]) : BASI[cp]?.length ? basiBase(cp) : null;
 		}
@@ -100,16 +112,34 @@ function hrefOf(t: PairId, u: number, id: StepId): string | null {
 		case 'ponte': return `/ponte/${getPair(t)!.sub}`;
 		case 'lettere': return lettereHref(t);
 	}
+	return null;
 }
 
 /** Per il pannello progressi: i passi che si possono fare in una tappa, il loro nome e l'indirizzo. */
-export const stepIdsOf = (t: PairId, u: number, lane: Lane): StepId[] => (lane === 'kids' ? KIDS : GROWN).filter((id) => hrefOf(t, u, id));
+/** Passi di una tappa per corsia; la tappa 0 ha una scheda delle basi per passo (solo adulti). */
+function idsOf(t: PairId, u: number, lane: Lane): StepId[] {
+	if (u === 0) return lane === 'kids' ? [] : basi0(t).map((b) => `basi:${b.slug}` as StepId);
+	const l = lane === 'kids' ? KIDS : GROWN;
+	return u === 1 && basi0(t).length ? l.filter((x) => x !== 'basi') : l;
+}
+export const stepIdsOf = (t: PairId, u: number, lane: Lane): StepId[] => idsOf(t, u, lane).filter((id) => hrefOf(t, u, id));
 export const stepHref = (t: PairId, u: number, id: StepId) => hrefOf(t, u, id);
-export const stepLabel = (id: StepId) => tr3(LABEL[id]);
+function labelOf(id: StepId): string {
+	if (id.startsWith('basi:')) {
+		const slug = id.slice(5);
+		for (const list of Object.values(BASI)) {
+			const b = list.find((x) => x.slug === slug);
+			if (b) return `${b.icon} ${b.title}`;
+		}
+		return slug;
+	}
+	return tr3(LABEL[id as BaseStep]);
+}
+export const stepLabel = (id: StepId) => labelOf(id);
 export const candoTotal = (t: PairId, u: number) => UNITS[CONTENT[t]].find((x) => x.unit === u)?.cando?.length ?? 0;
 
 // ---------- progressi (sul dispositivo, per profilo) ----------
-type Prog = Record<string, Partial<Record<StepId, true>>>;
+type Prog = Record<string, Partial<Record<string, true>>>;
 const who = () => account.activeId ?? 'ospite';
 const key = (t: PairId) => `paroloop.mappa.${who()}.${t}`;
 export const mappa = $state<{ v: number }>({ v: 0 }); // contatore: cambia quando si segna un passo
@@ -132,6 +162,7 @@ export function isDone(t: PairId, u: number, id: StepId): boolean {
 	void mappa.v;
 	if (typeof localStorage === 'undefined') return false;
 	if (read(t)[u]?.[id]) return true;
+	if (id.startsWith('basi:')) return localStorage.getItem(`paroloop.basi.${CONTENT[t]}.${id.slice(5)}`) === '1';
 	if (id === 'lup' || id === 'dialoghi' || id === 'esercizi' || id === 'test') return !!unitSeen(t, u)[id];
 	if (id === 'basi') {
 		const list = basiForUnit(CONTENT[t], u);
@@ -140,7 +171,7 @@ export function isDone(t: PairId, u: number, id: StepId): boolean {
 	return false;
 }
 export function mark(t: PairId, u: number, id: StepId) {
-	if (typeof localStorage === 'undefined' || u < 1 || u > N_TAPPE) return;
+	if (typeof localStorage === 'undefined' || u < 0 || u > N_TAPPE) return;
 	const p = read(t);
 	if (p[u]?.[id]) return;
 	p[u] = { ...(p[u] ?? {}), [id]: true };
@@ -167,8 +198,9 @@ export function setLane(l: Lane) {
 }
 
 export function stepsOf(t: PairId, u: number, lane: Lane = laneOf()): Step[] {
-	return (lane === 'kids' ? KIDS : GROWN).map((id) => {
-		return { id, label: tr3(LABEL[id]), hint: HINT[id] ? tr3(HINT[id]!) : '', href: hrefOf(t, u, id), done: isDone(t, u, id) };
+	return idsOf(t, u, lane).map((id) => {
+		const h = id.startsWith('basi:') ? undefined : HINT[id as BaseStep];
+		return { id, label: labelOf(id), hint: h ? tr3(h) : '', href: hrefOf(t, u, id), done: isDone(t, u, id) };
 	});
 }
 /** Passi che si possono fare (con un indirizzo) e quanti sono fatti. */
@@ -218,6 +250,9 @@ export function markFromPath(path: string, hash: string) {
 	}
 	const t = m[1] as PairId;
 	const rest = m[2] ?? '';
+	// una scheda delle basi della tappa 0 aperta (anche l'alfabeto, se è la scheda «leggere»)
+	const clean = path.replace(/\/$/, '');
+	for (const b of basi0(t)) if (basiHref(CONTENT[t], b) === clean) mark(t, 0, `basi:${b.slug}`);
 	let x: RegExpMatchArray | null;
 	if ((x = rest.match(/^\/r\/(\d)\/(\w+)/))) {
 		mark(t, +x[1], 'libro');
@@ -240,7 +275,7 @@ export function markFromPath(path: string, hash: string) {
 	else if (/^\/ripasso/.test(rest)) markLoose(t, 'ripasso');
 	else if (/^\/(alfabeto|suoni)/.test(rest)) markLoose(t, 'lettere');
 }
-function markLoose(t: PairId, id: StepId) {
+function markLoose(t: PairId, id: BaseStep) {
 	if (!LOOSE.includes(id)) return;
 	mark(t, currentTappa(t), id);
 }
