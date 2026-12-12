@@ -11872,8 +11872,30 @@
 "img": "/img/parole/C-E631.svg",
 "rel": [
 {
+"c": "C-E782",
+"t": "sim"
+},
+{
 "c": "C-E425",
 "t": "sound"
+}
+]
+},
+{
+"concept": "C-E782",
+"volume": 6,
+"en": "second",
+"tr": "sékond",
+"it": "secondo (di tempo)",
+"origin": "extra",
+"cat": "tempo",
+"presenter": "romy",
+"kind": "object",
+"img": "/img/parole/C-E782.svg",
+"rel": [
+{
+"c": "C-E631",
+"t": "sim"
 }
 ]
 },

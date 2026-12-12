@@ -81,7 +81,7 @@ A1 = {  # le altre parole A1 prendono la categoria dal tipo (azione, qualità, p
     "emozioni": "512-518",
     "vestiti": "519-533",
     "numeri": "601-629",
-    "tempo": "271-275 356-363 559 560 630-673",
+    "tempo": "271-275 356-363 559 560 630-673 782",
 }
 KIND = {"action": "azioni", "quality": "qualita", "function_word": "parole", "phrase": "saluti", "object": "casa"}
 

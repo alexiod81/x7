@@ -416,6 +416,7 @@ C-E628	6	Razzo	quarto	четвёртый	citviórtyi	fourth	footh	quality		че�
 C-E629	6	Razzo	quinto	пя́тый	piátyi	fifth	fifth	quality		пя́тая, пя́тое	piátaia, piátaie		romy	False	8	A1
 C-E630	6	Razzo	ora	час	cias	hour, o'clock	áua, eklók	object	m	часы́	cisý		romy	False	8	A1
 C-E631	6	Razzo	minuto	мину́та	minúta	minute	mínit	object	f	мину́ты	minúty		romy	False	8	A1
+C-E782	6	Razzo	secondo (di tempo)	секу́нда	sekúnda	second	sékond	object	f	секу́нды	sekúndy	rel:мину́та	romy	False	8	A1
 C-E632	6	Razzo	tempo	вре́мя	vriémia	time	taim	object	n				romy	False	8	A1
 C-E633	6	Razzo	che ore sono?	Кото́рый час?	Katóryi cias?	what time is it?	uot taim iz it?	phrase					romy	False	8	A1
 C-E634	6	Razzo	settimana	неде́ля	nidiélia	week	uiik	object	f	неде́ли	nidiéli		romy	False	8	A1
