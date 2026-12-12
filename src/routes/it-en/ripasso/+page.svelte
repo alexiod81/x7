@@ -1,8 +1,9 @@
 <script lang="ts">
 		import { onMount } from 'svelte';
-	import { wordsEn, hasTextEn, type WordEn as Word } from '#lib/en';
+	import { wordsEn, hasTextEn, isFreeWordEn, type WordEn as Word } from '#lib/en';
+	import { seenFirst } from '#lib/mappa.svelte';
 	import { bookWordsEn } from '#lib/gamesEn';
-	import { account, logEvent } from '#lib/account.svelte';
+	import { account, logEvent, hasCourse } from '#lib/account.svelte';
 	import LoginGate from '../../../lib/LoginGate.svelte';
 	import { review, loadStates, isDue, answer, shuffle } from '#lib/review.svelte';
 
@@ -17,6 +18,7 @@
 	let started = $state(0);
 	let now = $state(Date.now());
 	let ready = $state(false);
+	let full = $state(true);
 	const left = $derived(Math.max(0, MINUTES * 60 - Math.floor((now - started) / 1000)));
 
 	async function start() {
@@ -24,8 +26,10 @@
 		// progressi dell'inglese con il prefisso en: (separati dal russo, stessi codici concetto)
 		const book = bookWordsEn();
 		const course = [...book, ...wordsEn.filter((w) => hasTextEn(w) && !book.includes(w)).sort((a, b) => a.volume - b.volume)];
-		const due = wordsEn.filter((w) => w.en && review.states[K(w)] && isDue(K(w)));
-		const fresh = course.filter((w) => !review.states[K(w)]).slice(0, NEW_PER_SESSION);
+		full = hasCourse('en');
+		const inPool = (w: Word) => full || isFreeWordEn(w);
+		const due = wordsEn.filter((w) => w.en && inPool(w) && review.states[K(w)] && isDue(K(w)));
+		const fresh = seenFirst('it-en', course.filter(inPool)).filter((w) => !review.states[K(w)]).slice(0, NEW_PER_SESSION);
 		queue = shuffle([...due, ...fresh]);
 		done = ok = 0;
 		shown = false;
@@ -59,9 +63,9 @@
 <svelte:head><title>Paroloop · Inglese · Ripasso</title></svelte:head>
 
 <h1>Ripasso di {MINUTES} minuti · inglese</h1>
-<LoginGate what="il ripasso" paid>
+<LoginGate what="il ripasso">
 <p class="hint">
-	Prima le parole dei libri, poi tutte le altre del percorso A0→A1 di inglese. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
+	Prima le parole che hai incontrato nel libro e nelle carte, poi le altre del percorso A0→A1 di inglese. Le carte che sai tornano più tardi, quelle che non sai tornano presto.
 	{#if !account.activeId}<br /><a href="/profili">Crea un profilo</a> per salvare i progressi di ogni bambino.{/if}
 </p>
 
@@ -72,6 +76,7 @@
 		<p class="big">Bravo! 🎉</p>
 		<p>{done} carte ripassate, {ok} sapute.</p>
 		{#if !current}<p>Per oggi non ci sono altre carte da ripassare.</p>{/if}
+		{#if !full}<p class="hint">Senza abbonamento il ripasso usa le parole dei libri già usciti.</p>{/if}
 		<button class="primary" onclick={start}>Ricomincia</button>
 	</section>
 {:else if current}

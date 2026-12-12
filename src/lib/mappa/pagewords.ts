@@ -36,3 +36,20 @@ export function pageWordsIt(l: L, v: number, text: string): PW[] {
 	const toks = tokens(text);
 	return wordsIt(l).filter((w) => hasTextIt(w) && w.origin === 'book' && w.book_vol === v && stemIn(w.it, toks, true)).slice(0, MAX).map((w) => ({ c: w.concept, label: w.it }));
 }
+
+/** Codici delle parole di un volume in un corso (carte del libro), per segnarle come «incontrate». */
+const ruWords = words;
+export function volConcepts(t: string, v: number): string[] {
+	if (t === 'it-ru') return ruWords.filter((w) => w.volume === v && w.origin === 'book').map((w) => w.concept);
+	if (t === 'it-en') return wordsEn.filter((w) => w.volume === v && w.origin === 'book').map((w) => w.concept);
+	const l = (t === 'ru-it' ? 'ru' : 'en') as L;
+	return wordsIt(l).filter((w) => w.volume === v && w.origin === 'book').map((w) => w.concept);
+}
+/** Quante carte ha il corso (traguardo A1). */
+export function courseSize(t: string): number {
+	if (t === 'it-ru') return ruWords.length;
+	if (t === 'it-en') return wordsEn.length;
+	return wordsIt((t === 'ru-it' ? 'ru' : 'en') as L).length;
+}
+/** Chiave del ripasso di una carta nel corso (russo senza prefisso, inglese en:, italiano itru:/iten:). */
+export const reviewKey = (t: string, c: string) => (t === 'it-ru' ? c : t === 'it-en' ? `en:${c}` : `${t === 'ru-it' ? 'itru' : 'iten'}:${c}`);

@@ -9,6 +9,8 @@ import { tr3 } from '#lib/i18n.svelte';
 import { PUBLISHED } from '#lib/content';
 import { PUBLISHED as PUB_IT } from '#lib/italiano';
 import { BASI, basiForUnit, basiHref, basiBase } from '#lib/basi';
+import { volConcepts } from '#lib/mappa/pagewords';
+import { learnerPair } from '#lib/account.svelte';
 import pRuIt from '../../content/ru-it/percorso_public.json';
 import pEnIt from '../../content/en-it/percorso_public.json';
 import pItRu from '../../content/it-ru/percorso_public.json';
@@ -19,7 +21,7 @@ const L = (it: string, ru: string, en: string): T3 => ({ it, ru, en });
 
 /** Cartella dei contenuti di un corso (ru-it = russo per chi parla italiano, indirizzo /it-ru). */
 export const CONTENT: Record<PairId, string> = { 'it-ru': 'ru-it', 'it-en': 'en-it', 'ru-it': 'it-ru', 'en-it': 'it-en' };
-const UNITS: Record<string, { unit: number; title: string }[]> = { 'ru-it': pRuIt, 'en-it': pEnIt, 'it-ru': pItRu, 'it-en': pItEn };
+const UNITS: Record<string, { unit: number; title: string; cando?: string[] }[]> = { 'ru-it': pRuIt, 'en-it': pEnIt, 'it-ru': pItRu, 'it-en': pItEn };
 
 /** Le sette tappe: il tema del libro. */
 export const TAPPE: T3[] = [
@@ -212,7 +214,10 @@ export function markFromPath(path: string, hash: string) {
 		mark(t, +x[1], 'libro');
 		localStorage.setItem(`paroloop.ultima.${who()}.${t}`, `${x[1]}/${x[2]}`);
 	}
-	else if ((x = rest.match(/^\/carte\/(\d)/))) mark(t, +x[1], 'parole');
+	else if ((x = rest.match(/^\/carte\/(\d)/))) {
+		mark(t, +x[1], 'parole');
+		markSeen(t, volConcepts(t, +x[1]));
+	} else if ((x = rest.match(/^\/parola\/([\w-]+)/))) markSeen(t, [x[1]]);
 	else if ((x = rest.match(/^\/percorso\/(\d)/))) {
 		const h = hash.replace('#', '');
 		if (h === 'lup' || h === 'dialoghi' || h === 'esercizi' || h === 'test') mark(t, +x[1], h);
@@ -238,3 +243,63 @@ export function lastPage(t: PairId): { v: number; slug: string } | null {
 }
 /** Un volume nella pagina «Libri». */
 export type Libro = { v: number; title: string; sub?: string | null; readable: boolean; lang: string };
+
+// ---------- parole incontrate (fase 2): libro, carte, giochi → ripasso del giorno ----------
+const seenKey = (t: PairId, id: string = who()) => `paroloop.visto.${id}.${t}`;
+/** Parole incontrate in questo corso: codice → giorno della prima volta. */
+export function seenOf(t: PairId): Record<string, string> {
+	void mappa.v;
+	if (typeof localStorage === 'undefined') return {};
+	try {
+		return JSON.parse(localStorage.getItem(seenKey(t)) ?? '{}');
+	} catch {
+		return {};
+	}
+}
+export function markSeen(t: PairId, concepts: string[]) {
+	if (typeof localStorage === 'undefined' || !concepts.length) return;
+	const s = seenOf(t);
+	const day = new Date().toLocaleDateString('sv-SE');
+	let n = 0;
+	for (const c of concepts) if (!s[c]) (s[c] = day), n++;
+	if (!n) return;
+	localStorage.setItem(seenKey(t), JSON.stringify(s));
+	mappa.v++;
+}
+/** Ordine delle parole nuove del ripasso: prima quelle incontrate (dalla più vecchia), poi l'ordine del corso. */
+export function seenFirst<W extends { concept: string }>(t: PairId, list: W[]): W[] {
+	const s = seenOf(t);
+	const seen = list.filter((w) => s[w.concept]).sort((a, b) => s[a.concept].localeCompare(s[b.concept]));
+	return [...seen, ...list.filter((w) => !s[w.concept])];
+}
+
+/** In famiglia: a che punto è ognuno (progressi su questo dispositivo). */
+export function familyOf(t: PairId): { id: string; name: string; track: PairId; tappa: number; steps: number }[] {
+	void mappa.v;
+	if (typeof localStorage === 'undefined') return [];
+	return account.learners.map((l) => {
+		const tr = (learnerPair(l) ?? t) as PairId;
+		let p: Prog = {};
+		try {
+			p = JSON.parse(localStorage.getItem(`paroloop.mappa.${l.id}.${tr}`) ?? '{}');
+		} catch {
+			/* niente */
+		}
+		const units = Object.keys(p).map(Number).filter((u) => Object.keys(p[u] ?? {}).length);
+		const steps = units.reduce((n, u) => n + Object.keys(p[u] ?? {}).length, 0);
+		return { id: l.id, name: l.nickname, track: tr, tappa: units.length ? Math.max(...units) : 1, steps };
+	});
+}
+
+/** «So fare» di una tappa: obiettivi spuntati nell'unità del percorso. */
+export function candoOf(t: PairId, u: number): { done: number; total: number } {
+	void mappa.v;
+	const total = UNITS[CONTENT[t]].find((x) => x.unit === u)?.cando?.length ?? 0;
+	if (!total || typeof localStorage === 'undefined') return { done: 0, total };
+	try {
+		const c = JSON.parse(localStorage.getItem(`paroloop.cando.${CONTENT[t]}.${u}`) ?? '[]') as boolean[];
+		return { done: c.filter(Boolean).length, total };
+	} catch {
+		return { done: 0, total };
+	}
+}
