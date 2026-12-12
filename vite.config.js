@@ -11,7 +11,7 @@ export default defineConfig({
 				// #frase e #ru/#en (abbonamento) stanno dietro l'accesso (LoginGate): nella pagina prerenderizzata non c'è ancora, nel browser sì.
 				// #obiettivi #lup #dialoghi #esercizi #test = passi dell'unità (UnitView legge il # e apre il passo; la mappa li linka)
 				handleMissingId: ({ id, message }) => {
-					if (!['frase', 'ru', 'en', 'obiettivi', 'lup', 'dialoghi', 'esercizi', 'test'].includes(id)) throw new Error(`${message} [${id}]`);
+					if (!['frase', 'ru', 'en', 'obiettivi', 'lup', 'dialoghi', 'esercizi', 'leggi', 'ascolta', 'parla', 'scrivi', 'test'].includes(id)) throw new Error(`${message} [${id}]`);
 				}
 			}
 		})

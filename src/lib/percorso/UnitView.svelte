@@ -6,6 +6,7 @@
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { logEvent, account } from '#lib/account.svelte';
 	import Exercise from './Exercise.svelte';
+	import Pratica from './Pratica.svelte';
 	import { unitStep, saveCando } from '#lib/mappa.svelte';
 	import { basiForUnit, basiHref, basiBase } from '#lib/basi';
 	let { u, pair, lang }: { u: Unit; pair: string; lang: string } = $props();
@@ -16,6 +17,10 @@
 		{ id: 'lup', icon: '🐌', label: t('u.lup') },
 		{ id: 'dialoghi', icon: '💬', label: t('u.dialogues') },
 		{ id: 'esercizi', icon: '✏️', label: t('u.exercises') },
+		{ id: 'leggi', icon: '📖', label: t('u.read') },
+		{ id: 'ascolta', icon: '🎧', label: t('u.listenw') },
+		{ id: 'parla', icon: '🎤', label: t('u.speak') },
+		{ id: 'scrivi', icon: '✍️', label: t('u.writeh') },
 		{ id: 'test', icon: '🏁', label: t('u.test') }
 	] as const;
 	type StepId = (typeof STEPS)[number]['id'];
@@ -192,6 +197,7 @@
 			<li>{@html t('u.how1', { n: gPages })}</li>
 			<li>{@html t('u.how2', { n: u.dialogues.length })}</li>
 			<li>{@html t('u.how3', { n: exs.length })}</li>
+			<li>{@html t('u.how_p')}</li>
 			<li>{@html t('u.how4', { n: u.test.length })}</li>
 		</ol>
 	</section>
@@ -266,6 +272,11 @@
 		</div>
 	</section>
 {/if}
+
+<!-- la pratica resta montata (nascosta) per non perdere risposte e testi cambiando tappa -->
+{#each ['leggi', 'ascolta', 'parla', 'scrivi'] as p (p)}
+	<div hidden={step !== p}><Pratica {u} {pair} {lang} part={p} /></div>
+{/each}
 
 <!-- esercizi e test restano montati (nascosti) per non perdere le risposte cambiando tappa -->
 <section hidden={step !== 'esercizi'}>
