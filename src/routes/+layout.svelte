@@ -14,6 +14,7 @@
 	import { markFromPath, syncAccount } from '#lib/mappa.svelte';
 	import NavIcon from '../lib/mappa/NavIcon.svelte';
 	import Segnala from '../lib/Segnala.svelte';
+	import SegnalaLink from '../lib/SegnalaLink.svelte';
 	let { children } = $props();
 	import '@fontsource/nunito/400.css';
 	import '@fontsource/nunito/700.css';
@@ -159,6 +160,7 @@
 
 <main lang={ui.lang}>
 	{@render children()}
+	<SegnalaLink page />
 </main>
 <Segnala />
 
