@@ -174,5 +174,64 @@
   "n": 15,
   "ready": true,
   "idea": "Italian says «it pleases me», not «I like»: «Mi piace il gelato» = «I like ice cream». If you like several things: «Mi piacciono»."
+ },
+ {
+  "slug": "passato",
+  "icon": "⏪",
+  "title": "What I did: the passato prossimo",
+  "units": [
+   2,
+   3
+  ],
+  "n": 16,
+  "ready": true,
+  "idea": "To say what happened Italians mostly use the passato prossimo: a helper (avere or essere) + a form ending in -ato, -uto, -ito. Ho mangiato = I ate / I have eaten. One past tense covers both English forms."
+ },
+ {
+  "slug": "verbi-utili",
+  "icon": "🧰",
+  "title": "Want, can, must, go, do",
+  "units": [
+   2,
+   3
+  ],
+  "n": 17,
+  "ready": true,
+  "idea": "The most useful verbs are irregular: volere (want), potere (can), dovere (must), andare (go), fare (do, make), venire (come), stare (stay, be). After volere, potere, dovere comes the infinitive: Voglio giocare."
+ },
+ {
+  "slug": "riflessivi",
+  "icon": "🪞",
+  "title": "Mi chiamo, mi lavo: reflexive verbs",
+  "units": [
+   1,
+   3
+  ],
+  "n": 18,
+  "ready": true,
+  "idea": "Some verbs come with a little word mi, ti, si…: «Mi chiamo Dario» (literally «I call myself Dario»). Think of «myself»: mi lavo = I wash (myself)."
+ },
+ {
+  "slug": "ore-date",
+  "icon": "🕒",
+  "title": "What time is it? Days and dates",
+  "units": [
+   3
+  ],
+  "n": 19,
+  "ready": true,
+  "idea": "Time: «Sono le tre» = it's three o'clock (le because «hours» is plural), but «È l’una» = it's one. Days and months are written with a small letter."
+ },
+ {
+  "slug": "imperativo",
+  "icon": "📣",
+  "title": "Guarda! Vieni! Asking and telling",
+  "units": [
+   2,
+   3
+  ],
+  "n": 20,
+  "ready": true,
+  "idea": "To ask or tell someone: -are verbs → -a (guarda!), -ere/-ire → -i (prendi! senti!). Polite (Lei) is the other way round: guardi!, prenda! Negative with tu: non + infinitive: non correre!"
  }
 ]

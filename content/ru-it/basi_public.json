@@ -177,5 +177,77 @@
   "n": 15,
   "ready": true,
   "idea": "In russo la parola cambia la fine (il suo «vestito») secondo la domanda a cui risponde. Al posto di «di», «a», «con» spesso c'è solo una fine diversa. Al livello A1 bastano sei domande."
+ },
+ {
+  "slug": "andare",
+  "icon": "🚶",
+  "title": "Andare: a piedi o con un mezzo?",
+  "units": [
+   3,
+   5
+  ],
+  "n": 16,
+  "ready": true,
+  "idea": "In italiano c'è un solo «andare». In russo conta COME vai (a piedi o con un mezzo) e SE vai adesso in una direzione o vai spesso, avanti e indietro. Al livello A1 bastano quattro verbi."
+ },
+ {
+  "slug": "aspetto",
+  "icon": "✅",
+  "title": "Fare o finire? I verbi in coppia",
+  "units": [
+   5,
+   6
+  ],
+  "n": 17,
+  "ready": true,
+  "idea": "Molti verbi russi vivono in coppia: uno dice l'azione che dura o si ripete (чита́ть = leggere), l'altro l'azione finita, con un risultato (прочита́ть = leggere tutto, finire di leggere). È un po' come «leggevo» e «ho letto» in italiano."
+ },
+ {
+  "slug": "comandi",
+  "icon": "📣",
+  "title": "Dai! Guarda! Dire di fare",
+  "units": [
+   4,
+   5
+  ],
+  "n": 18,
+  "ready": true,
+  "idea": "Per chiedere o dire a qualcuno di fare qualcosa (dai, guarda, aspetta) il russo ha una forma speciale. Con ты finisce quasi sempre in -й o -и; con вы (voi, Lei) si aggiunge -те."
+ },
+ {
+  "slug": "si-puo",
+  "icon": "🚦",
+  "title": "Si può? Bisogna? Posso, so fare",
+  "units": [
+   4,
+   6,
+   7
+  ],
+  "n": 19,
+  "ready": true,
+  "idea": "Per chiedere un permesso, dire che bisogna fare qualcosa o che sai fare qualcosa, al russo bastano poche parole che non cambiano: мо́жно, нельзя́, на́до, ну́жно. Poi due verbi: могу́ (posso) e уме́ю (so fare)."
+ },
+ {
+  "slug": "unire",
+  "icon": "🔗",
+  "title": "Unire le frasi: и, а, но, потому что",
+  "units": [
+   5,
+   7
+  ],
+  "n": 20,
+  "ready": true,
+  "idea": "Con poche paroline puoi fare frasi più lunghe e raccontare: и (e), а (e invece), но (ma), и́ли (o), потому́ что (perché), поэ́тому (quindi), что (che), когда́ (quando)."
+ },
+ {
+  "slug": "date",
+  "icon": "📅",
+  "title": "Primo, secondo… e le date",
+  "units": [
+   6
+  ],
+  "n": 21,
+  "ready": true,
+  "idea": "Per dire il piano, la classe o la data servono i numeri «di posto»: пе́рвый (primo), второ́й (secondo), тре́тий (terzo)… Si comportano come le parole che descrivono: cambiano con il genere."
  }
 ]

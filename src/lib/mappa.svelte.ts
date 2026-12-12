@@ -102,6 +102,12 @@ function hrefOf(t: PairId, u: number, id: StepId): string | null {
 	}
 }
 
+/** Per il pannello progressi: i passi che si possono fare in una tappa, il loro nome e l'indirizzo. */
+export const stepIdsOf = (t: PairId, u: number, lane: Lane): StepId[] => (lane === 'kids' ? KIDS : GROWN).filter((id) => hrefOf(t, u, id));
+export const stepHref = (t: PairId, u: number, id: StepId) => hrefOf(t, u, id);
+export const stepLabel = (id: StepId) => tr3(LABEL[id]);
+export const candoTotal = (t: PairId, u: number) => UNITS[CONTENT[t]].find((x) => x.unit === u)?.cando?.length ?? 0;
+
 // ---------- progressi (sul dispositivo, per profilo) ----------
 type Prog = Record<string, Partial<Record<StepId, true>>>;
 const who = () => account.activeId ?? 'ospite';

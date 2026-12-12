@@ -209,6 +209,7 @@
 		{/each}
 		<button class="learner add" onclick={openNew}>＋<small>{x('Aggiungi', 'Добавить', 'Add')}</small></button>
 	</div>
+	<p class="progr"><a href="/progressi">📊 {x('Progressi', 'Прогресс', 'Progress')}</a>{#if account.learners.length > 1} <a href="/progressi?vista=famiglia">👨‍👩‍👧 {x('Pannello genitore', 'Панель родителя', 'Parent panel')}</a>{/if}</p>
 
 	{#if account.activeId && !editing}
 		{@const me = account.learners.find((l) => l.id === account.activeId)}
@@ -444,4 +445,6 @@
 	.code { font-size: 1.3rem; letter-spacing: 0.1em; }
 	.join { margin-top: 0.5rem; }
 	details { margin-top: 1rem; }
+	.progr { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+	.progr a { border: 2px solid var(--ink); border-radius: 999px; padding: 0.2rem 0.8rem; background: white; color: var(--ink); font-weight: 800; text-decoration: none; }
 </style>
