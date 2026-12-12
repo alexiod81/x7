@@ -154,12 +154,12 @@ C-E273	2	Festa	di sera	ве́чером	viéciram	in the evening	in dhe íivning
 C-E274	2	Festa	di notte	но́чью	nóciu	at night	èt nait	function_word				rel:ночь	lup	False	3	A1
 C-E275	2	Festa	di solito	обы́чно	abýc'na	usually	iúuzhueli	function_word					lup	False	3	A1
 C-E276	2	Festa	presso, da (у меня = io ho)	у	u	at (at Grandma's)	èt (èt grènmaz)	function_word					lup	True	3	A1
-C-E280	2	Festa	dire (fatto: ho detto)	сказа́ть	skazát	to say (once)		action		скажу́, ска́жешь; сказа́л	skazhú, skázhesh; skazál	pair:говори́ть	kalyna	False	11	A1
-C-E281	2	Festa	chiedere (fatto: ho chiesto)	спроси́ть	sprasít	to ask (once)		action		спрошу́, спро́сишь; спроси́л	sprashú, sprósish; sprasíl	pair:спра́шивать	kalyna	False	11	A1
-C-E282	2	Festa	rispondere (fatto: ho risposto)	отве́тить	atviétit	to answer (once)		action		отве́чу, отве́тишь; отве́тил	atviéciu, atviétish; atviétil	pair:отвеча́ть	kalyna	False	11	A1
-C-E283	2	Festa	fare (fatto: ho fatto)	сде́лать	zdiélat	to do, make (once)		action		сде́лаю, сде́лаешь; сде́лал	zdiélaiu, zdiélaish; zdiélal	pair:де́лать	kalyna	False	11	A1
-C-E284	2	Festa	prendere (fatto: ho preso)	взять	vziat	to take (once)		action		возьму́, возьмёшь; взял	vazmú, vazmiósh; vzial	pair:брать	kalyna	False	11	A1
-C-E285	2	Festa	dare (fatto: ho dato)	дать	dat	to give (once)		action		дам, дашь; дал	dam, dash; dal	pair:дава́ть	kalyna	False	11	A1
+C-E280	2	Festa	ho detto	сказа́ть	skazát	to say (once)		action		скажу́, ска́жешь; сказа́л	skazhú, skázhesh; skazál	pair:говори́ть	kalyna	False	11	A1
+C-E281	2	Festa	ho chiesto	спроси́ть	sprasít	to ask (once)		action		спрошу́, спро́сишь; спроси́л	sprashú, sprósish; sprasíl	pair:спра́шивать	kalyna	False	11	A1
+C-E282	2	Festa	ho risposto	отве́тить	atviétit	to answer (once)		action		отве́чу, отве́тишь; отве́тил	atviéciu, atviétish; atviétil	pair:отвеча́ть	kalyna	False	11	A1
+C-E283	2	Festa	ho fatto	сде́лать	zdiélat	to do, make (once)		action		сде́лаю, сде́лаешь; сде́лал	zdiélaiu, zdiélaish; zdiélal	pair:де́лать	kalyna	False	11	A1
+C-E284	2	Festa	ho preso	взять	vziat	to take (once)		action		возьму́, возьмёшь; взял	vazmú, vazmiósh; vzial	pair:брать	kalyna	False	11	A1
+C-E285	2	Festa	ho dato	дать	dat	to give (once)		action		дам, дашь; дал	dam, dash; dal	pair:дава́ть	kalyna	False	11	A1
 C-E286	2	Festa	sentire (con le orecchie)	слы́шать	slýshat	to hear		action		слы́шу, слы́шишь	slýshu, slýshish	rel:слу́шать	kalyna	False	11	A1
 C-E287	2	Festa	proprio, suo (di chi parla)	свой	svoi	one's own		function_word		своя́, своё, свои́	svaiá, svaió, svaí	rel:мой	lup	False	11	A1
 C-E301	3	Neve	stazione	вокза́л	vagzál	railway station	réiluei stéishen	object	m	вокза́лы	vagzály	rel:по́езд	milo	False	4	A1
@@ -237,16 +237,16 @@ C-E372	3	Neve	orso	медве́дь	midviét	bear	bèa	object	m	медве́ди
 C-E373	3	Neve	lupo	волк	volk	wolf	uulf	object	m	во́лки	vólki		milo	False	5	A1
 C-E374	3	Neve	volpe	лиса́	lisá	fox	foks	object	f	ли́сы	lísy		milo	False	5	A1
 C-E375	3	Neve	lepre	за́яц	záiats	hare	hèa	object	m	за́йцы	záitsy		milo	False	5	A1
-C-E380	3	Neve	arrivare a piedi (fatto: sono arrivato)	прийти́	priití	to arrive on foot (once)		action		приду́, придёшь; пришёл	pridú, pridiósh; prishól	pair:приходи́ть	milo	False	11	A1
-C-E381	3	Neve	andare via (fatto: sono andato via)	уйти́	uití	to leave (once)		action		уйду́, уйдёшь; ушёл	uidú, uidiósh; ushól	pair:уходи́ть	milo	False	11	A1
+C-E380	3	Neve	sono arrivato (a piedi)	прийти́	priití	to arrive on foot (once)		action		приду́, придёшь; пришёл	pridú, pridiósh; prishól	pair:приходи́ть	milo	False	11	A1
+C-E381	3	Neve	sono andato via	уйти́	uití	to leave (once)		action		уйду́, уйдёшь; ушёл	uidú, uidiósh; ushól	pair:уходи́ть	milo	False	11	A1
 C-E382	3	Neve	arrivare (con un mezzo)	приезжа́ть	priizhát	to arrive (by transport)		action		приезжа́ю, приезжа́ешь	priizháiu, priizháish	pair:прие́хать	milo	False	11	A1
 C-E383	3	Neve	a che scopo? perché?	заче́м	zaciém	what for?		function_word				rel:почему́	milo	False	11	A1
 C-E384	3	Neve	sopra	над	nat	above, over		function_word				ant:под	milo	False	11	A1
 C-E385	3	Neve	davanti a	пе́ред	piérit	in front of		function_word				ant:за	milo	False	11	A1
 C-E386	3	Neve	dietro, oltre	за	za	behind		function_word				ant:пе́ред	milo	False	11	A1
 C-E387	3	Neve	tra, fra	ме́жду	miézhdu	between		function_word					milo	False	11	A1
-C-E401	4	Giardino	comprare (compro, compravo)	покупа́ть	pakupát	to buy	tu bai	action		я покупа́ю, ты покупа́ешь; pf купи́ть	ia pakupáiu, ty pakupáish; pf kupít		fleur	False	5	A1
-C-E402	4	Giardino	comprare (fatto: ho comprato)	купи́ть	kupít	to buy (perfective)	tu bai	action		я куплю́, ты ку́пишь	ia kupliú, ty kúpish	pair:покупа́ть	fleur	False	5	A1
+C-E401	4	Giardino	compro	покупа́ть	pakupát	to buy	tu bai	action		я покупа́ю, ты покупа́ешь; pf купи́ть	ia pakupáiu, ty pakupáish; pf kupít		fleur	False	5	A1
+C-E402	4	Giardino	ho comprato	купи́ть	kupít	to buy (perfective)	tu bai	action		я куплю́, ты ку́пишь	ia kupliú, ty kúpish	pair:покупа́ть	fleur	False	5	A1
 C-E403	4	Giardino	costare	сто́ить	stóit	to cost	tu kost	action		он сто́ит, они́ сто́ят	on stóit, aní stóiat		fleur	False	5	A1
 C-E404	4	Giardino	quanto costa?	Ско́лько сто́ит?	Skólka stóit?	how much is it?	hau mac' iz it?	phrase					fleur	False	5	A1
 C-E405	4	Giardino	mi dia, per favore…	да́йте, пожа́луйста…	dáitie, pazháluista…	Can I have…, please?	kèn ai hèv…, pliiz?	phrase					fleur	False	5	A1
