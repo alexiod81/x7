@@ -33,10 +33,11 @@ def tag(who, t):
     if t.endswith("!"): return "excited"
     if w == "narratore": return "warm storyteller"
     return "friendly"
-src, dst = sys.argv[1], sys.argv[2]
-out=[]
-for line in open(src, encoding="utf-8"):
-    m = re.match(r"\[(.+?)\]\s*(.+)", line.rstrip("\n"))
-    if m: out.append(f"[{m.group(1)}] [{tag(m.group(1), m.group(2).strip())}] {m.group(2).strip()}")
-    else: out.append(line.rstrip("\n"))
-open(dst,"w",encoding="utf-8").write("\n".join(out)+"\n")
+if __name__ == "__main__":
+    src, dst = sys.argv[1], sys.argv[2]
+    out=[]
+    for line in open(src, encoding="utf-8"):
+        m = re.match(r"\[(.+?)\]\s*(.+)", line.rstrip("\n"))
+        if m: out.append(f"[{m.group(1)}] [{tag(m.group(1), m.group(2).strip())}] {m.group(2).strip()}")
+        else: out.append(line.rstrip("\n"))
+    open(dst,"w",encoding="utf-8").write("\n".join(out)+"\n")

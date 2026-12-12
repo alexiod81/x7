@@ -73,9 +73,15 @@ for w in words:
         e["k"] = [s["k"]]
     out[w["concept"]] = e
 # audio della sola frase, se già registrato (static/audio/frasi/<lingua>/v<v>/<slug>_<n>_<k>.mp3)
+# prima la frase letta dal narratore (tools/audio/gen_frasi.py, una voce sola per tutte le carte: alessio 12/12/2026)
+import hashlib
 for c, e in out.items():
+    narr = f"/audio/frasi/{lang}/narratore/{hashlib.sha1(e[lang].encode('utf-8')).hexdigest()[:12]}.mp3"
     rel = f"/audio/frasi/{lang}/v{e['v']}/{e['slug']}_{e['n']}_{'-'.join(map(str, e['k']))}.mp3"
-    if os.path.exists(os.path.join(ROOT, "static", rel.lstrip("/"))): e["audio"] = rel
+    for r in (narr, rel):
+        if os.path.exists(os.path.join(ROOT, "static", r.lstrip("/"))):
+            e["audio"] = r
+            break
 json.dump(out, open(os.path.join(C, "esempi.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 json.dump(sorted(out), open(os.path.join(C, "esempi_ids.json"), "w", encoding="utf-8"), separators=(",", ":"))
 print(len(out), "parole con una frase del libro su", len(words))
