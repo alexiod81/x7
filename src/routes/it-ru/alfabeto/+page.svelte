@@ -21,7 +21,7 @@
 <h1>Alfabeto russo</h1>
 <p class="speedrow"><Speed /></p>
 <p class="hint">Il russo si scrive in cirillico: 33 lettere. Alcune sono uguali alle nostre, alcune sono «falsi amici» che sembrano lettere latine ma suonano diverse, altre sono nuove. Tocca una lettera per sentirla, vedere come si pronuncia e scoprire parole che la contengono.</p>
-<p><a class="play" href="/it-ru/alfabeto/gioco">🎯 Gioca ad Acchiappa-lettere</a></p>
+<p class="next"><a class="play main" href="/it-ru/alfabeto/leggi">✏️ Poi impara a leggere e scrivere: sillabe, parole, lettere</a> <a class="play" href="/it-ru/alfabeto/gioco">🎯 Acchiappa-lettere</a></p>
 
 {#each Object.entries(GROUPS) as [k, g] (k)}
 	<h2 style={`color:${g.color}`}>{g.label}</h2>
@@ -63,5 +63,7 @@
 	table { width: 100%; border-collapse: collapse; font-size: 0.85rem; background: white; border-radius: 12px; overflow: hidden; }
 	th, td { text-align: left; padding: 0.4rem; border-bottom: 1px solid #f3f4f6; vertical-align: top; }
 	td button { border: none; background: none; cursor: pointer; font-size: 1rem; }
+	.next { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; }
+	.next .main { background: var(--cta, #ffb547); color: #2a2438; font-weight: 800; padding: 0.5rem 1rem; border-radius: 999px; text-decoration: none; }
 	.speedrow { margin: 0.2rem 0 0.6rem; }
 </style>

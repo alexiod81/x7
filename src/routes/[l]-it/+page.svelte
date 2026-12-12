@@ -20,7 +20,7 @@
 		how_h: { it: '', ru: 'Как это работает в семье', en: 'How it works at home' },
 		how: { it: '', ru: 'Каждый член семьи — свой профиль. Ребёнок учит русский (курс «Русский»), мама или папа — итальянский (этот курс). Подписка «Семья» одна на всех и работает в обе стороны.', en: 'Each family member has a profile. Children learn English (the “English” course), parents learn Italian (this course). One Family subscription covers everyone, in both directions.' },
 		sounds: { it: '', ru: 'Звуки итальянского', en: 'Sounds of Italian' },
-		sounds_d: { it: '', ru: 'Бесплатно: как читать ci, gli, gn, sc и где ударение.', en: 'Free: how to read ci, gli, gn, sc and where the stress goes.' },
+		sounds_d: { it: '', ru: 'Бесплатно: как читать ci, gli, gn, sc, ударение, и игра «читаем и пишем».', en: 'Free: how to read ci, gli, gn, sc, the stress, and a read-and-write game.' },
 		path: { it: '', ru: 'Курс A1', en: 'A1 course' },
 		path_d: { it: '', ru: 'Луп объясняет грамматику по-русски, диалоги и упражнения.', en: 'Lup explains the grammar in English, with dialogues and exercises.' },
 		basics: { it: '', ru: 'Основы', en: 'Basics' },

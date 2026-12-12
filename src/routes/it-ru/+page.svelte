@@ -12,7 +12,7 @@
 		{ href: '/it-ru/ripasso', t: 'Ripasso', d: '5 minuti al giorno, le carte che servono.' },
 		{ href: '/it-ru/giochi', t: 'Giochi', d: 'Ascolta e scegli, abbina le parole.' },
 		{ href: '/it-ru/percorso', t: 'Percorso A1', d: 'Lup spiega, dialoghi, esercizi e test.' },
-		{ href: '/it-ru/alfabeto', t: 'Alfabeto', d: 'Gratis: ogni lettera con pronuncia e audio.' }
+		{ href: '/it-ru/alfabeto', t: 'Alfabeto, leggere e scrivere', d: 'Gratis: le lettere con audio, poi sillabe e parole da leggere e scrivere.' }
 	];
 </script>
 
