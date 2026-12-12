@@ -31,3 +31,9 @@ Ogni parte si supera con il 66%. Nessuna correzione durante la parte: alla fine 
 ## Sorgenti
 - `/mnt/project-files/a1/test/test_a1.json` (russo), `/mnt/project-files/inglese/test/test_a1.json` (inglese); lista per Olga `a1/test/verifica_Olga_test_A1.md`.
 - Build: `python3 tools/build_test_a1.py <sorgente> ru-it|en-it` → `content/<coppia>/test_a1_public.json` e `test_a1_extra.json` (solo Worker).
+
+## Corsi di italiano (/ru-it/percorso/test, /en-it/percorso/test)
+Stesso test, stesse regole (un test al mese, 5 parti, 48 domande, 96 versioni). Domande e consegne in russo o in inglese,
+frasi e risposte in italiano; nella scrittura gli accenti (è, à) si possono omettere. Banca generata da
+`tools/italiano/test_a1_it.py` (scrive content/it-ru e content/it-en). Corsi nel database: `itru`, `iten`
+(db/010_test_a1_italiano.sql). Ascolto: voci dei personaggi inglesi con language_code `it`, altrimenti voce del dispositivo.

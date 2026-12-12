@@ -47,9 +47,10 @@ const EN_SHORT: [RegExp, string][] = [
 	[/n't\b/g, ' not'], [/'re\b/g, ' are'], [/'ve\b/g, ' have'], [/'ll\b/g, ' will'], [/\b(it|that|what|he|she|there|name)'s\b/g, '$1 is'],
 	[/\bo'clock\b/g, 'oclock']
 ];
-/** minuscolo, senza accenti grafici, ё = е, senza punteggiatura; in inglese le forme brevi diventano lunghe (I'm = I am). */
+/** minuscolo, senza accenti grafici (in italiano anche senza è/à), ё = е, senza punteggiatura; in inglese le forme brevi diventano lunghe (I'm = I am). */
 export function norm(s: string, lang: string): string {
-	let x = s.normalize('NFD').replace(/́/g, '').normalize('NFC').toLowerCase().replace(/ё/g, 'е').replace(/[’‘`]/g, "'");
+	// in italiano gli accenti (è, à, ù…) si possono anche non scrivere: si tolgono tutti
+	let x = s.normalize('NFD').replace(lang.startsWith('it') ? /[\u0300-\u036f]/g : /́/g, '').normalize('NFC').toLowerCase().replace(/ё/g, 'е').replace(/[’‘`]/g, "'");
 	if (lang.startsWith('en')) for (const [a, b] of EN_SHORT) x = x.replace(a, b);
 	return x.replace(/[^\p{L}\p{N}']+/gu, ' ').replace(/'/g, '').replace(/\s+/g, ' ').trim();
 }

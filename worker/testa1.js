@@ -6,9 +6,12 @@
 //   Il testo arriva SOLO dalla banca (nessun testo libero): un blocco generato resta nella cache di Cloudflare e non si paga due volte.
 import bankRu from '../content/ru-it/test_a1_extra.json';
 import bankEn from '../content/en-it/test_a1_extra.json';
+import bankItRu from '../content/it-ru/test_a1_extra.json';
+import bankItEn from '../content/it-en/test_a1_extra.json';
 
-const BANK = { 'ru-it': bankRu, 'en-it': bankEn };
-const COURSE = { 'ru-it': 'ru', 'en-it': 'en' };
+// coppie: ru-it = russo per italiani, en-it = inglese; it-ru / it-en = italiano per chi parla russo / inglese (tools/italiano/test_a1_it.py)
+const BANK = { 'ru-it': bankRu, 'en-it': bankEn, 'it-ru': bankItRu, 'it-en': bankItEn };
+const COURSE = { 'ru-it': 'ru', 'en-it': 'en', 'it-ru': 'itru', 'it-en': 'iten' }; // db/010_test_a1_italiano.sql
 const DAY = 86400000;
 
 /* ---------- estrazione ---------- */
@@ -99,7 +102,8 @@ const EN_IDS = {
 export const VOICES = ['lup', 'dario', 'milo', 'kalyna', 'fleur', 'tomas', 'romy', 'esmee'];
 let ruIds = null;
 async function voiceId(pair, who, key) {
-	if (pair === 'en-it') return EN_IDS[who] ?? EN_IDS.lup;
+	// italiano: le stesse voci dei personaggi inglesi (modelli multilingue), con language_code 'it'
+	if (pair !== 'ru-it') return EN_IDS[who] ?? EN_IDS.lup;
 	if (!ruIds) {
 		const r = await fetch('https://api.elevenlabs.io/v1/voices', { headers: { 'xi-api-key': key } });
 		if (!r.ok) throw new Error(`voices ${r.status}`);
@@ -110,7 +114,7 @@ async function voiceId(pair, who, key) {
 }
 export async function speak(pair, line, voice, key) {
 	const id = await voiceId(pair, voice, key);
-	const body = (model, text) => JSON.stringify({ text, model_id: model, language_code: pair === 'ru-it' ? 'ru' : 'en', voice_settings: { stability: 0.4, similarity_boost: 0.75 } });
+	const body = (model, text) => JSON.stringify({ text, model_id: model, language_code: pair === 'ru-it' ? 'ru' : pair.startsWith('it-') ? 'it' : 'en', voice_settings: { stability: 0.4, similarity_boost: 0.75 } });
 	const call = (model, text) =>
 		fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}?output_format=mp3_44100_128`, {
 			method: 'POST', headers: { 'xi-api-key': key, 'Content-Type': 'application/json', Accept: 'audio/mpeg' }, body: body(model, text)
