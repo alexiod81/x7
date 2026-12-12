@@ -11836,7 +11836,34 @@
 "gender": "f",
 "forms": "мину́ты",
 "forms_tr": "minúty",
-"img": "/img/parole/C-E631.svg"
+"img": "/img/parole/C-E631.svg",
+"rel": [
+{
+"c": "C-E782",
+"t": "sim"
+}
+]
+},
+{
+"concept": "C-E782",
+"volume": 6,
+"ru": "секу́нда",
+"tr": "sekúnda",
+"it": "secondo (di tempo)",
+"origin": "extra",
+"cat": "tempo",
+"presenter": "romy",
+"kind": "object",
+"gender": "f",
+"forms": "секу́нды",
+"forms_tr": "sekúndy",
+"img": "/img/parole/C-E782.svg",
+"rel": [
+{
+"c": "C-E631",
+"t": "sim"
+}
+]
 },
 {
 "concept": "C-E632",
