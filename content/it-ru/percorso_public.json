@@ -38,5 +38,105 @@
    "exercises": 12,
    "test": 8
   }
+ },
+ {
+  "unit": 3,
+  "book": 3,
+  "theme": "Снег",
+  "title": "В дорогу! Куда ты идёшь?",
+  "cando": [
+   "Сказать, куда я иду или еду: Vado in montagna. Vado a Roma.",
+   "Сказать, на чём я еду: in treno, in macchina, a piedi.",
+   "Спросить и сказать, откуда я: Da dove vieni? — Vengo dal parco.",
+   "Говорить о погоде: Fa freddo. Nevica. C'è il sole.",
+   "Спросить, далеко ли: È lontano? — No, è vicino.",
+   "Купить билет: Un biglietto per Roma, per favore."
+  ],
+  "grammar": "Куда? Andare, venire и маленькие слова al, nel",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 4,
+  "book": 4,
+  "theme": "Сад",
+  "title": "Цвета, еда и рынок",
+  "cando": [
+   "Назвать цвета и описать вещь: La mela è rossa. Il cielo è azzurro.",
+   "Вежливо попросить в магазине: Vorrei due mele, per favore.",
+   "Спросить цену и понять ответ: Quanto costa? — Tre euro.",
+   "Считать до 100: venti, trenta, cinquanta, cento.",
+   "Показать: questo (этот) или quello (тот).",
+   "Сказать, что вкусно: Che buono! Mi piace molto."
+  ],
+  "grammar": "Какой? Цвета, vorrei и «сколько стоит?»",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 5,
+  "book": 5,
+  "theme": "Спорт",
+  "title": "Играем! Что ты сделал?",
+  "cando": [
+   "Сказать, что я делаю: Gioco a calcio. Nuoto.",
+   "Рассказать, что я сделал: Ho giocato. Sono andato al parco.",
+   "Сказать, что я могу и что должен: Posso giocare? Devo studiare.",
+   "Сказать, где болит: Mi fa male il piede.",
+   "Объяснить почему: perché sono stanco.",
+   "Похвалить: Bravo! Abbiamo vinto!"
+  ],
+  "grammar": "Что ты сделал? Прошедшее время passato prossimo",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 6,
+  "book": 6,
+  "theme": "Ракета",
+  "title": "Который час? Что ты делаешь днём?",
+  "cando": [
+   "Спросить и сказать время: Che ore sono? — Sono le otto.",
+   "Сказать, когда: alle sette, di mattina, domani.",
+   "Назвать дни и месяцы: lunedì, martedì… gennaio, febbraio…",
+   "Сказать, когда мой день рождения: Il mio compleanno è il due marzo.",
+   "Рассказать про свой день: Mi sveglio alle sette. Mi lavo.",
+   "Считать по порядку: primo, secondo, terzo."
+  ],
+  "grammar": "Mi sveglio: возвратные глаголы и время",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 7,
+  "book": 7,
+  "theme": "Концерт",
+  "title": "Мне нравится! Пой с нами!",
+  "cando": [
+   "Сказать, что мне нравится: Mi piace cantare. Mi piacciono i fiori.",
+   "Попросить что-то сделать: Ascolta! Canta! Non toccare!",
+   "Сказать, с кем: Canto con Kalyna.",
+   "Сказать, на чём я играю: Suono la chitarra.",
+   "Пригласить: Vieni al concerto? — Sì, volentieri!",
+   "Успокоить друга: Non avere paura! Siamo con te."
+  ],
+  "grammar": "Canta! Как просить и «мне нравится»",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
  }
 ]

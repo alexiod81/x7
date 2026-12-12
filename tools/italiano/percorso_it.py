@@ -51,14 +51,14 @@ U = [dict(
     L("dario", "Di dove sei?", "Откуда ты?", "Where are you from?"),
     L("esmee", "Sono dell’isola. E tu?", "Я с острова. А ты?", "I'm from the island. And you?"),
     L("dario", "Io sono del mare!", "А я с моря!", "I'm from the sea!")]),
-  (("Что это?", "What is it?"), ("Томас находит вещи на песке и спрашивает Майло.", "Tomás finds things on the sand and asks Milo."),
-   [L("tomas", "Milo, che cos’è questo?", "Майло, что это?", "Milo, what's this?"),
+  (("Что это?", "What is it?"), ("Томас находит вещи на песке и спрашивает Мило.", "Tomás finds things on the sand and asks Milo."),
+   [L("tomas", "Milo, che cos’è questo?", "Мило, что это?", "Milo, what's this?"),
     L("milo", "Mmm… vediamo. È una conchiglia.", "Хм… посмотрим. Это ракушка.", "Hmm… let's see. It's a shell."),
     L("tomas", "E quello? È un pesce?", "А то? Это рыба?", "And that? Is it a fish?"),
     L("milo", "No, non è un pesce. È una stella marina.", "Нет, это не рыба. Это морская звезда.", "No, it isn't a fish. It's a starfish."),
     L("tomas", "Che bella!", "Какая красивая!", "How beautiful!"),
     L("milo", "Sì, è bellissima.", "Да, очень красивая.", "Yes, it's lovely.")]),
-  (("Сколько тебе лет?", "How old are you?"), ("Ромми и Луп сидят у воды.", "Romy and Lup are sitting by the water."),
+  (("Сколько тебе лет?", "How old are you?"), ("Роми и Луп сидят у воды.", "Romy and Lup are sitting by the water."),
    [L("romy", "Lup, quanti anni hai?", "Луп, сколько тебе лет?", "Lup, how old are you?"),
     L("lup", "Ho cento anni!", "Мне сто лет!", "I'm a hundred!"),
     L("romy", "Cento? Davvero?", "Сто? Правда?", "A hundred? Really?"),
@@ -67,7 +67,7 @@ U = [dict(
     L("lup", "Allora siamo amici!", "Значит, мы друзья!", "So we're friends!")]),
  ],
  exercises=[
-  C(("Как сказать «Я Майло»?", "How do you say «I'm Milo»?"), ["Sono Milo.", "Ho Milo.", "Io Milo."], 0, ("Essere нельзя пропустить: sono.", "You can't leave out essere: sono.")),
+  C(("Как сказать «Я Мило»?", "How do you say «I'm Milo»?"), ["Sono Milo.", "Ho Milo.", "Io Milo."], 0, ("Essere нельзя пропустить: sono.", "You can't leave out essere: sono.")),
   C(("Tu ___ Kalyna?", "Tu ___ Kalyna?"), ["sono", "sei", "è"], 1),
   C(("Lei ___ Fleur.", "Lei ___ Fleur."), ["è", "sei", "siamo"], 0),
   C(("Noi ___ amici.", "Noi ___ amici."), ["sono", "siete", "siamo"], 2),
@@ -113,7 +113,7 @@ U = [dict(
    (("Мой, твой, его", "My, your, his/her"), ("il mio / la mia, il tuo / la tua, il suo / la sua (его и её). С одним родственником без артикля: mio fratello, mia sorella.", "il mio / la mia, il tuo / la tua, il suo / la sua (his and her). With one family member, no article: mio fratello, mia sorella."),
     [E("È il mio regalo.", "Это мой подарок.", "It's my present."), E("Questa è mia sorella.", "Это моя сестра.", "This is my sister."), E("È la sua torta.", "Это её торт.", "It's her cake.")]),
    (("Чьё это? — di", "Whose is it? — di"), ("«Торт Калины» = «la torta di Kalyna». «Чьё это?» = «Di chi è?»", "«Kalyna's cake» = «la torta di Kalyna». «Whose is it?» = «Di chi è?»"),
-    [E("Di chi è il palloncino? — È di Milo.", "Чей это шарик? — Майло.", "Whose is the balloon? — It's Milo's.")]),
+    [E("Di chi è il palloncino? — È di Milo.", "Чей это шарик? — Мило.", "Whose is the balloon? — It's Milo's.")]),
    (("Много: -o → -i, -a → -e", "Many: -o → -i, -a → -e"), ("un regalo → due regali, una candela → tre candele, un fiore → quattro fiori.", "un regalo → due regali, una candela → tre candele, un fiore → quattro fiori."),
     [E("Ho tre regali!", "У меня три подарка!", "I've got three presents!"), E("Ci sono sette candele.", "Там семь свечей.", "There are seven candles.")]),
    (("В книге", "In the book"), ("Во второй книге — праздник-сюрприз для Калины:", "Book 2 is Kalyna's surprise party:"),
@@ -124,7 +124,7 @@ U = [dict(
    [L("fleur", "Tomás, che cosa hai?", "Томас, что у тебя?", "Tomás, what have you got?"),
     L("tomas", "Ho un regalo per Kalyna.", "У меня подарок для Калины.", "I've got a present for Kalyna."),
     L("fleur", "Io ho i palloncini. Tu hai la torta?", "А у меня шарики. У тебя торт?", "I've got the balloons. Have you got the cake?"),
-    L("tomas", "No, non ho la torta. La torta ce l’ha Milo.", "Нет, торта у меня нет. Торт у Майло.", "No, I haven't got the cake. Milo has it."),
+    L("tomas", "No, non ho la torta. La torta ce l’ha Milo.", "Нет, торта у меня нет. Торт у Мило.", "No, I haven't got the cake. Milo has it."),
     L("fleur", "E le candele?", "А свечи?", "And the candles?"),
     L("tomas", "Abbiamo sette candele!", "У нас семь свечей!", "We've got seven candles!")]),
   (("Моя семья", "My family"), ("Калина показывает Эсме фотографию.", "Kalyna shows Esmee a photo."),
@@ -168,6 +168,9 @@ U = [dict(
   O("Questa è la mia famiglia.", ("Это моя семья.", "This is my family.")),
  ]),
 ]
+
+from percorso_it_3_7 import U37
+U.extend(U37)
 
 def build(lang):
     k = 0 if lang == "ru" else 1

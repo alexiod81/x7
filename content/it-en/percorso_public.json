@@ -38,5 +38,105 @@
    "exercises": 12,
    "test": 8
   }
+ },
+ {
+  "unit": 3,
+  "book": 3,
+  "theme": "The snow",
+  "title": "Off we go! Where are you going?",
+  "cando": [
+   "Say where I'm going: Vado in montagna. Vado a Roma.",
+   "Say how I travel: in treno, in macchina, a piedi.",
+   "Ask and say where I'm coming from: Da dove vieni? — Vengo dal parco.",
+   "Talk about the weather: Fa freddo. Nevica. C'è il sole.",
+   "Ask if it's far: È lontano? — No, è vicino.",
+   "Buy a ticket: Un biglietto per Roma, per favore."
+  ],
+  "grammar": "Where to? Andare, venire and the little words al, nel",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 4,
+  "book": 4,
+  "theme": "The garden",
+  "title": "Colours, food and the market",
+  "cando": [
+   "Name colours and describe things: La mela è rossa. Il cielo è azzurro.",
+   "Ask politely in a shop: Vorrei due mele, per favore.",
+   "Ask the price and understand it: Quanto costa? — Tre euro.",
+   "Count to 100: venti, trenta, cinquanta, cento.",
+   "Point things out: questo (this) or quello (that).",
+   "Say something is good: Che buono! Mi piace molto."
+  ],
+  "grammar": "What's it like? Colours, vorrei and «how much?»",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 5,
+  "book": 5,
+  "theme": "Sports day",
+  "title": "Let's play! What did you do?",
+  "cando": [
+   "Say what I'm doing: Gioco a calcio. Nuoto.",
+   "Say what I did: Ho giocato. Sono andato al parco.",
+   "Say what I can and must do: Posso giocare? Devo studiare.",
+   "Say where it hurts: Mi fa male il piede.",
+   "Explain why: perché sono stanco.",
+   "Praise someone: Bravo! Abbiamo vinto!"
+  ],
+  "grammar": "What did you do? The past: passato prossimo",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 6,
+  "book": 6,
+  "theme": "The rocket",
+  "title": "What time is it? What do you do all day?",
+  "cando": [
+   "Ask and tell the time: Che ore sono? — Sono le otto.",
+   "Say when: alle sette, di mattina, domani.",
+   "Name the days and months: lunedì, martedì… gennaio, febbraio…",
+   "Say when my birthday is: Il mio compleanno è il due marzo.",
+   "Describe my day: Mi sveglio alle sette. Mi lavo.",
+   "Count in order: primo, secondo, terzo."
+  ],
+  "grammar": "Mi sveglio: reflexive verbs and the time",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
+ },
+ {
+  "unit": 7,
+  "book": 7,
+  "theme": "The concert",
+  "title": "I like it! Sing with us!",
+  "cando": [
+   "Say what I like: Mi piace cantare. Mi piacciono i fiori.",
+   "Tell someone to do something: Ascolta! Canta! Non toccare!",
+   "Say who with: Canto con Kalyna.",
+   "Say which instrument I play: Suono la chitarra.",
+   "Invite someone: Vieni al concerto? — Sì, volentieri!",
+   "Calm a friend down: Non avere paura! Siamo con te."
+  ],
+  "grammar": "Canta! Telling people what to do, and «I like»",
+  "n": {
+   "dialogues": 3,
+   "exercises": 12,
+   "test": 8
+  }
  }
 ]

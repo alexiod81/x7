@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { soundsIt, groupsIt } from '#lib/suoniIt';
 	import { SITE } from '#lib/site';
+	import GamePanel from '../../../lib/GamePanel.svelte';
 	import { tr3 } from '#lib/i18n.svelte';
 	let { data } = $props();
 	const l = $derived(data.l);
@@ -27,7 +28,9 @@
 	{x('', 'Хорошая новость: итальянский читается почти так, как пишется. Нужно запомнить всего несколько правил — они все здесь, по одному на страницу, с примерами и транскрипцией кириллицей. Ударный слог отмечен знаком ́.', 'Good news: Italian is read almost exactly as it is written. You only need a few rules, and they are all here, one per page, with examples and an easy pronunciation guide. The stressed syllable is in CAPITALS.')}
 </p>
 
-<p><a class="go" href={`/${l}-it/suoni/leggi`}>✏️ {x('', 'Потом учимся читать и писать: слоги, слова, буквы', 'Then learn to read and write: syllables, words, letters')}</a></p>
+<div class="panels">
+	<GamePanel href={`/${l}-it/suoni/leggi`} icon="penna" letter="Ci" title={x('', 'Читать и писать', 'Reading and writing')} desc={x('', 'Шаг за шагом: собираете слоги, строите слова, обводите буквы пальцем.', 'Step by step: join letters into syllables, build words, trace the letters with your finger.')} go={x('', 'Начать', 'Start')} />
+</div>
 
 {#each groups as g (g.id)}
 	<h2>{g.label}</h2>
@@ -58,6 +61,6 @@
 	.let { font-size: 1.15rem; font-weight: 800; color: var(--c); }
 	.ex { font-weight: 700; }
 	.tr { color: #92400e; font-size: 0.85rem; font-style: italic; }
-	.go { display: inline-block; background: var(--cta, #ffb547); color: #2a2438; font-weight: 800; padding: 0.5rem 1rem; border-radius: 999px; text-decoration: none; }
 	.cta { color: #4b5563; font-size: 0.9rem; margin: 1.5rem 0 2rem; }
+	.panels { margin: 0.8rem 0 1.2rem; max-width: 560px; }
 </style>

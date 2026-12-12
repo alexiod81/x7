@@ -1,29 +1,37 @@
 <script lang="ts">
 	import { t } from '#lib/i18n.svelte';
 	import { onMount } from 'svelte';
-	import { type Unit, candoKey, extraExercises } from '#lib/percorso';
+	import { type Unit, candoKey, extraExercises, bookExercises } from '#lib/percorso';
 	import { character } from '#lib/content';
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { logEvent, account } from '#lib/account.svelte';
 	import Exercise from './Exercise.svelte';
 	import Pratica from './Pratica.svelte';
-	import { unitStep, saveCando } from '#lib/mappa.svelte';
+	import { unitStep, saveCando, CONTENT, bookReadable } from '#lib/mappa.svelte';
+	import type { PairId } from '#lib/pairs';
 	import { basiForUnit, basiHref, basiBase, courseBase } from '#lib/basi';
 	let { u, pair, lang }: { u: Unit; pair: string; lang: string } = $props();
 
 	// L'unità è divisa in tappe (una alla volta), con l'indirizzo #tappa così «indietro» del telefono funziona.
-	const STEPS = [
+	const ALL_STEPS = [
 		{ id: 'obiettivi', icon: '🎯', label: t('u.goals') },
 		{ id: 'lup', icon: '🐌', label: t('u.lup') },
 		{ id: 'dialoghi', icon: '💬', label: t('u.dialogues') },
 		{ id: 'esercizi', icon: '✏️', label: t('u.exercises') },
 		{ id: 'leggi', icon: '📖', label: t('u.read') },
+		{ id: 'frasi', icon: '📚', label: t('u.book') },
 		{ id: 'ascolta', icon: '🎧', label: t('u.listenw') },
+		{ id: 'forme', icon: '🔧', label: t('u.forms') },
 		{ id: 'parla', icon: '🎤', label: t('u.speak') },
+		{ id: 'ruolo', icon: '🎭', label: t('u.role') },
 		{ id: 'scrivi', icon: '✍️', label: t('u.writeh') },
 		{ id: 'test', icon: '🏁', label: t('u.test') }
 	] as const;
-	type StepId = (typeof STEPS)[number]['id'];
+	type StepId = (typeof ALL_STEPS)[number]['id'];
+	// «Frasi dal libro» solo se il libro della tappa si può già leggere in questo corso
+	const track = $derived(Object.entries(CONTENT).find(([, c]) => c === pair)?.[0] as PairId | undefined);
+	const hasBook = $derived(!!track && bookReadable(track, u.book) && bookExercises(u).length > 0);
+	const STEPS = $derived(ALL_STEPS.filter((s) => s.id !== 'frasi' || hasBook));
 	let step = $state<StepId>('obiettivi');
 	const si = $derived(STEPS.findIndex((s) => s.id === step));
 	// pagina interna di ogni tappa (regola: intro + un punto per pagina; dialoghi; esercizi e test uno alla volta)
@@ -35,7 +43,7 @@
 
 	function fromHash() {
 		const h = location.hash.slice(1) as StepId;
-		step = STEPS.some((s) => s.id === h) ? h : 'obiettivi';
+		step = ALL_STEPS.some((s) => s.id === h) ? h : 'obiettivi';
 	}
 	function go(id: StepId) {
 		if (id === step) return;
@@ -70,7 +78,8 @@
 	}
 
 	// esercizi del libro + ascolto e scrittura generati dai dialoghi
-	const exs = $derived([...u.exercises, ...extraExercises(u, lang === 'en-GB' ? 'en' : lang)]);
+	// gli esercizi di ascolto («ascolta e scegli») stanno nel passo Ascolta, qui solo esercizi scritti (alessio 12/12)
+	const exs = $derived([...u.exercises, ...extraExercises(u, lang === 'en-GB' ? 'en' : lang).filter((e) => e.type !== 'listen')]);
 	// ---------- audio dei dialoghi (fase 3): voce del personaggio dal Worker, altrimenti voce del dispositivo ----------
 	let playing = $state(''); // "d:l" della battuta che suona
 	let run = 0;
@@ -280,7 +289,7 @@
 {/if}
 
 <!-- la pratica resta montata (nascosta) per non perdere risposte e testi cambiando tappa -->
-{#each ['leggi', 'ascolta', 'parla', 'scrivi'] as p (p)}
+{#each ['leggi', 'frasi', 'ascolta', 'forme', 'parla', 'ruolo', 'scrivi'] as p (p)}
 	<div hidden={step !== p}><Pratica {u} {pair} {lang} part={p} /></div>
 {/each}
 
