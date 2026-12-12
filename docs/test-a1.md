@@ -7,16 +7,27 @@ Cinque parti come l'esame ufficiale (ТЭУ per il russo, Cambridge per l'ingles
 |---|---|---|
 | Parole e grammatica | 16 | scelta multipla |
 | Lettura | 9 (cartello, messaggio, testo) | scelta multipla |
-| Ascolto | 8 (6 registrazioni, 2 ascolti ciascuna) | scelta multipla |
+| Ascolto | 8 (6 dialoghi, 2 ascolti ciascuno) | scelta multipla |
 | Scrittura | 10 (modulo + messaggio) | confronto con le varianti accettate: senza maiuscole, punteggiatura, accenti grafici, ё=е, forme brevi inglesi; una lettera sbagliata o scambiata vale come giusta |
 | Parlato | 5 frasi | controllo pronuncia Azure, punteggio ≥ 60 |
 
 Ogni parte si supera con il 66%. Nessuna correzione durante la parte: alla fine punteggio, risposte sbagliate e unità da ripassare.
-Risultati solo sul dispositivo (`localStorage paroloop.testa1.<coppia>`) + evento `a1_test`.
-Ascolto e parlato si possono saltare (niente microfono o niente voce sul dispositivo).
 
-- Sorgenti: `/mnt/project-files/a1/test/test_a1.json` (russo), `/mnt/project-files/inglese/test/test_a1.json` (inglese).
-- Build: `python3 tools/build_test_a1.py <sorgente> ru-it|en-it` → `content/<coppia>/test_a1_public.json` (pagina libera) e `test_a1_extra.json` (il Worker lo dà agli abbonati: `/api/test-a1?pair=`).
-- Ascolto: per ora voce del dispositivo con un tono diverso per personaggio. Per usare le voci ElevenLabs dei personaggi:
-  generare i blocchi da `copione_ascolto_ru.txt` / `copione_ascolto_en.txt`, salvarli in `static/audio/test/<lingua>/<id>.mp3`
-  e aggiungere `"audio": "/audio/test/<lingua>/<id>.mp3"` al blocco nel sorgente.
+## Un test al mese, sempre diverso (alessio 12/12/2026)
+- Banca: ogni posto del test ha 3 versioni equivalenti (96 versioni per lingua). Il tentativo n prende la versione `(base + n) % 3`
+  (base casuale per account): tre mesi di fila non ripetono nessuna domanda; l'ordine delle risposte cambia sempre.
+- Tentativi in Supabase, `db/007_test_a1.sql` (da eseguire una volta): tabella `test_a1_attempt`, funzioni `test_a1_start` e `test_a1_save`.
+  Il mese parte con «Inizia il test del mese»; 30 giorni per le 5 parti, ognuna una volta sola; il test dopo 30 giorni dopo l'inizio.
+  Gli admin (`app_admin`) aprono la pagina con `?admin=1` per ricominciare quando vogliono.
+- Worker: `GET /api/test-a1?pair=` (stato + test estratto), `POST` (inizia). Vedi `worker/testa1.js`.
+
+## Ascolto con le voci dei personaggi, dal vivo
+- `GET /api/test-a1/audio?pair=&id=<blocco>&voce=<personaggio>`: ElevenLabs `eleven_v4` con l'indicazione di tono (`mood`) di ogni battuta,
+  stesse voci dei libri (RU per nome dal cast di `tools/audio/gen_audio.py`, EN da `tools/audio/voci_en.json`). Segreto `ELEVENLABS_API_KEY`.
+- Il testo viene solo dalla banca; ogni blocco generato resta nella cache di Cloudflare (non si paga due volte).
+- L'utente sceglie la voce: «ognuno la sua» oppure un personaggio per tutto il dialogo (ricordata sul dispositivo).
+- Se ElevenLabs non risponde: voce del dispositivo, con un tono diverso per personaggio.
+
+## Sorgenti
+- `/mnt/project-files/a1/test/test_a1.json` (russo), `/mnt/project-files/inglese/test/test_a1.json` (inglese); lista per Olga `a1/test/verifica_Olga_test_A1.md`.
+- Build: `python3 tools/build_test_a1.py <sorgente> ru-it|en-it` → `content/<coppia>/test_a1_public.json` e `test_a1_extra.json` (solo Worker).

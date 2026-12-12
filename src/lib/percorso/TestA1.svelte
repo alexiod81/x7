@@ -2,16 +2,32 @@
 	// Test finale A1: 5 parti, una alla volta, una domanda per pagina (nella scrittura un modulo per pagina).
 	// Niente correzione durante la parte (come all'esame): alla fine si vede il punteggio e che cosa ripassare.
 	import { onMount } from 'svelte';
-	import { logEvent } from '#lib/account.svelte';
+	import { account, logEvent } from '#lib/account.svelte';
+	import { character } from '#lib/content';
 	import Pronuncia from '../Pronuncia.svelte';
 	import {
-		type Test, type Part, type PartId, type Block, type Item, type Given, type Results, type PartResult, type Review,
-		loadResults, saveResults, passed, checkWrite, playBlock, stopAudio, hasVoice, SPEAK_OK
+		type Test, type Part, type PartId, type Block, type Item, type Given, type Results, type PartResult, type Review, type Status,
+		testStatus, saveResult, passed, checkWrite, playBlock, stopAudio, hasVoice, SPEAK_OK, VOICES, savedVoice, saveVoice
 	} from '#lib/testA1';
-	let { test, pair, base }: { test: Test; pair: 'ru-it' | 'en-it'; base: string } = $props();
-	const lang = $derived(test.lang);
+	let { pair, base }: { pair: 'ru-it' | 'en-it'; base: string } = $props();
 	const ru = $derived(pair === 'ru-it');
 	const langName = $derived(ru ? 'russo' : 'inglese');
+
+	// stato del test del mese: si chiede al Worker (un test al mese per account, sempre diverso)
+	let st = $state<Status | null>(null);
+	let busy = $state(false);
+	const token = () => account.session?.access_token ?? '';
+	async function refresh(start = false, nuovo = false) {
+		busy = true;
+		st = await testStatus(pair, token(), start, nuovo);
+		results = st.attempt?.results ?? {};
+		busy = false;
+	}
+	const test = $derived(st?.test as Test | undefined);
+	const lang = $derived(test?.lang ?? (ru ? 'ru' : 'en-GB'));
+	const admin = typeof location !== 'undefined' && new URLSearchParams(location.search).has('admin');
+	let voce = $state('');
+	const TITLES: Record<string, string> = { lessico: '🧩 Parole e grammatica', lettura: '📖 Lettura', ascolto: '🎧 Ascolto', scrittura: '✍️ Scrittura', parlato: '🎤 Parlato' };
 
 	let results = $state<Results>({});
 	let view = $state<'home' | PartId>('home');
@@ -21,15 +37,18 @@
 	let plays = $state<Record<string, number>>({});
 	let revealed = $state<boolean[]>([]);
 	let voiceOk = $state(true);
+	let usedDevice = $state(false); // le voci dei personaggi non sono arrivate: ha letto il dispositivo
 
 	onMount(() => {
-		results = loadResults(pair);
-		const h = location.hash.slice(1) as PartId;
-		if (test.parts.some((p) => p.id === h)) open(h, false);
+		voce = savedVoice();
+		void refresh().then(() => {
+			const h = location.hash.slice(1) as PartId;
+			if (test?.parts.some((p) => p.id === h) && !results[h]) open(h, false);
+		});
 		const back = () => {
 			const id = location.hash.slice(1) as PartId;
 			stopAudio();
-			view = test.parts.some((p) => p.id === id) ? id : 'home';
+			view = test?.parts.some((p) => p.id === id) && !results[id] ? id : 'home';
 		};
 		addEventListener('popstate', back);
 		const v = () => (voiceOk = hasVoice(lang));
@@ -41,7 +60,7 @@
 		};
 	});
 
-	const part = $derived(test.parts.find((p) => p.id === view) as Part | undefined);
+	const part = $derived(test?.parts.find((p) => p.id === view) as Part | undefined);
 	type Q = { block: Block; item: Item; i: number };
 	/** tutte le domande della parte, numerate */
 	const flat = $derived.by(() => {
@@ -65,7 +84,7 @@
 		view = id;
 		shown = null;
 		pg = 0;
-		const p = test.parts.find((x) => x.id === id)!;
+		const p = test!.parts.find((x) => x.id === id)!;
 		const n = p.blocks.reduce((s, b) => s + b.items.length, 0);
 		given = Array(n).fill(null);
 		revealed = Array(n).fill(false);
@@ -99,7 +118,7 @@
 		const review: Review[] = flat.map((q) => ({ unit: q.item.unit, q: question(q.item), given: show(q.item, given[q.i]), right: right(q.item), ok: isOk(q.item, given[q.i]) }));
 		const r: PartResult = { ok: skipped ? 0 : review.filter((x) => x.ok).length, n: review.length, at: new Date().toISOString(), review, ...(skipped ? { skipped: true } : {}) };
 		results = { ...results, [part.id]: r };
-		saveResults(pair, results);
+		if (st?.attempt) void saveResult(st.attempt.id, part.id, r);
 		void logEvent('a1_test', `${pair}:${part.id}`, { ok: r.ok, n: r.n, skipped });
 		shown = part.id;
 		history.replaceState(null, '', location.pathname);
@@ -111,7 +130,7 @@
 		const k = b.id ?? '';
 		if ((plays[k] ?? 0) >= 2) return;
 		plays[k] = (plays[k] ?? 0) + 1;
-		await playBlock(b, lang);
+		usedDevice = (await playBlock(b, lang, { pair, voce, token: token() })) === 'device';
 	}
 
 	/* tastiera cirillica sullo schermo (per chi non ha la tastiera russa) */
@@ -140,31 +159,53 @@
 	}
 	let upper = $state(false);
 
-	const done = $derived(test.parts.filter((p) => results[p.id]));
-	const allDone = $derived(done.length === test.parts.length);
-	const okParts = $derived(test.parts.filter((p) => passed(results[p.id], test.pass)));
+	const parts = $derived(test?.parts ?? []);
+	const pass = $derived(test?.pass ?? 0.66);
+	const allDone = $derived(!!test && parts.every((p) => results[p.id]));
+	const okParts = $derived(parts.filter((p) => passed(results[p.id], pass)));
 	const skippedSpeak = $derived(!!results.parlato?.skipped);
 	/** unità da ripassare: quelle delle risposte sbagliate nelle parti non superate */
 	const toReview = $derived(
-		[...new Set(test.parts.filter((p) => results[p.id] && !results[p.id]!.skipped && !passed(results[p.id], test.pass)).flatMap((p) => results[p.id]!.review.filter((r) => !r.ok).map((r) => r.unit)))].sort()
+		[...new Set(parts.filter((p) => results[p.id] && !results[p.id]!.skipped && !passed(results[p.id], pass)).flatMap((p) => results[p.id]!.review.filter((r) => !r.ok).map((r) => r.unit)))].sort()
 	);
 	const pct = (r: PartResult) => Math.round((r.ok / r.n) * 100);
 	const date = (s: string) => new Date(s).toLocaleDateString('it-IT', { day: 'numeric', month: 'long' });
+	const dateY = (s: string) => new Date(s).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
 </script>
 
-{#if view === 'home'}
+{#if !st}
+	<p>Carico il test…</p>
+{:else if st.status === 'error'}
+	<p>Non riesco a caricare il test. Riprova tra poco.</p>
+{:else if st.status === 'ready'}
+	{#if st.last}
+		{@const lr = st.last.results}
+		<section class="res">
+			<h2>Il tuo ultimo test ({date(st.last.started_at)})</h2>
+			<ul class="last">
+				{#each Object.entries(lr) as [id, r] (id)}
+					<li>{TITLES[id] ?? id}: {r.skipped ? 'saltata' : `${r.ok}/${r.n} ${r.ok / r.n >= 0.66 - 1e-9 ? '✓' : '✗'}`}</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
+	<section class="intro">
+		<p>Il test finale ti dice se hai raggiunto il <b>livello A1</b>. Ha cinque parti, come l’esame ufficiale{ru ? ' di russo (ТЭУ)' : ' di inglese'}: parole e grammatica, lettura, ascolto, scrittura e parlato, per circa 25 minuti in tutto.</p>
+		<p class="hint">Si può fare <b>un test al mese</b>, e ogni volta le domande sono diverse. Da quando premi «Inizia» hai 30 giorni per fare le cinque parti, anche in giorni diversi; ogni parte si fa una volta sola. Si supera con 2 risposte giuste su 3 in ogni parte.</p>
+		<p><button type="button" class="cta big-btn" disabled={busy} onclick={() => refresh(true)}>🏁 Inizia il test del mese</button></p>
+	</section>
+{:else if view === 'home' && test}
 	{#if shown && results[shown]}
 		{@const r = results[shown]!}
-		{@const p = test.parts.find((x) => x.id === shown)!}
-		<section class="res" class:good={passed(r, test.pass)}>
+		{@const p = parts.find((x) => x.id === shown)!}
+		<section class="res" class:good={passed(r, pass)}>
 			{#if r.skipped}
 				<h2>{p.icon} {p.title}: saltata</h2>
-				<p>Puoi rifarla quando vuoi.</p>
 			{:else}
 				<h2>{p.icon} {p.title}: {r.ok} su {r.n} ({pct(r)}%)</h2>
-				<p>{passed(r, test.pass) ? 'Parte superata! 🎉' : `Per superarla servono ${Math.ceil(r.n * test.pass)} risposte giuste: ripassa le unità indicate qui sotto e riprova.`}</p>
+				<p>{passed(r, pass) ? 'Parte superata! 🎉' : `Per superarla servivano ${Math.ceil(r.n * pass)} risposte giuste: ripassa le unità indicate qui sotto, il prossimo test andrà meglio.`}</p>
 				{#if r.review.some((x) => !x.ok)}
-					<details open={!passed(r, test.pass)}>
+					<details open={!passed(r, pass)}>
 						<summary>Rivedi le risposte sbagliate</summary>
 						<ul class="rev">
 							{#each r.review.filter((x) => !x.ok) as x, i (i)}
@@ -183,48 +224,48 @@
 	{/if}
 
 	{#if allDone}
-		<section class="final" class:good={okParts.length === test.parts.length}>
-			{#if okParts.length === test.parts.length}
+		<section class="final" class:good={okParts.length === parts.length}>
+			{#if okParts.length === parts.length}
 				<p class="big">🏆</p>
 				<h2>Livello A1 di {langName} raggiunto!</h2>
 				<p>Hai superato tutte e cinque le parti del test. Bravissimo: adesso sai cavartela nelle situazioni di tutti i giorni.</p>
-			{:else if skippedSpeak && okParts.length === test.parts.length - 1}
+			{:else if skippedSpeak && okParts.length === parts.length - 1}
 				<p class="big">🥈</p>
 				<h2>A1 raggiunto nelle quattro parti senza microfono</h2>
-				<p>Manca solo il parlato: quando puoi, fallo con il microfono per completare il test.</p>
+				<p>Manca solo il parlato: fallo con il microfono nel prossimo test.</p>
 			{:else}
 				<p class="big">💪</p>
 				<h2>Ci sei quasi: {okParts.length} parti su 5 superate</h2>
 				{#if toReview.length}
-					<p>Ripassa queste unità, poi rifai le parti non superate:</p>
+					<p>Ripassa queste unità prima del prossimo test:</p>
 					<p class="units">{#each toReview as u (u)}<a href={`${base}/${u}`}>Unità {u}</a>{/each}</p>
 				{/if}
 			{/if}
 		</section>
-	{:else}
+	{:else if !shown}
 		<section class="intro">
-			<p>Il test finale ti dice se hai raggiunto il <b>livello A1</b>. Ha cinque parti, come l’esame ufficiale{ru ? ' di russo (ТЭУ)' : ' di inglese'}, per circa {test.minutes} minuti in tutto.</p>
-			<p class="hint">Puoi fare una parte alla volta, anche in giorni diversi: i risultati restano su questo dispositivo. Ogni parte si supera con 2 risposte giuste su 3.</p>
+			<p>Ecco il tuo test del mese: cinque parti, circa {test.minutes} minuti in tutto. Puoi farle anche in giorni diversi, ma ogni parte si fa una volta sola.</p>
 		</section>
 	{/if}
 
 	<ol class="parts">
-		{#each test.parts as p, i (p.id)}
+		{#each parts as p, i (p.id)}
 			{@const r = results[p.id]}
 			{@const n = p.blocks.reduce((s, b) => s + b.items.length, 0)}
-			<li class:ok={passed(r, test.pass)} class:ko={r && !r.skipped && !passed(r, test.pass)}>
+			<li class:ok={passed(r, pass)} class:ko={r && !r.skipped && !passed(r, pass)}>
 				<span class="num">{p.icon}</span>
 				<div>
 					<strong>{i + 1}. {p.title}</strong>
 					<small>
-						{n} domande · circa {p.minutes} minuti
-						{#if r}· {#if r.skipped}saltata{:else}{r.ok}/{r.n} {passed(r, test.pass) ? '✓ superata' : '✗ da rifare'}{/if} il {date(r.at)}{/if}
+						{#if r}{#if r.skipped}saltata{:else}{r.ok}/{r.n} {passed(r, pass) ? '✓ superata' : '✗ non superata'}{/if} il {date(r.at)}{:else}{n} domande · circa {p.minutes} minuti{/if}
 					</small>
 				</div>
-				<button type="button" class:cta={!r} onclick={() => open(p.id)}>{r ? 'Rifai' : 'Inizia'}</button>
+				{#if !r}<button type="button" class="cta" onclick={() => open(p.id)}>Inizia</button>{:else if r.review.some((x) => !x.ok)}<button type="button" onclick={() => (shown = p.id)}>Errori</button>{/if}
 			</li>
 		{/each}
 	</ol>
+	{#if st.attempt}<p class="hint center">Test n. {st.attempt.n} · il prossimo test sarà disponibile dal {dateY(st.attempt.until)}.</p>{/if}
+	{#if admin}<p class="center"><button type="button" class="link" onclick={() => refresh(true, true)}>Ricomincia con un test nuovo (solo admin)</button></p>{/if}
 {:else if part}
 	<section class="run">
 		<p class="crumb"><button type="button" class="link" onclick={home}>← Tutte le parti</button></p>
@@ -238,9 +279,15 @@
 		{#if blk?.script}
 			{@const k = blk.id ?? ''}
 			<div class="listen">
+				<label class="voce">Voce:
+					<select bind:value={voce} onchange={() => saveVoice(voce)}>
+						<option value="">🎭 ognuno la sua</option>
+						{#each VOICES as v (v)}<option value={v}>{character(v).name}</option>{/each}
+					</select>
+				</label>
 				<button type="button" class="play" disabled={(plays[k] ?? 0) >= 2} onclick={() => blk && listen(blk)}>▶ Ascolta</button>
 				<span class="hint">{2 - (plays[k] ?? 0)} {2 - (plays[k] ?? 0) === 1 ? 'ascolto rimasto' : 'ascolti rimasti'}</span>
-				{#if !voiceOk && !blk.audio}<p class="warn">Questo dispositivo non ha una voce in {langName}: aggiungila nelle impostazioni della sintesi vocale, oppure fai l’ascolto da un altro dispositivo.</p>{/if}
+				{#if !voiceOk && usedDevice}<p class="warn">Le voci dei personaggi adesso non rispondono e questo dispositivo non ha una voce in {langName}: riprova tra poco, oppure fai l’ascolto da un altro dispositivo.</p>{/if}
 			</div>
 		{/if}
 		{#if blk?.profile}
@@ -366,4 +413,9 @@
 	.link { background: none; border: none; padding: 0; color: #6b7280; text-decoration: underline; font: inherit; font-size: 0.85rem; cursor: pointer; }
 	.skip { text-align: center; margin-top: 1rem; }
 	.crumb { margin: 0; }
+	.center { text-align: center; }
+	.big-btn { font-size: 1.1rem; padding: 0.6rem 1.2rem; border: 3px solid var(--ink); border-radius: 999px; font-weight: 800; cursor: pointer; }
+	.last { margin: 0; padding-left: 1.2rem; }
+	.voce { flex-basis: 100%; font-size: 0.9rem; }
+	.voce select { font: inherit; padding: 0.2rem 0.4rem; border-radius: 8px; }
 </style>

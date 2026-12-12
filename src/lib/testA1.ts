@@ -1,14 +1,16 @@
 /** Test finale A1: ultimo passo del Percorso A1 (alessio 12/12/2026).
  *  5 parti come l'esame ufficiale (ТЭУ per il russo, Cambridge per l'inglese): parole e grammatica, lettura,
  *  ascolto, scrittura, parlato (con il controllo della pronuncia). Si supera con circa il 66% in ogni parte.
- *  Le domande le dà il Worker agli abbonati (/api/test-a1?pair=…); i risultati restano sul dispositivo. */
+ *  Un test al mese per account, sempre diverso: il Worker pesca le domande dalla banca (/api/test-a1?pair=…);
+ *  i risultati si salvano in Supabase (test_a1_save), una volta per parte. */
 import { settings } from './settings.svelte';
+import { supabase } from './supabase';
 
 export type Choice = { type: 'choice'; unit: number; q: string; options: string[]; answer: number };
 export type Write = { type: 'write'; unit: number; label: string; it?: string; accept: string[]; model: string };
 export type Speak = { type: 'speak'; unit: number; label: string; t: string };
 export type Item = Choice | Write | Speak;
-export type Line = { who: string; t: string };
+export type Line = { who: string; t: string; mood?: string };
 export type Block = { id?: string; title?: string; text?: string; profile?: string; script?: Line[]; audio?: string; items: Item[] };
 export type PartId = 'lessico' | 'lettura' | 'ascolto' | 'scrittura' | 'parlato';
 export type Part = { id: PartId; icon: string; title: string; minutes: number; intro: string; blocks: Block[] };
@@ -22,27 +24,20 @@ export type Review = { unit: number; q: string; given: string; right: string; ok
 export type PartResult = { ok: number; n: number; at: string; skipped?: boolean; review: Review[] };
 export type Results = Partial<Record<PartId, PartResult>>;
 
-const cache = new Map<string, Test>();
-export async function loadTest(pair: string, token: string): Promise<Test | null> {
-	if (cache.has(pair)) return cache.get(pair)!;
-	const r = await fetch(`/api/test-a1?pair=${pair}`, { headers: { Authorization: `Bearer ${token}` } });
-	if (!r.ok) return null;
-	const t = (await r.json()) as Test;
-	cache.set(pair, t);
-	return t;
-}
+export type Attempt = { id: string; n: number; started_at: string; until: string; results: Results };
+export type Status = { status: 'ready' | 'active' | 'error'; attempt?: Attempt; last?: Attempt; test?: Test };
 
-/* ---------- risultati sul dispositivo ---------- */
-const key = (pair: string) => `paroloop.testa1.${pair}`;
-export function loadResults(pair: string): Results {
-	try {
-		return JSON.parse(localStorage.getItem(key(pair)) ?? '{}');
-	} catch {
-		return {};
-	}
+/** Stato del test del mese (POST = inizia; nuovo = ricomincia, solo admin). */
+export async function testStatus(pair: string, token: string, start = false, nuovo = false): Promise<Status> {
+	const r = await fetch(`/api/test-a1?pair=${pair}${nuovo ? '&nuovo=1' : ''}`, { method: start ? 'POST' : 'GET', headers: { Authorization: `Bearer ${token}` } });
+	if (!r.ok) return { status: 'error' };
+	return r.json();
 }
-export function saveResults(pair: string, r: Results) {
-	localStorage.setItem(key(pair), JSON.stringify(r));
+/** Salva il risultato di una parte (una volta sola per tentativo). */
+export async function saveResult(attempt: string, part: PartId, r: PartResult): Promise<boolean> {
+	if (!supabase) return false;
+	const { data, error } = await supabase.rpc('test_a1_save', { p_id: attempt, p_part: part, p_result: r });
+	return !error && data === true;
 }
 export const passed = (r: PartResult | undefined, pass: number) => !!r && !r.skipped && r.ok / r.n >= pass - 1e-9;
 
@@ -85,7 +80,28 @@ export const SPEAK_OK = 60;
 /** Finché le registrazioni con le voci dei personaggi non ci sono, legge la voce del dispositivo,
  *  con un tono diverso per personaggio (bambini più acuti, Milo e Lup più gravi). */
 const PITCH: Record<string, number> = { lup: 0.75, milo: 0.8, dario: 1.15, tomas: 1.3, kalyna: 1.3, fleur: 1.25, romy: 1.2, esmee: 1.3 };
+export const VOICES = ['lup', 'dario', 'milo', 'kalyna', 'fleur', 'tomas', 'romy', 'esmee'];
+const VKEY = 'paroloop.testa1.voce';
+export const savedVoice = () => (typeof localStorage === 'undefined' ? '' : localStorage.getItem(VKEY) ?? '');
+export const saveVoice = (v: string) => localStorage.setItem(VKEY, v);
+
 let current: HTMLAudioElement | null = null;
+const blobs = new Map<string, string>();
+/** Voci dei personaggi generate dal vivo dal Worker (ElevenLabs); null = non disponibili (si usa la voce del dispositivo). */
+async function liveAudio(pair: string, id: string, voce: string, token: string): Promise<string | null> {
+	const k = `${pair}/${id}/${voce}`;
+	if (blobs.has(k)) return blobs.get(k)!;
+	try {
+		const r = await fetch(`/api/test-a1/audio?pair=${pair}&id=${encodeURIComponent(id)}&voce=${voce}`, { headers: { Authorization: `Bearer ${token}` } });
+		if (!r.ok) return null;
+		const u = URL.createObjectURL(await r.blob());
+		blobs.set(k, u);
+		return u;
+	} catch {
+		return null;
+	}
+}
+
 export function stopAudio() {
 	current?.pause();
 	current = null;
@@ -94,23 +110,26 @@ export function stopAudio() {
 export function hasVoice(lang: string) {
 	return typeof speechSynthesis !== 'undefined' && speechSynthesis.getVoices().some((x) => x.lang.replace('_', '-').startsWith(lang.slice(0, 2)));
 }
-export function playBlock(b: Block, lang: string): Promise<void> {
+/** 'live' = voci dei personaggi (ElevenLabs o file); 'device' = voce del dispositivo */
+export async function playBlock(b: Block, lang: string, live?: { pair: string; voce: string; token: string }): Promise<'live' | 'device'> {
 	stopAudio();
-	if (b.audio) {
-		const a = new Audio(b.audio);
+	const src = b.audio ?? (live && b.id ? await liveAudio(live.pair, b.id, live.voce, live.token) : null);
+	if (src) {
+		const a = new Audio(src);
 		a.playbackRate = settings.speed;
 		current = a;
-		return new Promise((res) => {
+		await new Promise<void>((res) => {
 			a.onended = () => res();
 			a.onerror = () => res();
 			void a.play().catch(() => res());
 		});
+		return 'live';
 	}
-	if (typeof speechSynthesis === 'undefined' || !b.script) return Promise.resolve();
+	if (typeof speechSynthesis === 'undefined' || !b.script) return 'device';
 	const vs = speechSynthesis.getVoices();
 	const voices = vs.filter((x) => x.lang.replace('_', '-') === lang);
 	const pool = voices.length ? voices : vs.filter((x) => x.lang.startsWith(lang.slice(0, 2)));
-	return b.script.reduce<Promise<void>>(
+	await b.script.reduce<Promise<void>>(
 		(p, l) =>
 			p.then(
 				() =>
@@ -118,7 +137,7 @@ export function playBlock(b: Block, lang: string): Promise<void> {
 						const u = new SpeechSynthesisUtterance(l.t.replace(/́/g, ''));
 						u.lang = lang;
 						if (pool[0]) u.voice = pool[0];
-						u.pitch = PITCH[l.who] ?? 1;
+						u.pitch = PITCH[live?.voce || l.who] ?? 1;
 						u.rate = 0.85 * settings.speed;
 						u.onend = () => setTimeout(res, 450);
 						u.onerror = () => res();
@@ -127,4 +146,5 @@ export function playBlock(b: Block, lang: string): Promise<void> {
 			),
 		Promise.resolve()
 	);
+	return 'device';
 }

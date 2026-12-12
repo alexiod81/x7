@@ -3,6 +3,7 @@
 //   LEMON_SIGNING_SECRET  = "Signing secret" del webhook creato in Lemon Squeezy
 //   SUPABASE_SECRET_KEY   = chiave segreta Supabase (sb_secret_..., Project Settings > API Keys)
 //   AZURE_SPEECH_KEY, AZURE_SPEECH_REGION = controllo della pronuncia (vedi worker/pronuncia.js)
+//   ELEVENLABS_API_KEY = voci dei personaggi dal vivo nell'ascolto del test finale A1 (vedi worker/testa1.js)
 //   ANTHROPIC_API_KEY (+ LUP_PER_USER_DAY, LUP_ALL_DAY facoltativi) = chat «Chiedi a Lup» (vedi worker/lup.js)
 const SUPABASE_URL = 'https://jpoqblikdjoofueohepp.supabase.co';
 const SUPABASE_PUBLISHABLE = 'sb_publishable_88lQWS-ByXXo51K8xHwNYQ__5pMgWfz'; // pubblica, come nel sito
@@ -19,12 +20,10 @@ import percorsoItRu from '../content/it-ru/percorso_extra.json';
 import percorsoItEn from '../content/it-en/percorso_extra.json';
 import basiItRu from '../content/it-ru/basi_extra.json';
 import basiItEn from '../content/it-en/basi_extra.json';
-import testA1Ru from '../content/ru-it/test_a1_extra.json';
-import testA1En from '../content/en-it/test_a1_extra.json';
 import { pronuncia } from './pronuncia.js';
 import { lup } from './lup.js';
+import { testA1, testA1Audio } from './testa1.js';
 const PERCORSO = { 'en-it': percorsoEn, 'ru-it': percorsoRu, 'it-ru': percorsoItRu, 'it-en': percorsoItEn };
-const TEST_A1 = { 'ru-it': testA1Ru, 'en-it': testA1En };
 const BASI = { 'en-it': basiEn, 'ru-it': basiRu, 'it-ru': basiItRu, 'it-en': basiItEn };
 const EXTRA = { 'ru-it': extra, 'en-it': extraEn, 'it-ru': extraItRu, 'it-en': extraItEn };
 // parole riservate agli abbonati (testo e audio); quelle d'esempio dell'alfabeto hanno l'audio libero
@@ -34,7 +33,7 @@ for (const list of Object.values(esempi)) for (const c of list) LOCKED.delete(c)
 const ACTIVE = new Set(['on_trial', 'active', 'past_due', 'cancelled']);
 
 export default {
-	async fetch(request, env) {
+	async fetch(request, env, ctx) {
 		const url = new URL(request.url);
 		if (url.pathname === '/api/lemon' && request.method === 'POST') return lemon(request, env);
 		if (url.pathname === '/api/parole-extra') {
@@ -54,10 +53,16 @@ export default {
 			if (!userId) return new Response('accesso richiesto', { status: 401 });
 			return lup(request, env, url, { userId, supabaseUrl: SUPABASE_URL });
 		}
-		if (url.pathname === '/api/percorso' || url.pathname === '/api/basi' || url.pathname === '/api/test-a1') {
-			// percorso A1, «Le basi di Lup» e test finale A1: solo abbonati del corso
-			const src = url.pathname === '/api/basi' ? BASI : url.pathname === '/api/test-a1' ? TEST_A1 : PERCORSO;
-			const list = src[url.searchParams.get('pair') || ''];
+		if (url.pathname === '/api/test-a1' || url.pathname === '/api/test-a1/audio') {
+			// test finale A1: solo abbonati del corso; un test al mese (worker/testa1.js)
+			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
+			if (url.pathname === '/api/test-a1/audio') return testA1Audio(url, env, ctx);
+			const token = (request.headers.get('Authorization') || '').slice(7);
+			return testA1(request, url, { token, supabaseUrl: SUPABASE_URL, publishable: SUPABASE_PUBLISHABLE });
+		}
+		if (url.pathname === '/api/percorso' || url.pathname === '/api/basi') {
+			// percorso A1 e «Le basi di Lup»: solo abbonati del corso
+			const list = (url.pathname === '/api/basi' ? BASI : PERCORSO)[url.searchParams.get('pair') || ''];
 			if (!list) return new Response('not found', { status: 404 });
 			if (!(await isSubscriber(request, courseOfPair(url)))) return new Response('abbonamento richiesto', { status: 403 });
 			return new Response(JSON.stringify(list), { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'private, no-store' } });
