@@ -22,7 +22,7 @@ grant all on test_a1_attempt to service_role;
 -- Inizia un test: se ce n'è uno degli ultimi 30 giorni restituisce quello (p_new = true: nuovo test, solo admin).
 create or replace function test_a1_start(p_course text, p_new boolean default false)
 returns test_a1_attempt language plpgsql security definer set search_path = public as $$
-declare me uuid := auth.uid(); last test_a1_attempt; out test_a1_attempt;
+declare me uuid := auth.uid(); last test_a1_attempt; res test_a1_attempt;
 begin
   if me is null then raise exception 'login'; end if;
   if p_course not in ('ru', 'en') then raise exception 'corso'; end if;
@@ -33,8 +33,8 @@ begin
   end if;
   insert into test_a1_attempt (user_id, course, n, seed)
     values (me, p_course, coalesce(last.n, 0) + 1, floor(random() * 2147483647)::int)
-    returning * into out;
-  return out;
+    returning * into res;
+  return res;
 end $$;
 
 -- Salva il risultato di una parte: una volta sola per tentativo, entro i 30 giorni.
