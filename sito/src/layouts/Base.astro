@@ -30,6 +30,8 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: N
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#FFF8EE">
   <script type="application/ld+json" set:html={JSON.stringify([org, ...jsonld])}></script>
+  <!-- Cloudflare Web Analytics: senza cookie -->
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ca5edee1224346e3b8b414f90088bca2"}'></script>
 </head>
 <body>
   <a href="#main" class="sr">Vai al contenuto</a>
