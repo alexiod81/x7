@@ -1,8 +1,9 @@
 # Pratica del Percorso A1 (fase 3)
 
-Ogni unità ha 4 passi di pratica dopo gli esercizi: **Leggi**, **Ascolta e scrivi**, **Parla**, **Scrivi**
-(`#leggi`, `#ascolta`, `#parla`, `#scrivi` nella pagina dell'unità). Sulla mappa sono 3 passi: Leggi, Ascolta e scrivi,
-Parla e scrivi (fatto aprendo `#parla` o `#scrivi`).
+Ogni unità ha 7 passi di pratica dopo gli esercizi, **una sola attività per pagina** (alessio 12/12: mescolarle confonde):
+**Leggi** `#leggi` (letture), **Dal libro** `#frasi` (solo se il libro è leggibile nel corso), **Ascolta e scrivi** `#ascolta`
+(prima 8 «ascolta e scegli», poi 20 dettati: tutto ascolto), **Forme** `#forme`, **Parla** `#parla` (ad alta voce),
+**Fai una parte** `#ruolo`, **Scrivi** `#scrivi`. Gli stessi passi stanno sulla mappa. Gli «ascolta e scegli» non sono più negli Esercizi.
 
 | Passo | Contenuto | Da dove viene |
 | --- | --- | --- |

@@ -4,7 +4,7 @@
 	// le letture e i compiti di scrittura vengono dalla tappa (campi readings / writing), se ci sono.
 	import { t } from '#lib/i18n.svelte';
 	import { onMount } from 'svelte';
-	import { type Unit, formExercises, dictations, aloudLines, bookExercises, rolePlay } from '#lib/percorso';
+	import { type Unit, extraExercises, formExercises, dictations, aloudLines, bookExercises, rolePlay } from '#lib/percorso';
 	import { character } from '#lib/content';
 	import { CONTENT, bookReadable } from '#lib/mappa.svelte';
 	import type { PairId } from '#lib/pairs';
@@ -37,7 +37,8 @@
 	const book = $derived(track && bookReadable(track, u.book) ? bookExercises(u) : []);
 	let bp = $state(0);
 	// ---------- Ascolta e scrivi ----------
-	const dict = $derived(dictations(u));
+	// prima «ascolta e scegli» (più facile), poi i dettati: tutto ascolto, una sola sequenza
+	const dict = $derived([...extraExercises(u, lk).filter((e) => e.type === 'listen'), ...dictations(u)]);
 	let dp = $state(0);
 	const forms = $derived(formExercises(u, lk));
 	let fp = $state(0);
@@ -130,6 +131,7 @@
 			<p class="hint">{t('p.read_none')}</p>
 		{/if}
 	</section>
+{:else if part === 'frasi'}
 	{#if book.length}
 		<section>
 			<h2>📚 {t('p.book_h')}</h2>
@@ -154,9 +156,11 @@
 			{#if dp < dict.length - 1}<button type="button" class="cta" onclick={() => dp++}>{t('u.next')}</button>{:else}<span></span>{/if}
 		</div>
 	</section>
+{:else if part === 'forme'}
 	{#if forms.length}
 		<section>
 			<h2>🔧 {t('p.forms_h')}</h2>
+			<p class="hint">{t('p.forms_hint')}</p>
 			{#each forms as e, i (i)}<div hidden={i !== fp}><Exercise {e} {lang} onanswer={(ok) => ans('forma', i, ok)} /></div>{/each}
 			<div class="inner">
 				<button type="button" disabled={fp === 0} onclick={() => fp--}>{t('u.prev')}</button>
@@ -183,6 +187,7 @@
 			</div>
 		{/if}
 	</section>
+{:else if part === 'ruolo'}
 	<section>
 		<h2>🎭 {t('p.role_h')}</h2>
 		<div class="tabs">
