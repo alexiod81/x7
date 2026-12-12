@@ -14,6 +14,7 @@ export async function GET() {
 
 Fatti principali:
 - Lingue: italiano → inglese britannico (libri e percorso da ${EN_LAUNCH}; i suoni dell'inglese sono già online, gratis) e italiano → russo (disponibile ora, adatto anche alle famiglie bilingui). In programma: spagnolo, tedesco, olandese, francese.
+- Nella stessa famiglia ognuno impara la lingua che gli manca: ogni profilo indica la propria lingua forte. In preparazione per il 2027 i percorsi inversi russo → italiano e inglese → italiano, per il familiare che ha l'italiano come lingua debole, con gli stessi libri (che riportano entrambe le lingue su ogni pagina).
 - Una routine da famiglia vera: una storia la sera e 5 minuti di carte o gioco; il libro di carta è al centro, il telefono serve per ascoltare e ripassare. Un solo abbonamento di famiglia con un profilo per ogni figlio.
 - Ogni frase straniera ha sotto la pronuncia scritta con lettere italiane e l'accento segnato (russo «Приве́т!» → Priviét!, inglese «Hello!» → helóu!), così anche un genitore che non conosce la lingua può leggere ai figli.
 - Collana «Il segreto dell'isola di Paroloop»: sette amici (${friends}) ricompongono una mappa, un pezzo per volume; Lup la lumachina si nasconde in ogni pagina. Libri a colori di 32 pagine con dizionario illustrato, solo cartacei (niente Kindle, perché il QR è il cuore del metodo).
