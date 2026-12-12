@@ -4,7 +4,7 @@
 	import { type Unit, candoKey, extraExercises } from '#lib/percorso';
 	import { character } from '#lib/content';
 	import { settings, saveSettings } from '#lib/settings.svelte';
-	import { logEvent } from '#lib/account.svelte';
+	import { logEvent, account } from '#lib/account.svelte';
 	import Exercise from './Exercise.svelte';
 	import { unitStep, saveCando } from '#lib/mappa.svelte';
 	import { basiForUnit, basiHref, basiBase } from '#lib/basi';
@@ -66,6 +66,79 @@
 
 	// esercizi del libro + ascolto e scrittura generati dai dialoghi
 	const exs = $derived([...u.exercises, ...extraExercises(u, lang === 'en-GB' ? 'en' : lang)]);
+	// ---------- audio dei dialoghi (fase 3): voce del personaggio dal Worker, altrimenti voce del dispositivo ----------
+	let playing = $state(''); // "d:l" della battuta che suona
+	let run = 0;
+	let el: HTMLAudioElement | null = null;
+	const clips = new Map<string, string | null>();
+	async function clip(d: number, l: number): Promise<string | null> {
+		const k = `${d}:${l}`;
+		if (clips.has(k)) return clips.get(k)!;
+		let url: string | null = null;
+		const token = account.session?.access_token;
+		if (token && (pair === 'ru-it' || pair === 'en-it')) {
+			try {
+				const r = await fetch(`/api/percorso/audio?pair=${pair}&u=${u.unit}&d=${d}&l=${l}`, { headers: { Authorization: `Bearer ${token}` } });
+				if (r.ok) url = URL.createObjectURL(await r.blob());
+			} catch {
+				/* voce del dispositivo */
+			}
+		}
+		clips.set(k, url);
+		return url;
+	}
+	function device(text: string): Promise<void> {
+		if (typeof speechSynthesis === 'undefined') return Promise.resolve();
+		const m = new SpeechSynthesisUtterance(text.replace(/\u0301/g, ''));
+		m.lang = lang === 'ru' ? 'ru-RU' : lang === 'it' ? 'it-IT' : 'en-GB';
+		const v = speechSynthesis.getVoices().find((x) => x.lang === m.lang);
+		if (v) m.voice = v;
+		m.rate = 0.9 * settings.speed;
+		return new Promise((res) => {
+			m.onend = m.onerror = () => res();
+			speechSynthesis.speak(m);
+		});
+	}
+	async function one(d: number, l: number, my: number) {
+		playing = `${d}:${l}`;
+		const url = await clip(d, l);
+		if (my !== run) return;
+		if (url) {
+			el ??= new Audio();
+			el.src = url;
+			el.playbackRate = settings.speed;
+			await new Promise<void>((res) => {
+				el!.onended = el!.onerror = el!.onpause = () => res();
+				void el!.play().catch(() => res());
+			});
+		} else await device(u.dialogues[d].lines[l].t);
+	}
+	function stop() {
+		run++;
+		el?.pause();
+		if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel();
+		playing = '';
+	}
+	async function playLine(d: number, l: number) {
+		const was = playing === `${d}:${l}`;
+		stop();
+		if (was) return;
+		const my = run;
+		await one(d, l, my);
+		if (my === run) playing = '';
+	}
+	async function playAll(d: number) {
+		stop();
+		const my = run;
+		for (let l = 0; l < u.dialogues[d].lines.length && my === run; l++) await one(d, l, my);
+		if (my === run) playing = '';
+	}
+	$effect(() => {
+		void step;
+		void dp;
+		return () => stop();
+	});
+
 	let exDone = $state<boolean[]>([]);
 	let exOk = $state(0);
 	let tDone = $state<boolean[]>([]);
@@ -174,10 +247,11 @@
 		{#each u.dialogues as d, k (d.title)}
 			<div hidden={k !== dp}>
 				<p class="scene">{d.scene}</p>
+				<button type="button" class="playall" onclick={() => (playing ? stop() : playAll(k))}>{playing ? '⏹' : '▶'} {playing ? t('u.stop') : t('u.listen_all')}</button>
 				<ol class="lines">
 					{#each d.lines as l, i (i)}
-						<li style={`--c:${character(l.who).color}`}>
-							<span class="who">{name(l.who)}</span>
+						<li style={`--c:${character(l.who).color}`} class:now={playing === `${k}:${i}`}>
+							<span class="who">{name(l.who)} <button type="button" class="say" aria-label={t('u.listen')} onclick={() => playLine(k, i)}>🔊</button></span>
 							<p class="t" {lang}>{l.t}</p>
 							{#if settings.showTr}<p class="tr">{l.tr}</p>{/if}
 							{#if settings.showIt}<p class="it">{l.it}</p>{/if}
@@ -246,6 +320,9 @@
 	h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
 	.hint, .pager { color: #6b7280; font-size: 0.85rem; margin: 0.2rem 0 0.5rem; }
 	.cando { background: #fff3c4; border-radius: 16px; padding: 0.8rem 1rem; }
+	.playall { border: 2px solid var(--ink, #1f2937); background: #dbeafe; border-radius: 999px; padding: 0.35rem 0.9rem; font: inherit; font-weight: 700; cursor: pointer; margin: 0 0 0.6rem; }
+	.say { border: 0; background: none; cursor: pointer; font-size: 1rem; padding: 0 0.2rem; vertical-align: middle; }
+	.lines li.now { outline: 3px solid var(--c, #ffb547); outline-offset: 2px; }
 	.cando ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.4rem; }
 	.basi { background: #ecfccb; border-radius: 16px; padding: 0.8rem 1rem; margin-top: 0.8rem; }
 	.basi ul { list-style: none; padding: 0; margin: 0.3rem 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }

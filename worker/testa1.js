@@ -108,7 +108,7 @@ async function voiceId(pair, who, key) {
 	}
 	return ruIds[who] ?? ruIds.lup;
 }
-async function speak(pair, line, voice, key) {
+export async function speak(pair, line, voice, key) {
 	const id = await voiceId(pair, voice, key);
 	const body = (model, text) => JSON.stringify({ text, model_id: model, language_code: pair === 'ru-it' ? 'ru' : 'en', voice_settings: { stability: 0.4, similarity_boost: 0.75 } });
 	const call = (model, text) =>
@@ -120,7 +120,7 @@ async function speak(pair, line, voice, key) {
 	if (!r.ok) throw new Error(`tts ${r.status}`);
 	return new Uint8Array(await r.arrayBuffer());
 }
-async function sha(s) {
+export async function sha(s) {
 	const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
 	return [...new Uint8Array(h)].slice(0, 12).map((b) => b.toString(16).padStart(2, '0')).join('');
 }
