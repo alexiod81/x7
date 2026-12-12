@@ -3,6 +3,7 @@
 	import { loadBasi, type Scheda } from '#lib/basi';
 	import LoginGate from '../../../../lib/LoginGate.svelte';
 	import BasiView from '../../../../lib/basi/BasiView.svelte';
+	import { pr } from '#lib/pron';
 	let { data } = $props();
 	let s = $state<Scheda | null>(null);
 	let failed = $state(false);
@@ -20,7 +21,7 @@
 <svelte:head><title>Paroloop · Russo · {data.idx.title}</title></svelte:head>
 
 <p class="crumb"><a href="/it-ru/basi">Le basi di Lup</a> › {data.idx.n}</p>
-<h1>{data.idx.icon} {data.idx.title}</h1>
+<h1>{data.idx.icon} {pr(data.idx.title)}</h1>
 
 <LoginGate what="le basi di Lup" paid>
 	{#if s}

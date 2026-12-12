@@ -6,6 +6,7 @@
 	import { settings, saveSettings } from '#lib/settings.svelte';
 	import { logEvent, account } from '#lib/account.svelte';
 	import Exercise from './Exercise.svelte';
+	import { pr } from '#lib/pron';
 	import Pratica from './Pratica.svelte';
 	import { unitStep, saveCando, CONTENT, bookReadable } from '#lib/mappa.svelte';
 	import type { PairId } from '#lib/pairs';
@@ -186,7 +187,7 @@
 		<p class="hint">{t('u.cando_hint')}</p>
 		<ul>
 			{#each u.cando as c, i (i)}
-				<li><label><input type="checkbox" checked={!!checked[i]} onchange={() => tick(i)} /> {c}</label></li>
+				<li><label><input type="checkbox" checked={!!checked[i]} onchange={() => tick(i)} /> {pr(c, lang)}</label></li>
 			{/each}
 		</ul>
 	</section>
@@ -201,7 +202,7 @@
 				<p class="hint">{t('u.basics_hint')}</p>
 			{/if}
 			<ul>
-				{#each basi as b (b.slug)}<li><a href={basiHref(pair, b)}>{b.icon} {b.title}</a></li>{/each}
+				{#each basi as b (b.slug)}<li><a href={basiHref(pair, b)}>{b.icon} {pr(b.title, lang)}</a></li>{/each}
 			</ul>
 			<p class="hint"><a href={basiBase(pair)}>{t('u.basics_all')}</a></p>
 		</section>
@@ -225,14 +226,14 @@
 		<p class="pager">{t('u.page_of', { a: gp + 1, b: gPages })}</p>
 		<div class="card">
 			{#if gp === 0}
-				<p>{u.grammar.intro}</p>
+				<p>{pr(u.grammar.intro, lang)}</p>
 				{#if u.grammar.table}
 					<div class="tw">
 						<table>
-							<thead><tr>{#each u.grammar.table.head as h, i (i)}<th>{h}</th>{/each}</tr></thead>
+							<thead><tr>{#each u.grammar.table.head as h, i (i)}<th>{pr(h, lang)}</th>{/each}</tr></thead>
 							<tbody>
 								{#each u.grammar.table.rows as r, i (i)}
-									<tr>{#each r as c, j (j)}{#if typeof c === 'string'}<td>{c}</td>{:else}<td class="cw"><span {lang}>{c.t}</span>{#if settings.showTr && c.tr}<i>{c.tr}</i>{/if}{#if c.it}<small>{c.it}</small>{/if}</td>{/if}{/each}</tr>
+									<tr>{#each r as c, j (j)}{#if typeof c === 'string'}<td>{pr(c, lang)}</td>{:else}<td class="cw"><span {lang}>{c.t}</span>{#if settings.showTr && c.tr}<i>{c.tr}</i>{/if}{#if c.it}<small>{c.it}</small>{/if}</td>{/if}{/each}</tr>
 								{/each}
 							</tbody>
 						</table>
@@ -240,8 +241,8 @@
 				{/if}
 			{:else}
 				{@const p = u.grammar.points[gp - 1]}
-				<h3>{p.h}</h3>
-				<p>{p.text}</p>
+				<h3>{pr(p.h, lang)}</h3>
+				<p>{pr(p.text, lang)}</p>
 				{#each p.ex as x (x.t)}
 					<p class="exl"><span {lang}>{x.t}</span>{#if settings.showTr}<i>{x.tr}</i>{/if}<small>{x.it}</small></p>
 				{/each}
@@ -267,7 +268,7 @@
 		</div>
 		{#each u.dialogues as d, k (d.title)}
 			<div hidden={k !== dp}>
-				<p class="scene">{d.scene}</p>
+				<p class="scene">{pr(d.scene, lang)}</p>
 				<button type="button" class="playall" onclick={() => (playing ? stop() : playAll(k))}>{playing ? '⏹' : '▶'} {playing ? t('u.stop') : t('u.listen_all')}</button>
 				<ol class="lines">
 					{#each d.lines as l, i (i)}

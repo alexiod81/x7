@@ -1,6 +1,7 @@
 <script lang="ts">
 	import idx from '../../../../content/ru-it/percorso_public.json';
 	import { volumes } from '#lib/content';
+	import { pr } from '#lib/pron';
 	import type { UnitIndex } from '#lib/percorso';
 	const units = idx as UnitIndex[];
 	import testIdx from '../../../../content/ru-it/test_a1_public.json';
@@ -21,7 +22,7 @@
 			<a href={`/it-ru/percorso/${u.unit}`}>
 				<span class="num">{u.unit}</span>
 				<div>
-					<strong>{u.title}</strong>
+					<strong>{pr(u.title)}</strong>
 					<small>Libro {u.book} · <span>{title(u.book)}</span> · {u.grammar}</small>
 				</div>
 			</a>

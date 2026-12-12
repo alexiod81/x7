@@ -3,6 +3,7 @@
 	// Quasi tutto è generato da testi già approvati (dialoghi, esempi di Lup, libro, forme del lessico);
 	// le letture e i compiti di scrittura vengono dalla tappa (campi readings / writing), se ci sono.
 	import { t } from '#lib/i18n.svelte';
+	import { pr } from '#lib/pron';
 	import { onMount } from 'svelte';
 	import { type Unit, extraExercises, formExercises, dictations, aloudLines, bookExercises, rolePlay } from '#lib/percorso';
 	import { character } from '#lib/content';
@@ -109,7 +110,7 @@
 			</div>
 			{#each u.readings as r, k (k)}
 				<div hidden={k !== rp}>
-					{#if r.intro}<p class="scene">{r.intro}</p>{/if}
+					{#if r.intro}<p class="scene">{pr(r.intro, lang)}</p>{/if}
 					<div class="card text">
 						{#each r.lines as l, i (i)}
 							<p class="rl">
@@ -228,7 +229,7 @@
 			{#each tasks as _, i (i)}<button type="button" class:on={i === wp} onclick={() => { wp = i; showModel = false; lupReply = ''; }}>{i + 1}</button>{/each}
 		</div>
 		<div class="card">
-			<p class="task">{tasks[wp].task}</p>
+			<p class="task">{pr(tasks[wp].task, lang)}</p>
 			{#if tasks[wp].use?.length}<p class="hint">{t('p.write_use')} <span {lang}>{tasks[wp].use?.join(' · ')}</span></p>{/if}
 			<textarea {lang} rows="5" placeholder={t('p.write_ph')} bind:value={text[wp]} oninput={() => saveText(wp)} autocapitalize="sentences" spellcheck="false"></textarea>
 			<p class="hint">{t('p.write_saved')}</p>

@@ -10,6 +10,7 @@
 	import { logEvent } from '#lib/account.svelte';
 	import Speed from '../Speed.svelte';
 	import Exercise from '../percorso/Exercise.svelte';
+	import { pr } from '#lib/pron';
 	let { s, pair, lang }: { s: Scheda; pair: string; lang: string } = $props();
 
 	const STEPS = [
@@ -87,7 +88,7 @@
 {#if step === 'idea'}
 	<section class="idea">
 		<p class="big">{s.icon}</p>
-		<p>{s.idea}</p>
+		<p>{pr(s.idea, lang)}</p>
 		{#if done}<p class="ok">{t('b.done')}</p>{/if}
 	</section>
 	{#if (lang === 'ru' || lang === 'it') && s.pages.some((p) => p.ex.some((x) => x.g) || p.table?.rows.some((r) => r.some((c) => typeof c !== 'string' && c.g)))}
@@ -110,15 +111,15 @@
 		<div class="card">
 			{#if gp < s.pages.length}
 				{@const p = s.pages[gp]}
-				<h3>{p.h}</h3>
-				<p>{p.text}</p>
+				<h3>{pr(p.h, lang)}</h3>
+				<p>{pr(p.text, lang)}</p>
 				{#if p.table}
 					<div class="tw">
 						<table class:wide={p.table.head.length > 3}>
-							<thead><tr>{#each p.table.head as h, i (i)}<th>{h}</th>{/each}</tr></thead>
+							<thead><tr>{#each p.table.head as h, i (i)}<th>{pr(h, lang)}</th>{/each}</tr></thead>
 							<tbody>
 								{#each p.table.rows as r, i (i)}
-									<tr>{#each r as c, j (j)}{#if typeof c === 'string'}<td class="s">{c}</td>{:else}<td>{@render word(c, true)}</td>{/if}{/each}</tr>
+									<tr>{#each r as c, j (j)}{#if typeof c === 'string'}<td class="s">{pr(c, lang)}</td>{:else}<td>{@render word(c, true)}</td>{/if}{/each}</tr>
 								{/each}
 							</tbody>
 						</table>
@@ -129,7 +130,7 @@
 				{/each}
 			{:else}
 				<h3>{t('b.trick')}</h3>
-				<p class="trick">{s.trick}</p>
+				<p class="trick">{pr(s.trick, lang)}</p>
 			{/if}
 		</div>
 		<div class="dots">{#each Array(gPages) as _, i (i)}<button type="button" aria-label={`${i + 1}`} class:on={i === gp} onclick={() => (gp = i)}></button>{/each}</div>
@@ -156,7 +157,7 @@
 			<p class="score">{t('b.finished', { ok: exOk, n: s.exercises.length })} {exOk >= Math.ceil(s.exercises.length * 0.75) ? '🎉' : t('u.retry')}</p>
 			<p>
 				{#each s.units as u, i (u)}<a class="btn" href={`${percorso}/${u}`}>{t('u.unit')} {u} →</a>{#if i < s.units.length - 1}{' '}{/if}{/each}
-				{#if next}<a class="btn cta" href={basiHref(pair, next)}>{t('b.next_card')}: {next.title} →</a>{:else}<a class="btn cta" href={basiBase(pair)}>{t('b.all')}</a>{/if}
+				{#if next}<a class="btn cta" href={basiHref(pair, next)}>{t('b.next_card')}: {pr(next.title, lang)} →</a>{:else}<a class="btn cta" href={basiBase(pair)}>{t('b.all')}</a>{/if}
 			</p>
 		</div>
 	{/if}

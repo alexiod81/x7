@@ -2,6 +2,7 @@
 	import { t } from '#lib/i18n.svelte';
 	import { norm, type Exercise } from '#lib/percorso';
 	import { settings } from '#lib/settings.svelte';
+	import { pr } from '#lib/pron';
 	import SegnalaLink from '../SegnalaLink.svelte';
 	let { e, lang, onanswer }: { e: Exercise; lang: string; onanswer?: (ok: boolean) => void } = $props();
 	let picked = $state<number | null>(null);
@@ -77,7 +78,7 @@
 				<button type="button" {lang} class:sel={picked === i} class:good={picked !== null && i === e.answer} onclick={() => pick(i)}>{o}{#if settings.showTr && e.otr?.[i]}<i class="ptr" lang="it">{e.otr[i]}</i>{/if}</button>
 			{/each}
 		</div>
-		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.answer', { a: e.options[e.answer] })} {#if e.why}<span>{e.why}</span>{/if}</p>{/if}
+		{#if done}<p class="fb">{ok ? t('ex.right') : t('ex.answer', { a: e.options[e.answer] })} {#if e.why}<span>{pr(e.why, lang)}</span>{/if}</p>{/if}
 	{:else if e.type === 'listen'}
 		<p class="q">{t('ex.listen')}</p>
 		<button type="button" class="play" onclick={() => say(e.say)}>🔊 {t('ex.play')}</button>

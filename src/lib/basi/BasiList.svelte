@@ -3,6 +3,7 @@
 	// Indice di «Le basi di Lup» (russo e inglese): tutte le schede previste, in ordine; quelle non pronte «in preparazione».
 	import { onMount } from 'svelte';
 	import { BASI, basiHref, doneKey } from '#lib/basi';
+	import { pr } from '#lib/pron';
 	let { pair }: { pair: string } = $props();
 	const list = $derived(BASI[pair]);
 	let done = $state<Record<string, boolean>>({});
@@ -17,11 +18,11 @@
 			{#if b.ready || b.href}
 				<a href={basiHref(pair, b)}>
 					<span class="ic">{b.icon}</span>
-					<div><strong>{b.title}</strong><small>{t('b.units', { u: b.units.join(', ') })}{#if b.href} · {t('b.page_apart')}{/if}</small></div>
+					<div><strong>{pr(b.title, pair.split('-')[0])}</strong><small>{t('b.units', { u: b.units.join(', ') })}{#if b.href} · {t('b.page_apart')}{/if}</small></div>
 					{#if done[b.slug]}<span class="ok" title="✓">✓</span>{/if}
 				</a>
 			{:else}
-				<div class="soon"><span class="ic">{b.icon}</span><div><strong>{b.title}</strong><small>{t('b.soon')} · {t('b.units', { u: b.units.join(', ') })}</small></div></div>
+				<div class="soon"><span class="ic">{b.icon}</span><div><strong>{pr(b.title, pair.split('-')[0])}</strong><small>{t('b.soon')} · {t('b.units', { u: b.units.join(', ') })}</small></div></div>
 			{/if}
 		</li>
 	{/each}
