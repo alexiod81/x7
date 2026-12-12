@@ -2335,7 +2335,7 @@
 "volume": 3,
 "en": "mittens",
 "tr": "mítenz",
-"it": "muffole",
+"it": "guanti",
 "origin": "book",
 "book_vol": 3,
 "cat": "vestiti",
@@ -3233,7 +3233,7 @@
 "volume": 5,
 "en": "let's",
 "tr": "lets",
-"it": "dai, facciamo",
+"it": "dai!",
 "origin": "book",
 "book_vol": 5,
 "cat": "parole",
@@ -3579,34 +3579,94 @@
 {
 "concept": "C-521",
 "volume": 5,
-"en": "hand / arm",
-"tr": "hènd / aam",
-"it": "mano, braccio",
+"en": "hand",
+"tr": "hènd",
+"it": "mano",
 "origin": "book",
 "book_vol": 5,
 "cat": "corpo",
 "presenter": "lup",
-"img": "/img/parole/C-521.webp",
+"img": "/img/parole/C-521h.svg",
 "rel": [
 {
 "c": "C-520",
+"t": "pair"
+},
+{
+"c": "C-E5990",
+"t": "sim"
+}
+],
+"forms": "plurale: hands",
+"forms_tr": "hèndz"
+},
+{
+"concept": "C-522",
+"volume": 5,
+"en": "foot",
+"tr": "fut",
+"it": "piede",
+"origin": "book",
+"book_vol": 5,
+"cat": "corpo",
+"presenter": "lup",
+"img": "/img/parole/C-522f.svg",
+"forms": "plurale: feet",
+"forms_tr": "fiit",
+"rel": [
+{
+"c": "C-E5991",
+"t": "sim"
+}
+]
+},
+{
+"concept": "C-E5990",
+"volume": 5,
+"en": "arm",
+"tr": "aam",
+"it": "braccio",
+"origin": "book",
+"book_vol": 5,
+"cat": "corpo",
+"presenter": "lup",
+"img": "/img/parole/C-E5990.svg",
+"forms": "plurale: arms",
+"forms_tr": "aamz",
+"rel": [
+{
+"c": "C-521",
+"t": "sim"
+},
+{
+"c": "C-E5991",
 "t": "pair"
 }
 ]
 },
 {
-"concept": "C-522",
+"concept": "C-E5991",
 "volume": 5,
-"en": "foot / leg",
-"tr": "fut / leg",
-"it": "piede, gamba",
+"en": "leg",
+"tr": "leg",
+"it": "gamba",
 "origin": "book",
 "book_vol": 5,
 "cat": "corpo",
 "presenter": "lup",
-"img": "/img/parole/C-522.webp",
-"forms": "plurale: feet · legs",
-"forms_tr": "fiit · legz"
+"img": "/img/parole/C-E5991.svg",
+"forms": "plurale: legs",
+"forms_tr": "legz",
+"rel": [
+{
+"c": "C-522",
+"t": "sim"
+},
+{
+"c": "C-E5990",
+"t": "pair"
+}
+]
 },
 {
 "concept": "C-523",

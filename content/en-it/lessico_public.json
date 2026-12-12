@@ -1784,7 +1784,7 @@
 "book_vol": 5,
 "cat": "corpo",
 "presenter": "lup",
-"img": "/img/parole/C-521.webp"
+"img": "/img/parole/C-521h.svg"
 },
 {
 "concept": "C-522",
@@ -1793,7 +1793,25 @@
 "book_vol": 5,
 "cat": "corpo",
 "presenter": "lup",
-"img": "/img/parole/C-522.webp"
+"img": "/img/parole/C-522f.svg"
+},
+{
+"concept": "C-E5990",
+"volume": 5,
+"origin": "book",
+"book_vol": 5,
+"cat": "corpo",
+"presenter": "lup",
+"img": "/img/parole/C-E5990.svg"
+},
+{
+"concept": "C-E5991",
+"volume": 5,
+"origin": "book",
+"book_vol": 5,
+"cat": "corpo",
+"presenter": "lup",
+"img": "/img/parole/C-E5991.svg"
 },
 {
 "concept": "C-523",
