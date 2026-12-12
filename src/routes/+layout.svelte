@@ -216,6 +216,9 @@
 		box-shadow: 0 4px 0 var(--ink);
 		text-decoration: none;
 	}
+	/* alessio 12/12/2026: un a.btn in linea copriva il link della riga sotto (es. lista d'attesa + Abbonamento Famiglia):
+	   inline-block così la riga si allarga, e un margine per l'ombra */
+	:global(a.btn) { display: inline-block; line-height: 1.25; margin: 0.15rem 0 0.45rem; }
 	:global(button.primary:disabled) { opacity: 0.5; }
 	header {
 		display: flex;
