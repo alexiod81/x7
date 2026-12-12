@@ -8,9 +8,10 @@
 	let failed = $state(false);
 	$effect(() => {
 		const token = account.session?.access_token;
+		const n = data.idx.unit; // letto qui (non nel .then) così il passaggio a un'altra unità ricarica la pagina
 		if (!hasCourse('ru') || !token) return;
 		void loadPercorso('ru-it', token).then((list) => {
-			unit = list?.find((x) => x.unit === data.idx.unit) ?? null;
+			unit = list?.find((x) => x.unit === n) ?? null;
 			failed = !unit;
 		});
 	});
@@ -24,7 +25,7 @@
 
 <LoginGate what="il percorso A1" paid>
 	{#if unit}
-		<UnitView u={unit} pair="ru-it" lang="ru" />
+		{#key unit.unit}<UnitView u={unit} pair="ru-it" lang="ru" />{/key}
 	{:else if failed}
 		<p>Non riesco a caricare l’unità. Riprova tra poco.</p>
 	{:else}
