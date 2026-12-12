@@ -55,7 +55,7 @@
   "grammar": "Dove sei? Dove vai? A piedi o in treno",
   "n": {
    "dialogues": 3,
-   "exercises": 16,
+   "exercises": 22,
    "test": 8
   }
  },
@@ -75,7 +75,7 @@
   "grammar": "Com'è? Voglio… Quanto costa?",
   "n": {
    "dialogues": 3,
-   "exercises": 16,
+   "exercises": 23,
    "test": 8
   }
  },
@@ -95,7 +95,7 @@
   "grammar": "Che cosa fai? Che cosa hai fatto?",
   "n": {
    "dialogues": 3,
-   "exercises": 16,
+   "exercises": 25,
    "test": 8
   }
  },
@@ -115,7 +115,7 @@
   "grammar": "Che ore sono? Che giorno è? Domani…",
   "n": {
    "dialogues": 3,
-   "exercises": 16,
+   "exercises": 21,
    "test": 8
   }
  },
@@ -135,7 +135,7 @@
   "grammar": "Mi piace! Con chi vai?",
   "n": {
    "dialogues": 3,
-   "exercises": 16,
+   "exercises": 27,
    "test": 8
   }
  }
