@@ -68,7 +68,7 @@
   ],
   "n": 6,
   "ready": true,
-  "idea": "мой (mio) cambia come la cosa che possiedi: maschile, femminile, neutro o tante cose. Guarda i colori: sono gli stessi della cosa."
+  "idea": "мой (mio) cambia forma secondo la cosa che possiedi: maschile, femminile, neutra o tante cose. I colori ti aiutano: «mio» prende lo stesso colore della cosa."
  },
  {
   "slug": "qui-li",
@@ -117,7 +117,7 @@
   ],
   "n": 10,
   "ready": true,
-  "idea": "Per le domande sì/no basta la voce. Per tutte le altre bastano poche parole: кто, что, где, куда́, когда́, ско́лько, как, почему́."
+  "idea": "Per una domanda a cui si risponde sì o no basta cambiare il tono della voce. Per tutte le altre bastano poche parole: кто, что, где, куда́, когда́, ско́лько, как, почему́."
  },
  {
   "slug": "negazione",
@@ -139,7 +139,7 @@
   ],
   "n": 12,
   "ready": true,
-  "idea": "Come in italiano (gioco, giochi, gioca) il verbo russo cambia la fine secondo chi fa l'azione. Ci sono due famiglie: una con -ешь e una con -ишь."
+  "idea": "Come in italiano (gioco, giochi, gioca), il verbo russo cambia la fine secondo chi fa l'azione. I verbi sono di due famiglie, e le riconosci dalla forma «tu»: una finisce in -ешь, l'altra in -ишь."
  },
  {
   "slug": "plurale",
@@ -161,7 +161,7 @@
   ],
   "n": 14,
   "ready": true,
-  "idea": "Le parole che descrivono (grande, rosso…) copiano il colore della cosa: -ый per il maschile, -ая per il femminile, -ое per il neutro, -ые per tante cose."
+  "idea": "Le parole che descrivono (grande, rosso…) cambiano la fine secondo la cosa, come in italiano «rosso, rossa»: -ый per il maschile, -ая per il femminile, -ое per il neutro, -ые per tante cose. Per questo hanno lo stesso colore della cosa."
  },
  {
   "slug": "casi",
@@ -248,6 +248,6 @@
   ],
   "n": 21,
   "ready": true,
-  "idea": "Per dire il piano, la classe o la data servono i numeri «di posto»: пе́рвый (primo), второ́й (secondo), тре́тий (terzo)… Si comportano come le parole che descrivono: cambiano con il genere."
+  "idea": "Per dire il piano, la classe o la data servono i numeri che dicono il posto in fila: пе́рвый (primo), второ́й (secondo), тре́тий (terzo)… Cambiano come le parole che descrivono: maschile, femminile, neutro."
  }
 ]

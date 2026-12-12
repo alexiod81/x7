@@ -11,6 +11,7 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from translit_ru import tr as tr_ru
+import pron_esercizi
 
 src, pair = sys.argv[1], sys.argv[2]
 lang = pair.split("-")[0]
@@ -47,6 +48,7 @@ for i, m in enumerate(indice, 1):
     for e in s["exercises"]:
         if e["type"] == "choice": assert 0 <= e["answer"] < len(e["options"]), (m["slug"], e)
         if e["type"] == "order": assert sorted(e["answer"].split()) == sorted(e["words"]), (m["slug"], e)
+        if lang == "ru": pron_esercizi.add(e)
     m["ready"] = True
     m["idea"] = s["idea"]
     schede.append({**{k: m[k] for k in ("n", "slug", "icon", "title", "units")}, **s})
