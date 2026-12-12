@@ -65,7 +65,7 @@
 <SeoHead {title} {desc} path="/it-ru/frasi" crumb={[{ name: 'Russo', path: '/it-ru' }, 'Frasi in russo']} {faq} lang="ru" img="/img/parole/C-702.webp" />
 
 <h1>Frasi in russo per tutti i giorni</h1>
-<p class="lead">Le frasi russe che servono davvero, a casa e fuori: con la <b>pronuncia scritta all’italiana</b> (la vocale con l’accento è quella forte) e l’audio. Dove vedi il disegno, la voce è registrata da un attore russo; per le altre frasi usiamo la voce russa del tuo dispositivo.</p>
+<p class="lead">Le frasi russe che servono davvero, a casa e fuori: con la <b>pronuncia scritta all’italiana</b> (la vocale con l’accento è quella forte) e l’audio. Dove vedi il disegno senti la voce registrata dei nostri personaggi; per le altre frasi usiamo la voce russa del tuo dispositivo.</p>
 <p class="speedrow"><Speed /></p>
 <nav class="toc">{#each S as s (s.id)}<a href={`#${s.id}`}>{s.h.split(':')[0]}</a>{/each}</nav>
 
