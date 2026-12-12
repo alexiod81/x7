@@ -58,6 +58,8 @@ export const courseOf = (path: string): Course => pairOf(trackOf(path));
 export type Subscription = { sub_id: string; course: Course; status: string; renews_at: string | null; ends_at: string | null; portal_url: string | null };
 /** Famiglia: titolare + adulti invitati (db/006_famiglia.sql). */
 export type Family = { owner: string; role: 'owner' | 'member'; members: { id: string; email: string }[]; owner_email?: string };
+/** Stato dell'account (db/009): prova attiva = accesso completo; sospeso = niente portale finché l'admin non riattiva. */
+export type Access = { trial: boolean; suspended: boolean; reason: 'auto' | 'manuale' | null; trial_until: string | null };
 const ACTIVE_SUB = new Set(['on_trial', 'active', 'past_due', 'cancelled']);
 
 const ACTIVE_KEY = 'x7.activeLearner';
@@ -71,13 +73,15 @@ export const account = $state<{
 	subs: Subscription[];
 	courses: Course[];
 	family: Family | null;
-}>({ ready: false, session: null, profile: null, learners: [], activeId: null, subs: [], courses: [], family: null });
+	access: Access | null;
+}>({ ready: false, session: null, profile: null, learners: [], activeId: null, subs: [], courses: [], family: null, access: null });
 
 /** Abbonato a quella coppia (o al corso di quella coppia)? subscribed = accesso completo dato a mano, per prove e per alessio.
  *  L'abbonamento Famiglia vale nei due sensi: italiano→russo e russo→italiano. */
 export function hasCourse(c: Course | Track): boolean {
 	const p = pairOf(c);
-	return !!account.profile?.subscribed || account.courses.includes(p);
+	if (account.access?.suspended) return false;
+	return !!account.access?.trial || !!account.profile?.subscribed || account.courses.includes(p);
 }
 /** Id dell'account titolare della famiglia (i profili sono suoi). */
 export const familyOwner = () => account.family?.owner ?? account.session?.user.id ?? null;
@@ -108,8 +112,11 @@ export async function loadAccount() {
 		account.subs = [];
 		account.courses = [];
 		account.family = null;
+		account.access = null;
 		return;
 	}
+	await touchAccess();
+	if (account.access?.suspended) return;
 	// famiglia (se la migrazione 006 non c'è ancora, la famiglia è solo questo account)
 	const fam = await supabase.rpc('family_info');
 	const family: Family = fam.error || !fam.data ? { owner: account.session.user.id, role: 'owner', members: [] } : (fam.data as Family);
@@ -124,7 +131,7 @@ export async function loadAccount() {
 	const now = Date.now();
 	account.courses = [...new Set(account.subs.filter((x) => ACTIVE_SUB.has(x.status) && (!x.ends_at || Date.parse(x.ends_at) > now)).map((x) => x.course))];
 	// abbonati al russo: prima carichiamo le parole riservate, poi mostriamo il profilo (così le carte si sbloccano già complete)
-	if ((profile?.subscribed || account.courses.includes('ru')) && account.session) {
+	if ((profile?.subscribed || account.access?.trial || account.courses.includes('ru')) && account.session) {
 		const { loadExtra } = await import('#lib/content');
 		await loadExtra(account.session.access_token);
 	}
@@ -132,6 +139,24 @@ export async function loadAccount() {
 	account.learners = ((learners as Learner[]) ?? []).map((l) => ({ ...l, home_lang: (l.home_lang ?? 'it') as Lang }));
 	const saved = localStorage.getItem(ACTIVE_KEY);
 	account.activeId = account.learners.some((l) => l.id === saved) ? saved : (account.learners[0]?.id ?? null);
+}
+
+/** Segna l'accesso di oggi e legge lo stato dell'account (una prova ferma da 7 giorni qui diventa sospesa).
+ *  Se la migrazione 009 non c'è ancora, nessuno risulta sospeso. */
+export async function touchAccess() {
+	if (!supabase || !account.session) return;
+	const was = account.access?.suspended;
+	const { data, error } = await supabase.rpc('access_touch');
+	if (error || !data) return;
+	account.access = data as Access;
+	if (was && !account.access.suspended) void loadAccount(); // riattivato mentre la pagina era aperta
+}
+
+/** Admin? (tabella app_admin, db/009) */
+export async function isAdmin(): Promise<boolean> {
+	if (!supabase || !account.session) return false;
+	const { data, error } = await supabase.rpc('is_admin');
+	return !error && data === true;
 }
 
 export function setActive(id: string) {

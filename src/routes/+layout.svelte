@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { initSettings } from '#lib/settings.svelte';
-	import { account, activeLearner, initAccount, trackOf, uiOf, hasCourse, learnerPair, pairsInOrder, defaultPair, type Track, type Lang } from '#lib/account.svelte';
+	import { account, activeLearner, initAccount, touchAccess, trackOf, uiOf, hasCourse, learnerPair, pairsInOrder, defaultPair, type Track, type Lang } from '#lib/account.svelte';
 	import { getPair, pairOfPath, LANGS } from '#lib/pairs';
 	import Flag from '../lib/Flag.svelte';
 	import { ui, initUi, setUi, t, tr3 } from '#lib/i18n.svelte';
@@ -14,6 +14,7 @@
 	import { markFromPath, syncAccount } from '#lib/mappa.svelte';
 	import NavIcon from '../lib/mappa/NavIcon.svelte';
 	import Segnala from '../lib/Segnala.svelte';
+	import Sospeso from '../lib/Sospeso.svelte';
 	import SegnalaLink from '../lib/SegnalaLink.svelte';
 	let { children } = $props();
 	import '@fontsource/nunito/400.css';
@@ -21,14 +22,19 @@
 	import '@fontsource/nunito/800.css';
 	import '@fontsource/baloo-2/800.css';
 	onMount(() => startTempo());
+	// stato dell'account (prova / sospeso): ricontrollato ogni 30 minuti mentre la pagina è aperta
+	onMount(() => {
+		const id = setInterval(() => { if (document.visibilityState === 'visible') void touchAccess(); }, 30 * 60 * 1000);
+		return () => clearInterval(id);
+	});
 	onMount(() => {
 		initSettings();
 		initUi();
 		void initAccount();
 	});
 	/** Pagine comuni a tutti i corsi: il menu resta quello del corso scelto, la lingua segue il profilo. */
-	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci', '/segnalazioni', '/lista-attesa', '/progressi'];
-	const isNeutral = (p: string) => NEUTRAL.includes(p) || p === '/ponte' || p.startsWith('/ponte/') || !pairOfPath(p);
+	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci', '/segnalazioni', '/lista-attesa', '/progressi', '/admin'];
+	const isNeutral = (p: string) => NEUTRAL.includes(p) || p.startsWith('/admin/') || p === '/ponte' || p.startsWith('/ponte/') || !pairOfPath(p);
 	let saved = $state<string | null>(null);
 	let last = $state<Track | null>(null);
 	onMount(() => {
@@ -159,8 +165,12 @@
 </header>
 
 <main lang={ui.lang}>
-	{@render children()}
-	<SegnalaLink page />
+	{#if account.session && account.access?.suspended}
+		<Sospeso />
+	{:else}
+		{@render children()}
+		<SegnalaLink page />
+	{/if}
 </main>
 <Segnala />
 

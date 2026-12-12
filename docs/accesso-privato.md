@@ -23,7 +23,17 @@ Vedere la lista (editor SQL):
 select email, interest, pair, who, lang, source, created_at from waitlist where unsubscribed_at is null order by created_at;
 ```
 
-## Dare una prova omaggio a qualcuno
+## Dare una prova omaggio a qualcuno (dal pannello, da dicembre 2026)
+Pannello admin **/admin** (solo account in `app_admin`): «Crea un account di prova» con l'email, oppure «Crea prova»
+accanto a chi è in lista d'attesa. L'invito parte dal Worker (`/api/admin/invito`, chiave `SUPABASE_SECRET_KEY` nel Worker x7).
+- Un account di prova ha accesso completo; se non entra nel portale per **7 giorni o più** si sospende da solo
+  (`db/009_account_prova.sql`: tabella `account_access`, funzioni `access_touch`, `my_access`).
+- Chi è sospeso vede solo «Il tuo account è sospeso» (con info@paroloop.com) e il Worker non gli dà più i contenuti a pagamento.
+- Dal pannello: elenco di tutti gli account con stato (admin, in prova, sospeso, abbonato), ultimo accesso, minuti attivi,
+  pagine, parole, attività; pulsanti Sospendi / Riattiva / Metti in prova / Togli dalla prova, nota.
+- Riattivare una prova le ridà 7 giorni da oggi. Gli admin non si possono sospendere.
+
+### Il vecchio modo, a mano (se il pannello non va)
 1. Supabase → Authentication → Users → **Add user → Send invitation** con la sua email (funziona anche con le iscrizioni chiuse).
 2. Se deve vedere tutto: `update account_profile set subscribed = true where user_id = (select id from auth.users where email = '…');`
    (dopo che la persona è entrata la prima volta e ha scelto Famiglia/Adulto/Scuola).

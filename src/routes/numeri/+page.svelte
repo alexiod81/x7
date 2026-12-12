@@ -2,7 +2,7 @@
 	// Pagina dei numeri, solo per gli admin (tabella app_admin in Supabase): QR, visite, account, abbonati.
 	import { supabase } from '#lib/supabase';
 	import { account } from '#lib/account.svelte';
-	import LoginGate from '../../lib/LoginGate.svelte';
+	import AdminGate from '../../lib/admin/AdminGate.svelte';
 	type Row = Record<string, string | number>;
 	type Stats = {
 		days: number; visits: number; visitors: number; qr_scans: number; qr_visitors: number;
@@ -27,7 +27,7 @@
 <svelte:head><title>Paroloop · Numeri</title></svelte:head>
 
 <h1>I numeri di Paroloop</h1>
-<LoginGate what="questa pagina">
+<AdminGate>
 	<p class="per">Periodo:
 		{#each [7, 30, 90, 365] as d (d)}<button type="button" class:on={days === d} onclick={() => (days = d)}>{d} giorni</button>{/each}
 	</p>
@@ -63,7 +63,7 @@
 		<table><tbody>{#each stats.events as r (r.type)}<tr><td>{r.type}</td><td>{r.n}</td></tr>{:else}<tr><td>Ancora nessuna attività</td></tr>{/each}</tbody></table>
 		<p class="note">Le visite sono anonime: si conta un codice casuale del dispositivo, senza dati personali. «Dal QR» = prima pagina della visita è una pagina del libro aperta senza provenienza.</p>
 	{/if}
-</LoginGate>
+</AdminGate>
 
 <style>
 	h1 { font-size: 1.5rem; margin: 0.5rem 0; }
