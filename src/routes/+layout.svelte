@@ -9,6 +9,7 @@
 	import { page } from '$app/state';
 	import { afterNavigate, goto } from '$app/navigation';
 	import { logVisit } from '#lib/visite';
+	import { startTempo } from '#lib/tempo';
 	import { isPublicPath } from '#lib/site';
 	import { markFromPath, syncAccount } from '#lib/mappa.svelte';
 	import NavIcon from '../lib/mappa/NavIcon.svelte';
@@ -18,13 +19,14 @@
 	import '@fontsource/nunito/700.css';
 	import '@fontsource/nunito/800.css';
 	import '@fontsource/baloo-2/800.css';
+	onMount(() => startTempo());
 	onMount(() => {
 		initSettings();
 		initUi();
 		void initAccount();
 	});
 	/** Pagine comuni a tutti i corsi: il menu resta quello del corso scelto, la lingua segue il profilo. */
-	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci', '/segnalazioni', '/lista-attesa'];
+	const NEUTRAL = ['/', '/profili', '/abbonamento', '/numeri', '/prova-voci', '/segnalazioni', '/lista-attesa', '/progressi'];
 	const isNeutral = (p: string) => NEUTRAL.includes(p) || p === '/ponte' || p.startsWith('/ponte/') || !pairOfPath(p);
 	let saved = $state<string | null>(null);
 	let last = $state<Track | null>(null);

@@ -69,8 +69,11 @@
 			<small>{kids ? L('gioca con mamma o papà, ognuno nella sua lingua', 'играй с мамой или папой, каждый на своём языке', 'play with a parent, each in your own language') : L('un adulto e un bambino, ognuno nella sua lingua', 'взрослый и ребёнок, каждый на своём языке', 'an adult and a child, each in their language')}</small>
 		</a>
 	</div>
+	{#if account.session && account.learners.length}
+		<p class="prog"><a href="/progressi">📊 {L('I tuoi progressi', 'Твой прогресс', 'Your progress')} ▸</a>{#if fam.length}<a href="/progressi?vista=famiglia">👨‍👩‍👧 {L('Pannello genitore', 'Панель родителя', 'Parent panel')} ▸</a>{/if}</p>
+	{/if}
 	{#if fam.length}
-		<h2 class="famh">{L('In famiglia', 'В семье', 'In the family')}</h2>
+		<h2 class="famh"><a href="/progressi?vista=famiglia">{L('In famiglia', 'В семье', 'In the family')}</a></h2>
 		<ul class="family">
 			{#each fam as f (f.id)}
 				<li class:me={f.id === account.activeId}><strong>{f.name}</strong><small>{gp(f.track)?.from.toUpperCase()} → {gp(f.track)?.to.toUpperCase()} · {L('tappa', 'этап', 'stop')} {f.tappa} · {f.steps} {L('passi', 'шагов', 'steps')}</small></li>
@@ -98,6 +101,9 @@
 	.bar i { display: block; height: 100%; background: #6fcf8f; }
 	.hint { color: var(--muted); }
 	.famh { font-size: 1.05rem; margin: 1rem 0 0.4rem; }
+	.famh a { color: var(--ink); }
+	.prog { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.7rem 0 0; }
+	.prog a { background: white; border: 2px solid var(--ink); border-radius: 999px; padding: 0.2rem 0.8rem; color: var(--ink); font-weight: 800; text-decoration: none; }
 	.family { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 	.family li { background: white; border: 2px solid var(--ink); border-radius: 12px; padding: 0.35rem 0.7rem; }
 	.family li.me { background: #ffe2ad; }

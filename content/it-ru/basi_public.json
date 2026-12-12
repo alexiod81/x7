@@ -174,5 +174,64 @@
   "n": 15,
   "ready": true,
   "idea": "«Мне нравится» по-итальянски строится как в русском: «Mi piace il gelato» = «Мне нравится мороженое». Если нравится много вещей — piacciono."
+ },
+ {
+  "slug": "passato",
+  "icon": "⏪",
+  "title": "Что я сделал: passato prossimo",
+  "units": [
+   2,
+   3
+  ],
+  "n": 16,
+  "ready": true,
+  "idea": "Чтобы рассказать, что было, итальянцы чаще всего говорят passato prossimo: «помощник» avere или essere + форма глагола на -ato, -uto, -ito. Ho mangiato = я поел."
+ },
+ {
+  "slug": "verbi-utili",
+  "icon": "🧰",
+  "title": "Хочу, могу, должен, иду, делаю",
+  "units": [
+   2,
+   3
+  ],
+  "n": 17,
+  "ready": true,
+  "idea": "Самые нужные глаголы — неправильные: volere (хотеть), potere (мочь), dovere (быть должным), andare (идти), fare (делать), venire (приходить), stare (быть, находиться). После volere, potere, dovere — глагол в начальной форме: Voglio giocare."
+ },
+ {
+  "slug": "riflessivi",
+  "icon": "🪞",
+  "title": "Mi chiamo, mi lavo: возвратные глаголы",
+  "units": [
+   1,
+   3
+  ],
+  "n": 18,
+  "ready": true,
+  "idea": "Некоторые глаголы говорят с маленьким словом mi, ti, si…: «Mi chiamo Dario» (дословно «я себя зову»). Это как русское -ся: mi lavo = я моюсь."
+ },
+ {
+  "slug": "ore-date",
+  "icon": "🕒",
+  "title": "Который час? Дни и даты",
+  "units": [
+   3
+  ],
+  "n": 19,
+  "ready": true,
+  "idea": "Время: «Sono le tre» = три часа (с артиклем le, потому что «часы» во множественном числе), но «È l’una» = час. Дни недели и месяцы пишутся с маленькой буквы."
+ },
+ {
+  "slug": "imperativo",
+  "icon": "📣",
+  "title": "Guarda! Vieni! Как попросить и позвать",
+  "units": [
+   2,
+   3
+  ],
+  "n": 20,
+  "ready": true,
+  "idea": "Чтобы попросить или позвать: глагол на -are → -a (guarda!), на -ere/-ire → -i (prendi! senti!). Вежливо (Lei) — наоборот: guardi!, prenda! Отрицание с tu: non + начальная форма: non correre!"
  }
 ]
