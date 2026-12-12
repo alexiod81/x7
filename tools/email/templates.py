@@ -21,7 +21,7 @@ def code_box(token):
 
 def page(preheader, title, intro, action, after, en_ru, link=None):
     fallback = '' if not link else f'''<p style="margin:18px 0 0;font-size:13px;line-height:1.5;color:{MUTED}">Il pulsante non funziona? Copia questo indirizzo nel browser:<br>
-<a href="{link}" style="color:{BLUE};word-break:break-all">{link}</a></p>'''
+<span style="color:{INK};word-break:break-all">{link}</span></p>'''
     return f'''<!DOCTYPE html>
 <html lang="it" xmlns="http://www.w3.org/1999/xhtml">
 <head>
