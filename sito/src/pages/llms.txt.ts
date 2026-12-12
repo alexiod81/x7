@@ -22,7 +22,7 @@ Fatti principali:
 - Contatto: info@paroloop.com. Sito: ${SITE}. Portale: ${APP}.
 
 ## Pagine principali
-- [Home](${SITE}/): il metodo in breve: le lingue si imparano in famiglia
+- [Home](${SITE}/): il metodo in breve: imparare le lingue ad ogni età, anche in famiglia
 - [Imparare in famiglia](${SITE}/famiglie): perché funziona leggere insieme ai figli, la routine di 10 minuti, domande dei genitori
 - [Come funziona](${SITE}/metodo): libro, QR, audio, carte e ripasso
 - [Imparare il russo](${SITE}/russo): alfabeto, prime parole e prima storia, gratis
