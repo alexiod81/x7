@@ -8,6 +8,7 @@
 		assess, record, canRecord, hasConsent, giveConsent, revokeConsent, verdict, level, target,
 		PronunciaError, type Pair, type Recording, type Result
 	} from '#lib/pronuncia';
+	import { letters } from '#lib/alphabet';
 
 	let {
 		text,
@@ -73,6 +74,30 @@
 		}
 	}
 	const v = $derived(res ? verdict(res) : null);
+	// lettere da migliorare (giallo/rosso) con il consiglio di pronuncia: il colore da solo non basta (alessio 12/12)
+	const IOT = 'яеёю';
+	const weak = $derived.by(() => {
+		if (!res?.heard) return [];
+		const out: { letters: string; score: number; tip: string; href?: string }[] = [];
+		for (const w of res.words) {
+			w.sounds.forEach((s, i) => {
+				if (s.score == null || s.score >= 80) return;
+				if (pair === 'en-it') {
+					out.push({ letters: s.letters, score: s.score, tip: s.ipa ? `qui c’è il suono /${s.ipa}/: ascolta il modello e ripeti piano.` : 'ascolta il modello e ripeti piano.' });
+					return;
+				}
+				const low = s.letters.toLowerCase();
+				const l = letters.find((x) => x.lower === low[0]);
+				const prev = (w.sounds[i - 1]?.letters ?? '').toLowerCase();
+				let tip = l ? `si dice ${l.sound_it}.` : 'ascolta il modello e ripeti piano.';
+				if (l && IOT.includes(low[0]) && prev && !'аеёиоуыэюяьъ'.includes(prev.slice(-1)))
+					tip = `dopo una consonante «${l.lower}» la rende morbida (la lingua sale verso il palato) e poi suona «${l.ours.replace(/^i/, '')}»: ${prev.slice(-1)}${l.lower} ≈ «${(letters.find((x) => x.lower === prev.slice(-1))?.ours ?? '').split(/[ ,(]/)[0]}i${l.ours.replace(/^i/, '')}».`;
+				if (low.endsWith('ь')) tip += ' Il segno ь rende morbida la consonante: la lingua sale verso il palato.';
+				out.push({ letters: s.letters, score: s.score, tip, href: l ? `/alfabeto/${l.slug}` : undefined });
+			});
+		}
+		return out.sort((a, b) => a.score - b.score).slice(0, 3);
+	});
 	const focusScore = $derived.by(() => {
 		if (!res || !focus) return null;
 		const hits = res.words.flatMap((w) => w.sounds).filter((x) =>
@@ -124,6 +149,14 @@
 					{:else}<span class={`l ${level(w.score)}`}>{w.text}</span>{/if}
 				</p>
 			{/each}
+			{#if weak.length}
+				<div class="weak">
+					<p class="wt">{res.score >= 85 ? 'Molto bene! Solo un dettaglio da curare:' : 'Da curare:'}</p>
+					{#each weak as x (x.letters + x.score)}
+						<p><span class={`l ${level(x.score)}`} {lang}>{x.letters}</span> {x.score}/100: {x.tip}{#if x.href} <a href={x.href}>Allenati su questa lettera</a>{/if}</p>
+					{/each}
+				</div>
+			{/if}
 			{#if focus && focusScore != null}<p class={`focus ${level(focusScore)}`}>{t('pr.focus', { n: focus.name })} <b>{focusScore}/100</b></p>{/if}
 			{#if res.heard}<p class="small">{t('pr.heard')} <span {lang}>«{res.heard}»</span></p>{/if}
 			{@const lg = t('pr.legend').split(/\{\/?[gyr]\}/)}<p class="small legend">{lg[0]}<span class="l ok">{lg[1]}</span>{lg[2]}<span class="l quasi">{lg[3]}</span>{lg[4]}<span class="l no">{lg[5]}</span>{lg[6]}</p>
@@ -171,6 +204,10 @@
 	.l.quasi { color: #b45309; background: #fef3c7; }
 	.l.no { color: #b91c1c; background: #fee2e2; text-decoration: underline wavy; }
 	.legend .l { font-weight: 700; }
+	.weak { text-align: left; background: #fffbeb; border-radius: 12px; padding: 0.4rem 0.8rem; margin: 0.4rem 0; font-size: 0.9rem; }
+	.weak p { margin: 0.25rem 0; }
+	.weak .wt { font-weight: 700; }
+	.weak .l { font-size: 1.2rem; font-weight: 800; }
 	.focus { font-size: 0.95rem; margin: 0.2rem 0; }
 	.focus.ok b { color: #15803d; }
 	.focus.quasi b { color: #b45309; }
