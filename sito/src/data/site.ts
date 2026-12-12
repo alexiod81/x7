@@ -18,7 +18,7 @@ export const LINKS = {
 };
 
 /** Pagine gratuite del portale pensate per Google (12/12/2026): una per ricerca molto frequente. Stesso elenco di src/lib/seo/pagine.ts del portale. */
-export const FREE_PAGES: { lang: 'en' | 'ru'; path: string; label: string; emoji: string; desc: string }[] = [
+export const FREE_PAGES: { lang: 'en' | 'ru' | 'it'; path: string; label: string; emoji: string; desc: string }[] = [
   { lang: 'en', path: '/it-en/giorni-della-settimana', label: 'Giorni della settimana in inglese', emoji: '📅', desc: 'pronuncia, abbreviazioni e da dove vengono i nomi' },
   { lang: 'en', path: '/it-en/alfabeto', label: 'Alfabeto inglese', emoji: '🔤', desc: 'le 26 lettere con audio e lo spelling del tuo nome' },
   { lang: 'en', path: '/it-en/mesi', label: 'Mesi dell’anno in inglese', emoji: '🗓️', desc: 'stagioni, date e come dire il tuo compleanno' },
@@ -28,7 +28,13 @@ export const FREE_PAGES: { lang: 'en' | 'ru'; path: string; label: string; emoji
   { lang: 'ru', path: '/it-ru/frasi', label: 'Frasi in russo', emoji: '💬', desc: 'ti amo, mi manchi, auguri, non capisco' },
   { lang: 'ru', path: '/it-ru/corsivo', label: 'Corsivo russo', emoji: '✍️', desc: 'le lettere scritte a mano e il tuo nome in corsivo' },
   { lang: 'ru', path: '/it-ru/numeri', label: 'Numeri in russo', emoji: '🔢', desc: 'scrivi un numero e lo leggiamo; 2 года o 5 лет?' },
-  { lang: 'ru', path: '/it-ru/tastiera', label: 'Tastiera russa online', emoji: '⌨️', desc: 'scrivi in cirillico dalla tastiera italiana' }
+  { lang: 'ru', path: '/it-ru/tastiera', label: 'Tastiera russa online', emoji: '⌨️', desc: 'scrivi in cirillico dalla tastiera italiana' },
+  // in inglese, per chi parla inglese e impara l'italiano (13/12/2026)
+  { lang: 'it', path: '/en-it/greetings', label: 'Italian greetings', emoji: '👋', desc: 'hello, good morning, goodnight, how are you, with audio' },
+  { lang: 'it', path: '/en-it/phrases', label: 'Common Italian phrases', emoji: '💬', desc: 'thank you, please, I love you, happy birthday' },
+  { lang: 'it', path: '/en-it/numbers', label: 'Italian numbers', emoji: '🔢', desc: 'type a number and hear it in Italian; ventuno or ventiuno?' },
+  { lang: 'it', path: '/en-it/alphabet', label: 'The Italian alphabet', emoji: '🔤', desc: '21 letters, their names and how to spell your name' },
+  { lang: 'it', path: '/en-it/family', label: 'Italian family words', emoji: '👪', desc: 'nonna, nonno, mamma, papà, pet names for children' }
 ];
 
 /** Lista d'attesa: stessa funzione del portale (db/007_lista_attesa.sql). Chiave pubblica: i dati sono protetti dalle regole del database.

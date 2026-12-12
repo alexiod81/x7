@@ -4,6 +4,7 @@
 	import { tr3 } from '#lib/i18n.svelte';
 	import { SITE } from '#lib/site';
 	import Flag from '../../lib/Flag.svelte';
+	import SeoLinks from '../../lib/seo/SeoLinks.svelte';
 	import Oggi from '../../lib/mappa/Oggi.svelte';
 	import type { PairId } from '#lib/pairs';
 	let { data } = $props();
@@ -18,7 +19,7 @@
 		desc: { it: '', ru: 'Итальянский язык для русскоговорящих родителей и детей в Италии: книги с картинками на двух языках, произношение русскими буквами, карточки, игры и курс A1 с объяснениями на русском.', en: 'Italian for English-speaking parents and children: bilingual picture books, easy pronunciation, word cards, games and an A1 course explained in English.' },
 		where: { it: '', ru: 'Итальянский · объяснения на русском', en: 'Italian · explained in English' },
 		h1: { it: '', ru: 'Итальянский для всей семьи', en: 'Italian for the whole family' },
-		lead: { it: '', ru: 'Для мам и пап, которые говорят по-русски и живут в Италии (или собираются). Те же книги, что читают ваши дети, — только теперь вы учите итальянский, а они русский. С нуля (A0) до A1, произношение написано русскими буквами с ударением.', en: 'For parents who speak English and want Italian at home. The same books your children read — but now you learn Italian while they learn English. From zero (A0) to A1, with easy pronunciation and the stress marked.' },
+		lead: { it: '', ru: 'Для мам и пап, которые говорят по-русски и живут в Италии (или собираются). Те же книги, что читают ваши дети, — только теперь вы учите итальянский, а они русский. С нуля (A0) до A1, произношение написано русскими буквами с ударением.', en: 'For English-speaking families who want Italian at home: Italian–English couples, families with Italian roots or nonni in Italy, and anyone moving to Italy. Parents and children read the same bilingual books, and each learns the language they need: Italian, English, or a bit of both. From zero (A0) to A1, with easy pronunciation and the stress marked.' },
 		how_h: { it: '', ru: 'Как это работает в семье', en: 'How it works at home' },
 		how: { it: '', ru: 'Каждый член семьи — свой профиль. Ребёнок учит русский (курс «Русский»), мама или папа — итальянский (этот курс). Подписка «Семья» одна на всех и работает в обе стороны.', en: 'Each family member has a profile. Children learn English (the “English” course), parents learn Italian (this course). One Family subscription covers everyone, in both directions.' },
 		sounds: { it: '', ru: 'Звуки итальянского', en: 'Sounds of Italian' },
@@ -81,6 +82,7 @@
 	{/each}
 </ul>
 <p><a href={`${B}/parole`}>{x('all_cards')}</a></p>
+{#if l === 'en'}<SeoLinks lang="it" />{/if}
 
 <style>
 	.where { color: #6b7280; font-size: 0.85rem; margin: 0.4rem 0 0; }

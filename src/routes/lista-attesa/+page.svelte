@@ -1,6 +1,12 @@
 <script lang="ts">
 	import ListaAttesa from '../../lib/ListaAttesa.svelte';
-	import { tr3 } from '#lib/i18n.svelte';
+	import { tr3, setUi } from '#lib/i18n.svelte';
+	import { onMount } from 'svelte';
+	// dal sito in inglese o in russo: ?lang=en|ru apre la pagina in quella lingua
+	onMount(() => {
+		const l = new URLSearchParams(location.search).get('lang');
+		if (l === 'en' || l === 'ru' || l === 'it') setUi(l);
+	});
 	const x = (it: string, ru: string, en: string) => tr3({ it, ru, en });
 </script>
 

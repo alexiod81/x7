@@ -1,7 +1,7 @@
 ---
 /** Elenco delle pagine gratuite del portale per una lingua (inglese o russo). */
 import { APP, FREE_PAGES } from '../data/site';
-interface Props { lang: 'en' | 'ru'; title?: string }
+interface Props { lang: 'en' | 'ru' | 'it'; title?: string }
 const { lang, title = 'Gratis, subito' } = Astro.props;
 const list = FREE_PAGES.filter((p) => p.lang === lang);
 ---

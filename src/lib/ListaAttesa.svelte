@@ -17,7 +17,7 @@
 	let done = $state(false);
 	let err = $state('');
 	onMount(() => {
-		const p = pairOfPath(location.pathname)?.id ?? localStorage.getItem('x7.pair');
+		const p = pairOfPath(location.pathname)?.id ?? new URLSearchParams(location.search).get('pair') ?? localStorage.getItem('x7.pair');
 		if (p === 'it-en' || p === 'it-ru' || p === 'ru-it' || p === 'en-it') pair = p;
 	});
 	async function send(e: Event) {

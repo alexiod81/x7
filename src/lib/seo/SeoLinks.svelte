@@ -1,7 +1,7 @@
 <script lang="ts">
 	// Link alle pagine gratuite (SEO) di una lingua: home del corso ed Esplora.
-	import { SEO_PAGES } from './pagine';
-	let { lang, title = 'Pagine gratuite, per tutti' }: { lang: 'en' | 'ru'; title?: string } = $props();
+	import { SEO_PAGES, type SeoLang } from './pagine';
+	let { lang, title = lang === 'it' ? 'Free pages for everyone' : 'Pagine gratuite, per tutti' }: { lang: SeoLang; title?: string } = $props();
 	const list = $derived(SEO_PAGES.filter((p) => p.lang === lang));
 </script>
 

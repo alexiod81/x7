@@ -1,0 +1,1891 @@
+{
+ "greetings": {
+  "hello": [
+   {
+    "it": "Ciao!",
+    "en": "Hi! / Bye!",
+    "pron": "CHOW!",
+    "img": "/img/parole/C-101.webp",
+    "note": "informal: friends, family, children"
+   },
+   {
+    "it": "Salve!",
+    "en": "Hello!",
+    "pron": "SAHL-veh!",
+    "img": null,
+    "note": "polite but light: shops, someone you don't know well"
+   },
+   {
+    "it": "Buongiorno!",
+    "en": "Good morning! / Hello!",
+    "pron": "Bwohn-JOHR-noh!",
+    "img": "/img/parole/C-634.webp",
+    "note": "polite, until early afternoon"
+   },
+   {
+    "it": "Ehi!",
+    "en": "Hey!",
+    "pron": "EH-ee!",
+    "img": null,
+    "note": "very informal"
+   }
+  ],
+  "time": [
+   {
+    "it": "Buongiorno!",
+    "en": "Good morning!",
+    "pron": "Bwohn-JOHR-noh!",
+    "img": "/img/parole/C-634.webp",
+    "note": "from waking up until lunch or early afternoon"
+   },
+   {
+    "it": "Buon pomeriggio!",
+    "en": "Good afternoon!",
+    "pron": "Bwohn poh-meh-REEJ-joh!",
+    "img": "/img/parole/C-E161.svg",
+    "note": "mostly when leaving, not as a hello"
+   },
+   {
+    "it": "Buonasera!",
+    "en": "Good evening!",
+    "pron": "Bwoh-nah-SEH-rah!",
+    "img": "/img/parole/C-E162.svg",
+    "note": "from mid-afternoon (around 4–5 pm) onwards, also as a hello"
+   },
+   {
+    "it": "Buonanotte!",
+    "en": "Goodnight!",
+    "pron": "Bwoh-nah-NOHT-teh!",
+    "img": "/img/parole/C-705.webp",
+    "note": "only when going to bed or leaving late at night"
+   }
+  ],
+  "howareyou": [
+   {
+    "it": "Come stai?",
+    "en": "How are you? (informal)",
+    "pron": "KOH-meh STAH-ee?",
+    "img": "/img/parole/C-539.webp",
+    "note": "to a friend, a child, family"
+   },
+   {
+    "it": "Come sta?",
+    "en": "How are you? (formal)",
+    "pron": "KOH-meh stah?",
+    "img": null,
+    "note": "to an adult you call «Lei»"
+   },
+   {
+    "it": "Come va?",
+    "en": "How's it going?",
+    "pron": "KOH-meh vah?",
+    "img": null,
+    "note": "works with everyone"
+   },
+   {
+    "it": "Tutto bene?",
+    "en": "All good?",
+    "pron": "TOOT-toh BEH-neh?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Bene, grazie. E tu?",
+    "en": "Fine, thanks. And you?",
+    "pron": "BEH-neh, GRAH-tsyeh. Eh too?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Benissimo!",
+    "en": "Very well! Great!",
+    "pron": "Beh-NEES-see-moh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Così così.",
+    "en": "So-so.",
+    "pron": "Koh-SEE koh-SEE.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Non c'è male.",
+    "en": "Not bad.",
+    "pron": "Nohn cheh MAH-leh.",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "meet": [
+   {
+    "it": "Come ti chiami?",
+    "en": "What's your name? (informal)",
+    "pron": "KOH-meh tee KYAH-mee?",
+    "img": "/img/parole/C-343.webp",
+    "note": ""
+   },
+   {
+    "it": "Come si chiama?",
+    "en": "What's your name? (formal)",
+    "pron": "KOH-meh see KYAH-mah?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Mi chiamo Luca.",
+    "en": "My name is Luca.",
+    "pron": "Mee KYAH-moh LOO-kah.",
+    "img": "/img/parole/C-E158.svg",
+    "note": ""
+   },
+   {
+    "it": "Piacere!",
+    "en": "Nice to meet you!",
+    "pron": "Pyah-CHEH-reh!",
+    "img": "/img/parole/C-E160.svg",
+    "note": ""
+   },
+   {
+    "it": "Di dove sei?",
+    "en": "Where are you from?",
+    "pron": "Dee DOH-veh sehy?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Sono inglese. / Sono americana.",
+    "en": "I'm English. / I'm American (woman).",
+    "pron": "SOH-noh een-GLEH-seh. / SOH-noh ah-meh-ree-KAH-nah.",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "bye": [
+   {
+    "it": "Ciao, ciao!",
+    "en": "Bye-bye!",
+    "pron": "CHOW, CHOW!",
+    "img": "/img/parole/C-102.webp",
+    "note": "informal"
+   },
+   {
+    "it": "Arrivederci!",
+    "en": "Goodbye!",
+    "pron": "Ahr-ree-veh-DEHR-chee!",
+    "img": "/img/parole/C-342.webp",
+    "note": "polite, works with everyone"
+   },
+   {
+    "it": "ArrivederLa!",
+    "en": "Goodbye! (very formal)",
+    "pron": "Ahr-ree-veh-DEHR-lah!",
+    "img": null,
+    "note": "to one person you call «Lei»"
+   },
+   {
+    "it": "A dopo!",
+    "en": "See you later!",
+    "pron": "Ah DOH-poh!",
+    "img": null,
+    "note": "later today"
+   },
+   {
+    "it": "A domani!",
+    "en": "See you tomorrow!",
+    "pron": "Ah doh-MAH-nee!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Ci vediamo!",
+    "en": "See you!",
+    "pron": "Chee veh-DYAH-moh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "A presto!",
+    "en": "See you soon!",
+    "pron": "Ah PREH-stoh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Buona giornata!",
+    "en": "Have a nice day!",
+    "pron": "BWOH-nah johr-NAH-tah!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Buona serata!",
+    "en": "Have a nice evening!",
+    "pron": "BWOH-nah seh-RAH-tah!",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "home": [
+   {
+    "it": "Buongiorno, tesoro!",
+    "en": "Good morning, sweetheart!",
+    "pron": "Bwohn-JOHR-noh, teh-SOH-roh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Ben svegliato! / Ben svegliata!",
+    "en": "Good morning! (lit. well woken, to a boy / girl)",
+    "pron": "Behn zveh-LYAH-toh! / Behn zveh-LYAH-tah!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Ciao, nonna!",
+    "en": "Hi, Grandma!",
+    "pron": "CHOW, NOHN-nah!",
+    "img": "/img/parole/C-209.webp",
+    "note": ""
+   },
+   {
+    "it": "Bentornato a casa!",
+    "en": "Welcome home! (to a boy or man)",
+    "pron": "Behn-tohr-NAH-toh ah KAH-sah!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Buonanotte, sogni d'oro!",
+    "en": "Goodnight, sweet dreams! (lit. golden dreams)",
+    "pron": "Bwoh-nah-NOHT-teh, SOH-nyee DOH-roh!",
+    "img": "/img/parole/C-705.webp",
+    "note": ""
+   },
+   {
+    "it": "Dormi bene!",
+    "en": "Sleep well!",
+    "pron": "DOHR-mee BEH-neh!",
+    "img": null,
+    "note": ""
+   }
+  ]
+ },
+ "phrases": {
+  "thanks": [
+   {
+    "it": "Grazie!",
+    "en": "Thank you! / Thanks!",
+    "pron": "GRAH-tsyeh!",
+    "img": "/img/parole/C-205.webp",
+    "note": ""
+   },
+   {
+    "it": "Grazie mille!",
+    "en": "Thanks a lot! (lit. a thousand thanks)",
+    "pron": "GRAH-tsyeh MEEL-leh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Grazie tante!",
+    "en": "Thank you so much!",
+    "pron": "GRAH-tsyeh TAHN-teh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Prego!",
+    "en": "You're welcome!",
+    "pron": "PREH-goh!",
+    "img": "/img/parole/C-206.webp",
+    "note": "also «please, go ahead» when you let someone in"
+   },
+   {
+    "it": "Di niente. / Figurati!",
+    "en": "Don't mention it. / No worries!",
+    "pron": "Dee NYEHN-teh. / Fee-goo-RAH-tee!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Per favore.",
+    "en": "Please.",
+    "pron": "Pehr fah-VOH-reh.",
+    "img": null,
+    "note": "«per piacere» means the same"
+   },
+   {
+    "it": "Scusa! / Mi scusi!",
+    "en": "Sorry! / Excuse me! (informal / formal)",
+    "pron": "SKOO-sah! / Mee SKOO-see!",
+    "img": "/img/parole/C-237.webp",
+    "note": ""
+   },
+   {
+    "it": "Mi dispiace.",
+    "en": "I'm sorry.",
+    "pron": "Mee dee-SPYAH-cheh.",
+    "img": null,
+    "note": "for real regret, not to get attention"
+   },
+   {
+    "it": "Permesso?",
+    "en": "May I? / Excuse me",
+    "pron": "Pehr-MEHS-soh?",
+    "img": null,
+    "note": "when you enter someone's home or squeeze past"
+   }
+  ],
+  "love": [
+   {
+    "it": "Ti voglio bene.",
+    "en": "I love you. (family, friends, children)",
+    "pron": "Tee VOH-lyoh BEH-neh.",
+    "img": null,
+    "note": "the everyday «I love you» between parents, children, grandparents and friends"
+   },
+   {
+    "it": "Ti amo.",
+    "en": "I love you. (romantic)",
+    "pron": "Tee AH-moh.",
+    "img": null,
+    "note": "only for a partner"
+   },
+   {
+    "it": "Ti voglio un mondo di bene!",
+    "en": "I love you so, so much! (lit. a world of good)",
+    "pron": "Tee VOH-lyoh oon MOHN-doh dee BEH-neh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Anch'io ti voglio bene.",
+    "en": "I love you too.",
+    "pron": "Ahn-KEE-oh tee VOH-lyoh BEH-neh.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Mi manchi.",
+    "en": "I miss you.",
+    "pron": "Mee MAHN-kee.",
+    "img": null,
+    "note": "word for word: you are missing to me"
+   },
+   {
+    "it": "Un bacio!",
+    "en": "A kiss! / Love,",
+    "pron": "Oon BAH-choh!",
+    "img": null,
+    "note": "how families end a call or a message"
+   },
+   {
+    "it": "Un abbraccio forte!",
+    "en": "A big hug!",
+    "pron": "Oon ahb-BRAHCH-choh FOHR-teh!",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "birthday": [
+   {
+    "it": "Buon compleanno!",
+    "en": "Happy birthday!",
+    "pron": "Bwohn kohm-pleh-AHN-noh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Tanti auguri!",
+    "en": "Best wishes! / Happy birthday!",
+    "pron": "TAHN-tee ahw-GOO-ree!",
+    "img": null,
+    "note": "the most common birthday greeting"
+   },
+   {
+    "it": "Auguri!",
+    "en": "Congratulations! Best wishes!",
+    "pron": "Ahw-GOO-ree!",
+    "img": null,
+    "note": "for any celebration"
+   },
+   {
+    "it": "Quanti anni compi?",
+    "en": "How old are you turning?",
+    "pron": "KWAHN-tee AHN-nee KOHM-pee?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Compio sette anni!",
+    "en": "I'm turning seven!",
+    "pron": "KOHM-pyoh SEHT-teh AHN-nee!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Buon onomastico!",
+    "en": "Happy name day!",
+    "pron": "Bwohn oh-noh-MAH-stee-koh!",
+    "img": null,
+    "note": "many Italian families celebrate their saint's day too"
+   }
+  ],
+  "occasions": [
+   {
+    "it": "Buon Natale!",
+    "en": "Merry Christmas!",
+    "pron": "Bwohn Nah-TAH-leh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Buon anno! / Felice anno nuovo!",
+    "en": "Happy New Year!",
+    "pron": "Bwohn AHN-noh! / Feh-LEE-cheh AHN-noh NWOH-voh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Buona Pasqua!",
+    "en": "Happy Easter!",
+    "pron": "BWOH-nah PAH-skwah!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Buon appetito!",
+    "en": "Enjoy your meal!",
+    "pron": "Bwohn ahp-peh-TEE-toh!",
+    "img": "/img/parole/C-441.webp",
+    "note": "said before every meal"
+   },
+   {
+    "it": "Salute!",
+    "en": "Bless you! / Cheers!",
+    "pron": "Sah-LOO-teh!",
+    "img": null,
+    "note": "after a sneeze and when clinking glasses"
+   },
+   {
+    "it": "Cin cin!",
+    "en": "Cheers!",
+    "pron": "Cheen cheen!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "In bocca al lupo!",
+    "en": "Good luck! (lit. into the wolf's mouth)",
+    "pron": "Een BOHK-kah ahl LOO-poh!",
+    "img": null,
+    "note": "the answer is «Crepi!» (may it die), never «grazie»"
+   },
+   {
+    "it": "Bravo! / Brava!",
+    "en": "Well done! (to a boy / girl)",
+    "pron": "BRAH-voh! / BRAH-vah!",
+    "img": "/img/parole/C-529.webp",
+    "note": ""
+   },
+   {
+    "it": "Buon viaggio!",
+    "en": "Have a good trip!",
+    "pron": "Bwohn VYAHJ-joh!",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "survival": [
+   {
+    "it": "Non capisco.",
+    "en": "I don't understand.",
+    "pron": "Nohn kah-PEE-skoh.",
+    "img": "/img/parole/C-E758.svg",
+    "note": ""
+   },
+   {
+    "it": "Può ripetere, per favore?",
+    "en": "Could you repeat, please?",
+    "pron": "Pwoh ree-PEH-teh-reh, pehr fah-VOH-reh?",
+    "img": "/img/parole/C-E759.svg",
+    "note": ""
+   },
+   {
+    "it": "Più piano, per favore.",
+    "en": "More slowly, please.",
+    "pron": "Pyoo PYAH-noh, pehr fah-VOH-reh.",
+    "img": "/img/parole/C-E760.svg",
+    "note": ""
+   },
+   {
+    "it": "Parla inglese?",
+    "en": "Do you speak English? (formal)",
+    "pron": "PAHR-lah een-GLEH-seh?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Come si dice … in italiano?",
+    "en": "How do you say … in Italian?",
+    "pron": "KOH-meh see DEE-cheh … een ee-tah-LYAH-noh?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Cosa vuol dire?",
+    "en": "What does it mean?",
+    "pron": "KOH-sah vwohl DEE-reh?",
+    "img": "/img/parole/C-E762.svg",
+    "note": ""
+   },
+   {
+    "it": "Quanto costa?",
+    "en": "How much is it?",
+    "pron": "KWAHN-toh KOH-stah?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Dov'è il bagno?",
+    "en": "Where is the toilet?",
+    "pron": "Doh-VEH eel BAH-nyoh?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Il conto, per favore.",
+    "en": "The bill (check), please.",
+    "pron": "Eel KOHN-toh, pehr fah-VOH-reh.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Vorrei un gelato.",
+    "en": "I'd like an ice cream.",
+    "pron": "Vohr-REHY oon jeh-LAH-toh.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Mi aiuti, per favore?",
+    "en": "Can you help me, please?",
+    "pron": "Mee ah-YOO-tee, pehr fah-VOH-reh?",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "home": [
+   {
+    "it": "A tavola!",
+    "en": "Dinner's ready! (lit. to the table)",
+    "pron": "Ah TAH-voh-lah!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Lavati le mani!",
+    "en": "Wash your hands!",
+    "pron": "LAH-vah-tee leh MAH-nee!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Andiamo!",
+    "en": "Let's go!",
+    "pron": "Ahn-DYAH-moh!",
+    "img": "/img/parole/C-138.webp",
+    "note": ""
+   },
+   {
+    "it": "Dai, sbrigati!",
+    "en": "Come on, hurry up!",
+    "pron": "Dahy, ZBREE-gah-tee!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Basta!",
+    "en": "That's enough!",
+    "pron": "BAH-stah!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Che bello!",
+    "en": "How lovely!",
+    "pron": "Keh BEHL-loh!",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Ti è piaciuto?",
+    "en": "Did you like it?",
+    "pron": "Tee eh pyah-CHOO-toh?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "È ora di dormire.",
+    "en": "It's time for bed.",
+    "pron": "Eh OH-rah dee dohr-MEE-reh.",
+    "img": null,
+    "note": ""
+   }
+  ]
+ },
+ "family": {
+  "core": [
+   {
+    "it": "la mamma",
+    "en": "mum (mom)",
+    "pron": "lah MAHM-mah",
+    "img": "/img/parole/C-207.webp",
+    "note": ""
+   },
+   {
+    "it": "il papà",
+    "en": "dad",
+    "pron": "eel pah-PAH",
+    "img": "/img/parole/C-208.webp",
+    "note": ""
+   },
+   {
+    "it": "la madre",
+    "en": "mother",
+    "pron": "lah MAH-dreh",
+    "img": "/img/parole/C-E207.svg",
+    "note": ""
+   },
+   {
+    "it": "il padre",
+    "en": "father",
+    "pron": "eel PAH-dreh",
+    "img": "/img/parole/C-E206.svg",
+    "note": ""
+   },
+   {
+    "it": "i genitori",
+    "en": "parents",
+    "pron": "ee jeh-nee-TOH-ree",
+    "img": "/img/parole/C-E205.svg",
+    "note": ""
+   },
+   {
+    "it": "il figlio",
+    "en": "son",
+    "pron": "eel FEE-lyoh",
+    "img": "/img/parole/C-E201.svg",
+    "note": ""
+   },
+   {
+    "it": "la figlia",
+    "en": "daughter",
+    "pron": "lah FEE-lyah",
+    "img": "/img/parole/C-E202.svg",
+    "note": ""
+   },
+   {
+    "it": "i figli",
+    "en": "children (sons and daughters)",
+    "pron": "ee FEE-lyee",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "il fratello",
+    "en": "brother",
+    "pron": "eel frah-TEHL-loh",
+    "img": "/img/parole/C-211.webp",
+    "note": ""
+   },
+   {
+    "it": "la sorella",
+    "en": "sister",
+    "pron": "lah soh-REHL-lah",
+    "img": "/img/parole/C-212.webp",
+    "note": ""
+   },
+   {
+    "it": "il bambino",
+    "en": "boy, child",
+    "pron": "eel bahm-BEE-noh",
+    "img": "/img/parole/C-214.webp",
+    "note": ""
+   },
+   {
+    "it": "la bambina",
+    "en": "girl",
+    "pron": "lah bahm-BEE-nah",
+    "img": "/img/parole/C-215.webp",
+    "note": ""
+   },
+   {
+    "it": "il neonato",
+    "en": "baby",
+    "pron": "eel neh-oh-NAH-toh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "la famiglia",
+    "en": "family",
+    "pron": "lah fah-MEE-lyah",
+    "img": "/img/parole/C-213.webp",
+    "note": ""
+   }
+  ],
+  "grand": [
+   {
+    "it": "la nonna",
+    "en": "grandma, grandmother",
+    "pron": "lah NOHN-nah",
+    "img": "/img/parole/C-209.webp",
+    "note": ""
+   },
+   {
+    "it": "il nonno",
+    "en": "grandpa, grandfather",
+    "pron": "eel NOHN-noh",
+    "img": "/img/parole/C-210.webp",
+    "note": ""
+   },
+   {
+    "it": "i nonni",
+    "en": "grandparents",
+    "pron": "ee NOHN-nee",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "il nipote",
+    "en": "grandson (also nephew)",
+    "pron": "eel nee-POH-teh",
+    "img": "/img/parole/C-E210.svg",
+    "note": ""
+   },
+   {
+    "it": "la nipote",
+    "en": "granddaughter (also niece)",
+    "pron": "lah nee-POH-teh",
+    "img": "/img/parole/C-E211.svg",
+    "note": ""
+   },
+   {
+    "it": "la bisnonna",
+    "en": "great-grandmother",
+    "pron": "lah bee-ZNOHN-nah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "il bisnonno",
+    "en": "great-grandfather",
+    "pron": "eel bee-ZNOHN-noh",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "wider": [
+   {
+    "it": "lo zio",
+    "en": "uncle",
+    "pron": "loh TSEE-oh",
+    "img": "/img/parole/C-E208.svg",
+    "note": ""
+   },
+   {
+    "it": "la zia",
+    "en": "aunt",
+    "pron": "lah TSEE-ah",
+    "img": "/img/parole/C-E209.svg",
+    "note": ""
+   },
+   {
+    "it": "il cugino",
+    "en": "cousin (male)",
+    "pron": "eel koo-JEE-noh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "la cugina",
+    "en": "cousin (female)",
+    "pron": "lah koo-JEE-nah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "il marito",
+    "en": "husband",
+    "pron": "eel mah-REE-toh",
+    "img": "/img/parole/C-E203.svg",
+    "note": ""
+   },
+   {
+    "it": "la moglie",
+    "en": "wife",
+    "pron": "lah MOH-lyeh",
+    "img": "/img/parole/C-E204.svg",
+    "note": ""
+   },
+   {
+    "it": "il suocero",
+    "en": "father-in-law",
+    "pron": "eel SWOH-cheh-roh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "la suocera",
+    "en": "mother-in-law",
+    "pron": "lah SWOH-cheh-rah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "il cognato",
+    "en": "brother-in-law",
+    "pron": "eel koh-NYAH-toh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "la cognata",
+    "en": "sister-in-law",
+    "pron": "lah koh-NYAH-tah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "il genero",
+    "en": "son-in-law",
+    "pron": "eel JEH-neh-roh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "la nuora",
+    "en": "daughter-in-law",
+    "pron": "lah NWOH-rah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "il parente",
+    "en": "relative",
+    "pron": "eel pah-REHN-teh",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "names": [
+   {
+    "it": "nonna / nonno",
+    "en": "the standard: grandma / grandpa",
+    "pron": "NOHN-nah / NOHN-noh",
+    "img": "/img/parole/C-209.webp",
+    "note": ""
+   },
+   {
+    "it": "nonnina / nonnino",
+    "en": "granny / grandad (sweet, small)",
+    "pron": "nohn-NEE-nah / nohn-NEE-noh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "nonna Rosa / nonno Pino",
+    "en": "Grandma Rosa / Grandpa Pino: first name after",
+    "pron": "NOHN-nah ROH-sah / NOHN-noh PEE-noh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "mammina / papino",
+    "en": "mummy / daddy",
+    "pron": "mahm-MEE-nah / pah-PEE-noh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "babbo",
+    "en": "dad (in Tuscany)",
+    "pron": "BAHB-boh",
+    "img": null,
+    "note": "also in Babbo Natale, Father Christmas"
+   },
+   {
+    "it": "zietta / zione",
+    "en": "auntie / big uncle",
+    "pron": "TSYEHT-tah / TSYOH-neh",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "pet": [
+   {
+    "it": "tesoro",
+    "en": "treasure, sweetheart",
+    "pron": "teh-SOH-roh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "amore",
+    "en": "love",
+    "pron": "ah-MOH-reh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "piccolo / piccola",
+    "en": "little one",
+    "pron": "PEEK-koh-loh / PEEK-koh-lah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "cucciolo / cucciola",
+    "en": "puppy, cub",
+    "pron": "KOOCH-choh-loh / KOOCH-choh-lah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "stellina",
+    "en": "little star",
+    "pron": "stehl-LEE-nah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "patatino / patatina",
+    "en": "little potato",
+    "pron": "pah-tah-TEE-noh / pah-tah-TEE-nah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "topolino",
+    "en": "little mouse",
+    "pron": "toh-poh-LEE-noh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "cuore mio",
+    "en": "my heart",
+    "pron": "KWOH-reh MEE-oh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "bello di mamma",
+    "en": "mummy's beautiful boy",
+    "pron": "BEHL-loh dee MAHM-mah",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "sentences": [
+   {
+    "it": "Questa è mia nonna.",
+    "en": "This is my grandma.",
+    "pron": "KWEH-stah eh MEE-ah NOHN-nah.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Questo è mio fratello.",
+    "en": "This is my brother.",
+    "pron": "KWEH-stoh eh MEE-oh frah-TEHL-loh.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Ho due sorelle.",
+    "en": "I have two sisters.",
+    "pron": "Oh dweh soh-REHL-leh.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Sono figlio unico. / Sono figlia unica.",
+    "en": "I'm an only child. (boy / girl)",
+    "pron": "SOH-noh FEE-lyoh OO-nee-koh. / SOH-noh FEE-lyah OO-nee-kah.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Come si chiama tua mamma?",
+    "en": "What's your mum's name?",
+    "pron": "KOH-meh see KYAH-mah TOO-ah MAHM-mah?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "I nonni vivono in Italia.",
+    "en": "My grandparents live in Italy.",
+    "pron": "Ee NOHN-nee VEE-voh-noh een Ee-TAH-lyah.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Andiamo dalla nonna!",
+    "en": "Let's go to Grandma's!",
+    "pron": "Ahn-DYAH-moh DAHL-lah NOHN-nah!",
+    "img": null,
+    "note": ""
+   }
+  ]
+ },
+ "alphabet": [
+  {
+   "l": "A",
+   "name": "a",
+   "pron": "ah",
+   "city": "Ancona",
+   "cityPron": "Ahn-KOH-nah",
+   "foreign": false,
+   "ex": {
+    "it": "albero",
+    "en": "tree",
+    "pron": "AHL-beh-roh",
+    "img": "/img/parole/C-330.webp"
+   }
+  },
+  {
+   "l": "B",
+   "name": "bi",
+   "pron": "bee",
+   "city": "Bologna",
+   "cityPron": "Boh-LOH-nyah",
+   "foreign": false,
+   "ex": {
+    "it": "barca",
+    "en": "boat",
+    "pron": "BAHR-kah",
+    "img": "/img/parole/C-123.webp"
+   }
+  },
+  {
+   "l": "C",
+   "name": "ci",
+   "pron": "chee",
+   "city": "Como",
+   "cityPron": "KOH-moh",
+   "foreign": false,
+   "ex": {
+    "it": "cane",
+    "en": "dog",
+    "pron": "KAH-neh",
+    "img": "/img/parole/C-225.webp"
+   }
+  },
+  {
+   "l": "D",
+   "name": "di",
+   "pron": "dee",
+   "city": "Domodossola",
+   "cityPron": "Doh-moh-DOHS-soh-lah",
+   "foreign": false,
+   "ex": {
+    "it": "delfino",
+    "en": "dolphin",
+    "pron": "dehl-FEE-noh",
+    "img": "/img/parole/C-108.webp"
+   }
+  },
+  {
+   "l": "E",
+   "name": "e",
+   "pron": "eh",
+   "city": "Empoli",
+   "cityPron": "EHM-poh-lee",
+   "foreign": false,
+   "ex": {
+    "it": "elfo",
+    "en": "elf",
+    "pron": "EHL-foh",
+    "img": "/img/parole/C-114.webp"
+   }
+  },
+  {
+   "l": "F",
+   "name": "effe",
+   "pron": "EHF-feh",
+   "city": "Firenze",
+   "cityPron": "Fee-REHN-tseh",
+   "foreign": false,
+   "ex": {
+    "it": "fragola",
+    "en": "strawberry",
+    "pron": "FRAH-goh-lah",
+    "img": "/img/parole/C-422.webp"
+   }
+  },
+  {
+   "l": "G",
+   "name": "gi",
+   "pron": "jee",
+   "city": "Genova",
+   "cityPron": "JEH-noh-vah",
+   "foreign": false,
+   "ex": {
+    "it": "gatto",
+    "en": "cat",
+    "pron": "GAHT-toh",
+    "img": "/img/parole/C-223.webp"
+   }
+  },
+  {
+   "l": "H",
+   "name": "acca",
+   "pron": "AHK-kah",
+   "city": "hotel",
+   "cityPron": "oh-TEHL",
+   "foreign": false,
+   "ex": {
+    "it": "hobby",
+    "en": "hobby",
+    "pron": "OHB-bee",
+    "img": "/img/parole/C-E737.svg"
+   }
+  },
+  {
+   "l": "I",
+   "name": "i",
+   "pron": "ee",
+   "city": "Imola",
+   "cityPron": "EE-moh-lah",
+   "foreign": false,
+   "ex": {
+    "it": "isola",
+    "en": "island",
+    "pron": "EE-soh-lah",
+    "img": "/img/parole/C-E172.svg"
+   }
+  },
+  {
+   "l": "J",
+   "name": "i lunga",
+   "pron": "ee LOON-gah",
+   "city": "jolly",
+   "cityPron": "JOH-lee",
+   "foreign": true,
+   "ex": {
+    "it": "jeans",
+    "en": "jeans",
+    "pron": "jeens",
+    "img": "/img/parole/C-E523.svg"
+   }
+  },
+  {
+   "l": "K",
+   "name": "cappa",
+   "pron": "KAHP-pah",
+   "city": "kappa",
+   "cityPron": "KAHP-pah",
+   "foreign": true,
+   "ex": {
+    "it": "koala",
+    "en": "koala",
+    "pron": "koh-AH-lah",
+    "img": "/img/parole/C-109.webp"
+   }
+  },
+  {
+   "l": "L",
+   "name": "elle",
+   "pron": "EHL-leh",
+   "city": "Livorno",
+   "cityPron": "Lee-VOHR-noh",
+   "foreign": false,
+   "ex": {
+    "it": "lumaca",
+    "en": "snail",
+    "pron": "loo-MAH-kah",
+    "img": "/img/parole/C-115.webp"
+   }
+  },
+  {
+   "l": "M",
+   "name": "emme",
+   "pron": "EHM-meh",
+   "city": "Milano",
+   "cityPron": "Mee-LAH-noh",
+   "foreign": false,
+   "ex": {
+    "it": "mamma",
+    "en": "mum",
+    "pron": "MAHM-mah",
+    "img": "/img/parole/C-207.webp"
+   }
+  },
+  {
+   "l": "N",
+   "name": "enne",
+   "pron": "EHN-neh",
+   "city": "Napoli",
+   "cityPron": "NAH-poh-lee",
+   "foreign": false,
+   "ex": {
+    "it": "nonna",
+    "en": "grandma",
+    "pron": "NOHN-nah",
+    "img": "/img/parole/C-209.webp"
+   }
+  },
+  {
+   "l": "O",
+   "name": "o",
+   "pron": "oh",
+   "city": "Otranto",
+   "cityPron": "OH-trahn-toh",
+   "foreign": false,
+   "ex": {
+    "it": "orso",
+    "en": "bear",
+    "pron": "OHR-soh",
+    "img": "/img/parole/C-E372.svg"
+   }
+  },
+  {
+   "l": "P",
+   "name": "pi",
+   "pron": "pee",
+   "city": "Palermo",
+   "cityPron": "Pah-LEHR-moh",
+   "foreign": false,
+   "ex": {
+    "it": "pesce",
+    "en": "fish",
+    "pron": "PEH-sheh",
+    "img": "/img/parole/C-127.webp"
+   }
+  },
+  {
+   "l": "Q",
+   "name": "cu",
+   "pron": "koo",
+   "city": "Quarto",
+   "cityPron": "KWAHR-toh",
+   "foreign": false,
+   "ex": {
+    "it": "quadro",
+    "en": "picture",
+    "pron": "KWAH-droh",
+    "img": "/img/parole/C-720.webp"
+   }
+  },
+  {
+   "l": "R",
+   "name": "erre",
+   "pron": "EHR-reh",
+   "city": "Roma",
+   "cityPron": "ROH-mah",
+   "foreign": false,
+   "ex": {
+    "it": "robot",
+    "en": "robot",
+    "pron": "ROH-boht",
+    "img": "/img/parole/C-113.webp"
+   }
+  },
+  {
+   "l": "S",
+   "name": "esse",
+   "pron": "EHS-seh",
+   "city": "Savona",
+   "cityPron": "Sah-VOH-nah",
+   "foreign": false,
+   "ex": {
+    "it": "sole",
+    "en": "sun",
+    "pron": "SOH-leh",
+    "img": "/img/parole/C-133.webp"
+   }
+  },
+  {
+   "l": "T",
+   "name": "ti",
+   "pron": "tee",
+   "city": "Torino",
+   "cityPron": "Toh-REE-noh",
+   "foreign": false,
+   "ex": {
+    "it": "torta",
+    "en": "cake",
+    "pron": "TOHR-tah",
+    "img": "/img/parole/C-228.webp"
+   }
+  },
+  {
+   "l": "U",
+   "name": "u",
+   "pron": "oo",
+   "city": "Udine",
+   "cityPron": "OO-dee-neh",
+   "foreign": false,
+   "ex": {
+    "it": "uovo",
+    "en": "egg",
+    "pron": "WOH-voh",
+    "img": "/img/parole/C-439.webp"
+   }
+  },
+  {
+   "l": "V",
+   "name": "vu",
+   "pron": "voo",
+   "city": "Venezia",
+   "cityPron": "Veh-NEH-tsyah",
+   "foreign": false,
+   "ex": {
+    "it": "violino",
+    "en": "violin",
+    "pron": "vyoh-LEE-noh",
+    "img": "/img/parole/C-719.webp"
+   }
+  },
+  {
+   "l": "W",
+   "name": "doppia vu",
+   "pron": "DOHP-pyah voo",
+   "city": "Washington",
+   "cityPron": "WOH-sheeng-tohn",
+   "foreign": true,
+   "ex": null
+  },
+  {
+   "l": "X",
+   "name": "ics",
+   "pron": "eeks",
+   "city": "xilofono",
+   "cityPron": "ksee-LOH-foh-noh",
+   "foreign": true,
+   "ex": null
+  },
+  {
+   "l": "Y",
+   "name": "ipsilon",
+   "pron": "EEP-see-lohn",
+   "city": "yogurt",
+   "cityPron": "YOH-goort",
+   "foreign": true,
+   "ex": null
+  },
+  {
+   "l": "Z",
+   "name": "zeta",
+   "pron": "DZEH-tah",
+   "city": "Zara",
+   "cityPron": "DZAH-rah",
+   "foreign": false,
+   "ex": {
+    "it": "zaino",
+    "en": "backpack",
+    "pron": "DZAH-ee-noh",
+    "img": "/img/parole/C-315.webp"
+   }
+  }
+ ],
+ "numbers": {
+  "table": [
+   {
+    "n": 0,
+    "it": "zero",
+    "pron": "DZEH-roh",
+    "img": "/img/parole/C-E624.svg"
+   },
+   {
+    "n": 1,
+    "it": "uno",
+    "pron": "OO-noh",
+    "img": "/img/parole/C-601.webp"
+   },
+   {
+    "n": 2,
+    "it": "due",
+    "pron": "dweh",
+    "img": "/img/parole/C-602.webp"
+   },
+   {
+    "n": 3,
+    "it": "tre",
+    "pron": "treh",
+    "img": "/img/parole/C-603.webp"
+   },
+   {
+    "n": 4,
+    "it": "quattro",
+    "pron": "KWAHT-troh",
+    "img": "/img/parole/C-604.webp"
+   },
+   {
+    "n": 5,
+    "it": "cinque",
+    "pron": "CHEEN-kweh",
+    "img": "/img/parole/C-605.webp"
+   },
+   {
+    "n": 6,
+    "it": "sei",
+    "pron": "SEH-ee",
+    "img": "/img/parole/C-606.webp"
+   },
+   {
+    "n": 7,
+    "it": "sette",
+    "pron": "SEHT-teh",
+    "img": "/img/parole/C-607.webp"
+   },
+   {
+    "n": 8,
+    "it": "otto",
+    "pron": "OHT-toh",
+    "img": "/img/parole/C-608.webp"
+   },
+   {
+    "n": 9,
+    "it": "nove",
+    "pron": "NOH-veh",
+    "img": "/img/parole/C-609.webp"
+   },
+   {
+    "n": 10,
+    "it": "dieci",
+    "pron": "DYEH-chee",
+    "img": "/img/parole/C-610.webp"
+   },
+   {
+    "n": 11,
+    "it": "undici",
+    "pron": "OON-dee-chee",
+    "img": "/img/parole/C-E601.svg"
+   },
+   {
+    "n": 12,
+    "it": "dodici",
+    "pron": "DOH-dee-chee",
+    "img": "/img/parole/C-E602.svg"
+   },
+   {
+    "n": 13,
+    "it": "tredici",
+    "pron": "TREH-dee-chee",
+    "img": "/img/parole/C-E603.svg"
+   },
+   {
+    "n": 14,
+    "it": "quattordici",
+    "pron": "kwaht-TOHR-dee-chee",
+    "img": "/img/parole/C-E604.svg"
+   },
+   {
+    "n": 15,
+    "it": "quindici",
+    "pron": "KWEEN-dee-chee",
+    "img": "/img/parole/C-E605.svg"
+   },
+   {
+    "n": 16,
+    "it": "sedici",
+    "pron": "SEH-dee-chee",
+    "img": "/img/parole/C-E606.svg"
+   },
+   {
+    "n": 17,
+    "it": "diciassette",
+    "pron": "dee-chahs-SEHT-teh",
+    "img": "/img/parole/C-E607.svg"
+   },
+   {
+    "n": 18,
+    "it": "diciotto",
+    "pron": "dee-CHOHT-toh",
+    "img": "/img/parole/C-E608.svg"
+   },
+   {
+    "n": 19,
+    "it": "diciannove",
+    "pron": "dee-chahn-NOH-veh",
+    "img": "/img/parole/C-E609.svg"
+   },
+   {
+    "n": 20,
+    "it": "venti",
+    "pron": "VEHN-tee",
+    "img": "/img/parole/C-E610.svg"
+   },
+   {
+    "n": 21,
+    "it": "ventuno",
+    "pron": "vehn-TOO-noh",
+    "img": null
+   },
+   {
+    "n": 22,
+    "it": "ventidue",
+    "pron": "vehn-TEE-dweh",
+    "img": null
+   },
+   {
+    "n": 23,
+    "it": "ventitré",
+    "pron": "vehn-tee-TREH",
+    "img": null
+   },
+   {
+    "n": 24,
+    "it": "ventiquattro",
+    "pron": "vehn-tee-KWAHT-troh",
+    "img": null
+   },
+   {
+    "n": 25,
+    "it": "venticinque",
+    "pron": "vehn-tee-CHEEN-kweh",
+    "img": null
+   },
+   {
+    "n": 26,
+    "it": "ventisei",
+    "pron": "vehn-tee-SEH-ee",
+    "img": null
+   },
+   {
+    "n": 27,
+    "it": "ventisette",
+    "pron": "vehn-tee-SEHT-teh",
+    "img": null
+   },
+   {
+    "n": 28,
+    "it": "ventotto",
+    "pron": "vehn-TOHT-toh",
+    "img": null
+   },
+   {
+    "n": 29,
+    "it": "ventinove",
+    "pron": "vehn-tee-NOH-veh",
+    "img": null
+   },
+   {
+    "n": 30,
+    "it": "trenta",
+    "pron": "TREHN-tah",
+    "img": null
+   },
+   {
+    "n": 40,
+    "it": "quaranta",
+    "pron": "kwah-RAHN-tah",
+    "img": null
+   },
+   {
+    "n": 50,
+    "it": "cinquanta",
+    "pron": "cheen-KWAHN-tah",
+    "img": null
+   },
+   {
+    "n": 60,
+    "it": "sessanta",
+    "pron": "sehs-SAHN-tah",
+    "img": null
+   },
+   {
+    "n": 70,
+    "it": "settanta",
+    "pron": "seht-TAHN-tah",
+    "img": null
+   },
+   {
+    "n": 80,
+    "it": "ottanta",
+    "pron": "oht-TAHN-tah",
+    "img": null
+   },
+   {
+    "n": 90,
+    "it": "novanta",
+    "pron": "noh-VAHN-tah",
+    "img": null
+   },
+   {
+    "n": 100,
+    "it": "cento",
+    "pron": "CHEHN-toh",
+    "img": null
+   }
+  ],
+  "parts": {
+   "zero": "DZEH-roh",
+   "uno": "OO-noh",
+   "due": "dweh",
+   "tre": "treh",
+   "quattro": "KWAHT-troh",
+   "cinque": "CHEEN-kweh",
+   "sei": "SEH-ee",
+   "sette": "SEHT-teh",
+   "otto": "OHT-toh",
+   "nove": "NOH-veh",
+   "dieci": "DYEH-chee",
+   "undici": "OON-dee-chee",
+   "dodici": "DOH-dee-chee",
+   "tredici": "TREH-dee-chee",
+   "quattordici": "kwaht-TOHR-dee-chee",
+   "quindici": "KWEEN-dee-chee",
+   "sedici": "SEH-dee-chee",
+   "diciassette": "dee-chahs-SEHT-teh",
+   "diciotto": "dee-CHOHT-toh",
+   "diciannove": "dee-chahn-NOH-veh",
+   "un": "oon",
+   "tré": "treh",
+   "venti": "VEHN-tee",
+   "trenta": "TREHN-tah",
+   "quaranta": "kwah-RAHN-tah",
+   "cinquanta": "cheen-KWAHN-tah",
+   "sessanta": "sehs-SAHN-tah",
+   "settanta": "seht-TAHN-tah",
+   "ottanta": "oht-TAHN-tah",
+   "novanta": "noh-VAHN-tah",
+   "vent": "vehnt",
+   "trent": "trehnt",
+   "quarant": "kwah-rahnt",
+   "cinquant": "cheen-kwahnt",
+   "sessant": "sehs-sahnt",
+   "settant": "seht-tahnt",
+   "ottant": "oht-tahnt",
+   "novant": "noh-vahnt",
+   "cento": "CHEHN-toh",
+   "mille": "MEEL-leh",
+   "mila": "MEE-lah",
+   "milione": "mee-LYOH-neh",
+   "milioni": "mee-LYOH-nee",
+   "e": "eh",
+   "cent": "chehnt"
+  },
+  "big": [
+   {
+    "it": "cento",
+    "en": "a hundred",
+    "pron": "CHEHN-toh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "duecento",
+    "en": "two hundred",
+    "pron": "dweh-CHEHN-toh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "mille",
+    "en": "a thousand",
+    "pron": "MEEL-leh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "duemila",
+    "en": "two thousand",
+    "pron": "dweh-MEE-lah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "diecimila",
+    "en": "ten thousand",
+    "pron": "dyeh-chee-MEE-lah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "centomila",
+    "en": "a hundred thousand",
+    "pron": "chehn-toh-MEE-lah",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "un milione",
+    "en": "a million",
+    "pron": "oon mee-LYOH-neh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "due milioni",
+    "en": "two million",
+    "pron": "dweh mee-LYOH-nee",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "un miliardo",
+    "en": "a billion",
+    "pron": "oon mee-LYAHR-doh",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "ords": [
+   {
+    "it": "primo",
+    "en": "first",
+    "pron": "PREE-moh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "secondo",
+    "en": "second",
+    "pron": "seh-KOHN-doh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "terzo",
+    "en": "third",
+    "pron": "TEHR-tsoh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "quarto",
+    "en": "fourth",
+    "pron": "KWAHR-toh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "quinto",
+    "en": "fifth",
+    "pron": "KWEEN-toh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "sesto",
+    "en": "sixth",
+    "pron": "SEH-stoh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "settimo",
+    "en": "seventh",
+    "pron": "seht-TEE-moh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "ottavo",
+    "en": "eighth",
+    "pron": "oht-TAH-voh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "nono",
+    "en": "ninth",
+    "pron": "NOH-noh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "decimo",
+    "en": "tenth",
+    "pron": "DEH-chee-moh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "undicesimo",
+    "en": "eleventh",
+    "pron": "oon-dee-cheh-SEE-moh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "ventesimo",
+    "en": "twentieth",
+    "pron": "vehn-teh-SEE-moh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "centesimo",
+    "en": "hundredth",
+    "pron": "chehn-teh-SEE-moh",
+    "img": null,
+    "note": ""
+   }
+  ],
+  "use": [
+   {
+    "it": "Quanti anni hai?",
+    "en": "How old are you?",
+    "pron": "KWAHN-tee AHN-nee AH-ee?",
+    "img": "/img/parole/C-241.webp",
+    "note": ""
+   },
+   {
+    "it": "Ho sei anni.",
+    "en": "I'm six (years old).",
+    "pron": "Oh SEH-ee AHN-nee.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Quanto costa?",
+    "en": "How much is it?",
+    "pron": "KWAHN-toh KOH-stah?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Costa tre euro e cinquanta.",
+    "en": "It's three euros fifty.",
+    "pron": "KOH-stah treh EHW-roh eh cheen-KWAHN-tah.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Che ore sono?",
+    "en": "What time is it?",
+    "pron": "Keh OH-reh SOH-noh?",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Sono le due e mezza.",
+    "en": "It's half past two.",
+    "pron": "SOH-noh leh dweh eh MEHD-dzah.",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Il primo maggio",
+    "en": "The first of May",
+    "pron": "Eel PREE-moh MAHJ-joh",
+    "img": null,
+    "note": ""
+   },
+   {
+    "it": "Il due giugno",
+    "en": "The second of June",
+    "pron": "Eel dweh JOO-nyoh",
+    "img": null,
+    "note": ""
+   }
+  ]
+ }
+}

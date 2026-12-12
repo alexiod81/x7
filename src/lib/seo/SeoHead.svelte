@@ -9,7 +9,7 @@
 		crumb: [{ name: string; path: string }, string];
 		faq?: { q: string; a: string }[];
 		/** lingua insegnata */
-		lang: 'en' | 'ru';
+		lang: 'en' | 'ru' | 'it';
 		img?: string;
 	} = $props();
 	const url = $derived(SITE + path);
@@ -29,12 +29,12 @@
 			name: title,
 			description: desc,
 			url,
-			inLanguage: 'it',
-			learningResourceType: 'Lezione interattiva',
+			inLanguage: lang === 'it' ? 'en' : 'it',
+			learningResourceType: lang === 'it' ? 'Interactive lesson' : 'Lezione interattiva',
 			educationalLevel: 'A1',
 			isAccessibleForFree: true,
-			teaches: lang === 'en' ? 'Inglese (lingua inglese, livello A0–A1)' : 'Russo (lingua russa, livello A0–A1)',
-			audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: 'Bambini, famiglie e adulti di lingua italiana' },
+			teaches: lang === 'it' ? 'Italian language, level A0–A1' : lang === 'en' ? 'Inglese (lingua inglese, livello A0–A1)' : 'Russo (lingua russa, livello A0–A1)',
+			audience: { '@type': 'EducationalAudience', educationalRole: 'student', audienceType: lang === 'it' ? 'English-speaking children, families and adults, including bilingual Italian–English families' : 'Bambini, famiglie e adulti di lingua italiana' },
 			provider: { '@type': 'Organization', name: 'Paroloop', url: 'https://paroloop.com' }
 		},
 		...(faq.length
@@ -51,7 +51,7 @@
 	<meta property="og:title" content={title} />
 	<meta property="og:description" content={desc} />
 	<meta property="og:url" content={url} />
-	<meta property="og:locale" content="it_IT" />
+	<meta property="og:locale" content={lang === 'it' ? 'en_GB' : 'it_IT'} />
 	{#if img}<meta property="og:image" content={SITE + img} />{/if}
 	{@html ld(data)}
 </svelte:head>

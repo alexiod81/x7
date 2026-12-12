@@ -47,7 +47,7 @@
 		<a href={i.href} class={`c-${i.k}`}><span class="ic"><ExploreIcon k={i.k} /></span><span class="tx"><strong>{L3(i.t)}</strong><small>{L3(i.d)}</small></span></a>
 	{/each}
 </div>
-{#if t === 'it-en' || t === 'it-ru'}<SeoLinks lang={t === 'it-en' ? 'en' : 'ru'} title="Pagine veloci, gratis per tutti" />{/if}
+{#if t === 'it-en' || t === 'it-ru'}<SeoLinks lang={t === 'it-en' ? 'en' : 'ru'} title="Pagine veloci, gratis per tutti" />{:else if t === 'en-it'}<SeoLinks lang="it" title="Quick free pages for everyone" />{/if}
 
 <style>
 	h1 { font-size: 1.6rem; margin: 0.4rem 0; }

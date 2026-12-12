@@ -2,7 +2,11 @@
 	// Gioco a scelta multipla per le pagine SEO: 10 domande a caso, punteggio, ricomincia.
 	// Ogni domanda: testo (o colore/immagine), cosa far sentire, opzioni e la giusta.
 	import type { Q } from './seo';
-	let { make, title = 'Gioca', n = 10 }: { make: () => Q[]; title?: string; n?: number } = $props();
+	// en: interfaccia in inglese (pagine /en-it per chi parla inglese e impara l'italiano)
+	let { make, title = 'Gioca', n = 10, en = false }: { make: () => Q[]; title?: string; n?: number; en?: boolean } = $props();
+	const T = $derived(en
+		? { intro: `${n} questions, one at a time. Play as a family: a grown-up reads, the child taps the answer.`, start: 'Start', perfect: 'Perfect!', good: 'Very good!', retry: 'Try again: the questions change every time.', again: 'Play again', listen: '🔊 Listen', right: '✅ Right!', was: '❌ It was:', next: 'Next', score: 'See your score' }
+		: { intro: `${n} domande, una alla volta. Si gioca in famiglia: un adulto legge, il bambino tocca la risposta.`, start: 'Comincia', perfect: 'Perfetto!', good: 'Molto bene!', retry: 'Riprova: le domande cambiano ogni volta.', again: 'Gioca ancora', listen: '🔊 Ascolta', right: '✅ Giusto!', was: '❌ Era:', next: 'Avanti', score: 'Vedi il punteggio' });
 	const mix = <T,>(a: T[]) => a.map((x) => [Math.random(), x] as const).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 	let qs = $state<Q[]>([]);
 	let i = $state(0);
@@ -32,12 +36,12 @@
 <section class="quiz">
 	<h2>🎲 {title}</h2>
 	{#if !started}
-		<p class="muted">{n} domande, una alla volta. Si gioca in famiglia: un adulto legge, il bambino tocca la risposta.</p>
-		<button class="go" onclick={start}>Comincia</button>
+		<p class="muted">{T.intro}</p>
+		<button class="go" onclick={start}>{T.start}</button>
 	{:else if !cur}
 		<p class="score">⭐ {score} / {qs.length}</p>
-		<p class="muted">{score === qs.length ? 'Perfetto!' : score >= qs.length * 0.7 ? 'Molto bene!' : 'Riprova: le domande cambiano ogni volta.'}</p>
-		<button class="go" onclick={start}>Gioca ancora</button>
+		<p class="muted">{score === qs.length ? T.perfect : score >= qs.length * 0.7 ? T.good : T.retry}</p>
+		<button class="go" onclick={start}>{T.again}</button>
 	{:else}
 		<p class="bar"><span>{i + 1} / {qs.length}</span><span>⭐ {score}</span></p>
 		<div class="q">
@@ -45,7 +49,7 @@
 			{#if cur.img}<img src={cur.img} alt="" width="90" height="90" />{/if}
 			<p class="qt" class:cur={cur.font}>{cur.q}</p>
 			{#if cur.sub}<p class="muted">{cur.sub}</p>{/if}
-			{#if cur.say}<button class="again" onclick={() => cur.say?.()}>🔊 Ascolta</button>{/if}
+			{#if cur.say}<button class="again" onclick={() => cur.say?.()}>{T.listen}</button>{/if}
 		</div>
 		<div class="opts">
 			{#each cur.opts as o (o)}
@@ -53,8 +57,8 @@
 			{/each}
 		</div>
 		{#if picked !== null}
-			<p class="res">{picked === cur.ok ? '✅ Giusto!' : `❌ Era: ${cur.ok}`}</p>
-			<button class="go" onclick={next}>{i + 1 < qs.length ? 'Avanti' : 'Vedi il punteggio'}</button>
+			<p class="res">{picked === cur.ok ? T.right : `${T.was} ${cur.ok}`}</p>
+			<button class="go" onclick={next}>{i + 1 < qs.length ? T.next : T.score}</button>
 		{/if}
 	{/if}
 </section>
