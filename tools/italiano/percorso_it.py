@@ -173,6 +173,7 @@ from percorso_it_3_7 import U37
 U.extend(U37)
 
 from percorso_it_scrittura import W
+from percorso_it_letture import R
 
 def build(lang):
     k = 0 if lang == "ru" else 1
@@ -206,6 +207,9 @@ def build(lang):
                           for t, s, lines in u["dialogues"]],
             "exercises": [ex(e, f"u{u['unit']}e") for e in u["exercises"]],
             "test": [ex(e, f"u{u['unit']}t") for e in u["test"]],
+            **({"readings": [{"title": t, "intro": pick(intro), "lines": [cell(l) for l in lines],
+                              "questions": [{"type": "choice", "q": pick(q["q"]), "options": q["options"], "answer": q["answer"]} for q in qs]}
+                             for t, intro, lines, qs in R[u["unit"]]]} if u["unit"] in R else {}),
             **({"writing": [{"task": pick(t), "use": use, "model": [cell(pick(l)) for l in model]} for t, use, model in W[u["unit"]]]} if u["unit"] in W else {}),
         })
     out = os.path.join(ROOT, "content", f"it-{lang}")
