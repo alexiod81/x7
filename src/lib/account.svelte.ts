@@ -142,7 +142,7 @@ export async function loadAccount() {
 }
 
 /** Segna l'accesso di oggi e legge lo stato dell'account (una prova ferma da 7 giorni qui diventa sospesa).
- *  Se la migrazione 008 non c'è ancora, nessuno risulta sospeso. */
+ *  Se la migrazione 009 non c'è ancora, nessuno risulta sospeso. */
 export async function touchAccess() {
 	if (!supabase || !account.session) return;
 	const was = account.access?.suspended;

@@ -212,7 +212,7 @@ async function adminInvite(request, env) {
 		headers: { ...headers, Prefer: 'resolution=merge-duplicates,return=minimal' },
 		body: JSON.stringify(row)
 	});
-	if (!up.ok) return json({ error: 'Invito inviato, ma non sono riuscito a segnarlo come prova (manca db/008?).', id: userId }, 502);
+	if (!up.ok) return json({ error: 'Invito inviato, ma non sono riuscito a segnarlo come prova (manca db/009?).', id: userId }, 502);
 	// segna nella lista d'attesa che la prova è stata data (se c'era)
 	await fetch(`${SUPABASE_URL}/rest/v1/waitlist?email=eq.${encodeURIComponent(email)}`, {
 		method: 'PATCH',
