@@ -1,6 +1,6 @@
 # X7
 
-Portale di prova per imparare il russo partendo dall'italiano, collegato ai libri tramite QR.
+Portale Paroloop («Due lingue, una famiglia»): italiano, russo e inglese nei due sensi, collegato ai libri tramite QR.
 Progetto privato: il nome definitivo del marchio non compare mai in questo repository.
 
 ## Cosa c'è adesso (v0.1)
