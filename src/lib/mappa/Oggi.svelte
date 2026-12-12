@@ -44,7 +44,7 @@
 		</a>
 		<a class="tile fam" href={`/ponte/${getPair(t)!.sub}`}>
 			<strong>{L('Insieme: Il ponte', 'Вместе: Мостик', 'Together: The bridge')}</strong>
-			<small>{kids ? L('gioca con mamma o papà, ognuno nella sua lingua', 'играй с мамой или папой, каждый на своём языке', 'play with a parent, each in your own language') : L('un adulto e un bambino, ognuno nella sua lingua', 'взрослый и ребёнок, каждый на своём языке', 'a grown-up and a child, each in their language')}</small>
+			<small>{kids ? L('gioca con mamma o papà, ognuno nella sua lingua', 'играй с мамой или папой, каждый на своём языке', 'play with a parent, each in your own language') : L('un adulto e un bambino, ognuno nella sua lingua', 'взрослый и ребёнок, каждый на своём языке', 'an adult and a child, each in their language')}</small>
 		</a>
 	</div>
 	{#if !account.session}

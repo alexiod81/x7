@@ -1,6 +1,6 @@
 /** La mappa dell'isola (alessio 12/12/2026, opzione A): un solo sentiero suggerito, mai bloccato.
  *  Sette tappe, una per libro; ogni tappa ha i suoi passi (libro, parole, gioco, basi, Lup spiega, dialoghi,
- *  esercizi, ripasso, mini test) e alla fine il faro: il test A1. Due corsie nella stessa tappa: bambini e grandi.
+ *  esercizi, ripasso, mini test) e alla fine il faro: il test A1. Due corsie nella stessa tappa: bambini e adulti.
  *  I passi si segnano da soli quando si apre la pagina giusta, da qualunque parte si arrivi (mappa, QR, Esplora).
  *  Fase 1: i progressi stanno sul dispositivo, per profilo. Fase 2: motore unico con le parole viste. */
 import { getPair, type PairId } from '#lib/pairs';
@@ -55,11 +55,11 @@ const HINT: Partial<Record<StepId, T3>> = {
 	parole: L('carte con disegno e audio', 'карточки с картинкой и звуком', 'cards with picture and sound'),
 	gioco: L('5 minuti, con le parole che conosci', '5 минут, со знакомыми словами', '5 minutes with words you know'),
 	ripasso: L('le carte che servono oggi', 'карточки на сегодня', 'the cards you need today'),
-	ponte: L('un adulto e un bambino, ognuno nella sua lingua', 'взрослый и ребёнок, каждый на своём языке', 'a grown-up and a child, each in their language'),
+	ponte: L('un adulto e un bambino, ognuno nella sua lingua', 'взрослый и ребёнок, каждый на своём языке', 'an adult and a child, each in their language'),
 	lettere: L('leggere e scrivere, un passo alla volta', 'читать и писать, шаг за шагом', 'reading and writing, step by step'),
 	test: L('per vedere che cosa sai fare', 'проверь, что умеешь', 'see what you can do')
 };
-export const LANE_LABEL: Record<Lane, T3> = { kids: L('Bambini', 'Дети', 'Children'), grown: L('Grandi', 'Взрослые', 'Grown-ups') };
+export const LANE_LABEL: Record<Lane, T3> = { kids: L('Bambini', 'Дети', 'Children'), grown: L('Adulti', 'Взрослые', 'Adults') };
 const KIDS: StepId[] = ['libro', 'parole', 'gioco', 'ponte', 'lettere'];
 const GROWN: StepId[] = ['libro', 'parole', 'gioco', 'basi', 'lup', 'dialoghi', 'esercizi', 'ripasso', 'test'];
 /** Passi che si segnano sulla tappa in corso (non hanno un numero di libro nell'indirizzo). */
@@ -141,7 +141,7 @@ export function mark(t: PairId, u: number, id: StepId) {
 
 // ---------- corsia ----------
 const laneKey = () => `paroloop.corsia.${who()}`;
-/** Corsia: scelta a mano, altrimenti dal profilo (bambino → bambini), altrimenti grandi. */
+/** Corsia: scelta a mano, altrimenti dal profilo (bambino → bambini), altrimenti adulti. */
 export function laneOf(): Lane {
 	void mappa.v;
 	if (typeof localStorage !== 'undefined') {
