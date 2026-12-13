@@ -233,11 +233,11 @@ export function advice(s: LearnerStats): { text: string; href: string }[] {
 	if (weak) out.push({ text: `${L('Rifare gli esercizi dell’unità', 'Повторить упражнения раздела', 'Redo the exercises of unit')} ${weak.u} (${pct(weak)}% ${L('giuste', 'верно', 'right')})`, href: `${b}/percorso/${weak.u}#esercizi` });
 	const weakB = tk.basi.filter((x) => x.n >= 3 && pct(x) < 70)[0];
 	const weakP = tk.practice.filter((x) => x.n >= 5 && pct(x) < 70).sort((a, b) => pct(a) - pct(b))[0];
-	if (weakP) out.push({ text: `${L('Rifare', 'Повторить', 'Redo')} «${stepLabel(weakP.step)}» · ${L('unità', 'раздел', 'unit')} ${weakP.u} (${pct(weakP)}% ${L('giuste', 'верно', 'right')})`, href: `${b}/percorso/${weakP.u}#${weakP.step}` });
+	if (weakP) out.push({ text: `${L('Rifare', 'Повторить', 'Redo')} «${stepLabel(weakP.step, tk.t)}» · ${L('unità', 'раздел', 'unit')} ${weakP.u} (${pct(weakP)}% ${L('giuste', 'верно', 'right')})`, href: `${b}/percorso/${weakP.u}#${weakP.step}` });
 	const lastU = tk.units.at(-1)?.u ?? tk.practice.at(-1)?.u;
 	if (s.pron && s.pron.n >= 5 && s.pron.avg < 60 && lastU) out.push({ text: `${L('Ripetere le frasi ad alta voce', 'Повторять фразы вслух', 'Repeat the lines out loud')} · ${L('pronuncia', 'произношение', 'pronunciation')} ${s.pron.avg}/100`, href: `${b}/percorso/${lastU}#parla` });
 	if (weakB) out.push({ text: `${L('Rileggere la scheda', 'Перечитать карточку', 'Read again')} «${weakB.title}»`, href: `${b}/basi/${weakB.slug}` });
-	if (tk.next) out.push({ text: `${stepLabel(tk.next.id)} · ${L('tappa', 'этап', 'stop')} ${tk.next.u} (${tappaName(tk.next.u)})`, href: tk.next.href });
+	if (tk.next) out.push({ text: `${stepLabel(tk.next.id, tk.t)} · ${L('tappa', 'этап', 'stop')} ${tk.next.u} (${tappaName(tk.next.u)})`, href: tk.next.href });
 	if (tk.hard.length && !tk.due) out.push({ text: `${L('Ripassare le parole difficili', 'Повторить трудные слова', 'Practise the tricky words')}: ${tk.hard.slice(0, 3).map((h) => h.t).join(', ')}`, href: `${b}/ripasso` });
 	return out.slice(0, 3);
 }

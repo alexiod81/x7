@@ -141,10 +141,11 @@ function idsOf(t: PairId, u: number, lane: Lane): StepId[] {
 }
 export const stepIdsOf = (t: PairId, u: number, lane: Lane): StepId[] => idsOf(t, u, lane).filter((id) => hrefOf(t, u, id));
 export const stepHref = (t: PairId, u: number, id: StepId) => hrefOf(t, u, id);
-function labelOf(id: StepId): string {
+function labelOf(id: StepId, t?: PairId): string {
 	if (id.startsWith('basi:')) {
 		const slug = id.slice(5);
-		for (const list of Object.values(BASI)) {
+		// prima la scheda del corso giusto: lo stesso slug (es. «leggere») esiste in ogni corso con titoli diversi
+		for (const list of t ? [BASI[CONTENT[t]], ...Object.values(BASI)] : Object.values(BASI)) {
 			const b = list.find((x) => x.slug === slug);
 			if (b) return `${b.icon} ${b.title}`;
 		}
@@ -152,7 +153,7 @@ function labelOf(id: StepId): string {
 	}
 	return tr3(LABEL[id as BaseStep]);
 }
-export const stepLabel = (id: StepId) => labelOf(id);
+export const stepLabel = (id: StepId, t?: PairId) => labelOf(id, t);
 export const candoTotal = (t: PairId, u: number) => UNITS[CONTENT[t]].find((x) => x.unit === u)?.cando?.length ?? 0;
 
 // ---------- progressi (sul dispositivo, per profilo) ----------
@@ -217,7 +218,7 @@ export function setLane(l: Lane) {
 export function stepsOf(t: PairId, u: number, lane: Lane = laneOf()): Step[] {
 	return idsOf(t, u, lane).map((id) => {
 		const h = id.startsWith('basi:') ? undefined : HINT[id as BaseStep];
-		return { id, label: labelOf(id), hint: h ? tr3(h) : '', href: hrefOf(t, u, id), done: isDone(t, u, id) };
+		return { id, label: labelOf(id, t), hint: h ? tr3(h) : '', href: hrefOf(t, u, id), done: isDone(t, u, id) };
 	});
 }
 /** Passi che si possono fare (con un indirizzo) e quanti sono fatti. */
