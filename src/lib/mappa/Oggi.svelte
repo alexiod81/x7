@@ -81,7 +81,7 @@
 		</ul>
 	{/if}
 	{#if !account.session}
-		<p class="hint">{L('Il portale è in prova privata:', 'Портал в закрытом тестировании:', 'The portal is in private testing:')} <a href="/lista-attesa">{L('iscriviti alla lista d’attesa', 'запишитесь в список ожидания', 'join the waiting list')}</a> {L('per una prova omaggio o lo sconto early-bird.', 'ради бесплатного пробного доступа или скидки early-bird.', 'for a free trial or the early-bird discount.')}</p>
+		<p class="hint"><a href="/profili">{L('Crea un account gratuito', 'Создайте бесплатный аккаунт', 'Create a free account')}</a> {L('per salvare i progressi e avere le carte e il ripasso delle parole dei libri.', ', чтобы сохранять прогресс и получить карточки и повторение слов из книг.', 'to save your progress and get the cards and review for the book words.')}</p>
 	{/if}
 </section>
 

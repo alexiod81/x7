@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { configured } from '#lib/supabase';
 	import {
-		account, addLearner, updateLearner, createProfile, sendMagicLink, setActive, signOut,
+		account, addLearner, updateLearner, createProfile, setActive, signOut,
 		familyInvite, familyJoin, familyLeave, COURSES, TRACKS, hasCourse, learnerPair, type Learner, type Lang, type Track
 	} from '#lib/account.svelte';
 	import { targetsOf } from '#lib/pairs';
 	import Flag from '../../lib/Flag.svelte';
-	import ListaAttesa from '../../lib/ListaAttesa.svelte';
+	import SignUp from '../../lib/SignUp.svelte';
 	import { character, characters } from '#lib/content';
 	import { ui, setUi, tr3 } from '#lib/i18n.svelte';
 
@@ -39,8 +39,6 @@
 		}
 	});
 
-	let email = $state('');
-	let sent = $state(false);
 	let busy = $state(false);
 	let err = $state('');
 
@@ -79,7 +77,7 @@
 		const m = e instanceof Error ? e.message : typeof e === 'object' && e && 'message' in e ? String((e as { message: string }).message) : String(e);
 		if (m.includes('non valido o scaduto')) return x('Codice non valido o scaduto (vale 14 giorni, una volta sola).', 'Код неверный или устарел (действует 14 дней, один раз).', 'Invalid or expired code (valid for 14 days, once).');
 		if (m.includes('il tuo codice')) return x('Questo è il tuo codice: mandalo all’altro adulto.', 'Это ваш собственный код: отправьте его другому взрослому.', 'This is your own code: send it to the other adult.');
-		if (/signup|not allowed|not found/i.test(m)) return x('Questa email non ha un accesso di prova. Iscriviti alla lista d’attesa qui sopra.', 'У этой почты нет пробного доступа. Запишитесь в список ожидания выше.', 'This email has no trial account. Join the waiting list above.');
+		if (/signup|not allowed|not found/i.test(m)) return x('Le iscrizioni riaprono a minuti: riprova tra poco.', 'Регистрация откроется через несколько минут: попробуйте чуть позже.', 'Sign-ups reopen in a few minutes: try again shortly.');
 		if (m.includes('massimo 3')) return x('Puoi invitare al massimo 3 adulti.', 'Можно пригласить не больше 3 взрослых.', 'You can invite up to 3 adults.');
 		if (m.includes('solo chi ha creato')) return x('Solo chi ha creato la famiglia può invitare.', 'Приглашать может только тот, кто создал семью.', 'Only the person who created the family can invite.');
 		if (m.includes('già invitato')) return x('Hai già invitato altri adulti nella tua famiglia: non puoi entrare in un’altra.', 'Вы уже пригласили взрослых в свою семью и не можете войти в другую.', 'You have already invited adults to your family, so you can’t join another one.');
@@ -96,12 +94,6 @@
 			busy = false;
 		}
 	}
-
-	const sendLink = () =>
-		run(async () => {
-			await sendMagicLink(email.trim());
-			sent = true;
-		});
 
 	const saveLearner = () =>
 		run(async () => {
@@ -158,22 +150,10 @@
 {:else if !account.ready}
 	<p>{x('Caricamento…', 'Загрузка…', 'Loading…')}</p>
 {:else if !account.session}
-	<h1>{x('Paroloop è in prova privata', 'Paroloop в закрытом тестировании', 'Paroloop is in private testing')}</h1>
-	<p class="hint">
-		{x('Per ora il portale è aperto solo a chi lo sta provando. Iscriviti alla lista d’attesa: scegli una prova omaggio oppure lo sconto del 50% sul primo abbonamento early-bird.', 'Пока портал открыт только для тех, кто его тестирует. Запишитесь в список ожидания: бесплатный пробный доступ или скидка 50% на первую подписку early-bird.', 'For now the portal is open only to testers. Join the waiting list: a free trial or 50% off your first early-bird subscription.')}
-	</p>
-	<ListaAttesa source="profili" />
-	<details class="riservato" open={sent || !!err}>
-		<summary>{x('Hai già un accesso di prova? Entra', 'Уже есть пробный доступ? Войти', 'Already have a trial account? Sign in')}</summary>
-		{#if sent}
-			<p class="ok">{x('Ti abbiamo mandato un link a', 'Мы отправили ссылку на', 'We’ve sent a link to')} <strong>{email}</strong>. {x('Aprilo da questo telefono.', 'Откройте её на этом телефоне.', 'Open it on this phone.')}</p>
-		{:else}
-			<form onsubmit={(e) => (e.preventDefault(), sendLink())}>
-				<input type="email" required placeholder={x('la tua email', 'ваша почта', 'your email')} bind:value={email} autocomplete="email" />
-				<button class="primary" disabled={busy}>{x('Mandami il link', 'Прислать ссылку', 'Send me the link')}</button>
-			</form>
-		{/if}
-	</details>
+	<h1>{x('Entra in Paroloop', 'Вход в Paroloop', 'Sign in to Paroloop')}</h1>
+	<p class="hint">{x('Scrivi la tua email: ti mandiamo un link per entrare. Se non hai ancora un account, lo crea lo stesso link, gratis.', 'Введите почту: мы пришлём ссылку для входа. Если аккаунта ещё нет, та же ссылка создаст его бесплатно.', 'Enter your email: we’ll send you a sign-in link. If you don’t have an account yet, the same link creates one, free.')}</p>
+	<SignUp compact />
+	<p class="small">{x('Vuoi percorso, basi, giochi e test? Sono in abbonamento:', 'Нужны курс, основы, игры и тест? Они входят в подписку:', 'Want the course, basics, games and test? They come with the subscription:')} <a href="/lista-attesa?scelta=sconto">{x('prenota lo sconto early-bird del 50%', 'забронируйте скидку early-bird 50%', 'book the 50% early-bird discount')}</a>.</p>
 {:else if !account.profile}
 	<h1>{x('Chi usa Paroloop?', 'Кто пользуется Paroloop?', 'Who uses Paroloop?')}</h1>
 	<div class="kinds">

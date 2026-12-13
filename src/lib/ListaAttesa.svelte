@@ -19,6 +19,7 @@
 	onMount(() => {
 		const p = pairOfPath(location.pathname)?.id ?? new URLSearchParams(location.search).get('pair') ?? localStorage.getItem('x7.pair');
 		if (p === 'it-en' || p === 'it-ru' || p === 'ru-it' || p === 'en-it') pair = p;
+		if (new URLSearchParams(location.search).get('scelta') === 'sconto') interest = 'sconto';
 	});
 	async function send(e: Event) {
 		e.preventDefault();
@@ -50,7 +51,7 @@
 				<legend>{x('Che cosa ti interessa?', 'Что вам интересно?', 'What would you like?')}</legend>
 				<label class="opt" class:sel={interest === 'prova'}>
 					<input type="radio" name="interest" value="prova" bind:group={interest} />
-					<span><strong>{x('Una prova omaggio', 'Бесплатный пробный доступ', 'A free trial')}</strong><small>{x('Un account di prova gratuito appena apriamo i primi posti.', 'Бесплатный пробный аккаунт, как только откроем первые места.', 'A free trial account as soon as the first places open.')}</small></span>
+					<span><strong>{x('Una prova completa omaggio', 'Бесплатный полный пробный доступ', 'A free full trial')}</strong><small>{x('Percorso, basi, giochi e test sbloccati per una prova, appena apriamo i primi posti.', 'Курс, основы, игры и тест открыты на пробу, как только появятся места.', 'Course, basics, games and test unlocked for a trial, as soon as places open.')}</small></span>
 				</label>
 				<label class="opt" class:sel={interest === 'sconto'}>
 					<input type="radio" name="interest" value="sconto" bind:group={interest} />
