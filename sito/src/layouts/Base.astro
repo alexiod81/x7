@@ -4,7 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE, NAME, SLOGAN } from '../data/site';
 /** lang: lingua della pagina (quasi tutto il sito è in italiano; /en è in inglese). alternates: stessa pagina in altre lingue (hreflang). */
-interface Props { title: string; description: string; image?: string; jsonld?: object[]; noindex?: boolean; type?: string; lang?: 'it' | 'en'; alternates?: { lang: string; href: string }[] }
+interface Props { title: string; description: string; image?: string; jsonld?: object[]; noindex?: boolean; type?: string; lang?: 'it' | 'en' | 'ru'; alternates?: { lang: string; href: string }[] }
 const { title, description, image = '/img/og/paroloop.png', jsonld = [], noindex = false, type = 'website', lang = 'it', alternates = [] } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', SITE).href;
 const fullTitle = title.includes(NAME) ? title : `${title} · ${NAME}`;
@@ -22,7 +22,7 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: N
   <link rel="icon" href="/img/amici/lup.svg" type="image/svg+xml">
   <link rel="sitemap" href="/sitemap-index.xml">
   <meta property="og:site_name" content={NAME}>
-  <meta property="og:locale" content={lang === 'en' ? 'en_GB' : 'it_IT'}>
+  <meta property="og:locale" content={({ it: 'it_IT', en: 'en_GB', ru: 'ru_RU' } as const)[lang]}>
   {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(a.href, SITE).href}>)}
   <meta property="og:type" content={type}>
   <meta property="og:title" content={fullTitle}>
@@ -36,9 +36,9 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: N
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ca5edee1224346e3b8b414f90088bca2"}'></script>
 </head>
 <body>
-  <a href="#main" class="sr">{lang === 'en' ? 'Skip to content' : 'Vai al contenuto'}</a>
-  <Header />
+  <a href="#main" class="sr">{({ it: 'Vai al contenuto', en: 'Skip to content', ru: 'К содержанию' } as const)[lang]}</a>
+  <Header lang={lang} />
   <main id="main"><slot /></main>
-  <Footer />
+  <Footer lang={lang} />
 </body>
 </html>

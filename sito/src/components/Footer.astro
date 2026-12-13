@@ -1,15 +1,46 @@
 ---
+/** Piè di pagina in tre lingue (alessio 13/12/2026). */
 import { LINKS, SLOGAN, APP } from '../data/site';
+interface Props { lang?: 'it' | 'en' | 'ru' }
+const { lang = 'it' } = Astro.props;
 const year = new Date().getFullYear();
+type Col = { title: string; links: [string, string, string?][] };
+const COLS: Record<string, { tag: string; cols: Col[]; note: string }> = {
+  it: {
+    tag: `${SLOGAN}.<br>Il portale per imparare le lingue in famiglia, a ogni età.`,
+    cols: [
+      { title: 'Il portale', links: [['/#portale', 'Cosa c’è nel portale'], ['/metodo', 'Il metodo'], ['/famiglie', 'Imparare in famiglia'], ['/adulti', 'Adulti da zero'], ['/scuole', 'Per maestre e scuole'], ['/abbonamento', 'Prezzi'], [LINKS.prova, 'Lista d’attesa']] },
+      { title: 'Lingue', links: [['/russo', 'Russo dall’italiano'], ['/inglese', 'Inglese dall’italiano'], [LINKS.alfabeto, 'Alfabeto russo'], [LINKS.suoniEn, 'I suoni dell’inglese'], ['/en', 'Italian for English speakers', 'en'], ['/ru', 'Итальянский для русскоязычных', 'ru']] },
+      { title: 'Paroloop', links: [['/libri', 'I libri'], ['/blog', 'Blog'], ['/chi-siamo', 'Chi siamo'], ['/contatti', 'Contatti'], ['/privacy', 'Privacy'], ['/termini', 'Termini']] }
+    ],
+    note: 'Le illustrazioni e i personaggi sono di Paroloop.'
+  },
+  en: {
+    tag: 'Two languages, one family.<br>Learn Italian together, at any age.',
+    cols: [
+      { title: 'The portal', links: [['/en#portal', 'What’s inside'], [`${APP}/en-it`, 'Italian course'], [`${APP}/en-it/suoni`, 'The sounds of Italian'], [`${APP}/lista-attesa?lang=en&pair=en-it`, 'Waiting list']] },
+      { title: 'Free pages', links: [[`${APP}/en-it/greetings`, 'Italian greetings'], [`${APP}/en-it/phrases`, 'Italian phrases'], [`${APP}/en-it/numbers`, 'Italian numbers'], [`${APP}/en-it/alphabet`, 'The Italian alphabet'], [`${APP}/en-it/family`, 'Italian family words']] },
+      { title: 'Paroloop', links: [['/en#books', 'The books'], ['mailto:info@paroloop.com', 'info@paroloop.com'], ['/', 'Paroloop in italiano', 'it'], ['/ru', 'Paroloop по-русски', 'ru'], ['/privacy', 'Privacy (Italian)']] }
+    ],
+    note: 'Illustrations and characters by Paroloop.'
+  },
+  ru: {
+    tag: 'Два языка, одна семья.<br>Итальянский всей семьёй, в любом возрасте.',
+    cols: [
+      { title: 'Портал', links: [['/ru#portal', 'Что есть на портале'], [`${APP}/ru-it`, 'Курс итальянского'], [`${APP}/ru-it/suoni`, 'Звуки итальянского'], [`${APP}/lista-attesa?lang=ru&pair=ru-it`, 'Список ожидания']] },
+      { title: 'Paroloop', links: [['/ru#books', 'Книги'], ['mailto:info@paroloop.com', 'info@paroloop.com'], ['/', 'Paroloop in italiano', 'it'], ['/en', 'Paroloop in English', 'en'], ['/privacy', 'Конфиденциальность (на итальянском)']] }
+    ],
+    note: 'Иллюстрации и персонажи — Paroloop.'
+  }
+};
+const F = COLS[lang];
 ---
 <footer>
   <div class="wrap cols">
-    <div class="brand"><div class="name">Paroloop</div><p>{SLOGAN}.<br>Italiano, russo e inglese, a ogni età.</p></div>
-    <div><b>Lingue</b><a href="/inglese">Inglese in famiglia</a><a href={LINKS.suoniEn}>I suoni dell’inglese</a><a href="/russo">Russo in famiglia</a><a href={LINKS.alfabeto}>Alfabeto russo</a><a href={`${APP}/it-en/alfabeto`}>Alfabeto inglese</a><a href={`${APP}/it-ru/saluti`}>Saluti in russo</a><a href={LINKS.parole}>Carte delle parole</a><a href="/en" lang="en">Italian for English-speaking families</a></div>
-    <div><b>Paroloop</b><a href="/libri">I libri</a><a href="/metodo">Come funziona</a><a href="/famiglie">Imparare in famiglia</a><a href="/adulti">Genitori e adulti da zero</a><a href="/scuole">Per maestre e scuole</a></div>
-    <div><b>Aiuto</b><a href="/abbonamento">Prezzi</a><a href="/blog">Blog</a><a href="/chi-siamo">Chi siamo</a><a href="/contatti">Contatti</a><a href="/privacy">Privacy</a><a href="/termini">Termini</a></div>
+    <div class="brand"><div class="name">Paroloop</div><p set:html={F.tag} /></div>
+    {F.cols.map((c) => <div><b>{c.title}</b>{c.links.map(([href, label, l]) => <a href={href} lang={l} hreflang={l}>{label}</a>)}</div>)}
   </div>
-  <p class="wrap small">© {year} Paroloop · Le illustrazioni e i personaggi sono di Paroloop.</p>
+  <p class="wrap small">© {year} Paroloop · {F.note}</p>
 </footer>
 <style>
   footer { background: var(--ink); color: #E4E0FF; margin-top: 0; }

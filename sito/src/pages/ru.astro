@@ -1,0 +1,13 @@
+---
+// Homepage in russo (alessio 13/12/2026): per chi parla russo propone l'ITALIANO (coppia ru-it). Testi da far verificare a Olga.
+import Base from '../layouts/Base.astro';
+import PortalHome from '../components/PortalHome.astro';
+import { HOME } from '../data/home';
+import { faqSchema } from '../data/faq';
+import { APP } from '../data/site';
+const h = HOME.ru;
+const app = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Paroloop', url: `${APP}/ru-it`, applicationCategory: 'EducationalApplication', operatingSystem: 'Web, iOS, Android', inLanguage: 'ru', description: h.description, audience: { '@type': 'Audience', audienceType: 'Русскоязычные и русско-итальянские семьи, дети с 2 лет и взрослые с нуля' }, teaches: 'Итальянский язык, уровень A1' };
+---
+<Base lang="ru" title={h.title} description={h.description} jsonld={[app, faqSchema(h.faq)]} alternates={[{ lang: 'ru', href: '/ru' }, { lang: 'it', href: '/' }, { lang: 'en', href: '/en' }, { lang: 'x-default', href: '/' }]}>
+  <PortalHome h={h} />
+</Base>

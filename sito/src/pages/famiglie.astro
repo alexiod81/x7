@@ -9,7 +9,7 @@ import { getCollection } from 'astro:content';
 const posts = (await getCollection('blog')).filter((p) => !p.data.draft && ['bambini-lingue', 'bilinguismo-famiglia', 'famiglie-multilingui', 'metodo-pratico', 'inglese-famiglia'].includes(p.data.cluster)).sort((a, b) => +b.data.date - +a.data.date).slice(0, 6);
 const faq: [string, string][] = [
   ['Mio figlio capisce la lingua del papà (o della mamma) ma risponde in italiano: può servire?', 'Sì. È la situazione più comune nelle famiglie miste. Le storie danno al bambino frasi pronte da usare, i ritornelli si ripetono ad alta voce e il gioco con le carte lo fa parlare, non solo ascoltare.'],
-  ['Non parlo inglese: posso insegnarlo a mio figlio?', 'Sì. Non devi insegnare: leggete insieme. Sotto ogni frase c’è la pronuncia scritta all’italiana con l’accento segnato, in fondo alla pagina la traduzione, e dal QR ascoltate la voce di madrelingua. Il genitore impara insieme al bambino.'],
+  ['Non parlo inglese: posso insegnarlo a mio figlio?', 'Sì. Non devi insegnare: leggete insieme. Sotto ogni frase c’è la pronuncia scritta all’italiana con l’accento segnato, in fondo alla pagina la traduzione, e dal QR ascoltate la pagina. Il genitore impara insieme al bambino.'],
   ['Da che età si comincia?', 'Dai 2 anni il bambino ascolta e ripete il ritornello. Verso i 5–6 anni legge le battute dei personaggi. Lo stesso libro accompagna la famiglia per anni.'],
   ['Quanti minuti al giorno?', 'Una storia la sera e 5 minuti di carte o di gioco. La costanza conta più della durata.'],
   ['Non voglio che stia davanti a uno schermo: come funziona?', 'Il cuore è il libro di carta, letto insieme. Il telefono serve per pochi secondi, per ascoltare la pagina dal QR, e per un ripasso breve con le carte che potete fare insieme.'],
@@ -19,7 +19,7 @@ const faq: [string, string][] = [
   ['Quali lingue ci sono?', `Inglese britannico da ${EN_LAUNCH}, russo disponibile ora. Poi spagnolo, tedesco, olandese e francese, con gli stessi sette amici.`]
 ];
 ---
-<Base title="Famiglie bilingui: tenere viva la lingua di casa" description="Per famiglie italo-russe e italo-inglesi: storie bilingui da leggere insieme, pronuncia scritta per il genitore italiano, audio madrelingua e percorsi anche verso l’italiano." jsonld={[faqSchema(faq)]}>
+<Base title="Famiglie bilingui: imparare due lingue in famiglia" description="Per famiglie italo-russe e italo-inglesi: storie bilingui da leggere insieme, pronuncia scritta per il genitore italiano, un portale con carte, giochi e percorso A1 e percorsi anche verso l’italiano." jsonld={[faqSchema(faq)]}>
   <PageHero kicker="Due lingue, una famiglia" title="Famiglie bilingui: la lingua di casa, una storia alla volta" lead="Mamma russa e papà italiano, papà inglese e mamma italiana, famiglie che vivono lontano dal paese d’origine: a scuola si parla italiano, e la seconda lingua rischia di spegnersi. Con una storia la sera la teniamo viva, e il genitore che non la parla legge insieme grazie alla pronuncia scritta." img="kalyna_esulta" bg="var(--pink)" cta={[[LINKS.prova, 'Prova omaggio: lista d’attesa'], ['/inglese', 'Scopri l’inglese']]} />
 
   <section class="wrap section">
