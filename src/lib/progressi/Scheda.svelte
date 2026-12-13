@@ -104,7 +104,7 @@
 			<section>
 				<h3>{L('Pratica delle tappe', 'Практика этапов', 'Practice')}</h3>
 				<ul class="chips">
-					{#each [...tk.practice].sort((a, b) => a.u - b.u) as x (`${x.u}:${x.step}`)}<li class={pct(x) >= 80 ? 'ok' : pct(x) < 60 ? 'ko' : ''}><a href={`/${tk.t}/percorso/${x.u}#${x.step}`}>{x.u} · {stepLabel(x.step)}</a><small>{pct(x)}% · {x.n}</small></li>{/each}
+					{#each [...tk.practice].sort((a, b) => a.u - b.u) as x (`${x.u}:${x.step}`)}<li class={pct(x) >= 80 ? 'ok' : pct(x) < 60 ? 'ko' : ''}><a href={`/${tk.t}/percorso/${x.u}#${x.step}`}>{x.u} · {stepLabel(x.step, tk.t)}</a><small>{pct(x)}% · {x.n}</small></li>{/each}
 				</ul>
 			</section>
 		{/if}
