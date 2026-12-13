@@ -1,3 +1,15 @@
+# Accesso: account gratuito + abbonamento (aggiornato 13/12/2026)
+
+**13/12/2026 alessio ha riaperto gli account gratuiti** (funnel del sito). Chiunque crea un account con l'email (link, niente password):
+gratis carte parola dei libri pubblicati, ripasso, progressi, profili di famiglia, ponte. In abbonamento (per ora prenotazione
+early-bird -50% sulla lista d'attesa): percorso, basi, giochi, test A1, Parla, Chiedi a Lup.
+- Codice: `src/lib/SignUp.svelte` (modulo), `sendMagicLink(email, create)` con `shouldCreateUser: true`, `LoginGate` mostra il modulo;
+  il blocco «a pagamento» porta a `/lista-attesa?scelta=sconto`.
+- **Supabase → Authentication → Sign In / Providers → «Allow new users to sign up» deve essere ON.** Se è OFF, il modulo dice
+  «le iscrizioni riaprono a minuti» e propone la lista d'attesa.
+
+Storico sotto (accesso privato del 12/12/2026).
+
 # Accesso privato e lista d'attesa
 
 Deciso da alessio il 12/12/2026: finché non arrivano i primi clienti entra nel portale solo il suo account di prova.

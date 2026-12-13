@@ -1,6 +1,6 @@
 <script lang="ts">
 	// Fondo delle pagine SEO: chi siamo in due righe, lista d'attesa, libri, le altre pagine gratuite.
-	import ListaAttesa from '../ListaAttesa.svelte';
+	import SignUp from '../SignUp.svelte';
 	import { SEO_PAGES } from './pagine';
 	import { page } from '$app/state';
 	import type { SeoLang } from './pagine';
@@ -26,9 +26,9 @@
 	<h2>Who made this page</h2>
 	<p><b>Paroloop</b> makes illustrated bilingual books and an online course for families with two languages: <b>two languages, one family</b>. Children and grown-ups learn Italian and English together, from zero to A1: every page of the books has both languages and a QR code that reads the page aloud. It’s made for English-speaking families with Italian roots, Italian–English couples and anyone who wants Italian at home.</p>
 	<p><a class="btn" href="https://paroloop.com/en">Discover Paroloop in English →</a></p>
-	<h3>The full course opens soon</h3>
-	<p class="small">Word cards with pictures, games, spaced review, grammar explained in plain English and a pronunciation check. Leave your email: choose a free trial or 50% off your first subscription.</p>
-	<ListaAttesa source={`seo${page.url.pathname.replace(/\//g, '-')}`} />
+	<h3>Start free</h3>
+	<p class="small">A free account gives you the picture word cards from the books, a daily review and saved progress for everyone in the family. The full course (units, grammar, games, final A1 test) comes with the subscription.</p>
+	<SignUp next={page.url.pathname} />
 </section>
 {:else}
 <section class="altre">
@@ -44,9 +44,9 @@
 	<h2>Chi ha fatto questa pagina</h2>
 	<p><b>Paroloop</b> fa libri illustrati e un percorso online per imparare {lang === 'en' ? 'l’inglese' : 'il russo'} partendo dall’italiano, dal livello zero all’A1: <b>due lingue, una famiglia</b>. I bambini leggono le storie dei sette amici dell’isola, i genitori e gli adulti imparano con loro. Ogni pagina dei libri ha un QR che porta alla lettura ad alta voce.</p>
 	<p><a class="btn" href={`https://paroloop.com/${lang === 'en' ? 'inglese' : 'russo'}`}>Scopri i libri {lang === 'en' ? 'in inglese' : 'in russo'} →</a></p>
-	<h3>Il portale completo apre presto</h3>
-	<p class="small">Flashcard con i disegni, giochi, ripasso, grammatica spiegata in italiano e controllo della pronuncia. Lasciaci la tua email: scegli una prova gratuita o lo sconto del 50% sul primo abbonamento.</p>
-	<ListaAttesa source={`seo${page.url.pathname.replace(/\//g, '-')}`} />
+	<h3>Inizia gratis</h3>
+	<p class="small">Con un account gratuito hai le carte parola dei libri con i disegni, il ripasso del giorno e i progressi salvati per tutta la famiglia. Il percorso completo (unità, grammatica, giochi, test A1) è in abbonamento.</p>
+	<SignUp next={page.url.pathname} />
 </section>
 
 {/if}

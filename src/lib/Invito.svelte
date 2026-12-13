@@ -1,6 +1,6 @@
 <script lang="ts">
 	// Invito per chi arriva dal QR senza essere registrato (KDP non dà le email dei lettori).
-	// Portale in prova privata (alessio 12/12/2026): invece dell'account gratuito, la lista d'attesa.
+	// Account gratuito riaperto (alessio 13/12/2026): carte del volume, ripasso e progressi con un account gratis.
 	import { onMount } from 'svelte';
 	import { account } from '#lib/account.svelte';
 	let { volume }: { volume: number } = $props();
@@ -18,8 +18,8 @@
 		<img src="/img/amici/lup.svg" alt="" width="54" height="39" />
 		<div>
 			<p class="t">Ti piace leggere con Lup?</p>
-			<p>Il portale con le carte parola del volume {volume}, i giochi e i profili per tutta la famiglia è in prova privata. Iscriviti alla <strong>lista d’attesa</strong>: scegli una prova omaggio oppure lo sconto del 50% sul primo abbonamento.</p>
-			<p class="row"><a class="btn" href="/lista-attesa">Iscriviti alla lista</a> <button type="button" onclick={close}>Più tardi</button></p>
+			<p>Con un <strong>account gratuito</strong> hai le carte parola del volume {volume} con i disegni, il ripasso del giorno e i progressi di ogni bambino. Basta l’email, niente password.</p>
+			<p class="row"><a class="btn" href="/profili" onclick={() => localStorage.setItem('x7.next', location.pathname)}>Crea l’account gratis</a> <button type="button" onclick={close}>Più tardi</button></p>
 		</div>
 	</aside>
 {/if}

@@ -40,7 +40,8 @@ const D = {
 	'foot.lang': { it: 'Lingua dei menu', ru: 'Язык меню', en: 'Menu language' },
 	// accesso e lucchetti
 	'gate.loading': { it: 'Carico…', ru: 'Загрузка…', en: 'Loading…' },
-	'gate.login': { it: 'Per ora possono usare {what} solo le persone che provano il portale. Iscriviti alla lista d’attesa: prova omaggio o sconto del 50% sul primo abbonamento early-bird.', ru: 'Пока {what} — только для тех, кто тестирует портал. Запишитесь в список ожидания: бесплатный пробный доступ или скидка 50% на первую подписку early-bird.', en: 'For now {what} is open only to people testing the portal. Join the waiting list: a free trial or 50% off your first early-bird subscription.' },
+	'gate.login': { it: 'Per usare {what} basta un account gratuito: lascia l’email e ti mandiamo il link per entrare.', ru: 'Чтобы открыть {what}, нужен бесплатный аккаунт: оставьте почту, и мы пришлём ссылку для входа.', en: 'To use {what} you just need a free account: leave your email and we’ll send you a sign-in link.' },
+	'gate.earlybird': { it: 'Prenota lo sconto early-bird del 50%', ru: 'Забронировать скидку early-bird 50%', en: 'Book the 50% early-bird discount' },
 	'gate.login_btn': { it: 'Iscriviti alla lista d’attesa', ru: 'Записаться в список ожидания', en: 'Join the waiting list' },
 	'gate.login_note': { it: 'Le pagine dei libri dal QR, l’alfabeto e i suoni restano liberi, senza account.', ru: 'Страницы книг по QR-коду, алфавит и звуки открыты для всех, без аккаунта.', en: 'Book pages from the QR code, the alphabet and the sounds stay free, no account needed.' },
 	'gate.have': { it: 'Hai già un accesso di prova? Entra', ru: 'Уже есть пробный доступ? Войти', en: 'Already have a trial account? Sign in' },

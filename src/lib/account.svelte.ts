@@ -164,12 +164,12 @@ export function setActive(id: string) {
 	localStorage.setItem(ACTIVE_KEY, id);
 }
 
-export async function sendMagicLink(email: string) {
+export async function sendMagicLink(email: string, create = true) {
 	if (!supabase) throw new Error('Accesso non ancora configurato');
 	const { error } = await supabase.auth.signInWithOtp({
 		email,
-		// accesso privato (alessio 12/12/2026): il link arriva solo a chi ha già un account, nessuno se ne crea uno nuovo
-		options: { emailRedirectTo: `${location.origin}/profili`, shouldCreateUser: false }
+		// account gratuito riaperto (alessio 13/12/2026): chi non ha un account se lo crea con lo stesso link
+		options: { emailRedirectTo: `${location.origin}/profili`, shouldCreateUser: create }
 	});
 	if (error) throw error;
 }
