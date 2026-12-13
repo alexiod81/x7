@@ -1,9 +1,10 @@
 /** Homepage del sito in tre lingue (alessio 13/12/2026): il sito promuove soprattutto il PORTALE e il sistema di apprendimento;
  *  i libri sono un prodotto separato ma integrato (QR su ogni pagina → portale).
  *  Ogni versione propone la lingua da imparare a chi legge: IT → russo e inglese; EN → italiano (en-it); RU → italiano (ru-it).
- *  Stato vero da rispettare: portale in prova privata (lista d'attesa), prezzi non definiti, voci registrate non ancora pronte,
+ *  Stato vero da rispettare (13/12/2026): account gratuito aperto, abbonamento non ancora in vendita (prenotazione early-bird -50%), prezzi non definiti, voci registrate non ancora pronte,
  *  IT→RU pronto, IT→EN in preparazione. I testi russi vanno fatti verificare a Olga (lancio/da_fare_prima_del_lancio.md). */
 import { APP, LINKS, EN_LAUNCH } from './site';
+import { ACCOUNT, EARLY } from './landings';
 
 export type HomeLang = 'it' | 'en' | 'ru';
 type Card = { icon: string; title: string; text: string };
@@ -64,8 +65,8 @@ export const HOME: Record<HomeLang, Home> = {
     h1b: 'una famiglia',
     h1sub: 'Il portale per imparare una lingua straniera in famiglia, giocando',
     lead: 'Paroloop è un percorso online, su telefono e tablet, che porta dal livello zero all’A1: una mappa dell’isola da esplorare tappa dopo tappa, carte con i disegni, giochi, le regole spiegate semplici e la pronuncia scritta all’italiana. Ognuno in famiglia ha il suo profilo e la sua strada, bambini e adulti. Perfetto per le famiglie bilingui, ma anche per chi vuole imparare una lingua divertendosi, a ogni età.',
-    cta: [[LINKS.prova, 'Iscriviti alla lista d’attesa'], ['#gratis', 'Prova le pagine gratis']],
-    status: 'Russo: pronto, in prova privata · Inglese: in preparazione · Libri di carta collegati con un QR',
+    cta: [[LINKS.prova, 'Crea l’account gratis'], ['/omaggio', '24 flashcard da stampare']],
+    status: 'Gratis per iniziare, senza carta di credito · Russo pronto, inglese in preparazione · Un profilo per ognuno',
     heroShots: [{ src: img('it', 'mappa'), alt: 'La mappa dell’isola nel portale: tappa 0 con le basi e sette tappe fino al test A1' }, { src: img('it', 'oggi'), alt: 'La pagina Oggi del portale: il prossimo passo, giochi, Parla e Chiedi a Lup' }],
     whoTitle: 'Per chi è Paroloop',
     whoLead: 'Pensato per imparare insieme, va benissimo anche da soli. Nessuno resta fuori.',
@@ -97,14 +98,14 @@ export const HOME: Record<HomeLang, Home> = {
     pickTitle: 'Che lingua volete imparare?',
     pickLead: 'Si parte dall’italiano: menu e spiegazioni sono in italiano, la pronuncia è scritta con le lettere che già conosci.',
     picks: [
-      { hello: 'Приве́т!', pron: 'Priviét!', title: 'Russo', text: 'Pronto dal livello zero all’A1: alfabeto, basi, sette tappe, test finale. Il portale è in prova privata con le prime famiglie.', href: '/russo', cta: 'Scopri il russo →', bg: 'var(--ice)', state: 'pronto' },
+      { hello: 'Приве́т!', pron: 'Priviét!', title: 'Russo', text: 'Pronto dal livello zero all’A1: alfabeto, basi, sette tappe, test finale. Si comincia gratis con l’account.', href: '/russo', cta: 'Scopri il russo →', bg: 'var(--ice)', state: 'gratis per iniziare' },
       { hello: 'Hello!', pron: 'helóu!', title: 'Inglese', text: `Inglese britannico, stesso percorso e stessi personaggi. In preparazione: abbonamento e libri da ${EN_LAUNCH}. I suoni dell’inglese sono già online, gratis.`, href: '/inglese', cta: 'Scopri l’inglese →', bg: 'var(--mint)', state: 'in preparazione', lang: 'en' }
     ],
     pickNote: 'In famiglia c’è chi parla russo o inglese e deve imparare l’italiano? Il portale insegna anche l’italiano, con menu e spiegazioni nella sua lingua: <a href="/en" hreflang="en" lang="en">Italian for English speakers</a> · <a href="/ru" hreflang="ru" lang="ru">Итальянский для русскоязычных</a>.',
     booksTitle: 'Il portale e i libri: separati, ma fatti per stare insieme',
     booksLead: 'Il portale funziona da solo. I libri si leggono anche senza telefono. Insieme diventano un metodo: la storia della sera sul divano e cinque minuti di gioco il giorno dopo.',
     portalCol: { title: 'Il portale', items: ['Il percorso completo dal livello zero all’A1', 'Mappa, carte, giochi, basi, pronuncia, ripasso, test', 'Un profilo per ogni persona della famiglia', 'Su telefono, tablet e computer, senza app da installare'] },
-    booksCol: { title: 'I libri', items: ['«Il segreto dell’isola di Paroloop»: sette storie illustrate, 32 pagine a colori', 'Le due lingue su ogni pagina, con la pronuncia sotto e un dizionario illustrato alla fine', 'Su Amazon, solo in carta: si leggono insieme', 'Un QR su ogni doppia pagina la apre nel portale, gratis e senza account'] },
+    booksCol: { title: 'I libri', items: ['«Il segreto dell’isola di Paroloop»: sette storie illustrate, 32 pagine a colori', 'Le due lingue su ogni pagina, con la pronuncia sotto e un dizionario illustrato alla fine', 'Solo in carta, su Amazon: la nuova edizione arriva a breve', 'Un QR su ogni doppia pagina la apre nel portale, gratis e senza account'] },
     booksCta: ['/libri', 'Scopri i libri'],
     stepsTitle: 'Una giornata con Paroloop',
     steps: [
@@ -114,8 +115,8 @@ export const HOME: Record<HomeLang, Home> = {
     ],
     honestTitle: 'A che punto siamo, onestamente',
     honest: [
-      ['Portale', 'In prova privata con le prime famiglie: per ora si entra dalla lista d’attesa, con una prova omaggio o il 50% di sconto sul primo abbonamento.'],
-      ['Prezzi', 'In definizione. Li pubblichiamo all’apertura; chi è in lista d’attesa li sa per primo.'],
+      ['Account gratuito', 'Aperto a tutti: carte parola dei libri, ripasso del giorno, progressi salvati e un profilo per ogni persona della famiglia.'],
+      ['Abbonamento', 'Percorso A1 completo, basi, giochi e test. Apre a breve, i prezzi sono in definizione: chi lo prenota adesso ha il 50% di sconto sul primo.'],
       ['Ascolto', 'Ogni pagina e ogni parola si ascolta già con la voce del dispositivo. Le voci registrate dei personaggi sono in lavorazione.'],
       ['Lingue', `Russo pronto fino all’A1. Inglese in preparazione, da ${EN_LAUNCH}. L’italiano per chi parla russo o inglese è nel portale. A2 in preparazione.`]
     ],
@@ -127,13 +128,13 @@ export const HOME: Record<HomeLang, Home> = {
       ['È solo per famiglie bilingui?', 'No. È nato per le famiglie con due lingue, ma funziona per chiunque voglia imparare il russo (e presto l’inglese) partendo dall’italiano: bambini con un genitore, ragazzi, adulti da soli.'],
       ['Da che età si può iniziare?', 'Dai 2 anni, ascoltando e ripetendo insieme a un genitore. Verso i 5–6 anni i bambini giocano da soli con le carte e i giochi. Gli adulti seguono la corsia Adulti, con regole ed esercizi.'],
       ['Devo sapere la lingua per aiutare i miei figli?', 'No. Sotto ogni frase c’è la pronuncia scritta all’italiana con l’accento segnato, e ogni frase si può ascoltare. Il genitore impara con il bambino.'],
-      ['Cosa è gratis e cosa è a pagamento?', 'Sono gratis, senza account: le pagine dei libri aperte dal QR, l’alfabeto, i suoni e le pagine utili qui sotto. Il resto del portale sarà in abbonamento, con un profilo per ogni persona della famiglia. I prezzi sono in definizione: oggi il portale è in prova privata e si entra dalla lista d’attesa.'],
+      ['Cosa è gratis e cosa è a pagamento?', 'Gratis, senza account: le pagine dei libri aperte dal QR, l’alfabeto, i suoni e le pagine utili. Gratis con l’account: le carte parola dei libri, il ripasso del giorno, i progressi e un profilo per ognuno. In abbonamento di famiglia (apre a breve, con il 50% di sconto per chi prenota ora): il percorso A1 completo, le basi, i giochi e il test.'],
       ['Quanto tempo serve ogni giorno?', 'Dieci minuti bastano: una storia o una tappa, e cinque minuti di ripasso. La costanza conta più della durata.'],
       ['Quali lingue ci sono?', `Per chi parla italiano: russo (pronto) e inglese britannico (da ${EN_LAUNCH}). Per chi parla russo o inglese: l’italiano. Poi spagnolo, tedesco, olandese e francese, con gli stessi personaggi.`]
     ],
-    finalTitle: 'Entrate tra le prime famiglie',
-    finalText: 'Il portale è in prova privata. Iscrivetevi alla lista d’attesa e scegliete: una prova omaggio appena apriamo i primi posti, oppure il 50% di sconto sul primo abbonamento early-bird.',
-    finalCta: 'Iscriviti alla lista d’attesa',
+    finalTitle: 'Iniziate stasera, gratis',
+    finalText: 'Create l’account in un minuto: carte con i disegni, ripasso del giorno e un profilo per ognuno. Il percorso completo arriva con l’abbonamento: chi lo prenota adesso ha il 50% di sconto sul primo.',
+    finalCta: 'Crea l’account gratis',
     waitlist: LINKS.prova
   },
 
@@ -146,8 +147,8 @@ export const HOME: Record<HomeLang, Home> = {
     h1b: 'one family',
     h1sub: 'The online course to learn Italian together, while having fun',
     lead: 'Paroloop is a learning path for phone and tablet that takes you from zero to A1 in Italian: an island map to explore stop by stop, picture word cards, games, grammar explained in plain English and an easy pronunciation guide with the stress marked. Everyone in the family has their own profile and their own path, children and adults. Made for Italian–English families, and just as good for anyone who wants to learn Italian and enjoy it, at any age.',
-    cta: [[`${APP}/lista-attesa?lang=en&pair=en-it`, 'Join the waiting list'], ['#free', 'Try the free pages']],
-    status: 'Italian for English speakers · private testing with the first families · bilingual paper books linked by QR',
+    cta: [[ACCOUNT('en', 'en-it'), 'Create a free account'], ['/en/free-printables', '24 printable flashcards']],
+    status: 'Free to start, no credit card · Italian for English speakers · a profile for everyone',
     heroShots: [{ src: img('en', 'mappa'), alt: 'The island map in the portal: stop 0 with the basics and seven stops up to the A1 test' }, { src: img('en', 'tappa'), alt: 'A stop on the path: steps from the book to a mini test' }],
     whoTitle: 'Who Paroloop is for',
     whoLead: 'Designed for learning together, just as good on your own. Nobody is left out.',
@@ -177,7 +178,7 @@ export const HOME: Record<HomeLang, Home> = {
     pickTitle: 'Learn Italian, explained in English',
     pickLead: 'Menus and explanations in English, pronunciation written the English way (CHAH-oh!), the same story and characters for everyone in the family.',
     picks: [
-      { hello: 'Ciao!', pron: 'CHAH-oh!', title: 'Italian', text: 'From zero to A1: the sounds of Italian, the basics, seven stops, a final test. Private testing with the first families.', href: `${APP}/en-it`, cta: 'Open the Italian course →', bg: 'var(--mint)', state: 'private testing', lang: 'it' }
+      { hello: 'Ciao!', pron: 'CHAH-oh!', title: 'Italian', text: 'From zero to A1: the sounds of Italian, the basics, seven stops, a final test. Free to start.', href: '/en/learn-italian-online', cta: 'See the Italian course →', bg: 'var(--mint)', state: 'free to start', lang: 'it' }
     ],
     pickNote: 'Italian speakers in the family? The same portal teaches them English: <a href="/" hreflang="it" lang="it">Paroloop in italiano</a>.',
     booksTitle: 'The portal and the books: separate, but made to go together',
@@ -193,8 +194,8 @@ export const HOME: Record<HomeLang, Home> = {
     ],
     honestTitle: 'Where we are, honestly',
     honest: [
-      ['Portal', 'Private testing with the first families. For now you get in through the waiting list: a free trial or 50% off your first subscription.'],
-      ['Prices', 'Not set yet. We’ll publish them at launch, and people on the waiting list hear first.'],
+      ['Free account', 'Open to everyone: picture word cards from the books, daily review, saved progress and a profile for each person in the family.'],
+      ['Subscription', 'The full A1 path, basics, games and test. Opening soon, prices not set yet: book now for 50% off your first one.'],
       ['Audio', 'Every page and word can already be heard with your device’s voice. Recordings of the characters’ voices are in progress.'],
       ['Books', `The Italian–English series is in preparation, on Amazon from ${EN_LAUNCH.replace('febbraio', 'February')}. A2 is in preparation too.`]
     ],
@@ -206,13 +207,13 @@ export const HOME: Record<HomeLang, Home> = {
       ['Is it only for bilingual families?', 'No. It was born for Italian–English families, but it works for anyone who wants to learn Italian from English: children with a parent, teenagers, adults on their own.'],
       ['I don’t speak Italian. Can I help my children?', 'Yes. Under every Italian line there is an easy pronunciation guide with the stressed syllable marked, and every line can be played aloud. You learn together.'],
       ['What age is it for?', 'From 2, listening and repeating with a parent. From about 5–6 children play with the cards and games on their own. Adults follow the Adults lane with rules and exercises.'],
-      ['What is free and what is paid?', 'Free, with no account: the book pages opened from the QR code, the sounds of Italian and the free pages below. The rest of the portal will be a subscription with a profile for everyone in the family. Prices are not set yet: the portal is in private testing and you get in through the waiting list.'],
+      ['What is free and what is paid?', 'Free with no account: the book pages opened from the QR code, the sounds of Italian and the free pages. Free with an account: picture word cards from the books, daily review, progress and a profile for everyone. With the family subscription (opening soon, 50% off if you book now): the full A1 path, basics, games and the final test.'],
       ['Which Italian do you teach?', 'Standard, natural Italian as families speak it at home and as children hear it at school in Italy, never translated word for word.']
     ],
-    finalTitle: 'Be one of the first families',
-    finalText: 'The portal is in private testing. Join the waiting list and choose: a free trial as soon as the first places open, or 50% off your first early-bird subscription.',
-    finalCta: 'Join the waiting list',
-    waitlist: `${APP}/lista-attesa?lang=en&pair=en-it`
+    finalTitle: 'Start tonight, for free',
+    finalText: 'Create your account in a minute: picture word cards, a daily review and a profile for everyone. The full course comes with the subscription: book now for 50% off your first one.',
+    finalCta: 'Create a free account',
+    waitlist: ACCOUNT('en', 'en-it')
   },
 
   ru: {
@@ -224,8 +225,8 @@ export const HOME: Record<HomeLang, Home> = {
     h1b: 'одна семья',
     h1sub: 'Онлайн-курс, чтобы учить итальянский всей семьёй — и с удовольствием',
     lead: 'Paroloop — это путь на телефоне и планшете от нуля до уровня A1: карта острова, которую проходят этап за этапом, карточки с картинками, игры, грамматика простыми словами по-русски и произношение, написанное русскими буквами с ударением. У каждого в семье свой профиль и свой путь — у детей и у взрослых. Создан для русско-итальянских семей, но подходит всем, кто хочет выучить итальянский и получать от этого удовольствие, в любом возрасте.',
-    cta: [[`${APP}/lista-attesa?lang=ru&pair=ru-it`, 'Записаться в список ожидания'], ['#free', 'Бесплатные страницы']],
-    status: 'Итальянский для русскоязычных · закрытое тестирование с первыми семьями · двуязычные книги с QR-кодом',
+    cta: [[ACCOUNT('ru', 'ru-it'), 'Создать бесплатный аккаунт'], ['/ru/besplatno', '24 карточки для печати']],
+    status: 'Начать можно бесплатно, без карты · итальянский для русскоязычных · профиль для каждого',
     heroShots: [{ src: img('ru', 'mappa'), alt: 'Карта острова на портале: этап 0 с основами и семь этапов до теста A1' }, { src: img('ru', 'tappa'), alt: 'Этап курса: шаги от книги до мини-теста' }],
     whoTitle: 'Для кого Paroloop',
     whoLead: 'Задуман, чтобы учиться вместе, но отлично работает и в одиночку. Никто не остаётся в стороне.',
@@ -255,13 +256,13 @@ export const HOME: Record<HomeLang, Home> = {
     pickTitle: 'Итальянский с объяснениями на русском',
     pickLead: 'Меню и объяснения на русском, произношение написано русскими буквами (Ча́о!), одна история и одни герои для всей семьи.',
     picks: [
-      { hello: 'Ciao!', pron: 'Ча́о!', title: 'Итальянский', text: 'С нуля до A1: звуки итальянского, основы, семь этапов, итоговый тест. Закрытое тестирование с первыми семьями.', href: `${APP}/ru-it`, cta: 'Открыть курс итальянского →', bg: 'var(--lemon)', state: 'закрытое тестирование', lang: 'it' }
+      { hello: 'Ciao!', pron: 'Ча́о!', title: 'Итальянский', text: 'С нуля до A1: звуки итальянского, основы, семь этапов, итоговый тест. Начать можно бесплатно.', href: '/ru/italyanskiy-onlayn', cta: 'Курс итальянского →', bg: 'var(--lemon)', state: 'начать бесплатно', lang: 'it' }
     ],
     pickNote: 'В семье есть те, кто говорит по-итальянски? Тот же портал учит их русскому: <a href="/" hreflang="it" lang="it">Paroloop in italiano</a>.',
     booksTitle: 'Портал и книги: отдельно, но созданы друг для друга',
     booksLead: 'Портал работает сам по себе. Книги можно читать без телефона. Вместе они становятся методом: сказка на ночь на диване и пять минут игры на следующий день.',
     portalCol: { title: 'Портал', items: ['Полный путь от нуля до A1', 'Карта, карточки, игры, основы, повторение, итоговый тест', 'Профиль для каждого члена семьи', 'Телефон, планшет или компьютер, без установки приложения'] },
-    booksCol: { title: 'Книги', items: ['«Тайна острова Паролуп»: семь иллюстрированных историй по 32 цветные страницы', 'Два языка на каждой странице, произношение и словарь в картинках', 'Только в бумаге, на Amazon: их читают вместе', 'QR-код на каждом развороте открывает его на портале — бесплатно и без регистрации'] },
+    booksCol: { title: 'Книги', items: ['«Тайна острова Паролуп»: семь иллюстрированных историй по 32 цветные страницы', 'Два языка на каждой странице, произношение и словарь в картинках', 'Только в бумаге, на Amazon: новое издание скоро', 'QR-код на каждом развороте открывает его на портале — бесплатно и без регистрации'] },
     booksCta: ['/libri', 'Книги (на итальянском)'],
     stepsTitle: 'Один день с Paroloop',
     steps: [
@@ -271,8 +272,8 @@ export const HOME: Record<HomeLang, Home> = {
     ],
     honestTitle: 'Где мы сейчас — честно',
     honest: [
-      ['Портал', 'Закрытое тестирование с первыми семьями. Пока попасть можно через список ожидания: бесплатный пробный доступ или скидка 50% на первую подписку.'],
-      ['Цены', 'Ещё не определены. Опубликуем их при запуске, и те, кто в списке ожидания, узнают первыми.'],
+      ['Бесплатный аккаунт', 'Открыт для всех: карточки слов из книг, повторение дня, сохранённый прогресс и профиль для каждого члена семьи.'],
+      ['Подписка', 'Полный курс A1, основы, игры и тест. Скоро откроется, цены ещё определяются: забронируйте сейчас со скидкой 50% на первую.'],
       ['Звук', 'Каждую страницу и каждое слово уже можно послушать голосом устройства. Записи голосов героев в работе.'],
       ['Языки', 'Итальянский для русскоязычных — на портале. Уровень A2 в подготовке.']
     ],
@@ -283,12 +284,12 @@ export const HOME: Record<HomeLang, Home> = {
       ['Нужны ли книги, чтобы пользоваться порталом?', 'Нет. На портале весь курс, он работает сам по себе. С книгами интереснее, особенно с детьми: сказка на ночь становится началом каждого этапа.'],
       ['Это только для двуязычных семей?', 'Нет. Портал создан для русско-итальянских семей, но подходит всем, кто хочет учить итальянский с русского: детям с родителем, подросткам, взрослым самостоятельно.'],
       ['С какого возраста?', 'С 2 лет — слушать и повторять вместе с родителем. Примерно с 5–6 лет дети сами играют с карточками и играми. Взрослые идут по дорожке «Взрослые» с правилами и упражнениями.'],
-      ['Что бесплатно, а что платно?', 'Бесплатно и без регистрации: страницы книг по QR-коду и звуки итальянского. Остальной портал будет по подписке, с профилем для каждого члена семьи. Цены ещё не определены: сейчас портал в закрытом тестировании, попасть можно через список ожидания.'],
+      ['Что бесплатно, а что платно?', 'Без регистрации: страницы книг по QR-коду и звуки итальянского. С бесплатным аккаунтом: карточки слов из книг, повторение дня, прогресс и профиль для каждого. По семейной подписке (скоро, скидка 50% при бронировании сейчас): полный курс A1, основы, игры и итоговый тест.'],
       ['Какой итальянский вы учите?', 'Современный живой итальянский, на котором говорят дома и который дети слышат в итальянской школе. Фразы написаны так, как сказал бы носитель, а не переведены слово в слово.']
     ],
-    finalTitle: 'Станьте одной из первых семей',
-    finalText: 'Портал в закрытом тестировании. Запишитесь в список ожидания и выберите: бесплатный пробный доступ, как только откроем первые места, или скидку 50% на первую подписку early-bird.',
-    finalCta: 'Записаться в список ожидания',
-    waitlist: `${APP}/lista-attesa?lang=ru&pair=ru-it`
+    finalTitle: 'Начните сегодня вечером — бесплатно',
+    finalText: 'Аккаунт создаётся за минуту: карточки с картинками, повторение дня и профиль для каждого. Полный курс входит в подписку: забронируйте сейчас и получите скидку 50% на первую.',
+    finalCta: 'Создать бесплатный аккаунт',
+    waitlist: ACCOUNT('ru', 'ru-it')
   }
 };

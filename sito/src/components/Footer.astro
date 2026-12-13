@@ -9,8 +9,8 @@ const COLS: Record<string, { tag: string; cols: Col[]; note: string }> = {
   it: {
     tag: `${SLOGAN}.<br>Il portale per imparare le lingue in famiglia, a ogni età.`,
     cols: [
-      { title: 'Il portale', links: [['/#portale', 'Cosa c’è nel portale'], ['/metodo', 'Il metodo'], ['/famiglie', 'Imparare in famiglia'], ['/adulti', 'Adulti da zero'], ['/scuole', 'Per maestre e scuole'], ['/abbonamento', 'Prezzi'], [LINKS.prova, 'Lista d’attesa']] },
-      { title: 'Lingue', links: [['/russo', 'Russo dall’italiano'], ['/inglese', 'Inglese dall’italiano'], [LINKS.alfabeto, 'Alfabeto russo'], [LINKS.suoniEn, 'I suoni dell’inglese'], ['/en', 'Italian for English speakers', 'en'], ['/ru', 'Итальянский для русскоязычных', 'ru']] },
+      { title: 'Il portale', links: [['/#portale', 'Cosa c’è nel portale'], ['/metodo', 'Il metodo'], ['/famiglie', 'Imparare in famiglia'], ['/adulti', 'Adulti da zero'], ['/scuole', 'Per maestre e scuole'], ['/abbonamento', 'Prezzi'], [LINKS.early, 'Sconto early-bird'], ['/omaggio', '24 flashcard da stampare']] },
+      { title: 'Lingue', links: [['/russo', 'Imparare il russo online'], ['/inglese', 'Inglese per bambini e genitori'], ['/famiglie-italo-russe', 'Famiglie italo-russe'], [LINKS.alfabeto, 'Alfabeto russo'], [LINKS.suoniEn, 'I suoni dell’inglese'], ['/en', 'Italian for English speakers', 'en'], ['/ru', 'Итальянский для русскоязычных', 'ru']] },
       { title: 'Paroloop', links: [['/libri', 'I libri'], ['/blog', 'Blog'], ['/chi-siamo', 'Chi siamo'], ['/contatti', 'Contatti'], ['/privacy', 'Privacy'], ['/termini', 'Termini']] }
     ],
     note: 'Le illustrazioni e i personaggi sono di Paroloop.'
@@ -18,7 +18,7 @@ const COLS: Record<string, { tag: string; cols: Col[]; note: string }> = {
   en: {
     tag: 'Two languages, one family.<br>Learn Italian together, at any age.',
     cols: [
-      { title: 'The portal', links: [['/en#portal', 'What’s inside'], [`${APP}/en-it`, 'Italian course'], [`${APP}/en-it/suoni`, 'The sounds of Italian'], [`${APP}/lista-attesa?lang=en&pair=en-it`, 'Waiting list']] },
+      { title: 'The portal', links: [['/en/learn-italian-online', 'Learn Italian online'], ['/en/italian-for-kids', 'Italian for kids'], ['/en/best-app-to-learn-italian', 'Choosing an app to learn Italian'], ['/en/free-printables', 'Free printable flashcards'], [`${APP}/lista-attesa?lang=en&pair=en-it&scelta=sconto`, 'Early-bird discount']] },
       { title: 'Free pages', links: [[`${APP}/en-it/greetings`, 'Italian greetings'], [`${APP}/en-it/phrases`, 'Italian phrases'], [`${APP}/en-it/numbers`, 'Italian numbers'], [`${APP}/en-it/alphabet`, 'The Italian alphabet'], [`${APP}/en-it/family`, 'Italian family words']] },
       { title: 'Paroloop', links: [['/en#books', 'The books'], ['mailto:info@paroloop.com', 'info@paroloop.com'], ['/', 'Paroloop in italiano', 'it'], ['/ru', 'Paroloop по-русски', 'ru'], ['/privacy', 'Privacy (Italian)']] }
     ],
@@ -27,7 +27,7 @@ const COLS: Record<string, { tag: string; cols: Col[]; note: string }> = {
   ru: {
     tag: 'Два языка, одна семья.<br>Итальянский всей семьёй, в любом возрасте.',
     cols: [
-      { title: 'Портал', links: [['/ru#portal', 'Что есть на портале'], [`${APP}/ru-it`, 'Курс итальянского'], [`${APP}/ru-it/suoni`, 'Звуки итальянского'], [`${APP}/lista-attesa?lang=ru&pair=ru-it`, 'Список ожидания']] },
+      { title: 'Портал', links: [['/ru/italyanskiy-onlayn', 'Итальянский онлайн'], ['/ru/russkiy-dlya-detey', 'Русский для детей в Италии'], ['/ru/besplatno', 'Карточки для печати'], [`${APP}/ru-it/suoni`, 'Звуки итальянского'], [`${APP}/lista-attesa?lang=ru&pair=ru-it&scelta=sconto`, 'Скидка early-bird']] },
       { title: 'Paroloop', links: [['/ru#books', 'Книги'], ['mailto:info@paroloop.com', 'info@paroloop.com'], ['/', 'Paroloop in italiano', 'it'], ['/en', 'Paroloop in English', 'en'], ['/privacy', 'Конфиденциальность (на итальянском)']] }
     ],
     note: 'Иллюстрации и персонажи — Paroloop.'

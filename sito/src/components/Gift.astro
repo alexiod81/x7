@@ -1,0 +1,87 @@
+---
+/** Omaggio da stampare (funnel 13/12/2026): 24 carte parola in PDF in cambio dell'email (lista early-bird, fonte «omaggio»).
+ *  PDF generati da tools/omaggio/build.py + print.cjs. Dopo l'iscrizione: download + invito all'account gratuito. */
+import Base from '../layouts/Base.astro';
+import { WAITLIST } from '../data/site';
+import { ACCOUNT } from '../data/landings';
+type G = { file: string; pair: string; label: string };
+interface Props { lang: 'it' | 'en' | 'ru'; title: string; description: string; h1: string; lead: string; files: G[]; alternates?: { lang: string; href: string }[] }
+const { lang, title, description, h1, lead, files, alternates = [] } = Astro.props;
+const T = {
+  it: { email: 'La tua email', send: 'Mandami le carte', which: 'Quale lingua?', consent: 'Acconsento a ricevere email da Paroloop (info@paroloop.com) con l’omaggio, i consigli per imparare in famiglia, lo sconto early-bird e l’apertura dell’abbonamento. Posso cancellarmi quando voglio. I miei dati restano nell’Unione Europea e non vengono ceduti a nessuno.', done: 'Ecco le tue carte!', dl: 'Scarica il PDF', next: 'Vuoi sentire ogni parola? Con l’account gratuito hai le carte con l’audio, il ripasso del giorno e un profilo per ognuno.', acc: 'Crea l’account gratis', err: 'Non siamo riusciti a salvare l’email. Riprova o scrivi a info@paroloop.com.', bad: 'Controlla l’indirizzo email.', need: 'Serve il consenso qui sopra.', inside: ['24 carte con disegno, parola, pronuncia scritta e traduzione', 'Famiglia, animali, il mare e la festa', '3 giochi da fare insieme in 5 minuti', 'Da stampare su A4, anche in bianco e nero'], privacy: 'Privacy' },
+  en: { email: 'Your email', send: 'Send me the cards', which: 'Which language?', consent: 'I agree to receive emails from Paroloop (info@paroloop.com) with this gift, tips for learning as a family, the early-bird discount and news about the subscription. I can unsubscribe at any time. My data stays in the European Union and is never shared.', done: 'Here are your cards!', dl: 'Download the PDF', next: 'Want to hear every word? A free account gives you the cards with audio, a daily review and a profile for everyone.', acc: 'Create a free account', err: 'We couldn’t save your email. Try again or write to info@paroloop.com.', bad: 'Please check the email address.', need: 'Please tick the consent box above.', inside: ['24 cards with a drawing, the word, easy pronunciation and the English', 'Family, animals, the sea and the party', '3 family games, 5 minutes each', 'Print on A4, colour or black and white'], privacy: 'Privacy (Italian)' },
+  ru: { email: 'Ваша почта', send: 'Прислать карточки', which: 'Какой язык?', consent: 'Я согласен(на) получать письма от Paroloop (info@paroloop.com): этот подарок, советы для семейного обучения, скидку early-bird и новости о подписке. Отписаться можно в любой момент. Мои данные хранятся в Евросоюзе и никому не передаются.', done: 'Ваши карточки!', dl: 'Скачать PDF', next: 'Хотите послушать каждое слово? В бесплатном аккаунте — карточки со звуком, повторение дня и профиль для каждого.', acc: 'Создать бесплатный аккаунт', err: 'Не удалось сохранить почту. Попробуйте ещё раз или напишите на info@paroloop.com.', bad: 'Проверьте адрес почты.', need: 'Нужно согласие выше.', inside: ['24 карточки: рисунок, слово, произношение и перевод', 'Семья, животные, море и праздник', '3 игры для всей семьи по 5 минут', 'Печать на A4, можно чёрно-белую'], privacy: 'Конфиденциальность (на итальянском)' }
+}[lang];
+---
+<Base lang={lang} title={title} description={description} alternates={alternates}>
+  <section class="wrap hero split">
+    <div>
+      <p class="pill">🎁 PDF</p>
+      <h1 style="margin-top: 14px">{h1}</h1>
+      <p class="lead" style="margin-top: 16px">{lead}</p>
+      <ul class="inside">{T.inside.map((x) => <li>✓ {x}</li>)}</ul>
+    </div>
+    <figure class="sheet"><img id="prev" src={`/omaggio/${files[0].file}.webp`} alt="" width="579" height="819"></figure>
+  </section>
+  <section class="wrap" style="padding-bottom: 72px">
+    <form id="gift" class="card form" novalidate data-lang={lang}>
+      {files.length > 1 && <label>{T.which}<select name="pair">{files.map((f) => <option value={f.pair} data-file={f.file}>{f.label}</option>)}</select></label>}
+      {files.length === 1 && <input type="hidden" name="pair" value={files[0].pair}>}
+      <label>{T.email}<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+      <label class="trap" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+      <label class="consent"><input type="checkbox" name="consent" required><span id="consent-text">{T.consent}</span> <a href="/privacy">{T.privacy}</a></label>
+      <button class="btn btn-cta" type="submit">{T.send}</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+    <div class="card form done" id="done" hidden>
+      <p class="big">🎉</p><h2>{T.done}</h2>
+      <p><a class="btn btn-cta" id="dl" href="#" download>{T.dl}</a></p>
+      <p>{T.next}</p>
+      <p><a class="btn" id="acc" href={ACCOUNT(lang, files[0].pair)}>{T.acc}</a></p>
+    </div>
+  </section>
+</Base>
+<script define:vars={{ url: WAITLIST.url, key: WAITLIST.key, files, T, lang }}>
+  const f = document.getElementById('gift');
+  const msg = document.getElementById('msg');
+  const fileOf = (pair) => (files.find((x) => x.pair === pair) ?? files[0]).file;
+  if (f.pair.tagName === 'SELECT') {
+    const q = new URLSearchParams(location.search).get('lingua');
+    if (q && files.some((x) => x.pair === q)) f.pair.value = q;
+    const upd = () => (document.getElementById('prev').src = `/omaggio/${fileOf(f.pair.value)}.webp`);
+    f.pair.addEventListener('change', upd); upd();
+  }
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.textContent = '';
+    if (!f.email.checkValidity()) { msg.textContent = T.bad; return; }
+    if (!f.consent.checked) { msg.textContent = T.need; return; }
+    const btn = f.querySelector('button'); btn.disabled = true;
+    try {
+      if (!f.website.value) {
+        const r = await fetch(`${url}/rest/v1/rpc/waitlist_join`, { method: 'POST', headers: { 'content-type': 'application/json', apikey: key },
+          body: JSON.stringify({ p_email: f.email.value.trim(), p_interest: 'sconto', p_pair: f.pair.value, p_who: 'famiglia', p_lang: lang, p_source: `omaggio ${location.pathname}`, p_consent: document.getElementById('consent-text').textContent }) });
+        if (!r.ok) throw new Error((await r.text()).includes('email non valida') ? T.bad : T.err);
+      }
+      const file = fileOf(f.pair.value);
+      document.getElementById('dl').href = `/omaggio/${file}.pdf`;
+      document.getElementById('acc').href = document.getElementById('acc').href.replace(/pair=[a-z-]+/, `pair=${f.pair.value}`);
+      f.hidden = true; document.getElementById('done').hidden = false;
+      window.open(`/omaggio/${file}.pdf`, '_blank');
+    } catch (err) { msg.textContent = err.message; btn.disabled = false; }
+  });
+</script>
+<style>
+  .hero { padding-top: 24px; padding-bottom: 40px; }
+  .inside { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 6px; font-weight: 700; }
+  .sheet { margin: 0 auto; max-width: 340px; flex: 0 1 340px !important; transform: rotate(2deg); }
+  .sheet img { border: 4px solid var(--ink); border-radius: 12px; box-shadow: 0 10px 0 var(--ink); background: #fff; }
+  .form { max-width: 620px; margin: 0 auto; display: grid; gap: 14px; }
+  label { display: grid; gap: 6px; font-weight: 700; }
+  input[type=email], select { font: inherit; padding: 12px 14px; border: 2px solid var(--ink); border-radius: 14px; background: #fff; }
+  .consent { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: .9rem; color: var(--muted); }
+  .consent input { margin-top: 4px; flex: 0 0 auto; }
+  .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .btn { justify-self: start; cursor: pointer; font-family: inherit; }
+  .msg { color: #b91c1c; margin: 0; min-height: 1em; } .big { font-size: 2.4rem; margin: 0; }
+</style>

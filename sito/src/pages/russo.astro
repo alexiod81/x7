@@ -1,33 +1,6 @@
 ---
-import Base from '../layouts/Base.astro';
-import PageHero from '../components/PageHero.astro';
-import FreePages from '../components/FreePages.astro';
-import { LINKS, SITE_VOLUMES } from '../data/site';
-import { getCollection } from 'astro:content';
-const posts = (await getCollection('blog')).filter((p) => p.data.cluster === 'russo-pratico').sort((a, b) => +b.data.date - +a.data.date).slice(0, 6);
+// Pagina d'ingresso (funnel 13/12/2026): testi in src/data/landings.ts
+import Landing from '../components/Landing.astro';
+import { landing } from '../data/landings';
 ---
-<Base title="Russo per bambini e famiglie: corso online dal livello zero all’A1" description="Corso di russo online per bambini e famiglie italo-russe: una mappa a tappe con carte, giochi, regole spiegate semplici e pronuncia scritta all’italiana, più i libri illustrati con un QR su ogni pagina. Alfabeto gratis.">
-  <PageHero kicker="Imparare il russo" title="Russo per bambini: dalla prima lettera alla prima storia" lead="Il portale Paroloop porta dal livello zero all’A1 in russo, con un profilo per ogni persona della famiglia: il bambino ascolta, gioca e ripete, il genitore italiano segue la corsia Adulti con la pronuncia scritta. Per le famiglie italo-russe e per chiunque voglia imparare il russo divertendosi. Tre passi gratuiti per cominciare oggi." img="milo_parla" bg="var(--ice)" />
-  <section class="wrap section">
-    <div class="grid" style="margin-top: 0">
-      <a class="card step" href={LINKS.alfabeto}><span class="big">Аа</span><h2>1. L’alfabeto</h2><p>Le 33 lettere del cirillico: le uguali all’italiano, le «false amiche» e quelle nuove. Ognuna con audio e una parola d’esempio.</p><b>Apri l’alfabeto gratis →</b></a>
-      <a class="card step" href={LINKS.parole}><img src="/img/amici/kalyna_parla.svg" alt="" width="70" height="80"><h2>2. Le prime parole</h2><p>Carte illustrate divise per tema: saluti, famiglia, casa, colori, animali… Il portale è in prova privata: iscriviti alla lista d’attesa per provarlo.</p><b>Vedi le carte →</b></a>
-      <a class="card step" href={`/libri/${SITE_VOLUMES[0].slug}`}><img src="/img/amici/dario_parla.svg" alt="" width="100" height="80"><h2>3. La prima storia</h2><p>Il volume 1 dei sette amici: «Приве́т!», il mare, il faro e un pezzo di mappa. Leggi la prima pagina subito.</p><b>Scopri il libro →</b></a>
-    </div>
-  </section>
-  <FreePages lang="ru" title="Altre pagine gratuite" />
-  {posts.length > 0 && (
-    <section class="wrap section" style="padding-top: 0">
-      <h2>Dal blog</h2>
-      <ul class="posts">{posts.map((p) => <li><a href={`/blog/${p.id}`}>{p.data.title}</a></li>)}</ul>
-    </section>
-  )}
-</Base>
-<style>
-  .step { display: flex; flex-direction: column; gap: 10px; text-decoration: none; }
-  .step:hover { color: var(--ink); transform: translateY(-3px); }
-  .big { font-family: var(--head); font-size: 3rem; font-weight: 800; line-height: 1; }
-  .step h2 { font-size: 1.7rem; }
-  .step b { margin-top: auto; }
-  .posts { margin-top: 16px; padding-left: 20px; font-weight: 700; }
-</style>
+<Landing l={landing('/russo')} />

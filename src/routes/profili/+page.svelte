@@ -28,6 +28,14 @@
 	const trackOfLearner = (l: Pick<Learner, 'home_lang' | 'target_lang'>): Track => learnerPair(l as Learner) ?? 'it-ru';
 	const homeOf = (tk: Track) => TRACKS.find((z) => z.id === tk)!.home;
 
+	// dal sito in inglese o in russo: ?lang=en|ru apre la pagina in quella lingua; ?pair= ricorda il corso scelto
+	$effect(() => {
+		const q = new URLSearchParams(location.search);
+		const l = q.get('lang');
+		if (!account.session && (l === 'en' || l === 'ru' || l === 'it')) setUi(l);
+		const p = q.get('pair');
+		if (p === 'it-ru' || p === 'it-en' || p === 'ru-it' || p === 'en-it') localStorage.setItem('x7.pair', p);
+	});
 	// dopo l'accesso torna alla pagina da cui si era partiti (carte, ripasso, giochi)
 	$effect(() => {
 		if (account.session && account.learners.length) {
