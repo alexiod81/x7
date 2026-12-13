@@ -12,20 +12,20 @@ const faq: [string, string][] = [
   ['Che inglese si impara?', 'L’inglese britannico, con frasi naturali e non tradotte parola per parola dall’italiano: è la lingua che i bambini sentono a scuola in Italia.'],
   ['Come si legge la pronuncia?', 'Sotto ogni frase inglese c’è la pronuncia scritta con le lettere italiane e l’accento segnato: «Hello!» si legge helóu, «A Piece of the Map» si legge e píis ov dhe mèp. Così anche chi non sa l’inglese può leggere ai bambini.'],
   ['Da che età?', 'Dai 2 anni con un genitore che legge, dai 6 da soli. Il genitore principiante usa gli stessi libri e il percorso A0→A1 sul portale: si impara insieme.'],
-  ['Non parlo inglese: posso leggerli ai miei figli?', 'Sì, sono pensati proprio per questo. Ogni frase ha sotto la pronuncia scritta all’italiana e dal QR ascoltate la voce di madrelingua. Non serve insegnare: basta leggere insieme.'],
+  ['Non parlo inglese: posso leggerli ai miei figli?', 'Sì, sono pensati proprio per questo. Ogni frase ha sotto la pronuncia scritta all’italiana e dal QR la pagina si apre nel portale e si ascolta. Non serve insegnare: basta leggere insieme.'],
   ['Sono le stesse storie dei libri italiano-russo?', 'Sì: stessi sette amici, stessi disegni e stessa mappa da ricomporre. Cambia la lingua e le frasi sono scritte come le direbbe un madrelingua inglese.']
 ];
 const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 'The Secret of Paroloop Island · Il segreto dell’isola di Paroloop', inLanguage: ['en', 'it'], author: { '@type': 'Organization', name: 'Paroloop' } };
 ---
-<Base title="Inglese per bambini da leggere in famiglia, con audio" description={`Libri illustrati italiano-inglese per famiglie italo-inglesi e per chi parte da zero: pronuncia scritta all’italiana e audio madrelingua dal QR. Dai 2 anni, da ${EN_LAUNCH}.`} jsonld={[series, faqSchema(faq)]}>
-  <PageHero kicker={`Inglese · da ${EN_LAUNCH}`} title="Inglese per bambini, il primo della famiglia" lead="Sette libri illustrati italiano-inglese da leggere insieme ai tuoi figli, anche se tu l’inglese non lo parli: frasi vere, pronuncia scritta all’italiana e la voce dei madrelingua dal QR." img="dario_esulta" bg="var(--mint)" cta={[[`${LINKS.prova}?lingua=it-en`, 'Iscriviti alla lista d’attesa'], [LINKS.suoniEn, 'Ascolta i suoni, gratis']]} />
+<Base title="Inglese per bambini e famiglie: corso online e libri illustrati" description={`Inglese britannico per bambini e genitori che partono da zero: un portale con mappa a tappe, carte, giochi e basi spiegate in italiano, e libri illustrati italiano-inglese con pronuncia scritta all’italiana e un QR che apre ogni pagina nel portale per ascoltarla. Dai 2 anni, da ${EN_LAUNCH}.`} jsonld={[series, faqSchema(faq)]}>
+  <PageHero kicker={`Inglese · da ${EN_LAUNCH}`} title="Inglese per bambini, il primo della famiglia" lead="Lo stesso portale del russo, in inglese britannico: mappa a tappe dal livello zero all’A1, carte con i disegni, giochi e basi spiegate in italiano, un profilo per ognuno. E sette libri illustrati italiano-inglese da leggere insieme, anche se tu l’inglese non lo parli." img="dario_esulta" bg="var(--mint)" cta={[[`${LINKS.prova}?lingua=it-en`, 'Iscriviti alla lista d’attesa'], [LINKS.suoniEn, 'Ascolta i suoni, gratis']]} />
 
   <section class="wrap section">
     <h2 class="center">Cosa trovi in ogni libro</h2>
     <div class="grid">
       <article class="card"><span class="big">Hello!</span><h3>Frasi che si usano davvero</h3><p>Saluti, colori, numeri, famiglia, cibo: l’inglese di tutti i giorni dentro un’avventura, con un ritornello da ripetere a ogni pagina.</p></article>
       <article class="card"><span class="big pron">helóu!</span><h3>Pronuncia scritta all’italiana</h3><p>Sotto ogni frase trovi come si legge, con l’accento segnato. Nessun simbolo fonetico da studiare.</p></article>
-      <article class="card"><img src="/img/amici/romy_parla.svg" alt="" width="70" height="80"><h3>Un QR su ogni pagina</h3><p>Inquadri e ascolti i personaggi con voci madrelingua, poi ripassi le parole con le carte illustrate.</p></article>
+      <article class="card"><img src="/img/amici/romy_parla.svg" alt="" width="70" height="80"><h3>Un QR su ogni pagina</h3><p>Inquadri e la pagina si apre nel portale per ascoltarla, poi ripassi le parole con le carte illustrate.</p></article>
     </div>
   </section>
 

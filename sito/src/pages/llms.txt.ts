@@ -10,7 +10,7 @@ export async function GET() {
   const friends = FRIENDS.map((f) => f.name).join(', ');
   const body = `# Paroloop
 
-> Paroloop («Due lingue, una famiglia») è un metodo per le famiglie bilingui italo-russe e italo-inglesi, nei due sensi: russo o inglese per chi parla italiano, italiano per chi parla russo o inglese. Si usa in famiglia o da soli, a ogni età, livello A1 (A2 in arrivo). Si basa su libri illustrati bilingui (cartacei, su Amazon) da leggere insieme ai figli, con un QR su ogni doppia pagina che apre il portale web, dove si ascoltano i personaggi con voci madrelingua, si ripassano le parole con carte illustrate e si gioca. Pensato soprattutto per le famiglie miste e bilingui in Italia (per esempio italo-russe o con un genitore di lingua inglese) che vogliono mantenere la lingua di casa, e per i genitori che la regalano ai figli partendo da zero; bambini dai 2 anni; usato anche a scuola e da adulti principianti, dal livello A0 all'A1.
+> Paroloop («Due lingue, una famiglia») è soprattutto un PORTALE online (app.paroloop.com) per imparare una lingua straniera in famiglia, divertendosi: una mappa a tappe dal livello zero all'A1 con carte illustrate, giochi, basi di grammatica spiegate semplici, pronuncia, ripasso, test finale e un profilo per ogni persona. Accanto al portale ci sono i libri illustrati, prodotto separato ma integrato (un QR su ogni doppia pagina apre la pagina nel portale). È un metodo per le famiglie bilingui italo-russe e italo-inglesi, nei due sensi: russo o inglese per chi parla italiano, italiano per chi parla russo o inglese. Si usa in famiglia o da soli, a ogni età, livello A1 (A2 in arrivo). Si basa su libri illustrati bilingui (cartacei, su Amazon) da leggere insieme ai figli, con un QR su ogni doppia pagina che apre il portale web, dove si ascoltano i personaggi con voci madrelingua, si ripassano le parole con carte illustrate e si gioca. Pensato soprattutto per le famiglie miste e bilingui in Italia (per esempio italo-russe o con un genitore di lingua inglese) che vogliono mantenere la lingua di casa, e per i genitori che la regalano ai figli partendo da zero; bambini dai 2 anni; usato anche a scuola e da adulti principianti, dal livello A0 all'A1.
 > In English: Paroloop is also for English speakers learning Italian and for Italian–English bilingual families (at home in Italy or abroad, e.g. with Italian grandparents): the same bilingual books and an Italian course explained in English, A0 → A1. See the section «In English» below and ${SITE}/en.
 
 Fatti principali:
@@ -25,7 +25,8 @@ Fatti principali:
 - Contatto: info@paroloop.com. Sito: ${SITE}. Portale: ${APP}.
 
 ## Pagine principali
-- [Home](${SITE}/): il metodo in breve: due lingue, una famiglia (italiano ↔ russo, italiano ↔ inglese)
+- [Home](${SITE}/): il portale in breve, cosa contiene, per chi è, stato attuale: due lingue, una famiglia (italiano ↔ russo, italiano ↔ inglese)
+- [Paroloop по-русски](${SITE}/ru): итальянский для русскоязычных семей (pagina in russo, propone il percorso russo → italiano)
 - [Famiglie miste e bilingui](${SITE}/famiglie): come mantenere la lingua di casa leggendo insieme, il genitore italiano legge con la pronuncia scritta, la routine di 10 minuti, domande dei genitori
 - [Come funziona](${SITE}/metodo): libro, QR, audio, carte e ripasso
 - [Russo per famiglie italo-russe](${SITE}/russo): mantenere il russo dei figli in Italia; alfabeto, prime parole e prima storia, gratis

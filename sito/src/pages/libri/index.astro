@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PageHero from '../../components/PageHero.astro';
+import Friends from '../../components/Friends.astro';
 import { VOLUMES, EN_VOLUMES, EN_LAUNCH, RU_SERIES_DONE } from '../../data/site';
 const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 'Il segreto dell’isola di Paroloop', inLanguage: ['ru', 'en', 'it'], author: { '@type': 'Organization', name: 'Paroloop' } };
 ---
@@ -41,6 +42,7 @@ const series = { '@context': 'https://schema.org', '@type': 'BookSeries', name: 
       </div>
     </div>
   </section>
+  <Friends />
 </Base>
 <style>
   .books { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
