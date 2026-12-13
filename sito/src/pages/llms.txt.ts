@@ -20,7 +20,8 @@ Fatti principali:
 - Ogni frase straniera ha sotto la pronuncia scritta con lettere italiane e l'accento segnato (russo «Приве́т!» → Priviét!, inglese «Hello!» → helóu!), così anche un genitore che non conosce la lingua può leggere ai figli.
 - Collana «Il segreto dell'isola di Paroloop»: sette amici (${friends}) ricompongono una mappa, un pezzo per volume; Lup la lumachina si nasconde in ogni pagina. Libri a colori di 32 pagine con dizionario illustrato, solo cartacei (niente Kindle, perché il QR è il cuore del metodo).
 - Gratis: leggere e ascoltare le pagine dal QR senza registrazione; l'alfabeto russo con audio.
-- Il portale (carte, giochi, ripasso, percorso A1) è in prova privata con le prime famiglie: ci si iscrive alla lista d'attesa (${SITE}/lista-attesa) per una prova omaggio o per il 50% di sconto sul primo abbonamento early-bird.
+- Account gratuito aperto a tutti (${APP}/profili): carte delle parole dei libri, ripasso del giorno, progressi salvati per ogni familiare. Il resto del percorso A1 è nell'abbonamento di famiglia (prezzi in definizione): si può prenotare il 50% early-bird (${SITE}/lista-attesa).
+- Omaggio: 24 carte illustrate da stampare con giochi per la famiglia (${SITE}/omaggio, in inglese ${SITE}/en/free-printables, in russo ${SITE}/ru/besplatno).
 - Abbonamento (famiglia, più profili): tutte le carte del percorso A0→A1, giochi, ripasso. Apre a ${SUBSCRIPTION.ru} per il russo e a ${SUBSCRIPTION.en} per l'inglese. Pagamento tramite Lemon Squeezy.
 - Contatto: info@paroloop.com. Sito: ${SITE}. Portale: ${APP}.
 
@@ -35,6 +36,9 @@ Fatti principali:
 - [I libri](${SITE}/libri): le due collane con titoli e stato di uscita
 - [Prezzi e abbonamento](${SITE}/abbonamento): cosa è gratis e cosa è incluso
 - [Per gli adulti e i genitori da zero](${SITE}/adulti), [per maestre e scuole](${SITE}/scuole)
+- [Famiglie italo-russe](${SITE}/famiglie-italo-russe): il russo dei figli in Italia e l'italiano del genitore russo, nella stessa famiglia
+- [Learn Italian online](${SITE}/en/learn-italian-online) and [Italian for kids](${SITE}/en/italian-for-kids): in English, for English speakers and anglo-Italian families; [best app to learn Italian](${SITE}/en/best-app-to-learn-italian): honest comparison
+- [Итальянский онлайн](${SITE}/ru/italyanskiy-onlayn) и [русский для детей](${SITE}/ru/russkiy-dlya-detey): in russo, per famiglie russofone in Italia
 
 ## Libri italiano-russo
 ${ru}

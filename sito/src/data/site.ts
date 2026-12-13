@@ -6,8 +6,10 @@ export const SLOGAN = 'Due lingue, una famiglia';
 
 /** Link del portale. Il portale è in prova privata (alessio 12/12/2026): le chiamate all'azione portano alla lista d'attesa del sito. */
 export const LINKS = {
-  /** Portale in prova privata (alessio 12/12/2026): «prova» porta alla lista d'attesa; «accedi» resta per chi ha già un accesso di prova. */
-  prova: '/lista-attesa',
+  /** Account gratuito riaperto (alessio 13/12/2026): «prova» = crea l'account gratis nel portale; «early» = prenotazione sconto 50%. */
+  prova: `${APP}/profili?lang=it`,
+  early: '/lista-attesa?scelta=sconto',
+  omaggio: '/omaggio',
   accedi: `${APP}/profili`,
   abbonati: `${APP}/abbonamento`,
   alfabeto: `${APP}/it-ru/alfabeto`,

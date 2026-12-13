@@ -5,14 +5,14 @@ import { WAITLIST, LINKS } from '../data/site';
 // Lista d'attesa (alessio 12/12/2026): il portale è in prova privata finché non arrivano i primi clienti.
 // Il modulo salva con la funzione waitlist_join del database del portale (db/007_lista_attesa.sql).
 ---
-<Base title="Lista d’attesa: prova omaggio o sconto early-bird" description="Paroloop è in prova privata. Iscriviti alla lista d’attesa: una prova omaggio del portale oppure il 50% di sconto sul primo abbonamento early-bird.">
-  <PageHero kicker="Prova privata" title="Iscriviti alla lista d’attesa" lead="Stiamo provando il portale con le prime famiglie. Scegli che cosa vuoi: una prova omaggio appena apriamo i primi posti, oppure il 50% di sconto sul primo abbonamento early-bird. Ti scriviamo solo per questo, niente spam." img="lup" bg="var(--lemon)" />
+<Base title="Early-bird Paroloop: 50% sul primo abbonamento di famiglia" description="Prenota lo sconto early-bird: metà prezzo sul primo abbonamento di famiglia a Paroloop quando apre. Intanto l’account gratuito è già aperto.">
+  <PageHero kicker="Early-bird" title="Prenota il 50% sul primo abbonamento" lead="L’account gratuito è già aperto: carte delle parole dei libri, ripasso del giorno e progressi salvati. L’abbonamento di famiglia (tutto il percorso A1) apre a breve: chi si prenota ora paga metà prezzo il primo periodo, oppure riceve una prova completa omaggio. Ti scriviamo solo per questo, niente spam." img="lup" bg="var(--lemon)" />
   <section class="wrap section">
     <form id="lista" class="card form" novalidate>
       <fieldset>
         <legend>Che cosa ti interessa?</legend>
-        <label class="opt"><input type="radio" name="interest" value="prova" checked><span><b>Una prova omaggio</b><small>Un account di prova gratuito appena apriamo i primi posti.</small></span></label>
-        <label class="opt"><input type="radio" name="interest" value="sconto"><span><b>Sconto 50% early-bird</b><small>Metà prezzo sul primo abbonamento, quando apre.</small></span></label>
+        <label class="opt"><input type="radio" name="interest" value="sconto" checked><span><b>Sconto 50% early-bird</b><small>Metà prezzo sul primo abbonamento di famiglia, quando apre.</small></span></label>
+        <label class="opt"><input type="radio" name="interest" value="prova"><span><b>Una prova completa omaggio</b><small>Tutto il percorso sbloccato per un periodo di prova.</small></span></label>
       </fieldset>
       <div class="row">
         <label>Lingua
@@ -35,14 +35,14 @@ import { WAITLIST, LINKS } from '../data/site';
       <label>La tua email <input type="email" name="email" required maxlength="200" autocomplete="email" placeholder="nome@esempio.it"></label>
       <label class="trap" aria-hidden="true">Sito web <input name="website" tabindex="-1" autocomplete="off"></label>
       <label class="consent"><input type="checkbox" name="consent" required><span id="consent-text">{WAITLIST.consent}</span> <a href="/privacy">Privacy</a></label>
-      <button class="btn btn-cta" type="submit">Iscrivimi alla lista</button>
+      <button class="btn btn-cta" type="submit">Prenota l’early-bird</button>
       <p class="msg" id="msg" role="status"></p>
     </form>
     <div class="done card" id="done" hidden>
       <p class="big">🎉</p>
-      <h2>Sei nella lista!</h2>
+      <h2>Prenotazione fatta!</h2>
       <p id="done-text"></p>
-      <p>Nel frattempo sono liberi per tutti: le pagine dei libri dal QR, <a href={LINKS.alfabeto}>l’alfabeto russo</a> e <a href={LINKS.suoniEn}>i suoni dell’inglese</a>.</p>
+      <p>Intanto puoi già <a href={LINKS.prova}>creare l’account gratuito</a>. Sono liberi per tutti anche: le pagine dei libri dal QR, <a href={LINKS.alfabeto}>l’alfabeto russo</a> e <a href={LINKS.suoniEn}>i suoni dell’inglese</a>.</p>
     </div>
   </section>
 </Base>
@@ -51,7 +51,8 @@ import { WAITLIST, LINKS } from '../data/site';
   const msg = document.getElementById('msg');
   const params = new URLSearchParams(location.search);
   if (params.get('lingua')) f.pair.value = params.get('lingua');
-  if (params.get('scelta') === 'sconto') f.interest.value = 'sconto';
+  if (params.get('scelta') === 'prova') f.interest.value = 'prova';
+  if (params.get('pair')) f.pair.value = params.get('pair');
   f.addEventListener('submit', async (e) => {
     e.preventDefault();
     msg.textContent = '';

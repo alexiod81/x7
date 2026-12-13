@@ -5,14 +5,14 @@ interface Props { lang?: 'it' | 'en' | 'ru' }
 const { lang = 'it' } = Astro.props;
 const path = Astro.url.pathname;
 const NAV = {
-  it: [['/#portale', 'Il portale'], ['/famiglie', 'In famiglia'], ['/russo', 'Russo'], ['/inglese', 'Inglese'], ['/libri', 'I libri'], ['/abbonamento', 'Prezzi'], ['/blog', 'Blog']],
-  en: [['/en#portal', 'The portal'], ['/en#who', 'Who it’s for'], ['/en#books', 'The books'], ['/en#free', 'Free pages'], ['/en#faq', 'FAQ']],
-  ru: [['/ru#portal', 'Портал'], ['/ru#who', 'Для кого'], ['/ru#books', 'Книги'], ['/ru#free', 'Бесплатно'], ['/ru#faq', 'Вопросы']]
+  it: [['/russo', 'Russo'], ['/inglese', 'Inglese'], ['/famiglie-italo-russe', 'Famiglie italo-russe'], ['/libri', 'I libri'], ['/omaggio', 'Omaggio'], ['/abbonamento', 'Prezzi'], ['/blog', 'Blog']],
+  en: [['/en/learn-italian-online', 'Italian course'], ['/en/italian-for-kids', 'Italian for kids'], ['/en#books', 'The books'], ['/en/free-printables', 'Free printables'], ['/en/best-app-to-learn-italian', 'Choosing an app']],
+  ru: [['/ru/italyanskiy-onlayn', 'Итальянский онлайн'], ['/ru/russkiy-dlya-detey', 'Русский для детей'], ['/ru#books', 'Книги'], ['/ru/besplatno', 'Бесплатно']]
 }[lang];
 const T = {
-  it: { menu: 'Menu principale', home: 'Paroloop, home', login: 'Accedi', wait: 'Lista d’attesa', waitHref: LINKS.prova, login_href: LINKS.accedi },
-  en: { menu: 'Main menu', home: 'Paroloop, home', login: 'Sign in', wait: 'Waiting list', waitHref: `${APP}/lista-attesa?lang=en&pair=en-it`, login_href: `${APP}/en-it` },
-  ru: { menu: 'Главное меню', home: 'Paroloop, главная', login: 'Войти', wait: 'Список ожидания', waitHref: `${APP}/lista-attesa?lang=ru&pair=ru-it`, login_href: `${APP}/ru-it` }
+  it: { menu: 'Menu principale', home: 'Paroloop, home', login: 'Accedi', wait: 'Inizia gratis', waitHref: LINKS.prova, login_href: LINKS.prova },
+  en: { menu: 'Main menu', home: 'Paroloop, home', login: 'Sign in', wait: 'Start free', waitHref: `${APP}/profili?lang=en&pair=en-it`, login_href: `${APP}/profili?lang=en&pair=en-it` },
+  ru: { menu: 'Главное меню', home: 'Paroloop, главная', login: 'Войти', wait: 'Начать бесплатно', waitHref: `${APP}/profili?lang=ru&pair=ru-it`, login_href: `${APP}/profili?lang=ru&pair=ru-it` }
 }[lang];
 const langs = [['it', '/', 'IT', 'Italiano'], ['en', '/en', 'EN', 'English'], ['ru', '/ru', 'RU', 'Русский']] as const;
 const homeHref = lang === 'it' ? '/' : `/${lang}`;

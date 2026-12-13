@@ -1,0 +1,108 @@
+---
+/** Pagina d'ingresso per pubblico / parola chiave (dati in src/data/landings.ts). Funnel: account gratuito → early-bird / libri; omaggio come seconda via. */
+import Base from '../layouts/Base.astro';
+import Faq from './Faq.astro';
+import { faqSchema } from '../data/faq';
+import { ACCOUNT, EARLY, GIFT, LUI, type Landing } from '../data/landings';
+import { SITE, APP } from '../data/site';
+interface Props { l: Landing; alternates?: { lang: string; href: string }[] }
+const { l, alternates = [] } = Astro.props;
+const u = LUI[l.lang];
+const acc = ACCOUNT(l.lang, l.pair);
+const early = EARLY(l.lang, l.pair);
+const booksHref = l.lang === 'en' ? '/en#books' : l.lang === 'ru' ? '/ru#books' : '/libri';
+const course = { '@context': 'https://schema.org', '@type': 'Course', name: l.h1, description: l.description, inLanguage: l.lang, url: new URL(l.path, SITE).href,
+  provider: { '@type': 'Organization', name: 'Paroloop', sameAs: SITE }, educationalLevel: 'CEFR A0–A1', isAccessibleForFree: true,
+  hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT10M' , url: `${APP}/${l.pair}` },
+  offers: { '@type': 'Offer', category: 'Free', price: 0, priceCurrency: 'EUR' } };
+const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Paroloop', item: new URL(l.lang === 'it' ? '/' : `/${l.lang}`, SITE).href },
+  { '@type': 'ListItem', position: 2, name: l.kicker, item: new URL(l.path, SITE).href } ] };
+---
+<Base lang={l.lang} title={l.title} description={l.description} jsonld={[course, crumbs, faqSchema(l.faq)]} alternates={alternates}>
+  <section class="wrap hero split">
+    <div>
+      <p class="pill">{l.kicker}</p>
+      <h1 style="margin-top: 14px">{l.h1}</h1>
+      <p class="lead" style="margin-top: 18px">{l.lead}</p>
+      <div class="btn-row"><a class="btn btn-cta" href={acc}>{u.account}</a><a class="btn" href={GIFT[l.lang]}>{u.gift}</a></div>
+      <p class="note">{u.freeNote}</p>
+    </div>
+    <figure class="phone"><img src={l.shot} alt={l.shotAlt} width="600" height="1200"></figure>
+  </section>
+
+  <section class="band" style="background: var(--peach)">
+    <div class="wrap section">
+      <div class="grid">{l.benefits.map(([e, h, p]) => <article class="card"><span class="em">{e}</span><h2 class="h3">{h}</h2><p>{p}</p></article>)}</div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="ladder">
+      <div class="card free"><h2 class="h3">✅ {l.freeTitle}</h2><ul>{l.free.map((x) => <li>{x}</li>)}</ul><a class="btn btn-cta" href={acc}>{u.account}</a></div>
+      <div class="card paid"><h2 class="h3">⭐ {l.paidTitle}</h2><ul>{l.paid.map((x) => <li>{x}</li>)}</ul><a class="btn" href={early}>{u.early}</a></div>
+    </div>
+  </section>
+
+  <section class="band" style="background: var(--ice)">
+    <div class="wrap section">
+      <h2 class="center">{l.stepsTitle}</h2>
+      <ol class="steps">{l.steps.map(([h, p], i) => <li class="card"><span class="num">{i + 1}</span><h3>{h}</h3><p>{p}</p></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="wrap section prose">
+    {l.body.map((b) => <><h2>{b.h}</h2>{b.p.map((p) => <p>{p}</p>)}</>)}
+  </section>
+
+  {l.tools && (
+    <section class="wrap section" style="padding-top: 0">
+      <h2 class="center">{l.toolsTitle}</h2>
+      <ul class="tools">{l.tools.map(([href, label]) => <li><a class="card" href={href}>{label} →</a></li>)}</ul>
+    </section>
+  )}
+
+  <section class="band" style="background: var(--lemon)">
+    <div class="wrap section split">
+      <div><h2>{u.books}</h2><p class="lead" style="margin-top: 12px">{u.booksText}</p><p style="margin-top: 20px"><a class="btn" href={booksHref}>{u.booksCta}</a></p></div>
+      <div class="covers">{[1, 2, 3].map((n, i) => <img class={`cov c${i}`} src={l.pair === 'en-it' || l.pair === 'it-en' ? `/img/libri/island-${n}-small.webp` : `/img/libri/isola-${n}-small.webp`} alt="" width="400" height="400" loading="lazy">)}</div>
+    </div>
+  </section>
+
+  <div id="faq"><Faq items={l.faq} title={u.faq} /></div>
+
+  <section class="wrap" style="padding-bottom: 40px">
+    <div class="card final">
+      <img src="/img/amici/dario_esulta.svg" alt="" width="160" height="130" loading="lazy">
+      <div><h2>{u.finalTitle}</h2><p class="lead" style="margin-top: 10px">{u.finalText}</p></div>
+      <div class="col"><a class="btn btn-cta" href={acc}>{u.account}</a><a class="btn" href={early}>{u.early}</a></div>
+    </div>
+  </section>
+
+  <nav class="wrap related" aria-label={u.related}>
+    <h2 class="h3">{u.related}</h2>
+    <ul>{l.related.map(([href, label]) => <li><a href={href}>{label}</a></li>)}</ul>
+  </nav>
+</Base>
+<style>
+  .hero { padding-top: 24px; padding-bottom: 56px; }
+  .phone { margin: 0 auto; max-width: 280px; background: #fff; border: 4px solid var(--ink); border-radius: 34px; padding: 8px; box-shadow: 0 10px 0 var(--ink); transform: rotate(2deg); flex: 0 1 280px !important; }
+  .phone img { display: block; width: 100%; height: auto; border-radius: 24px; }
+  .note { margin-top: 14px; font-size: .92rem; color: var(--muted); }
+  .em { font-size: 2.2rem; } .h3 { font-size: 1.45rem; margin: 10px 0 8px; }
+  .grid { margin-top: 0; }
+  .ladder { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .ladder ul { margin: 12px 0 20px; padding-left: 1.2rem; } .ladder li { margin-bottom: 6px; }
+  .free { background: var(--mint); } .paid { background: #fff; }
+  .steps { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .num { width: 52px; height: 52px; border-radius: 50%; background: var(--cta); border: 3px solid var(--ink); font-family: var(--head); font-weight: 800; font-size: 1.7rem; display: flex; align-items: center; justify-content: center; }
+  .steps h3 { margin: 12px 0 6px; font-size: 1.35rem; }
+  .tools { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .tools a { display: block; text-decoration: none; font-weight: 800; padding: 14px 18px; }
+  .covers { display: flex; gap: 14px; justify-content: center; }
+  .cov { width: 30%; border: 4px solid var(--ink); border-radius: 12px; }
+  .c0 { transform: rotate(-4deg); } .c1 { transform: translateY(-12px); } .c2 { transform: rotate(4deg); }
+  .final { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; background: var(--lemon); border-radius: 36px; padding: 32px; }
+  .final > div:not(.col) { flex: 1 1 340px; } .col { display: flex; flex-direction: column; gap: 12px; }
+  .related { padding-bottom: 64px; } .related ul { display: flex; flex-wrap: wrap; gap: 10px 22px; list-style: none; padding: 0; margin: 12px 0 0; font-weight: 700; }
+</style>

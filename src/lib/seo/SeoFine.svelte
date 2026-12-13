@@ -25,7 +25,7 @@
 <section class="chi">
 	<h2>Who made this page</h2>
 	<p><b>Paroloop</b> makes illustrated bilingual books and an online course for families with two languages: <b>two languages, one family</b>. Children and grown-ups learn Italian and English together, from zero to A1: every page of the books has both languages and a QR code that reads the page aloud. It’s made for English-speaking families with Italian roots, Italian–English couples and anyone who wants Italian at home.</p>
-	<p><a class="btn" href="https://paroloop.com/en">Discover Paroloop in English →</a></p>
+	<p><a class="btn" href="https://paroloop.com/en/learn-italian-online">Learn Italian online with Paroloop →</a></p>
 	<h3>Start free</h3>
 	<p class="small">A free account gives you the picture word cards from the books, a daily review and saved progress for everyone in the family. The full course (units, grammar, games, final A1 test) comes with the subscription.</p>
 	<SignUp next={page.url.pathname} />
@@ -43,7 +43,7 @@
 <section class="chi">
 	<h2>Chi ha fatto questa pagina</h2>
 	<p><b>Paroloop</b> fa libri illustrati e un percorso online per imparare {lang === 'en' ? 'l’inglese' : 'il russo'} partendo dall’italiano, dal livello zero all’A1: <b>due lingue, una famiglia</b>. I bambini leggono le storie dei sette amici dell’isola, i genitori e gli adulti imparano con loro. Ogni pagina dei libri ha un QR che porta alla lettura ad alta voce.</p>
-	<p><a class="btn" href={`https://paroloop.com/${lang === 'en' ? 'inglese' : 'russo'}`}>Scopri i libri {lang === 'en' ? 'in inglese' : 'in russo'} →</a></p>
+	<p><a class="btn" href={`https://paroloop.com/${lang === 'en' ? 'inglese' : 'russo'}`}>Il corso di {lang === 'en' ? 'inglese' : 'russo'} per tutta la famiglia →</a></p>
 	<h3>Inizia gratis</h3>
 	<p class="small">Con un account gratuito hai le carte parola dei libri con i disegni, il ripasso del giorno e i progressi salvati per tutta la famiglia. Il percorso completo (unità, grammatica, giochi, test A1) è in abbonamento.</p>
 	<SignUp next={page.url.pathname} />

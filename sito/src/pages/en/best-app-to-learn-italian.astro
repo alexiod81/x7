@@ -1,0 +1,61 @@
+---
+// Guida commerciale (13/12/2026): «best app to learn italian» 1.600/mese US, KD 3; «duolingo italian» 3.600. Onesta: niente prezzi o dati dei concorrenti che possono cambiare.
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import { faqSchema } from '../../data/faq';
+import { ACCOUNT } from '../../data/landings';
+const acc = ACCOUNT('en', 'en-it');
+const faq: [string, string][] = [
+  ['What is the best app to learn Italian?', 'The one you will open every day. For a daily habit, gamified apps work well; for conversation, dialogue-based courses; for listening on the go, audio courses. If you are learning with children, choose something built for families, with stories and a profile for each person.'],
+  ['Is Duolingo good for learning Italian?', 'It is excellent for building a daily habit and a first vocabulary. Many learners add something with clearer grammar explanations, more listening and, for families, content made for children.'],
+  ['Can I learn Italian with an app alone?', 'You can reach a solid A1 with a good app and 15–20 minutes a day. To go further, add real conversation: a tutor, Italian friends or family, short trips.'],
+  ['Which app is best for kids learning Italian?', 'Look for pictures instead of translations, audio for every word, very short sessions, stories, and something parents can join in with. Paroloop was built for exactly that.']
+];
+const article = { '@context': 'https://schema.org', '@type': 'Article', headline: 'The best app to learn Italian: how to choose, for adults and families', inLanguage: 'en', author: { '@type': 'Organization', name: 'Paroloop' }, datePublished: '2026-12-13' };
+---
+<Base lang="en" title="The best app to learn Italian? How to choose, for adults and families" description="How to choose the best app to learn Italian: what to look for, where Duolingo and other popular apps shine, and what families learning Italian with children need." jsonld={[article, faqSchema(faq)]}>
+  <article class="wrap section prose">
+    <p class="pill">Guide · updated December 2026</p>
+    <h1 style="margin-top: 14px">The best app to learn Italian? How to choose</h1>
+    <p class="lead" style="margin-top: 16px">There is no single best app: there is the best app for <b>you</b>, your goal and your time. Here is how to choose, with an honest look at the popular options and what changes when you learn Italian with your children.</p>
+
+    <h2>1. Decide what you need first</h2>
+    <ul>
+      <li><b>A daily habit</b>: short, game-like lessons that keep you coming back.</li>
+      <li><b>Grammar that makes sense</b>: clear explanations in English, not just guessing from examples.</li>
+      <li><b>Pronunciation</b>: audio for every word and a way to read Italian sounds correctly.</li>
+      <li><b>Conversation</b>: dialogues you could actually use in Italy.</li>
+      <li><b>Family learning</b>: content for children, a profile for each person, little screen time.</li>
+    </ul>
+
+    <h2>2. What the popular apps are good at</h2>
+    <p><b>Duolingo</b> is the king of the daily habit: free to start, bite-sized and fun. It is a great first step for vocabulary; many learners add something with fuller grammar explanations and more listening.</p>
+    <p><b>Dialogue-based courses</b> such as Babbel focus on everyday conversations for adults, with grammar tips along the way.</p>
+    <p><b>Audio courses</b> such as Pimsleur train listening and speaking while you drive or walk, with less reading.</p>
+    <p><b>Tutoring platforms</b> give you real conversation with a teacher: the fastest way to speak, once you know the basics.</p>
+
+    <h2>3. Learning Italian with children? Look for these</h2>
+    <ul>
+      <li><b>Pictures, not translations</b>: every word linked to a drawing.</li>
+      <li><b>Stories</b>: children remember words that belong to characters they love.</li>
+      <li><b>Audio and a pronunciation guide</b>: so a parent who doesn’t speak Italian can read aloud.</li>
+      <li><b>A profile for each person</b>: children and adults learn at different speeds.</li>
+      <li><b>Very short sessions</b>: five minutes a day beats an hour on Sunday.</li>
+    </ul>
+
+    <h2>Where Paroloop fits</h2>
+    <p>Paroloop is built for <b>families</b> learning Italian together, and for adult beginners who want things explained in plain English. It combines bilingual picture books (Italian and English on every page, with a QR code that opens the page in the portal) with an online course from zero to A1: an island map of short stops, picture word cards, grammar in plain English, an easy pronunciation guide (buongiorno → bwohn-JOHR-noh), games and a final A1 test. One account, a profile for everyone.</p>
+    <p>It is not the right choice if you want to reach B2 quickly or need exam preparation: for that, a tutor or a structured school course is better.</p>
+    <div class="btn-row"><a class="btn btn-cta" href={acc}>Try Paroloop free</a><a class="btn" href="/en/learn-italian-online">See the Italian course</a></div>
+
+    <h2>A simple plan for your first month</h2>
+    <ol>
+      <li>Week 1: learn the sounds of Italian (it is read as it is written) and 30 everyday words.</li>
+      <li>Week 2: greetings, numbers and family words; start saying short sentences out loud.</li>
+      <li>Week 3: masculine and feminine, il / la, plurals; one short dialogue a day.</li>
+      <li>Week 4: questions and answers about yourself; review every day for five minutes.</li>
+    </ol>
+    <p>Free pages to start right now: <a href="https://app.paroloop.com/en-it/greetings">Italian greetings</a>, <a href="https://app.paroloop.com/en-it/numbers">Italian numbers</a>, <a href="https://app.paroloop.com/en-it/alphabet">the Italian alphabet</a>, <a href="https://app.paroloop.com/en-it/family">Italian family words</a>, <a href="/en/free-printables">24 printable flashcards</a>.</p>
+  </article>
+  <Faq items={faq} title="Frequently asked questions" />
+</Base>
