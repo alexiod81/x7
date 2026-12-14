@@ -17,7 +17,13 @@ for (const f of posts) {
     if (!pages.has(p) && !(p.startsWith('/blog/') && slugs.has(p.slice(6))) && !p.startsWith('/libri/')) err(f, `link interno sconosciuto ${p}`);
   }
   if (/paroloop/i.test(body) === false && !/\]\(\//.test(body) && !/app\.paroloop\.com/.test(body)) console.warn(`! ${f}: nessun link interno nel testo (il riquadro finale c'è comunque)`);
-  for (const m of body.matchAll(/[А-Яа-яЁё]{4,}/g)) if (!/[́ёЁ]/.test(m[0]) && !/́/.test(body.slice(m.index, m.index + m[0].length + 1))) err(f, `parola russa senza accento: ${m[0]}`);
+  // L'accento (U+0301) fa parte della parola: prima veniva letto come separatore e segnalava a torto «ба́бушка».
+  for (const m of body.matchAll(/[А-Яа-яЁё\u0301]+/g)) {
+    const w = m[0];
+    const letters = w.replace(/\u0301/g, '');
+    const vowels = (letters.match(/[аеёиоуыэюяАЕЁИОУЫЭЮЯ]/g) || []).length;
+    if (letters.length >= 4 && vowels > 1 && !/[\u0301ёЁ]/.test(w)) err(f, `parola russa senza accento: ${w}`);
+  }
   if (/\d+\s?%/.test(body) && !/sources:/.test(txt)) err(f, 'percentuali senza fonti');
 }
 const csv = 'blog/calendario.csv';
